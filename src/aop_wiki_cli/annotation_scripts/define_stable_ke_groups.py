@@ -24,10 +24,11 @@ in the same order. Group keys are not used for matching (they are generated
 per run and drift); each set is identified by its sorted member ids.
 
 Usage:
-    # merge groups across the three thinking-on replicates (the defaults)
+    # all four types across the three thinking-on replicates (the defaults):
+    # one workbook with a summary sheet plus three sheets per type
     uv run python -m aop_wiki_cli.annotation_scripts.define_stable_ke_groups
 
-    # another type, explicit runs
+    # a single type, explicit runs
     uv run python -m aop_wiki_cli.annotation_scripts.define_stable_ke_groups \\
         --type soda \\
         --files outputs_for_vc/ke_groupings/<run_1>/ke_similar_events_<date>_pass3.json \\
@@ -35,10 +36,13 @@ Usage:
 """
 
 import argparse
-import csv
 import json
 import sys
 from pathlib import Path
+
+from openpyxl import Workbook
+from openpyxl.styles import Alignment, Font
+from openpyxl.utils import get_column_letter
 
 from aop_wiki_cli.annotation_scripts.compare_grouping_runs import (
     TYPE_KEYS,
@@ -55,6 +59,15 @@ DEFAULT_FILES = [
 # Derived, regenerable reports stay out of outputs_for_vc/ (which ships
 # downstream verbatim).
 DEFAULT_OUTPUT_DIR = Path("outputs/ke_groupings/stable_groups")
+
+# Short sheet-name prefixes for the all-types workbook (Excel caps sheet
+# names at 31 characters; the two review-category type names exceed that).
+TYPE_ABBR = {
+    "merge": "merge",
+    "soda": "soda",
+    "same_object_different_process": "sodp",
+    "similar_event_different_biological_context": "sedc",
+}
 
 
 # ---------------------------------------------------------------------------
@@ -209,46 +222,105 @@ def _run_cell(status: dict) -> str:
                      for g in status["groups"])
 
 
-def write_csvs(result: dict, out_dir: Path) -> list[Path]:
-    """Write one CSV per section; returns the written paths."""
+def _sheet_specs(result: dict) -> list[tuple[str, list[str], list[list]]]:
+    """The three review sections as (sheet_name, header, rows)."""
+    labels = result["runs"]
+
+    stable_rows = [
+        [
+            rec["set_id"], len(rec["member_ids"]),
+            "\n".join(f"{i}: {t}" for i, t in rec["titles"].items()),
+            (rec["shared_aop_check"] or {}).get("statement", ""),
+        ] + [rec["keys_by_run"].get(lb, "") for lb in labels]
+        for rec in result["stable_groups"]
+    ]
+    unstable_rows = [
+        [
+            rec["set_id"], len(rec["member_ids"]),
+            "\n".join(f"{i}: {t}" for i, t in rec["titles"].items()),
+            ", ".join(rec["present_in"]), ", ".join(rec["absent_from"]),
+        ]
+        for rec in result["unstable_groups"]
+    ]
+    attention_rows = [
+        [a["event_id"], a["title"], a["reason"]]
+        + [_run_cell(a["by_run"][lb]) for lb in labels]
+        for a in result["attention_events"]
+    ]
+    return [
+        ("stable_groups",
+         ["set_id", "size", "events", "shared_aop_check"] + [f"key: {lb}" for lb in labels],
+         stable_rows),
+        ("unstable_groups",
+         ["set_id", "size", "events", "present_in", "absent_from"],
+         unstable_rows),
+        ("attention_events",
+         ["event_id", "title", "reason"] + labels,
+         attention_rows),
+    ]
+
+
+def _write_sheet(wb: Workbook, sheet_name: str, header: list[str], rows: list[list]) -> None:
+    wrap_top = Alignment(wrap_text=True, vertical="top")
+    ws = wb.create_sheet(sheet_name)
+    ws.append(header)
+    for cell in ws[1]:
+        cell.font = Font(bold=True)
+    ws.freeze_panes = "A2"
+    for row in rows:
+        ws.append(row)
+    # Column widths from the longest LINE per column (multi-line cells
+    # wrap); wrap+top-align the data cells so stacked titles stay legible.
+    for col_idx in range(1, len(header) + 1):
+        longest = max(
+            (max((len(line) for line in str(c.value).splitlines()), default=0)
+             for c in next(ws.iter_cols(min_col=col_idx, max_col=col_idx)) if c.value is not None),
+            default=0,
+        )
+        ws.column_dimensions[get_column_letter(col_idx)].width = max(10, min(60, longest + 2))
+    for row_cells in ws.iter_rows(min_row=2):
+        for cell in row_cells:
+            cell.alignment = wrap_top
+
+
+SUMMARY_COLUMNS = [
+    ("group_type", lambda r: r["group_type"]),
+    ("distinct_sets_seen", lambda r: r["summary"]["distinct_sets_seen"]),
+    ("stable_groups", lambda r: r["summary"]["stable_groups"]),
+    ("stable_events", lambda r: r["summary"]["stable_events"]),
+    ("unstable_groups", lambda r: r["summary"]["unstable_groups"]),
+    ("attention_events", lambda r: r["summary"]["attention_events"]),
+    ("membership_differs", lambda r: r["summary"]["attention_membership_differs"]),
+    ("not_in_every_run", lambda r: r["summary"]["attention_not_in_every_run"]),
+]
+
+
+def write_workbook(results: list[dict], out_dir: Path) -> Path:
+    """Write the review sections of one or more type results as one workbook.
+
+    A single result keeps the plain sheet names (stable_groups, …); several
+    results get TYPE_ABBR-prefixed sheets plus a leading summary sheet, and
+    the workbook is named all_types_stable_groups.xlsx.
+    """
     out_dir.mkdir(parents=True, exist_ok=True)
-    gtype, labels = result["group_type"], result["runs"]
-    written = []
+    wb = Workbook()
+    wb.remove(wb.active)  # drop the default empty sheet
 
-    path = out_dir / f"{gtype}_stable_groups.csv"
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["set_id", "size", "events", "shared_aop_check"]
-                   + [f"key: {lb}" for lb in labels])
-        for rec in result["stable_groups"]:
-            w.writerow([
-                rec["set_id"], len(rec["member_ids"]),
-                "\n".join(f"{i}: {t}" for i, t in rec["titles"].items()),
-                (rec["shared_aop_check"] or {}).get("statement", ""),
-            ] + [rec["keys_by_run"].get(lb, "") for lb in labels])
-    written.append(path)
+    if len(results) > 1:
+        header = [name for name, _ in SUMMARY_COLUMNS] + ["runs"]
+        rows = [[getter(r) for _, getter in SUMMARY_COLUMNS] + ["\n".join(r["runs"])]
+                for r in results]
+        _write_sheet(wb, "summary", header, rows)
 
-    path = out_dir / f"{gtype}_unstable_groups.csv"
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["set_id", "size", "events", "present_in", "absent_from"])
-        for rec in result["unstable_groups"]:
-            w.writerow([
-                rec["set_id"], len(rec["member_ids"]),
-                "\n".join(f"{i}: {t}" for i, t in rec["titles"].items()),
-                ", ".join(rec["present_in"]), ", ".join(rec["absent_from"]),
-            ])
-    written.append(path)
+    for result in results:
+        prefix = f"{TYPE_ABBR[result['group_type']]}_" if len(results) > 1 else ""
+        for sheet_name, header, rows in _sheet_specs(result):
+            _write_sheet(wb, f"{prefix}{sheet_name}", header, rows)
 
-    path = out_dir / f"{gtype}_attention_events.csv"
-    with open(path, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["event_id", "title", "reason"] + labels)
-        for a in result["attention_events"]:
-            w.writerow([a["event_id"], a["title"], a["reason"]]
-                       + [_run_cell(a["by_run"][lb]) for lb in labels])
-    written.append(path)
-    return written
+    stem = "all_types" if len(results) > 1 else results[0]["group_type"]
+    path = out_dir / f"{stem}_stable_groups.xlsx"
+    wb.save(path)
+    return path
 
 
 def print_report(result: dict) -> None:
@@ -276,13 +348,15 @@ def main() -> None:
         description="Define the KE groups of one type that are unchanged across replicate runs.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
     )
-    parser.add_argument("--type", dest="group_type", default="merge", choices=sorted(TYPE_KEYS),
-                        help="Group type to evaluate (default: merge)")
+    parser.add_argument("--type", dest="group_type", default="all",
+                        choices=sorted(TYPE_KEYS) + ["all"],
+                        help="Group type to evaluate, or 'all' for every type "
+                             "in one workbook with a summary sheet (default: all)")
     parser.add_argument("--files", nargs="+", metavar="FILE", default=DEFAULT_FILES,
                         help="Grouping snapshots (pass 3 JSON) to compare; "
                              "default: the three sonnet-5-5 thinking-on replicates")
     parser.add_argument("--output-dir", metavar="DIR", default=str(DEFAULT_OUTPUT_DIR),
-                        help=f"Where to write the JSON and CSVs (default: {DEFAULT_OUTPUT_DIR})")
+                        help=f"Where to write the JSON and the review workbook (default: {DEFAULT_OUTPUT_DIR})")
     args = parser.parse_args()
 
     paths = [Path(p) for p in args.files]
@@ -303,18 +377,22 @@ def main() -> None:
         with open(p) as f:
             runs[label] = load_run(json.load(f))
 
-    result = define_stable_groups(runs, args.group_type)
-    result["files"] = {lb: str(p) for lb, p in zip(runs, paths)}
-    print_report(result)
-
+    group_types = list(TYPE_KEYS) if args.group_type == "all" else [args.group_type]
     out_dir = Path(args.output_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
-    json_path = out_dir / f"{args.group_type}_stable_groups.json"
-    with open(json_path, "w") as f:
-        json.dump(result, f, indent=2)
-    print(f"JSON written to: {json_path}")
-    for path in write_csvs(result, out_dir):
-        print(f"CSV written to:  {path}")
+
+    results = []
+    for gtype in group_types:
+        result = define_stable_groups(runs, gtype)
+        result["files"] = {lb: str(p) for lb, p in zip(runs, paths)}
+        print_report(result)
+        json_path = out_dir / f"{gtype}_stable_groups.json"
+        with open(json_path, "w") as f:
+            json.dump(result, f, indent=2)
+        print(f"JSON written to: {json_path}")
+        results.append(result)
+
+    print(f"Workbook written to: {write_workbook(results, out_dir)}")
 
 
 if __name__ == "__main__":
