@@ -214,6 +214,64 @@ SEARCH_RESULTS_EVENT_WITH_FLAGS_FIELDS = FieldConfigSet(
 )
 
 # ============================================================================
+# Full-Text Search Fields
+#
+# One row per matched entity + field. The combined set carries only the columns
+# every entity type shares, so rows from different types stack cleanly; the
+# per-entity sets append that type's own ranking / evidence metadata.
+# ============================================================================
+
+_FULL_TEXT_SHARED_FIELDS = [
+    FieldConfig('entity_type', 'entity_type', description='aop, event or ker'),
+    FieldConfig('entity_id', 'entity_id', description='Entity identifier'),
+    FieldConfig('title', 'title', transformer='clean_text', description='Entity title (KERs: upstream -> downstream)'),
+    FieldConfig('field', 'field', description='Field the term was found in'),
+    FieldConfig('snippet_count', 'snippet_count', default=0, description='Snippets extracted from this field'),
+    FieldConfig('snippets', 'snippets', description='Matching sentences, separated by |'),
+]
+
+FULL_TEXT_SEARCH_COMBINED_FIELDS = FieldConfigSet(
+    name="full_text_search_combined",
+    fields=list(_FULL_TEXT_SHARED_FIELDS)
+)
+
+FULL_TEXT_SEARCH_AOP_FIELDS = FieldConfigSet(
+    name="full_text_search_aop",
+    fields=_FULL_TEXT_SHARED_FIELDS + [
+        FieldConfig('oecd_status', 'oecd_status', description='OECD endorsement status'),
+        FieldConfig('num_events', 'num_events', default=0, description='Number of key events'),
+        FieldConfig('num_kers', 'num_kers', default=0, description='Number of KERs'),
+        FieldConfig('completion_percent', 'completion_percent', transformer='round_2', description='Completion percentage'),
+    ]
+)
+
+FULL_TEXT_SEARCH_EVENT_FIELDS = FieldConfigSet(
+    name="full_text_search_event",
+    fields=_FULL_TEXT_SHARED_FIELDS + [
+        FieldConfig('has_method', 'has_method', transformer='yes_no', description='Has measurement method'),
+        FieldConfig('integration_score', 'integration_score', default=0, description='Integration ranking score'),
+        FieldConfig('aop_count', 'aop_count', default=0, description='Number of associated AOPs'),
+        FieldConfig('completion_percent', 'completion_percent', transformer='round_2', description='Completion percentage'),
+    ]
+)
+
+FULL_TEXT_SEARCH_KER_FIELDS = FieldConfigSet(
+    name="full_text_search_ker",
+    fields=_FULL_TEXT_SHARED_FIELDS + [
+        FieldConfig('aop_ids', 'aop_ids', transformer='join_list', description='AOPs containing this KER'),
+        FieldConfig('has_any_tables', 'has_any_tables', transformer='yes_no', description='Has tabulated evidence'),
+        FieldConfig('completion_percent', 'completion_percent', transformer='round_2', description='Completion percentage'),
+    ]
+)
+
+FULL_TEXT_SEARCH_FIELDS_BY_ENTITY = {
+    'aops': FULL_TEXT_SEARCH_AOP_FIELDS,
+    'events': FULL_TEXT_SEARCH_EVENT_FIELDS,
+    'kers': FULL_TEXT_SEARCH_KER_FIELDS,
+}
+
+
+# ============================================================================
 # Seizure AOP Event Fields
 # ============================================================================
 

@@ -5,6 +5,7 @@ Provides text and reference searching functionality for AOP-Wiki entities.
 
 Public API:
     - search_entity_data: Main entity text search function
+    - run_full_text_search: Single-term search across AOP/Event/KER entity types
     - find_kers_containing_events: KERs having a given key event as an endpoint
     - screen_aop_wiki_fields_for_input_terms: Search specific fields with term parameters
     - search_citations_by_field: Search references by single field
@@ -32,6 +33,21 @@ from aop_wiki_cli.search.search_references import (
     search_citations_by_combination,
 )
 
+from aop_wiki_cli.search.full_text_search import (
+    run_full_text_search,
+    search_entity_type,
+    build_match_rows,
+)
+
+from aop_wiki_cli.search.full_text_fields import (
+    SEARCHABLE_FIELDS,
+    DEFAULT_ENTITY_TYPES,
+    ENTITY_TYPE_LABELS,
+    normalize_entity_types,
+    resolve_fields,
+    describe_fields,
+)
+
 from aop_wiki_cli.search.event_first_search import (
     search_events_to_aops,
     find_events_by_title_terms,
@@ -41,6 +57,15 @@ from aop_wiki_cli.search.event_first_search import (
 
 __all__ = [
     'search_entity_data',
+    'run_full_text_search',
+    'search_entity_type',
+    'build_match_rows',
+    'SEARCHABLE_FIELDS',
+    'DEFAULT_ENTITY_TYPES',
+    'ENTITY_TYPE_LABELS',
+    'normalize_entity_types',
+    'resolve_fields',
+    'describe_fields',
     'screen_aop_wiki_fields_for_input_terms',
     'search_citations_by_field',
     'search_citations_cross_field',

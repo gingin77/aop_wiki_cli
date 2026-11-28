@@ -80,13 +80,14 @@ aop-wiki-cli collect-ker-analytics
 aop-wiki-cli find-kers-for-events --ke-ids 1346 --limit 5
 aop-wiki-cli search-kers-for-concordance-text
 aop-wiki-cli harmonize-ker-evidence
-aop-wiki-cli search-with-config methods_nams
-aop-wiki-cli search-with-config lung_and_immune_aops   # exercises the entities_and_fields path
+aop-wiki-cli search "apoptosis" --entity-type aop
+aop-wiki-cli search --config methods_nams
+aop-wiki-cli search --config lung_and_immune_aops      # exercises the entities_and_fields path
 
 find . -type d -maxdepth 2   # outputs/, xml_inputs/, logs/ all under /tmp/aop-test
 ```
 
-**Expected:** all seven commands complete, and nothing is written outside `/tmp/aop-test`.
+**Expected:** all eight commands complete, and nothing is written outside `/tmp/aop-test`.
 
 ---
 

@@ -38,6 +38,11 @@ from .field_definitions import (
     SEIZURE_KE_DESC_MAPPING_FIELDS,
     SEIZURE_TF_ASSAYS_KE_MAPPING_FIELDS,
     SEIZURE_KE_DESC_TO_HARMONIZED_FIELDS,
+    FULL_TEXT_SEARCH_COMBINED_FIELDS,
+    FULL_TEXT_SEARCH_AOP_FIELDS,
+    FULL_TEXT_SEARCH_EVENT_FIELDS,
+    FULL_TEXT_SEARCH_KER_FIELDS,
+    FULL_TEXT_SEARCH_FIELDS_BY_ENTITY,
 )
 
 from .csv_writer import (
@@ -79,6 +84,14 @@ from .search_export import (
     generate_search_results_filename,
 )
 
+from .full_text_search_export import (
+    export_full_text_search_results,
+    write_full_text_search_csv,
+    export_full_text_results_to_json,
+    full_text_results_filename,
+    slugify_term,
+)
+
 from .excel_workbook_initiator import (
     initiate_workbook_creation_for_harmonized_kers,
     create_aop_specific_harmonized_ker_workbook,
@@ -118,6 +131,11 @@ __all__ = [
     'SEIZURE_KE_DESC_MAPPING_FIELDS',
     'SEIZURE_TF_ASSAYS_KE_MAPPING_FIELDS',
     'SEIZURE_KE_DESC_TO_HARMONIZED_FIELDS',
+    'FULL_TEXT_SEARCH_COMBINED_FIELDS',
+    'FULL_TEXT_SEARCH_AOP_FIELDS',
+    'FULL_TEXT_SEARCH_EVENT_FIELDS',
+    'FULL_TEXT_SEARCH_KER_FIELDS',
+    'FULL_TEXT_SEARCH_FIELDS_BY_ENTITY',
     
     # CSV Writer
     'write_csv',
@@ -160,6 +178,13 @@ __all__ = [
     'write_search_results_csv',
     'write_combined_search_events_csv',
     'generate_search_results_filename',
+
+    # Full-text search export
+    'export_full_text_search_results',
+    'write_full_text_search_csv',
+    'export_full_text_results_to_json',
+    'full_text_results_filename',
+    'slugify_term',
     'SEARCH_RESULTS_AOP_FIELDS',
     'SEARCH_RESULTS_EVENT_FIELDS',
     'SEARCH_RESULTS_KER_FIELDS',
