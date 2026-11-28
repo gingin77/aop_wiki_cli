@@ -1,0 +1,1154 @@
+{
+  "metadata": {
+    "source_workbook": "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26.xlsx",
+    "extracted_at_utc": "2026-11-28T22:45:57+00:00",
+    "sheets": [
+      "merge_stable_groups",
+      "merge_unstable_groups"
+    ],
+    "verdict_counts": {
+      "yes": 22,
+      "partial": 3,
+      "unsure": 23,
+      "no": 12
+    }
+  },
+  "curations": [
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "89+458",
+      "member_ids": [
+        "89",
+        "458"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "Yes",
+      "comment": "Spot checking the text for Event 89, \"increased\" is the EC action term and covered in the free text.",
+      "events": {
+        "89": "Synthesis, De Novo Fatty Acid (FA)",
+        "458": "Increased, De Novo FA synthesis"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "179+451+860+1528+2065",
+      "member_ids": [
+        "179",
+        "451",
+        "860",
+        "1528",
+        "2065"
+      ],
+      "size": 5,
+      "verdict": "yes",
+      "verdict_raw": "Yes",
+      "comment": "This gouping seems to have 4 forms of fatty acide beta oxidation and decreased/inhibition - I recommend a group called \"decreased fatty acide beta oxidation\" that includes the Events here: 179+451+860+1528+2065",
+      "events": {
+        "179": "Decrease, Fatty acid beta-oxidation",
+        "451": "Inhibition, Mitochondrial fatty acid beta-oxidation",
+        "860": "Decreased, Mitochondrial Fatty Acid Beta Oxidation",
+        "1528": "Fatty Acid Beta Oxidation, Decreased",
+        "2065": "Inhibition, Fatty acid oxidation"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "179+860+1528",
+      "member_ids": [
+        "179",
+        "860",
+        "1528"
+      ],
+      "size": 3,
+      "verdict": "yes",
+      "verdict_raw": "Yes",
+      "comment": "All 3 Events are also in the group with set-id 179+451+860+1528+2065",
+      "events": {
+        "179": "Decrease, Fatty acid beta-oxidation",
+        "860": "Decreased, Mitochondrial Fatty Acid Beta Oxidation",
+        "1528": "Fatty Acid Beta Oxidation, Decreased"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "179+1528+2065",
+      "member_ids": [
+        "179",
+        "1528",
+        "2065"
+      ],
+      "size": 3,
+      "verdict": "yes",
+      "verdict_raw": "Yes",
+      "comment": "All 3 Events are also in the group with set-id 179+451+860+1528+2065",
+      "events": {
+        "179": "Decrease, Fatty acid beta-oxidation",
+        "1528": "Fatty Acid Beta Oxidation, Decreased",
+        "2065": "Inhibition, Fatty acid oxidation"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "239+245",
+      "member_ids": [
+        "239",
+        "245"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "239": "Activation, Pregnane-X receptor, NR1I2",
+        "245": "Activation, PXR/SXR"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "pxr_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "pxr_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "pxr_activation"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "307+418",
+      "member_ids": [
+        "307",
+        "418"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "Yes",
+      "comment": "418 should be replaced with 307; it only has structured content and vitellogenin is made in the liver and the one AOP it belongs to is Open for Adoption (OfA)",
+      "events": {
+        "307": "Increase, Vitellogenin synthesis in liver",
+        "418": "Increased, Vitellogenin synthesis"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "345+459",
+      "member_ids": [
+        "345",
+        "459"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "Yes",
+      "comment": "Recommend 345+459 in \"Liver Steatosis\" group, but exclude 2019",
+      "events": {
+        "345": "N/A, Liver Steatosis",
+        "459": "Increase, Liver steatosis"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "350+351",
+      "member_ids": [
+        "350",
+        "351"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "350": "Increase, Mortality",
+        "351": "Increased Mortality"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "mortality_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "mortality",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "increased_mortality"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "505+520",
+      "member_ids": [
+        "505",
+        "520"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+        "520": "Decreased sperm quantity or quality in the adult, Decreased fertility"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "540+657+660",
+      "member_ids": [
+        "540",
+        "657",
+        "660"
+      ],
+      "size": 3,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "540": "Decreased testosterone by the fetal Leydig cells, Dysgensis of fetal Leydig cells",
+        "657": "Decreased testosterone by the fetal Leydig cells, Dysgenesis of fetal Leydig cells",
+        "660": "decreased testosterone by fetal Leydig cells, Dysgenesis of fetal Leydig cells"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "decreased_fetal_leydig_dysgenesis",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "fetal_leydig_dysgenesis",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "fetal_leydig_dysgenesis_links"
+      }
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "564+1108",
+      "member_ids": [
+        "564",
+        "1108"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "564": "Abnormal, Roll change within caste",
+        "1108": "Abnormal, Role change within caste"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "caste_role_change",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "role_change_within_caste",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "caste_role_change"
+      }
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "588+623",
+      "member_ids": [
+        "588",
+        "623"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "588": "Increased, predation",
+        "623": "Increase, predation"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "predation_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "predation_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "predation_increase"
+      }
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "592+636",
+      "member_ids": [
+        "592",
+        "636"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "592": "Reduced, survival",
+        "636": "Decreased, survival"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "survival_reduced",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "survival_reduced",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "survival_reduction"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "672+681",
+      "member_ids": [
+        "672",
+        "681"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "672": "Reduced, Prostaglandin F2alpha synthesis, ovary",
+        "681": "Decreased, Prostaglandin F2alpha synthesis, ovary"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "760+1018",
+      "member_ids": [
+        "760",
+        "1018"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "760": "Activation, Glutamate-gated chloride channel",
+        "1018": "Activation, Glutamate-gated chloride channels"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "glutamate_gated_chloride_channel_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "glutamate_gated_chloride_channel_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "glutamate_gated_chloride_channel_activation"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1078+1085",
+      "member_ids": [
+        "1078",
+        "1085"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "1078": "Hyperplasia, Mammary gland",
+        "1085": "Increased, hyperplasia (mammary gland)"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1283+1469",
+      "member_ids": [
+        "1283",
+        "1469"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "1283": "Activation, TGF-beta pathway",
+        "1469": "Activation, Transforming Growth Factor beta pathway"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "1339+2064",
+      "member_ids": [
+        "1339",
+        "2064"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "1339": "Increase, intracellular calcium",
+        "2064": "Increase, Cytosolic calcium"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "cytosolic_calcium_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "intracellular_calcium_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "intracellular_calcium_increase"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1365+1864",
+      "member_ids": [
+        "1365",
+        "1864"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "1365": "Increase, Apoptosis",
+        "1864": "Increase, Programmed cell death"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "1391+1508",
+      "member_ids": [
+        "1391",
+        "1508"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "1391": "Activation of Cyp2E1",
+        "1508": "CYP2E1 Activation"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "cyp2e1_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "cyp2e1_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "cyp2e1_activation"
+      }
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "1467+1521",
+      "member_ids": [
+        "1467",
+        "1521"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "1467": "Growth, reduction",
+        "1521": "Decrease, Growth"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "growth_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "growth_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "growth_reduction"
+      }
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "2125+2333",
+      "member_ids": [
+        "2125",
+        "2333"
+      ],
+      "size": 2,
+      "verdict": "yes",
+      "verdict_raw": "yes",
+      "comment": null,
+      "events": {
+        "2125": "Increased fat mass",
+        "2333": "Increase, Fat mass"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "fat_mass_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "fat_mass_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "fat_mass_increase"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "406+505+520",
+      "member_ids": [
+        "406",
+        "505",
+        "520"
+      ],
+      "size": 3,
+      "verdict": "partial",
+      "verdict_raw": "Partial",
+      "comment": "505 & 520 look the same and have a narrower meanng than 406",
+      "events": {
+        "406": "decreased, Fertility",
+        "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+        "520": "Decreased sperm quantity or quality in the adult, Decreased fertility"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "414+754+791+1050",
+      "member_ids": [
+        "414",
+        "754",
+        "791",
+        "1050"
+      ],
+      "size": 4,
+      "verdict": "partial",
+      "verdict_raw": "Partial",
+      "comment": "I am comfortable merging 414+754+791, but not 1050",
+      "events": {
+        "414": "Increase, Luteinizing hormone (LH)",
+        "754": "Increased, Luteinizing hormone (LH)",
+        "791": "Increased, Leutinizing hormone (LH)",
+        "1050": "Increased, secretion of LH from anterior pituitary"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "454+881+1772",
+      "member_ids": [
+        "454",
+        "881",
+        "1772"
+      ],
+      "size": 3,
+      "verdict": "partial",
+      "verdict_raw": "Partial",
+      "comment": "454 + 881 can be merged; 1772 has the opposite direction",
+      "events": {
+        "454": "Increased, Triglyceride formation",
+        "881": "Increased, Triglyceride",
+        "1772": "Decrease, Triglyceride"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "334+378+719",
+      "member_ids": [
+        "334",
+        "378",
+        "719"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": null,
+      "events": {
+        "334": "Promotion, Hepatocelluar carcinoma",
+        "378": "Tumorigenesis, Hepatocellular carcinoma",
+        "719": "Increase, hepatocellular adenomas and carcinomas"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "347+856+1395",
+      "member_ids": [
+        "347",
+        "856",
+        "1395"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": null,
+      "events": {
+        "347": "Formation, Liver tumor",
+        "856": "Formation, Hepatocellular and Bile duct tumors",
+        "1395": "Liver Cancer"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "406+505+520+543",
+      "member_ids": [
+        "406",
+        "505",
+        "520",
+        "543"
+      ],
+      "size": 4,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "Similar to above, 505 & 520 look the same and have a narrower meanng than 406 - 543 has more detail in title but that might not be covered by the content in the Event document",
+      "events": {
+        "406": "decreased, Fertility",
+        "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+        "520": "Decreased sperm quantity or quality in the adult, Decreased fertility",
+        "543": "Decreased fertility in the adult, Decreased sperm quantity and/or quality in the adult testis"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "442+679+997",
+      "member_ids": [
+        "442",
+        "679",
+        "997"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "Evaluate content in these Events to see how population trajectory is defined seperate from population size.\n\nDefined as a SEDC unstable group in 11-27-2026_sonnet_5-5_thinking_on_run_a as 442+679+997+360",
+      "events": {
+        "442": "Decreased, Population trajectory",
+        "679": "Decline, Population trajectory",
+        "997": "Decreased, Population size"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "491+774+1171",
+      "member_ids": [
+        "491",
+        "774",
+        "1171"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "This is the same as a pair already reviewed, with the exception that 774 has been added",
+      "events": {
+        "491": "Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)",
+        "774": "Increase, Preneoplastic foci (hepatocytes)",
+        "1171": "Increase, Clonal Expansion of Altered Hepatic Foci"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "491+1171",
+      "member_ids": [
+        "491",
+        "1171"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "These are likely the same, but I'd like more analysis to know for sure",
+      "events": {
+        "491": "Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)",
+        "1171": "Increase, Clonal Expansion of Altered Hepatic Foci"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "531+970+1072",
+      "member_ids": [
+        "531",
+        "970",
+        "1072"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "970 is only in one AOP that is poorly developed and the the AOP author is now listed as \"undefined\" (AOP #153: Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats); 1072 is used in 2 AOPs from the same person, Charles Wood.",
+      "events": {
+        "531": "Decreased, LH Surge",
+        "970": "Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs",
+        "1072": "Decreased, LH Surge from anterior pituitary"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "672+681+685",
+      "member_ids": [
+        "672",
+        "681",
+        "685"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "All 3 of these events are associated with 3 AOPs created by the same person",
+      "events": {
+        "672": "Reduced, Prostaglandin F2alpha synthesis, ovary",
+        "681": "Decreased, Prostaglandin F2alpha synthesis, ovary",
+        "685": "Reduced, Prostaglandins, ovary"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "748+1065",
+      "member_ids": [
+        "748",
+        "1065"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "They sound very similar, but Event 748 is in a single AOP 465: Alcohol dehydrogenase leading to reproductive dysfunction, so if merged 1065 would be the one to keep",
+      "events": {
+        "748": "Increased, Estrogen receptor (ER) activity",
+        "1065": "Activation, estrogen receptor alpha"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1271+1283+1469",
+      "member_ids": [
+        "1271",
+        "1283",
+        "1469"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": null,
+      "events": {
+        "1271": "Increase, Transforming growth factor-beta signaling",
+        "1283": "Activation, TGF-beta pathway",
+        "1469": "Activation, Transforming Growth Factor beta pathway"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1291+1393+1549",
+      "member_ids": [
+        "1291",
+        "1393",
+        "1549"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "Confirmation needed on whether Hepatocytotoxicity, Hepatotoxicity and liver injury are synonyms or if they are subtly distinct states",
+      "events": {
+        "1291": "Hepatotoxicity",
+        "1393": "Hepatocytotoxicity",
+        "1549": "Liver Injury"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1461+1554+1635",
+      "member_ids": [
+        "1461",
+        "1554",
+        "1635"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "The exact nature of the DNA damage and/or repair pathway in the Event should be evaluated before merging.",
+      "events": {
+        "1461": "Increase, DNA double-strand breaks",
+        "1554": "Increase Chromosomal Aberrations",
+        "1635": "Increase, DNA strand breaks"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1461+1635",
+      "member_ids": [
+        "1461",
+        "1635"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "The exact nature of the DNA damage and/or repair pathway in the Event should be evaluated before merging.",
+      "events": {
+        "1461": "Increase, DNA double-strand breaks",
+        "1635": "Increase, DNA strand breaks"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1472+1771",
+      "member_ids": [
+        "1472",
+        "1771"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "Both are involved in multiple AOPs",
+      "events": {
+        "1472": "Decrease, ATP production",
+        "1771": "Decrease, Adenosine triphosphate pool"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "1477+1545",
+      "member_ids": [
+        "1477",
+        "1545"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "execute LLM content compare",
+      "comment": null,
+      "events": {
+        "1477": "Oxidative phosphorylation, decreased",
+        "1545": "Decreased, mitochondrial oxidative phosphorylation"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "oxphos_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "oxphos_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "oxidative_phosphorylation_decrease"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1493+1496+2097+2132",
+      "member_ids": [
+        "1493",
+        "1496",
+        "2097",
+        "2132"
+      ],
+      "size": 4,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "Group 2097+2132 is a subgroup of 1493+1496+2097+2132; evaluate content of these",
+      "events": {
+        "1493": "Increased Pro-inflammatory mediators",
+        "1496": "Increased, secretion of proinflammatory mediators",
+        "2097": "Increase, Pro-Inflammatory Mediators",
+        "2132": "Increased pro-inflammatory cytokine expression"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1615+1616",
+      "member_ids": [
+        "1615",
+        "1616"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": null,
+      "events": {
+        "1615": "Impaired inguinoscrotal testicular descent phase",
+        "1616": "Malformation, cryptorchidism - maldescended testis"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1741+1743+1752",
+      "member_ids": [
+        "1741",
+        "1743",
+        "1752"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": null,
+      "events": {
+        "1741": "Induced, Angiotensin (Ang) II accumulation",
+        "1743": "Increase plasma Ang II",
+        "1752": "Increased Angiotensin II"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1743+1752",
+      "member_ids": [
+        "1743",
+        "1752"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": null,
+      "events": {
+        "1743": "Increase plasma Ang II",
+        "1752": "Increased Angiotensin II"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1758+1798",
+      "member_ids": [
+        "1758",
+        "1798"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": null,
+      "events": {
+        "1758": "Impaired, Spermatogenesis",
+        "1798": "Decreased spermatogenesis"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "1862+2456+2457",
+      "member_ids": [
+        "1862",
+        "2456",
+        "2457"
+      ],
+      "size": 3,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": null,
+      "events": {
+        "1862": "Decrease, Photosystem II efficiency",
+        "2456": "Photosystem II inhibition",
+        "2457": "Decreased, electron transport in photosystem II"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "2097+2132",
+      "member_ids": [
+        "2097",
+        "2132"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "Group 2097+2132 is a subgroup of 1493+1496+2097+2132; evaluate content of these",
+      "events": {
+        "2097": "Increase, Pro-Inflammatory Mediators",
+        "2132": "Increased pro-inflammatory cytokine expression"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "2106+2116",
+      "member_ids": [
+        "2106",
+        "2116"
+      ],
+      "size": 2,
+      "verdict": "unsure",
+      "verdict_raw": "unsure",
+      "comment": "More AOP context is needed. In some cases maturation and differentiation are naming distinct processes that are marked and measured in different ways.",
+      "events": {
+        "2106": "Impaired, oligodendrocyte maturation",
+        "2116": "Decreased, oligodendrocyte differentiation"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "155+493",
+      "member_ids": [
+        "155",
+        "493"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": "The exact nature of the DNA damage and/or repair pathway in the Event should be evaluated before merging.",
+      "events": {
+        "155": "Inadequate DNA repair",
+        "493": "Increased, Insufficient repair or mis-repair of pro-mutagenic DNA adducts"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "244+396",
+      "member_ids": [
+        "244",
+        "396"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": "These each fit in distinctly different AOPs and each event has distinct methods of measurement",
+      "events": {
+        "244": "Alkylation, Protein",
+        "396": "Covalent Binding, Protein"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "252+419",
+      "member_ids": [
+        "252",
+        "419"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": null,
+      "events": {
+        "252": "Increase, Renal pathology due to VTG deposition",
+        "419": "Increased, renal vitellogenin deposition"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "renal_vtg_deposition",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "renal_vtg_deposition",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "renal_vtg_deposition"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "345+459+2019",
+      "member_ids": [
+        "345",
+        "459",
+        "2019"
+      ],
+      "size": 3,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": "Recommend 345+459 in \"Liver Steatosis\" group, but exclude 2019",
+      "events": {
+        "345": "N/A, Liver Steatosis",
+        "459": "Increase, Liver steatosis",
+        "2019": "Non-alcoholic fatty liver disease"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "386+618",
+      "member_ids": [
+        "386",
+        "618"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": "I've curated these before - life stage distinguishes these from one another",
+      "events": {
+        "386": "Decrease of neuronal network function",
+        "618": "Decreased, Neuronal network function in adult brain"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "415+416",
+      "member_ids": [
+        "415",
+        "416"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": "They currently co-occur in a single AOP",
+      "events": {
+        "415": "Hyperplasia, Leydig cell",
+        "416": "Increase proliferation, Leydig cell"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "658+659",
+      "member_ids": [
+        "658",
+        "659"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": "They are both in the same aop, AOP #67 Decreased Fetal Testosterone 2",
+      "events": {
+        "658": "Decreased testosterone by the fetal Leydig cells, Increased estradiol",
+        "659": "Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "971+1074",
+      "member_ids": [
+        "971",
+        "1074"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": "971 encompasses LH surge whereas 1074 is simply \"interruption, ovulation\"",
+      "events": {
+        "971": "Ovulation of oocytes Reduced, Delayed, or Blocked, Decrease or delay in LH surge required for ovulation",
+        "1074": "interruption, Ovulation"
+      },
+      "group_keys_by_run": {}
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "1038+1039",
+      "member_ids": [
+        "1038",
+        "1039"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": null,
+      "events": {
+        "1038": "Activation, beta-2 adrenergic receptor",
+        "1039": "Increased activity, beta-2 adrenergic receptor"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "beta2_adrenergic_receptor_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "beta2_adrenergic_receptor_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "beta2_adrenergic_receptor_activation"
+      }
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "1661+1665",
+      "member_ids": [
+        "1661",
+        "1665"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": null,
+      "events": {
+        "1661": "Increased Homocysteine level",
+        "1665": "Increased, Plasma HCY level"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "homocysteine_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "homocysteine_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "homocysteine_increase"
+      }
+    },
+    {
+      "sheet": "merge_stable_groups",
+      "set_id": "1740+1854",
+      "member_ids": [
+        "1740",
+        "1854"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": null,
+      "events": {
+        "1740": "Induced dysregulation of ACE2",
+        "1854": "Dysregulation, ACE2 expression and activity"
+      },
+      "group_keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "ace2_dysregulation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "ace2_dysregulation_downregulation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "ace2_dysregulation_downregulation"
+      }
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "2053+2054",
+      "member_ids": [
+        "2053",
+        "2054"
+      ],
+      "size": 2,
+      "verdict": "no",
+      "verdict_raw": "no",
+      "comment": "these co-occur in the same AOP",
+      "events": {
+        "2053": "Increase, Defects in tanning of new cuticle",
+        "2054": "Increase,  impairment of cuticle sclerotization"
+      },
+      "group_keys_by_run": {}
+    }
+  ]
+}
