@@ -21,6 +21,8 @@ def test_normalize_verdict_controlled_set():
     assert normalize_verdict("yes") == ("yes", "yes")
     assert normalize_verdict("Yes") == ("yes", "Yes")
     assert normalize_verdict("Partial") == ("partial", "Partial")
+    # Out-of-scope families (e.g. plant AOPs in an animal-focused effort).
+    assert normalize_verdict("Skip") == ("skip", "Skip")
     # The LLM-compare disposition normalizes to unsure; raw keeps the intent.
     assert normalize_verdict("execute LLM content compare") == \
         ("unsure", "execute LLM content compare")

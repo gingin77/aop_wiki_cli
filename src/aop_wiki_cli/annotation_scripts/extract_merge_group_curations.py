@@ -12,7 +12,9 @@ Comments are captured verbatim — subset decisions, exclusions, and
 replacements written inside them are deliberately NOT parsed; interpreting
 free text is a curator/LLM step, not an extraction step.
 
-Verdicts are normalized to a controlled set (yes, partial, unsure, no),
+Verdicts are normalized to a controlled set (yes, partial, unsure, no,
+skip — out of the curation's scope, e.g. plant AOPs in an animal-focused
+effort),
 with the original cell text preserved in verdict_raw — "execute LLM content
 compare" normalizes to unsure, its intent staying legible in the raw text.
 An unrecognized verdict is kept raw with verdict null and a warning. Output
@@ -54,12 +56,13 @@ VERDICT_MAP = {
     "no": "no",
     "unsure": "unsure",
     "partial": "partial",
+    "skip": "skip",
     "execute llm content compare": "unsure",
 }
 
 # Review order for the primary grouping of the outputs; uncurated/unrecognized
 # records sort last under "uncurated".
-VERDICT_ORDER = ["yes", "partial", "unsure", "no", "uncurated"]
+VERDICT_ORDER = ["yes", "partial", "unsure", "no", "skip", "uncurated"]
 
 
 def _verdict_bucket(record: dict) -> str:
