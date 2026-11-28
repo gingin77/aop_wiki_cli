@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_workbook": "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26.xlsx",
-    "extracted_at_utc": "2026-11-28T23:03:01+00:00",
+    "extracted_at_utc": "2026-11-28T23:43:16+00:00",
     "sheets": [
       "merge_stable_groups",
       "merge_unstable_groups"
@@ -1161,5 +1161,790 @@
       },
       "group_keys_by_run": {}
     }
-  ]
+  ],
+  "unsure_analysis": {
+    "unsure_sets": 23,
+    "families": [
+      {
+        "family_id": "491+774+1171",
+        "sets": [
+          "491+1171",
+          "491+774+1171"
+        ],
+        "n_candidate_sets": 2,
+        "core": [
+          "491",
+          "1171"
+        ],
+        "marginal_events": [
+          "774"
+        ],
+        "event_titles": {
+          "491": "Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)",
+          "774": "Increase, Preneoplastic foci (hepatocytes)",
+          "1171": "Increase, Clonal Expansion of Altered Hepatic Foci"
+        },
+        "comments": {
+          "491+1171": "These are likely the same, but I'd like more analysis to know for sure",
+          "491+774+1171": "This is the same as a pair already reviewed, with the exception that 774 has been added"
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[491+774+1171]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[491+1171]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[491+774+1171]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1461+1554+1635",
+        "sets": [
+          "1461+1554+1635",
+          "1461+1635"
+        ],
+        "n_candidate_sets": 2,
+        "core": [
+          "1461",
+          "1635"
+        ],
+        "marginal_events": [
+          "1554"
+        ],
+        "event_titles": {
+          "1461": "Increase, DNA double-strand breaks",
+          "1554": "Increase Chromosomal Aberrations",
+          "1635": "Increase, DNA strand breaks"
+        },
+        "comments": {
+          "1461+1554+1635": "The exact nature of the DNA damage and/or repair pathway in the Event should be evaluated before merging.",
+          "1461+1635": "The exact nature of the DNA damage and/or repair pathway in the Event should be evaluated before merging."
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[1461+1554+1635]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[1194+1461+1635]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1461+1635]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1493+1496+2097+2132",
+        "sets": [
+          "1493+1496+2097+2132",
+          "2097+2132"
+        ],
+        "n_candidate_sets": 2,
+        "core": [
+          "2097",
+          "2132"
+        ],
+        "marginal_events": [
+          "1493",
+          "1496"
+        ],
+        "event_titles": {
+          "1493": "Increased Pro-inflammatory mediators",
+          "1496": "Increased, secretion of proinflammatory mediators",
+          "2097": "Increase, Pro-Inflammatory Mediators",
+          "2132": "Increased pro-inflammatory cytokine expression"
+        },
+        "comments": {
+          "1493+1496+2097+2132": "Group 2097+2132 is a subgroup of 1493+1496+2097+2132; evaluate content of these",
+          "2097+2132": "Group 2097+2132 is a subgroup of 1493+1496+2097+2132; evaluate content of these"
+        },
+        "co_occurring_pairs": [
+          {
+            "pair": [
+              "1493",
+              "1496"
+            ],
+            "non_ofa_aop_ids": [
+              "377"
+            ]
+          }
+        ],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[1493+1496+2097+2132]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[2097+2132]",
+            "similar_event_different_biological_context[87+1493+1496+1579]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1741+1743+1752",
+        "sets": [
+          "1741+1743+1752",
+          "1743+1752"
+        ],
+        "n_candidate_sets": 2,
+        "core": [
+          "1743",
+          "1752"
+        ],
+        "marginal_events": [
+          "1741"
+        ],
+        "event_titles": {
+          "1741": "Induced, Angiotensin (Ang) II accumulation",
+          "1743": "Increase plasma Ang II",
+          "1752": "Increased Angiotensin II"
+        },
+        "comments": {},
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[1743+1752]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[1741+1743+1752]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1743+1752]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "334+378+719",
+        "sets": [
+          "334+378+719"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "334",
+          "378",
+          "719"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "334": "Promotion, Hepatocelluar carcinoma",
+          "378": "Tumorigenesis, Hepatocellular carcinoma",
+          "719": "Increase, hepatocellular adenomas and carcinomas"
+        },
+        "comments": {},
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "similar_event_different_biological_context[334+347+378+719+856+1395]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[334+347+378+719+856+1395]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[334+378+719]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "347+856+1395",
+        "sets": [
+          "347+856+1395"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "347",
+          "856",
+          "1395"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "347": "Formation, Liver tumor",
+          "856": "Formation, Hepatocellular and Bile duct tumors",
+          "1395": "Liver Cancer"
+        },
+        "comments": {},
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "similar_event_different_biological_context[334+347+378+719+856+1395]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[334+347+378+719+856+1395]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[347+856+1395]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "406+505+520+543",
+        "sets": [
+          "406+505+520+543"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "406",
+          "505",
+          "520",
+          "543"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "406": "decreased, Fertility",
+          "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+          "520": "Decreased sperm quantity or quality in the adult, Decreased fertility",
+          "543": "Decreased fertility in the adult, Decreased sperm quantity and/or quality in the adult testis"
+        },
+        "comments": {
+          "406+505+520+543": "Similar to above, 505 & 520 look the same and have a narrower meanng than 406 - 543 has more detail in title but that might not be covered by the content in the Event document"
+        },
+        "co_occurring_pairs": [
+          {
+            "pair": [
+              "406",
+              "520"
+            ],
+            "non_ofa_aop_ids": [
+              "64"
+            ]
+          }
+        ],
+        "inherited_verdicts": [
+          {
+            "set_id": "505+520",
+            "verdict": "yes",
+            "original_set_id": null
+          },
+          {
+            "set_id": "505+520",
+            "verdict": "partial",
+            "original_set_id": "406+505+520"
+          }
+        ],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[406+505+520]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[406+505+520+543]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[505+520]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "442+679+997",
+        "sets": [
+          "442+679+997"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "442",
+          "679",
+          "997"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "442": "Decreased, Population trajectory",
+          "679": "Decline, Population trajectory",
+          "997": "Decreased, Population size"
+        },
+        "comments": {
+          "442+679+997": "Evaluate content in these Events to see how population trajectory is defined seperate from population size.\n\nDefined as a SEDC unstable group in 11-27-2026_sonnet_5-5_thinking_on_run_a as 442+679+997+360"
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[442+679+997]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[360+442+679+997]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[442+679+997]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1271+1283+1469",
+        "sets": [
+          "1271+1283+1469"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1271",
+          "1283",
+          "1469"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1271": "Increase, Transforming growth factor-beta signaling",
+          "1283": "Activation, TGF-beta pathway",
+          "1469": "Activation, Transforming Growth Factor beta pathway"
+        },
+        "comments": {},
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [
+          {
+            "set_id": "1283+1469",
+            "verdict": "yes",
+            "original_set_id": null
+          }
+        ],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[1271+1283+1469]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[1283+1469]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1283+1469]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1291+1393+1549",
+        "sets": [
+          "1291+1393+1549"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1291",
+          "1393",
+          "1549"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1291": "Hepatotoxicity",
+          "1393": "Hepatocytotoxicity",
+          "1549": "Liver Injury"
+        },
+        "comments": {
+          "1291+1393+1549": "Confirmation needed on whether Hepatocytotoxicity, Hepatotoxicity and liver injury are synonyms or if they are subtly distinct states"
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "similar_event_different_biological_context[1291+1393+1549]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1291+1393+1549]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1477+1545",
+        "sets": [
+          "1477+1545"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1477",
+          "1545"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1477": "Oxidative phosphorylation, decreased",
+          "1545": "Decreased, mitochondrial oxidative phosphorylation"
+        },
+        "comments": {},
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[1477+1545]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[1477+1545]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1477+1545]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1758+1798",
+        "sets": [
+          "1758+1798"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1758",
+          "1798"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1758": "Impaired, Spermatogenesis",
+          "1798": "Decreased spermatogenesis"
+        },
+        "comments": {},
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[1758+1798]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[1758+1798]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": []
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1862+2456+2457",
+        "sets": [
+          "1862+2456+2457"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1862",
+          "2456",
+          "2457"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1862": "Decrease, Photosystem II efficiency",
+          "2456": "Photosystem II inhibition",
+          "2457": "Decreased, electron transport in photosystem II"
+        },
+        "comments": {},
+        "co_occurring_pairs": [
+          {
+            "pair": [
+              "2456",
+              "2457"
+            ],
+            "non_ofa_aop_ids": [
+              "657"
+            ]
+          }
+        ],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "same_object_different_process[1862+2307+2456+2457]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "same_object_different_process[1862+2307+2456+2457]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1862+2456+2457]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "531+970+1072",
+        "sets": [
+          "531+970+1072"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "531",
+          "970",
+          "1072"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "531": "Decreased, LH Surge",
+          "970": "Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs",
+          "1072": "Decreased, LH Surge from anterior pituitary"
+        },
+        "comments": {
+          "531+970+1072": "970 is only in one AOP that is poorly developed and the the AOP author is now listed as \"undefined\" (AOP #153: Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats); 1072 is used in 2 AOPs from the same person, Charles Wood."
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[531+970+1072]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[531+690+970+1072]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "similar_event_different_biological_context[531+970+1072]"
+          ]
+        },
+        "needs": [
+          "aop_context",
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "672+681+685",
+        "sets": [
+          "672+681+685"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "672",
+          "681",
+          "685"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "672": "Reduced, Prostaglandin F2alpha synthesis, ovary",
+          "681": "Decreased, Prostaglandin F2alpha synthesis, ovary",
+          "685": "Reduced, Prostaglandins, ovary"
+        },
+        "comments": {
+          "672+681+685": "All 3 of these events are associated with 3 AOPs created by the same person"
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [
+          {
+            "set_id": "672+681",
+            "verdict": "yes",
+            "original_set_id": null
+          }
+        ],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[672+681]",
+            "similar_event_different_biological_context[671+672+681+685+1104]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[672+681+685]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[672+681]",
+            "similar_event_different_biological_context[672+685]"
+          ]
+        },
+        "needs": [
+          "aop_context"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "748+1065",
+        "sets": [
+          "748+1065"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "748",
+          "1065"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "748": "Increased, Estrogen receptor (ER) activity",
+          "1065": "Activation, estrogen receptor alpha"
+        },
+        "comments": {
+          "748+1065": "They sound very similar, but Event 748 is in a single AOP 465: Alcohol dehydrogenase leading to reproductive dysfunction, so if merged 1065 would be the one to keep"
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[748+1065]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[748+1065+2126]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "same_object_different_process[748+1065+2141]"
+          ]
+        },
+        "needs": [
+          "aop_context"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1472+1771",
+        "sets": [
+          "1472+1771"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1472",
+          "1771"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1472": "Decrease, ATP production",
+          "1771": "Decrease, Adenosine triphosphate pool"
+        },
+        "comments": {
+          "1472+1771": "Both are involved in multiple AOPs"
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[1472+1771]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[40+1472+1771]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": []
+        },
+        "needs": [
+          "aop_context"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "2106+2116",
+        "sets": [
+          "2106+2116"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "2106",
+          "2116"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "2106": "Impaired, oligodendrocyte maturation",
+          "2116": "Decreased, oligodendrocyte differentiation"
+        },
+        "comments": {
+          "2106+2116": "More AOP context is needed. In some cases maturation and differentiation are naming distinct processes that are marked and measured in different ways."
+        },
+        "co_occurring_pairs": [],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "same_object_different_process[2106+2116]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[2106+2116]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "same_object_different_process[2106+2116]"
+          ]
+        },
+        "needs": [
+          "aop_context"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1615+1616",
+        "sets": [
+          "1615+1616"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1615",
+          "1616"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1615": "Impaired inguinoscrotal testicular descent phase",
+          "1616": "Malformation, cryptorchidism - maldescended testis"
+        },
+        "comments": {},
+        "co_occurring_pairs": [
+          {
+            "pair": [
+              "1615",
+              "1616"
+            ],
+            "non_ofa_aop_ids": [
+              "288",
+              "528"
+            ]
+          }
+        ],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1615+1616]"
+          ]
+        },
+        "needs": [
+          "none \u2014 recommend no (members co-occur in the same AOP)"
+        ],
+        "status": "recommend_no"
+      }
+    ],
+    "summary": {
+      "families": 19,
+      "recommend_no": 1,
+      "with_co_occurrence_constraints": 4,
+      "needing_aop_context": 5
+    },
+    "inputs": {
+      "events_cache": "outputs/cache/11-27-2026/all_events_11-27-2026.json",
+      "aops_cache": "outputs/cache/11-27-2026/all_aops_11-27-2026.json",
+      "run_snapshots": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    }
+  }
 }

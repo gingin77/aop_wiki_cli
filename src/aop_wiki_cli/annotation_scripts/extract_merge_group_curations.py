@@ -35,6 +35,10 @@ from pathlib import Path
 
 from openpyxl import load_workbook
 
+from aop_wiki_cli.annotation_scripts.analyze_unsure_merge_sets import analyze_unsure_sets
+from aop_wiki_cli.annotation_scripts.define_stable_ke_groups import DEFAULT_FILES as DEFAULT_RUN_FILES
+from aop_wiki_cli.annotation_scripts.store import aops_cache_file, find_cache_file
+
 DEFAULT_WORKBOOK = Path(
     "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26.xlsx")
 
@@ -268,6 +272,86 @@ def extract(workbook_path: Path) -> dict:
     }
 
 
+def add_unsure_analysis(result: dict, run_files: list[str]) -> bool:
+    """Attach the deterministic unsure-family worklist to the extraction
+    result (the unsure stage of this workflow). Returns False, leaving the
+    result untouched, when the event/AOP caches are unavailable."""
+    events_cache = find_cache_file()
+    if not events_cache:
+        print("  ! no event cache under outputs/cache — skipping unsure analysis")
+        return False
+    m = re.search(r"(\d{2}-\d{2}-\d{4})", events_cache)
+    aops_cache = aops_cache_file(m.group(1)) if m else None
+    if not aops_cache or not Path(aops_cache).exists():
+        print("  ! no AOP cache beside the event cache — skipping unsure analysis")
+        return False
+
+    with open(events_cache) as f:
+        events = json.load(f)
+    with open(aops_cache) as f:
+        aops = json.load(f)
+    event_aop_ids = {k: {str(a) for a in v.get("aop_ids", [])} for k, v in events.items()}
+    ofa = {a for a, rec in aops.items() if rec.get("wiki_license") == "Open for adoption"}
+
+    run_snapshots: dict[str, dict] = {}
+    for path in run_files:
+        rp = Path(path)
+        if rp.exists():
+            with open(rp) as f:
+                run_snapshots[rp.parent.name] = json.load(f)
+        else:
+            print(f"  ! run snapshot missing, excluded from cross-run flags: {path}")
+
+    analysis = analyze_unsure_sets(result["curations"], event_aop_ids, ofa, run_snapshots)
+    analysis["inputs"] = {"events_cache": events_cache, "aops_cache": aops_cache,
+                          "run_snapshots": sorted(run_snapshots)}
+    result["unsure_analysis"] = analysis
+    return True
+
+
+# Reading order for review: what the events are and what the curator said
+# lead; the machine-derived signals follow; run bookkeeping comes last.
+UNSURE_CSV_COLUMNS = ["family", "combined", "event_titles", "comments",
+                      "status", "needs", "core", "marginal_events",
+                      "co_occurring_pairs", "inherited_verdicts", "sets",
+                      "cross_run_groupings"]
+
+
+def write_unsure_worklist_csv(result: dict, out_dir: Path, stem: str) -> Path:
+    """One row per unsure family: the reviewable worklist view."""
+    csv_path = out_dir / f"{stem}_unsure_families.csv"
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        writer = csv.DictWriter(f, fieldnames=UNSURE_CSV_COLUMNS)
+        writer.writeheader()
+        for fam in result["unsure_analysis"]["families"]:
+            writer.writerow({
+                "family": fam["family_id"],
+                "combined": (f"{fam['n_candidate_sets']} sets"
+                             if fam["n_candidate_sets"] > 1 else ""),
+                "status": fam["status"],
+                "needs": "; ".join(fam["needs"]),
+                "sets": " | ".join(fam["sets"]),
+                "core": "+".join(fam["core"]),
+                "marginal_events": "+".join(fam["marginal_events"]),
+                "co_occurring_pairs": " | ".join(
+                    f"{'+'.join(p['pair'])} in AOP {','.join(p['non_ofa_aop_ids'])}"
+                    for p in fam["co_occurring_pairs"]),
+                "inherited_verdicts": " | ".join(
+                    f"{v['verdict']}:{v['set_id']}" for v in fam["inherited_verdicts"]),
+                "cross_run_groupings": " | ".join(
+                    f"{run}: {'; '.join(hits) or '-'}"
+                    for run, hits in fam["cross_run_groupings"].items()),
+                # Same convention as the main CSV: comment newlines flatten
+                # to ' / ' so one record stays one physical line.
+                "comments": " / ".join(
+                    f"[{sid}] " + " / ".join(filter(None, c.splitlines()))
+                    for sid, c in fam["comments"].items()),
+                "event_titles": " | ".join(
+                    f"{i}: {t}" for i, t in fam["event_titles"].items()),
+            })
+    return csv_path
+
+
 def write_outputs(result: dict, out_dir: Path, stem: str) -> tuple[Path, Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
     json_path = out_dir / f"{stem}.json"
@@ -321,14 +405,23 @@ def main() -> None:
         sys.exit(f"Error: workbook not found: {workbook_path}")
 
     result = extract(workbook_path)
+    has_analysis = add_unsure_analysis(result, DEFAULT_RUN_FILES)
     out_dir = Path(args.output_dir) if args.output_dir else workbook_path.parent
-    json_path, csv_path = write_outputs(result, out_dir, _default_stem(workbook_path))
+    stem = _default_stem(workbook_path)
+    json_path, csv_path = write_outputs(result, out_dir, stem)
 
     counts = result["metadata"]["verdict_counts"]
     print(f"Extracted {len(result['curations'])} curated group(s): "
           + ", ".join(f"{k}={v}" for k, v in sorted(counts.items())))
     print(f"JSON written to: {json_path}")
     print(f"CSV written to:  {csv_path}")
+    if has_analysis:
+        s = result["unsure_analysis"]["summary"]
+        print(f"Unsure analysis: {result['unsure_analysis']['unsure_sets']} sets -> "
+              f"{s['families']} families ({s['recommend_no']} recommend_no, "
+              f"{s['with_co_occurrence_constraints']} with co-occurrence constraints, "
+              f"{s['needing_aop_context']} needing AOP context)")
+        print(f"Unsure worklist: {write_unsure_worklist_csv(result, out_dir, stem)}")
 
 
 if __name__ == "__main__":
