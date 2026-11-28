@@ -76,8 +76,95 @@ def sort_curations(curations: list[dict]) -> list[dict]:
 # group_keys holds the LLM-assigned group names where the workbook records
 # them (the stable tab's per-run key columns); names drift between runs, so
 # set_id stays the durable identifier and unstable rows have no keys.
-CSV_COLUMNS = ["verdict", "set_id", "comment", "events", "group_keys",
-               "verdict_raw", "sheet", "size"]
+CSV_COLUMNS = ["verdict", "set_id", "original_set_id", "duplicate", "comment",
+               "events", "group_keys", "verdict_raw", "sheet", "size"]
+
+
+_ID_RE = re.compile(r"\b\d{1,5}\b")  # membership check filters non-id numbers
+# Clause-level cues for partial-verdict comments. A clause naming member ids
+# with an affirmative cue includes them in the recommendation; a clause with
+# a negating cue excludes them.
+_AFFIRM_RE = re.compile(r"can be merged|comfortable merging|merging|merge|look the same|the same", re.I)
+_NEGATE_RE = re.compile(r"\bnot\b|\bexclud|\bopposite\b|\bnarrower\b", re.I)
+_CLAUSE_SPLIT = re.compile(r"[;.]|,|\bbut\b|\band\b", re.I)
+
+
+def _sorted_ids(ids) -> list[str]:
+    return sorted(ids, key=lambda x: (int(x) if x.isdigit() else float("inf"), x))
+
+
+def recommend_partial_subset(member_ids: list[str], comment: str | None) -> dict | None:
+    """Derive the recommended subset a partial-verdict comment describes.
+
+    Conservative by design: returns {"recommended": [...], "excluded": [...]}
+    only when the clauses resolve every member into exactly one of the two
+    sides and at least two members remain; anything ambiguous returns None
+    and the caller keeps the original set untouched.
+    """
+    if not comment:
+        return None
+    members = set(member_ids)
+    include: set[str] = set()
+    exclude: set[str] = set()
+    for clause in _CLAUSE_SPLIT.split(comment):
+        ids = {m for m in _ID_RE.findall(clause) if m in members}
+        if not ids:
+            continue
+        if _NEGATE_RE.search(clause):
+            exclude |= ids
+        elif _AFFIRM_RE.search(clause):
+            include |= ids
+    if include & exclude:
+        return None
+    if include and not exclude:
+        exclude = members - include
+    elif exclude and not include:
+        include = members - exclude
+    if not include or not exclude or include | exclude != members or len(include) < 2:
+        return None
+    return {"recommended": _sorted_ids(include), "excluded": _sorted_ids(exclude)}
+
+
+def apply_partial_recommendations(curations: list[dict]) -> None:
+    """For partial verdicts, replace set_id/members with the comment's
+    recommended subset, keeping the original under original_set_id and the
+    dropped members under excluded_member_ids. Unparseable comments leave
+    the record untouched, with a warning."""
+    for rec in curations:
+        if rec["verdict"] != "partial":
+            continue
+        parsed = recommend_partial_subset(rec["member_ids"], rec["comment"])
+        if parsed is None:
+            print(f"  ! partial {rec['set_id']}: could not derive a recommended "
+                  f"subset from the comment — set_id left unchanged")
+            continue
+        rec["original_set_id"] = rec["set_id"]
+        rec["excluded_member_ids"] = parsed["excluded"]
+        rec["member_ids"] = parsed["recommended"]
+        rec["set_id"] = "+".join(parsed["recommended"])
+        rec["size"] = len(parsed["recommended"])
+        rec["events"] = {i: rec["events"].get(i, "") for i in parsed["recommended"]}
+        print(f"  partial {rec['original_set_id']} -> recommended {rec['set_id']} "
+              f"(excluded {', '.join(parsed['excluded'])})")
+
+
+def flag_duplicate_recommendations(curations: list[dict]) -> int:
+    """Flag a partial whose (possibly rewritten) set matches a yes row.
+
+    The yes row is authoritative; the partial stays in the output for
+    provenance — it is an independent curation act that reached the same
+    set — but carries duplicate_of so consumers know not to count it twice.
+    Returns the number of rows flagged.
+    """
+    yes_sets = {r["set_id"] for r in curations if r["verdict"] == "yes"}
+    flagged = 0
+    for rec in curations:
+        if rec["verdict"] == "partial" and rec["set_id"] in yes_sets:
+            rec["duplicate_of"] = {"set_id": rec["set_id"], "verdict": "yes"}
+            flagged += 1
+            print(f"  partial {rec.get('original_set_id', rec['set_id'])}: recommended "
+                  f"{rec['set_id']} duplicates an authoritative yes row — flagged")
+    return flagged
 
 
 def normalize_verdict(raw) -> tuple[str | None, str | None]:
@@ -161,6 +248,8 @@ def extract(workbook_path: Path) -> dict:
             sys.exit(f"Error: sheet {sheet!r} not found in {workbook_path}")
         curations.extend(extract_sheet(wb[sheet], sheet, verdict_col, comment_col))
 
+    apply_partial_recommendations(curations)
+    duplicates_flagged = flag_duplicate_recommendations(curations)
     curations = sort_curations(curations)
     counts: dict[str, int] = {}
     for rec in curations:
@@ -173,6 +262,7 @@ def extract(workbook_path: Path) -> dict:
             "extracted_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "sheets": list(CURATION_COLUMNS),
             "verdict_counts": counts,
+            "duplicates_flagged": duplicates_flagged,
         },
         "curations": curations,
     }
@@ -192,6 +282,9 @@ def write_outputs(result: dict, out_dir: Path, stem: str) -> tuple[Path, Path]:
             writer.writerow({
                 "sheet": rec["sheet"],
                 "set_id": rec["set_id"],
+                "original_set_id": rec.get("original_set_id", ""),
+                "duplicate": (f"duplicate of yes row {rec['duplicate_of']['set_id']}"
+                              if rec.get("duplicate_of") else ""),
                 "size": rec["size"],
                 "verdict": rec["verdict"] or "",
                 "verdict_raw": rec["verdict_raw"] or "",

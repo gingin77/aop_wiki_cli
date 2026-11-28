@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_workbook": "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26.xlsx",
-    "extracted_at_utc": "2026-11-28T22:45:57+00:00",
+    "extracted_at_utc": "2026-11-28T23:03:01+00:00",
     "sheets": [
       "merge_stable_groups",
       "merge_unstable_groups"
@@ -11,7 +11,8 @@
       "partial": 3,
       "unsure": 23,
       "no": 12
-    }
+    },
+    "duplicates_flagged": 1
   },
   "curations": [
     {
@@ -446,62 +447,72 @@
     },
     {
       "sheet": "merge_unstable_groups",
-      "set_id": "406+505+520",
-      "member_ids": [
-        "406",
-        "505",
-        "520"
-      ],
-      "size": 3,
-      "verdict": "partial",
-      "verdict_raw": "Partial",
-      "comment": "505 & 520 look the same and have a narrower meanng than 406",
-      "events": {
-        "406": "decreased, Fertility",
-        "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
-        "520": "Decreased sperm quantity or quality in the adult, Decreased fertility"
-      },
-      "group_keys_by_run": {}
-    },
-    {
-      "sheet": "merge_unstable_groups",
-      "set_id": "414+754+791+1050",
+      "set_id": "414+754+791",
       "member_ids": [
         "414",
         "754",
-        "791",
-        "1050"
+        "791"
       ],
-      "size": 4,
+      "size": 3,
       "verdict": "partial",
       "verdict_raw": "Partial",
       "comment": "I am comfortable merging 414+754+791, but not 1050",
       "events": {
         "414": "Increase, Luteinizing hormone (LH)",
         "754": "Increased, Luteinizing hormone (LH)",
-        "791": "Increased, Leutinizing hormone (LH)",
-        "1050": "Increased, secretion of LH from anterior pituitary"
+        "791": "Increased, Leutinizing hormone (LH)"
       },
-      "group_keys_by_run": {}
+      "group_keys_by_run": {},
+      "original_set_id": "414+754+791+1050",
+      "excluded_member_ids": [
+        "1050"
+      ]
     },
     {
       "sheet": "merge_unstable_groups",
-      "set_id": "454+881+1772",
+      "set_id": "454+881",
       "member_ids": [
         "454",
-        "881",
-        "1772"
+        "881"
       ],
-      "size": 3,
+      "size": 2,
       "verdict": "partial",
       "verdict_raw": "Partial",
       "comment": "454 + 881 can be merged; 1772 has the opposite direction",
       "events": {
         "454": "Increased, Triglyceride formation",
-        "881": "Increased, Triglyceride",
-        "1772": "Decrease, Triglyceride"
+        "881": "Increased, Triglyceride"
       },
-      "group_keys_by_run": {}
+      "group_keys_by_run": {},
+      "original_set_id": "454+881+1772",
+      "excluded_member_ids": [
+        "1772"
+      ]
+    },
+    {
+      "sheet": "merge_unstable_groups",
+      "set_id": "505+520",
+      "member_ids": [
+        "505",
+        "520"
+      ],
+      "size": 2,
+      "verdict": "partial",
+      "verdict_raw": "Partial",
+      "comment": "505 & 520 look the same and have a narrower meanng than 406",
+      "events": {
+        "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+        "520": "Decreased sperm quantity or quality in the adult, Decreased fertility"
+      },
+      "group_keys_by_run": {},
+      "original_set_id": "406+505+520",
+      "excluded_member_ids": [
+        "406"
+      ],
+      "duplicate_of": {
+        "set_id": "505+520",
+        "verdict": "yes"
+      }
     },
     {
       "sheet": "merge_unstable_groups",

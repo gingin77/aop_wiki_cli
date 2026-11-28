@@ -13,6 +13,7 @@ from aop_wiki_cli.annotation_scripts.extract_merge_group_curations import (
     extract,
     normalize_verdict,
     parse_events_cell,
+    recommend_partial_subset,
 )
 
 
@@ -38,6 +39,31 @@ def test_parse_events_cell():
     assert parse_events_cell(None) == {}
 
 
+def test_recommend_partial_subset_real_comment_forms():
+    """The three phrasings the curated workbook actually uses."""
+    assert recommend_partial_subset(
+        ["414", "754", "791", "1050"],
+        "I am comfortable merging 414+754+791, but not 1050",
+    ) == {"recommended": ["414", "754", "791"], "excluded": ["1050"]}
+    assert recommend_partial_subset(
+        ["454", "881", "1772"],
+        "454 + 881 can be merged; 1772 has the opposite direction",
+    ) == {"recommended": ["454", "881"], "excluded": ["1772"]}
+    assert recommend_partial_subset(
+        ["406", "505", "520"],
+        "505 & 520 look the same and have a narrower meanng than 406",
+    ) == {"recommended": ["505", "520"], "excluded": ["406"]}
+
+
+def test_recommend_partial_subset_refuses_ambiguity():
+    # No member ids mentioned at all.
+    assert recommend_partial_subset(["1", "2", "3"], "mostly fine I think") is None
+    # A recommendation of fewer than two members is not a merge.
+    assert recommend_partial_subset(["5", "6"], "merge 5 only") is None
+    # Empty comment.
+    assert recommend_partial_subset(["1", "2"], None) is None
+
+
 def _workbook(tmp_path):
     wb = Workbook()
     wb.remove(wb.active)
@@ -51,6 +77,10 @@ def _workbook(tmp_path):
     ws.append(["set_id", "size", "events", "present_in", "absent_from",
                "Manual Merge Recommendation", "Curation Comment from Ginnie"])
     ws.append(["5+6", 2, "5: e\n6: f", "runA", "runB", "Partial", "merge 5 only"])
+    # A yes row and a partial whose parsed recommendation collides with it.
+    ws.append(["7+8", 2, "7: g\n8: h", "runA", "runB", "yes", ""])
+    ws.append(["7+8+9", 3, "7: g\n8: h\n9: i", "runA", "runB", "Partial",
+               "7 + 8 can be merged; 9 has the opposite direction"])
     path = tmp_path / "curated.xlsx"
     wb.save(path)
     return path
@@ -58,8 +88,10 @@ def _workbook(tmp_path):
 
 def test_extract_round_trip(tmp_path):
     result = extract(_workbook(tmp_path))
-    by_id = {r["set_id"]: r for r in result["curations"]}
-    assert set(by_id) == {"1+2", "3+4", "5+6"}
+    by_id = {(r["set_id"], r["verdict"]): r for r in result["curations"]}
+    assert {sid for sid, _ in by_id} == {"1+2", "3+4", "5+6", "7+8"}
+    by_id = {r["set_id"]: r for r in result["curations"] if r["verdict"] != "partial"
+             or r["set_id"] == "5+6"}
     assert by_id["1+2"]["verdict"] == "yes" and by_id["1+2"]["comment"] is None
     # Per-run group names come from the stable tab's key columns; unstable
     # rows (and key-less rows) have none — keys drift, set_id is the identity.
@@ -71,13 +103,28 @@ def test_extract_round_trip(tmp_path):
     assert by_id["3+4"]["verdict"] is None and by_id["3+4"]["verdict_raw"] is None
     assert by_id["5+6"]["verdict"] == "partial"
     assert by_id["5+6"]["comment"] == "merge 5 only"
+    # An unparseable partial comment leaves the set untouched (no guessing).
+    assert "original_set_id" not in by_id["5+6"]
+    assert by_id["5+6"]["member_ids"] == ["5", "6"]
     assert by_id["5+6"]["events"] == {"5": "e", "6": "f"}
     assert result["metadata"]["verdict_counts"] == {
-        "yes": 1, "partial": 1, "uncurated": 1}
+        "yes": 2, "partial": 2, "uncurated": 1}
     # Primary grouping by verdict (review order), then set_id: the uncurated
     # row sorts last even though it appears earlier in its sheet.
     assert [(r["verdict"], r["set_id"]) for r in result["curations"]] == [
-        ("yes", "1+2"), ("partial", "5+6"), (None, "3+4")]
+        ("yes", "1+2"), ("yes", "7+8"), ("partial", "5+6"), ("partial", "7+8"),
+        (None, "3+4")]
+    # The partial whose recommendation collides with a yes row is kept for
+    # provenance but flagged; the authoritative yes row is not.
+    partial_dup = next(r for r in result["curations"]
+                       if r["verdict"] == "partial" and r["set_id"] == "7+8")
+    assert partial_dup["original_set_id"] == "7+8+9"
+    assert partial_dup["excluded_member_ids"] == ["9"]
+    assert partial_dup["duplicate_of"] == {"set_id": "7+8", "verdict": "yes"}
+    yes_row = next(r for r in result["curations"]
+                   if r["verdict"] == "yes" and r["set_id"] == "7+8")
+    assert "duplicate_of" not in yes_row
+    assert result["metadata"]["duplicates_flagged"] == 1
 
 
 if __name__ == "__main__":
