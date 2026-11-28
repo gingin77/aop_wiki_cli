@@ -105,10 +105,18 @@ def parse_and_clean_text(text):
     return clean_text
 
 
-def build_term_pattern(term):
-    """Build regex pattern for term with word boundaries and flexible whitespace."""
-    escaped_term = re.escape(term.lower())
-    return r"\b" + escaped_term.replace(r"\ ", r"\s+") + r"\b"
+def build_term_pattern(term, substring=False):
+    """
+    Build regex pattern for term with flexible whitespace.
+
+    Word boundaries anchor the term by default, so "apoptosis" will not match
+    "apoptotic". Pass substring=True to drop the anchors and match anywhere
+    inside a word, which is what the CLI's --substring flag asks for.
+    """
+    escaped_term = re.escape(term.lower()).replace(r"\ ", r"\s+")
+    if substring:
+        return escaped_term
+    return r"\b" + escaped_term + r"\b"
 
 
 def get_field_text(entity_info, field):
@@ -162,7 +170,7 @@ def find_entities_with_exclusion_terms(entity_dict, search_results_dict, exclusi
 
 
 def _perform_entity_search(entity_dict, fields_to_search, search_terms, co_occurrence_pairs, 
-                          content_to_drop_by_field, summary):
+                          content_to_drop_by_field, summary, substring=False):
     """
     Perform the main search across all entities and fields.
     
@@ -192,7 +200,7 @@ def _perform_entity_search(entity_dict, fields_to_search, search_terms, co_occur
             
             # Search for each term in this field
             for term in search_terms:
-                result = seek_search_phrase_in_field_text(field_text, term)
+                result = seek_search_phrase_in_field_text(field_text, term, substring)
                 
                 if result['found']:
                     summary["terms_searched"][term] += 1
@@ -360,6 +368,7 @@ def search_entity_data(entity_dict, search_params, content_to_drop_by_field=None
             - "co_occurrence_pairs": Optional list of [term1, term2] pairs to check for co-occurrence
             - "exclusion_terms": Optional list of terms; entities containing any of these in searched fields will be excluded
             - "title_exclusion_terms": Optional list of terms; entities containing any of these in title only will be excluded
+            - "substring": Optional bool; when True, terms match inside words instead of on word boundaries
         content_to_drop_by_field: Optional dict mapping field names to content to strip before searching
     
     Returns:
@@ -391,7 +400,8 @@ def search_entity_data(entity_dict, search_params, content_to_drop_by_field=None
     # Step 1: Search all entities for terms and co-occurrences
     search_results_dict, entities_with_co_occurrences = _perform_entity_search(
         entity_dict, fields_to_search, search_params["terms"], 
-        co_occurrence_pairs, content_to_drop_by_field, summary
+        co_occurrence_pairs, content_to_drop_by_field, summary,
+        search_params.get("substring", False)
     )
     
     # Step 2: Calculate co-occurrence summary statistics
@@ -518,7 +528,7 @@ def capture_snippet_around_term(clean_text, term_index, term_end):
     
     return snippet
 
-def seek_search_phrase_in_field_text(field_text, term):
+def seek_search_phrase_in_field_text(field_text, term, substring=False):
     """
     Cleans up input field_text and searches for the given term.
     Only returns results with complete, non-truncated snippets.
@@ -526,6 +536,7 @@ def seek_search_phrase_in_field_text(field_text, term):
     Args:
         field_text (str): Text content of a specific field.
         term (str): The search phrase to look for within the field_text.
+        substring (bool): Match inside words instead of on word boundaries.
     Returns:
         dict: Dictionary with properties:
             found: Boolean indicating if term was found
@@ -543,8 +554,8 @@ def seek_search_phrase_in_field_text(field_text, term):
     # Parse HTML and extract clean text
     clean_text = parse_and_clean_text(field_text)
 
-    # Use word boundaries to avoid partial matches
-    term_pattern = build_term_pattern(term)
+    # Use word boundaries to avoid partial matches, unless substring matching is asked for
+    term_pattern = build_term_pattern(term, substring)
     match = re.search(term_pattern, clean_text.lower())
     if match:
         result['found'] = True

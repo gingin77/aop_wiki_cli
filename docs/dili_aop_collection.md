@@ -65,7 +65,7 @@ If only the AOPs and KEs are wanted, without the KERs or the pairing table, the 
 uses the same config and the same steps 2-4:
 
 ```bash
-uv run aop-wiki-cli search-with-config dili_aops
+uv run aop-wiki-cli search --config dili_aops
 ```
 
 ### The KERs of a specific key event
