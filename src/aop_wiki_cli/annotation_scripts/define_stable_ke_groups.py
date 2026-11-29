@@ -5,7 +5,8 @@ The LLM grouping (collect_similar_events.py) is not deterministic: replicate
 runs of the same config reproduce only part of their groups
 (docs/ke_grouping_model_comparison.md, "Reproducibility"). This script turns
 several replicates into a deterministic, reviewable split for ONE group type
-(``--type``, default ``merge``):
+(``--type``; the default ``all`` evaluates every type into one workbook
+with a summary sheet):
 
   stable_groups     — member sets that appear, with exactly the same members
                       and as this type, in EVERY run. These are the

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_workbook": "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26_v2.xlsx",
-    "extracted_at_utc": "2026-11-29T02:18:35+00:00",
+    "extracted_at_utc": "2026-11-29T05:27:41+00:00",
     "sheets": [
       "merge_stable_groups",
       "merge_unstable_groups"

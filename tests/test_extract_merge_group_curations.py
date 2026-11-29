@@ -69,6 +69,21 @@ def test_recommend_partial_subset_refuses_ambiguity():
     assert recommend_partial_subset(["1", "2"], None) is None
 
 
+def test_recommend_partial_subset_reads_contracted_negations():
+    # "cannot be merged" contains the affirmative cue "merge": without the
+    # negation the parser would invert the curator's intent.
+    for phrase in ("cannot be merged with", "can't be merged with",
+                   "can’t be merged with", "shouldn't be merged with",
+                   "should never be merged with", "don't merge with"):
+        assert recommend_partial_subset(
+            ["1", "2", "3"], f"1+2 can be merged; 3 {phrase} them",
+        ) == {"recommended": ["1", "2"], "excluded": ["3"]}, phrase
+    # The review's example used to invert (2+3 merged, 1 excluded); with the
+    # negation read it is ambiguous, so the set is left untouched.
+    assert recommend_partial_subset(
+        ["1", "2", "3"], "1, 2 cannot be merged with 3") is None
+
+
 def _workbook(tmp_path):
     wb = Workbook()
     wb.remove(wb.active)
@@ -196,7 +211,11 @@ def test_write_unsure_worklist_csv_renders_every_signal(tmp_path):
 
 def test_default_stem_carries_the_workbook_date():
     from pathlib import Path
+    # The version suffix is carried: two versions of one day's workbook
+    # must not overwrite each other's outputs.
     assert _default_stem(Path("Events_with_curations_11-28-26_v2.xlsx")) == \
+        "ke_merge_group_curations_11-28-26_v2"
+    assert _default_stem(Path("Events_with_curations_11-28-26.xlsx")) == \
         "ke_merge_group_curations_11-28-26"
     assert _default_stem(Path("undated.xlsx")) == "ke_merge_group_curations"
 

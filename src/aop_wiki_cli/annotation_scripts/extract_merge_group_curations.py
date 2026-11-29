@@ -8,9 +8,13 @@ with provenance metadata) and one flat CSV, beside the workbook.
 
 Scope: the merge tabs only for now (merge_stable_groups has an approval
 column; merge_unstable_groups has a recommendation and a comment column).
-Comments are captured verbatim — subset decisions, exclusions, and
-replacements written inside them are deliberately NOT parsed; interpreting
-free text is a curator/LLM step, not an extraction step.
+Comments are captured verbatim. For partial verdicts, a conservative
+clause-level parser (recommend_partial_subset) reads the subset decision
+out of the comment — which members merge, which are excluded — and
+apply_partial_recommendations rewrites set_id/member_ids to the recommended
+subset, keeping the workbook row as original_set_id. A comment the parser
+cannot resolve unambiguously leaves the set untouched; replacements and any
+other free-text intent are not parsed.
 
 Verdicts are normalized to a controlled set (yes, partial, unsure, no,
 skip — out of the curation's scope, e.g. plant AOPs in an animal-focused
@@ -96,7 +100,12 @@ _ID_RE = re.compile(r"\b\d{1,5}\b")  # membership check filters non-id numbers
 # with an affirmative cue includes them in the recommendation; a clause with
 # a negating cue excludes them.
 _AFFIRM_RE = re.compile(r"can be merged|comfortable merging|merging|merge|look the same|the same", re.I)
-_NEGATE_RE = re.compile(r"\bnot\b|\bexclud|\bopposite\b|\bnarrower\b", re.I)
+# Contracted and modal negations are listed explicitly: "cannot be merged"
+# contains the affirmative cue "merge", so missing the negation would read
+# it as a recommendation — the opposite of the curator's intent.
+_NEGATE_RE = re.compile(
+    r"\bnot\b|\bcannot\b|n't\b|n’t\b|\bnever\b|\bno longer\b"
+    r"|\bexclud|\bopposite\b|\bnarrower\b", re.I)
 _CLAUSE_SPLIT = re.compile(r"[;.]|,|\bbut\b|\band\b", re.I)
 
 
@@ -426,9 +435,12 @@ def write_outputs(result: dict, out_dir: Path, stem: str) -> tuple[Path, Path]:
 
 
 def _default_stem(workbook_path: Path) -> str:
-    m = re.search(r"(\d{2}-\d{2}-\d{2,4})", workbook_path.name)
-    date_part = f"_{m.group(1)}" if m else ""
-    return f"ke_merge_group_curations{date_part}"
+    """Output stem from the workbook's date and version suffix, so two
+    versions of one day's workbook never overwrite each other's outputs."""
+    m = re.search(r"(\d{2}-\d{2}-\d{2,4})(_v\d+)?", workbook_path.stem)
+    if not m:
+        return "ke_merge_group_curations"
+    return f"ke_merge_group_curations_{m.group(1)}{m.group(2) or ''}"
 
 
 def main() -> None:
