@@ -803,6 +803,37 @@ def test_prompt_keeps_aop_role_apart_from_event_annotations():
     assert "records where\n" in prompt or "records where" in prompt
     assert "same kind of role" in prompt
 
+
+def test_absorption_nesting_goes_to_the_curator_not_exclusion():
+    # 719 shape: an empty event whose title is a broader scope of the same
+    # observable is neither merged nor excluded; the curator decides.
+    profiles, fam, qs, ids = _absorption_case()
+    response = _response({ids["content_compare"]: "same_state",
+                          ids["absorption"]: "broader_narrower"})
+    for a in response["answers"]:
+        if a["question_id"] == ids["absorption"]:
+            a["direction"] = "3 broader than 1"
+            a["checklist"] = {"direction_mismatch": "pass",
+                              "different_object_or_process": "pass",
+                              "role_mismatch": "pass"}
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+    assert rec["exclusion_causes"]["3"] == [
+        f"{ids['absorption']} broader_narrower (3 broader than 1): "
+        "curator policy decision"]
+    assert not any("contradicts its checklist" in f for f in rec["flags"])
+
+
+def test_absorption_prompt_offers_nesting():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2")}
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    assert any(q["kind"] == "absorption" for q in qs)
+    prompt = build_prompt(fam, profiles, build_fact_table(
+        list(profiles.values()), fam, None, False), qs)
+    absorption_text = prompt[prompt.index("has no document"):]
+    assert "broader_narrower — SCOPE NESTING ONLY" in absorption_text
+
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):
         if name.startswith("test_") and callable(fn):

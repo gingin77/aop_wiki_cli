@@ -84,8 +84,10 @@ MAX_TOKENS = 4000
 # organ / taxonomy terms) support but alone do not keep events apart —
 # they are flagged instead; AOP role is pathway-position evidence (where
 # the event sits in an AOP) and decides through the role test and the
-# AOP-context question.
-PROMPT_VERSION = 4
+# AOP-context question. 5: absorption answers may also be broader_narrower
+# (scope nesting of an empty event), routed to the curator like the
+# content comparison's nesting.
+PROMPT_VERSION = 5
 
 RESOLUTION_CSV_COLUMNS = [
     "family", "recommendation", "position", "recommended_set", "excluded",
@@ -345,10 +347,12 @@ Answer each test pass / fail / unknown, each with its evidence:
                          upstream process versus its downstream net result
                          (e.g. cellular secretion versus the tissue-level
                          increase it produces) ARE different events: that is
-                         a fail, not a nesting. If two differently-named
-                         entities are in fact the same thing, that
-                         equivalence is domain_knowledge and must be typed
-                         as such."""
+                         a fail, not a nesting. A title naming the same kind
+                         of observable with a wider or narrower scope is
+                         NOT a fail here: answer broader_narrower instead.
+                         If two differently-named entities are in fact the
+                         same thing, that equivalence is domain_knowledge
+                         and must be typed as such."""
 
 _QUESTION_TEXT = {
     "content_compare": (
@@ -379,8 +383,17 @@ _QUESTION_TEXT = {
     "absorption": (
         "The subject event has no document. Absence of content is NEVER "
         "evidence against merging. Work the checklist below against the "
-        "comparison events; the verdict is contradiction if any test fails "
-        "on grounded evidence, otherwise no_contradiction.\n"
+        "comparison events.\n"
+        "Verdicts:\n"
+        "  contradiction — a test fails on grounded evidence.\n"
+        "  no_contradiction — no test fails.\n"
+        "  broader_narrower — SCOPE NESTING ONLY: the subject's title names "
+        "the same kind of observable as the comparison events, but a wider "
+        "or narrower scope (e.g. benign and malignant tumours versus "
+        "malignant only; a subset of the mediators). Give \"direction\" and "
+        "ground it in the titles; if you cannot, answer by the checklist "
+        "instead. Never for causally linked events — an upstream process "
+        "and its downstream result fail different_object_or_process.\n"
         + _ABSORPTION_CHECKLIST),
     "aop_context": (
         "Compare how the AOPs use these events, considering ONLY wired "
@@ -758,7 +771,8 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
         elif verdict == "broader_narrower":
             # Folding a narrower event into a broader one is the curator's
             # policy decision, never inferred: the subjects are neither
-            # admitted nor asserted distinct — the question goes to her.
+            # admitted nor asserted distinct — the question goes to the
+            # curator. Applies to content comparisons and absorptions alike.
             unaffirmed.update(q["subjects"])
             needs_expert = True
             keep_out(q["subjects"], f"{q['id']} broader_narrower"
