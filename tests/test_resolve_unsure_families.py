@@ -101,6 +101,19 @@ def test_validate_claims_types_and_checks_each_source():
     assert statuses == ["valid", "voided", "valid", "voided", "unverified"]
 
 
+def test_validate_claims_decodes_html_entities():
+    # The wiki fields hold raw HTML: a model faithfully quoting "(ΔΨm)"
+    # against a source holding "(&Delta;&Psi;m)" must validate (the pilot
+    # run's false positive).
+    profiles = {"1": _profile(
+        "1", description="potential (&Delta;&Psi;m), assessed with probes")}
+    answer = {"claims": [
+        {"claim": "a", "evidence_type": "quote", "event_id": "1",
+         "field": "description",
+         "quote": "potential (ΔΨm), assessed with probes"}]}
+    assert validate_claims(answer, profiles, set())[0]["status"] == "valid"
+
+
 def _response(verdicts, title="Merged title", extra_claims=None):
     return {"answers": [
         {"question_id": qid, "verdict": v,
@@ -180,7 +193,9 @@ def test_keeper_tie_is_flagged_not_guessed():
     assert any("no deterministic keeper" in f for f in rec["flags"])
 
 
-def test_voided_claims_cannot_move_members():
+def test_all_claims_voided_goes_to_expert_not_no_merge():
+    # A verdict whose every claim was voided carries no evidence either way:
+    # it must surface for review, never masquerade as a finding.
     profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
     fam = _family("1+2")
     qs = frame_questions(fam, profiles)
@@ -189,7 +204,28 @@ def test_voided_claims_cannot_move_members():
     rec = synthesize(fam, qs, _response({"Q1": "same_state"},
                                         extra_claims=fabricated),
                      profiles, {"F1"}, [])
-    assert rec["recommendation"] == "no_merge"
+    assert rec["recommendation"] == "needs_expert_review"
+    assert any("voided" in f for f in rec["flags"])
+    assert any("retained no valid evidence" in q for q in rec["expert_questions"])
+
+
+def test_voided_claim_beside_grounded_support_still_counts():
+    # One bad quote discards that claim, not the whole grounded verdict;
+    # the flag stays visible for the reviewer.
+    profiles = {"1": _profile("1", "good text here"), "2": _profile("2", "d")}
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    claims = [
+        {"claim": "ok", "evidence_type": "quote", "event_id": "1",
+         "field": "description", "quote": "good text"},
+        {"claim": "bad", "evidence_type": "quote", "event_id": "1",
+         "field": "description", "quote": "never said this"},
+    ]
+    rec = synthesize(fam, qs, _response({"Q1": "same_state"},
+                                        extra_claims=claims),
+                     profiles, {"F1"}, [])
+    assert rec["recommendation"] == "merge"
+    assert rec["recommended_set"] == ["1", "2"]
     assert any("voided" in f for f in rec["flags"])
 
 

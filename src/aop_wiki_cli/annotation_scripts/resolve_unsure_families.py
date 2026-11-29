@@ -50,6 +50,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import html
 import json
 import re
 import sys
@@ -376,7 +377,10 @@ def build_prompt(family: dict, profiles: dict[str, dict],
 # ---------------------------------------------------------------------------
 
 def _normalize_ws(text: str) -> str:
-    return re.sub(r"\s+", " ", text).strip().lower()
+    # The wiki fields hold raw HTML, so entities must be decoded before the
+    # substring check: a model quoting "(ΔΨm)" against a source holding
+    # "(&Delta;&Psi;m)" is quoting faithfully.
+    return re.sub(r"\s+", " ", html.unescape(text)).strip().lower()
 
 
 def validate_claims(answer: dict, profiles: dict[str, dict],
@@ -450,18 +454,26 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
         if voided:
             record["flags"].append(
                 f"{q['id']}: {len(voided)} claim(s) voided by the validator")
-        load_bearing = bool(domain) and not grounded
+        # A verdict stands on its surviving grounded claims: voided claims
+        # are discarded individually, and only a verdict left with NO
+        # grounded support is disqualified — it goes to the expert rather
+        # than masquerading as a biological finding (no_merge included).
+        load_bearing = not grounded
         if load_bearing:
             needs_expert = True
             record["expert_questions"].extend(
                 f"[{q['id']} {'+'.join(q['subjects'])}] {c.get('claim', '')}"
                 for c in domain)
+            if not domain:
+                record["expert_questions"].append(
+                    f"[{q['id']} {'+'.join(q['subjects'])}] verdict "
+                    f"'{verdict}' retained no valid evidence")
         record["question_results"].append(
             {"id": q["id"], "kind": q["kind"], "subjects": q["subjects"],
              "versus": q["versus"], "verdict": verdict,
              "direction": a.get("direction"), "checklist": a.get("checklist"),
              "domain_load_bearing": load_bearing, "claims": claims})
-        if load_bearing or voided:
+        if load_bearing:
             continue  # this answer cannot move members
         if verdict in _AFFIRMATIVE:
             merged.update(q["subjects"])
