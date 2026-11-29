@@ -24,7 +24,7 @@ and by set_id (numerically) within each verdict.
 Usage:
     uv run python -m aop_wiki_cli.annotation_scripts.extract_merge_group_curations
     uv run python -m aop_wiki_cli.annotation_scripts.extract_merge_group_curations \\
-        --workbook inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26.xlsx
+        --workbook inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26_v2.xlsx
 """
 
 import argparse
@@ -42,7 +42,7 @@ from aop_wiki_cli.annotation_scripts.define_stable_ke_groups import DEFAULT_FILE
 from aop_wiki_cli.annotation_scripts.store import aops_cache_file, find_cache_file
 
 DEFAULT_WORKBOOK = Path(
-    "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26.xlsx")
+    "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26_v2.xlsx")
 
 # sheet -> (verdict column header, comment column header or None)
 CURATION_COLUMNS = {
