@@ -284,6 +284,23 @@ def test_write_outputs_accumulates_across_partial_runs(tmp_path):
         ("1+2", "merge"), ("3+4", "unresolved"), ("5+6", "unresolved")]
 
 
+def test_exclusion_reasons_summarize_verdict_and_failed_tests():
+    from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
+        exclusion_reasons,
+    )
+    record = {
+        "excluded": ["719", "9"],
+        "question_results": [
+            {"id": "Q2", "subjects": ["719"], "verdict": "contradiction",
+             "checklist": {"level_mismatch": "fail", "role_mismatch": "pass",
+                           "different_object_or_process": "fail"}},
+        ],
+    }
+    assert exclusion_reasons(record) == (
+        "719: contradiction; failed: level_mismatch, "
+        "different_object_or_process | 9: not admitted by any question")
+
+
 def test_suggest_comment_phrasings():
     assert suggest_comment(["505", "520", "543"], []) == \
         "505+520+543 can be merged"

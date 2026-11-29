@@ -1144,11 +1144,219 @@
   {
    "family_id": "334+378+719",
    "flags": [
-    "no LLM response"
+    "Q2: 1 claim(s) voided by the validator"
    ],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "334"
+     ],
+     "versus": [
+      "378"
+     ],
+     "verdict": "no_contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "pass",
+      "role_mismatch": "pass",
+      "applicability_disjoint": "unknown",
+      "direction_mismatch": "unknown",
+      "different_object_or_process": "unknown"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 334 is at the Individual level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 378 is at the Individual level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F7",
+       "status": "valid"
+      },
+      {
+       "claim": "Both Event 334 and Event 378 are AdverseOutcomes in their respective AOPs, so their AOP roles are not consistently different",
+       "evidence_type": "cache_fact",
+       "fact_id": "F5",
+       "status": "valid"
+      },
+      {
+       "claim": "Both Event 334 and Event 378 are AdverseOutcomes in their respective AOPs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 334 organ context is liver",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 378 description specifies hepatocellular carcinoma as a cancer of hepatocytes in the liver",
+       "evidence_type": "quote",
+       "event_id": "378",
+       "field": "description",
+       "quote": "Hepatocellular carcinoma (HCC) is a cancer of hepatocytes",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 334 title is 'Promotion, Hepatocelluar carcinoma' and Event 378 title is 'Tumorigenesis, Hepatocellular carcinoma'; both reference hepatocellular carcinoma with no opposing directionality",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 334 title is 'Promotion, Hepatocelluar carcinoma' and Event 378 title is 'Tumorigenesis, Hepatocellular carcinoma'; both reference hepatocellular carcinoma with no opposing directionality",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Whether 'Promotion' of HCC and 'Tumorigenesis' of HCC name the same biological process or distinct stages (promotion being an upstream step in carcinogenesis versus tumorigenesis as the net result) requires domain knowledge to resolve",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "No grounded evidence establishes that the organ, taxonomy, or cell-type applicability of Event 334 and Event 378 are disjoint",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "719"
+     ],
+     "versus": [
+      "378"
+     ],
+     "verdict": "contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "fail",
+      "role_mismatch": "pass",
+      "applicability_disjoint": "unknown",
+      "direction_mismatch": "pass",
+      "different_object_or_process": "fail"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 719 is at the Tissue level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 378 is at the Individual level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F7",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 719 and Event 378 are at different levels of biological organization (Tissue vs Individual), which is a level mismatch",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "Both Event 719 and Event 378 serve as AdverseOutcomes in their respective AOPs, so roles are not consistently different",
+       "evidence_type": "cache_fact",
+       "fact_id": "F13",
+       "status": "valid"
+      },
+      {
+       "claim": "Both Event 719 and Event 378 serve as AdverseOutcomes in their respective AOPs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 719 title is 'Increase, hepatocellular adenomas and carcinomas', naming both adenomas and carcinomas",
+       "evidence_type": "cache_fact",
+       "fact_id": "F9",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 378 title is 'Tumorigenesis, Hepatocellular carcinoma', naming only carcinoma",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Hepatocellular adenomas are benign tumors distinct from hepatocellular carcinomas; Event 719 explicitly includes adenomas whereas Event 378 is restricted to carcinoma, naming a different scope of biological object",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 378 description specifies hepatocellular carcinoma as the adverse outcome, not adenomas",
+       "evidence_type": "quote",
+       "event_id": "378",
+       "field": "description",
+       "quote": "Hepatocellular carcinoma (HCC) is a cancer of hepatocytes",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 719 is associated with rodent-specific AOPs (PPAR\u03b1, CAR, androgen receptor, cytotoxicity in mouse and rat), while Event 378 describes a mutagenic MOA applicable to humans (AFB1 exposure), potentially indicating disjoint or at minimum non-overlapping applicability domains",
+       "evidence_type": "cache_fact",
+       "fact_id": "F13",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 719 is associated with rodent-specific AOPs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F14",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 378 AOP description references human relevance of AFB1-induced HCC",
+       "evidence_type": "quote",
+       "event_id": "378",
+       "field": "description",
+       "quote": "Hepatocellular carcinoma is detected in humans by clinical examination confirmed by pathological examination",
+       "status": "voided"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [
+    "334",
+    "378"
+   ],
+   "excluded": [
+    "719"
+   ],
+   "recommendation": "partial_merge",
+   "merge_strategy": "absorb into 378",
+   "content_sources": {
+    "334": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
+    },
+    "378": {
+     "description_chars": 2857,
+     "measurement_method_chars": 177
+    }
+   },
+   "keeper": "378",
+   "proposed_title": null,
+   "suggested_comment": "334+378 can be merged, but not 719",
+   "evidence_profile": {
+    "quote": 2,
+    "cache_fact": 17,
+    "domain_knowledge": 2,
+    "voided": 1
+   },
    "questions": [
     {
      "id": "Q1",
@@ -1171,7 +1379,151 @@
      ]
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "no_contradiction",
+      "checklist": {
+       "level_mismatch": "pass",
+       "role_mismatch": "pass",
+       "applicability_disjoint": "unknown",
+       "direction_mismatch": "unknown",
+       "different_object_or_process": "unknown"
+      },
+      "claims": [
+       {
+        "claim": "Event 334 is at the Individual level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 378 is at the Individual level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F7"
+       },
+       {
+        "claim": "Both Event 334 and Event 378 are AdverseOutcomes in their respective AOPs, so their AOP roles are not consistently different",
+        "evidence_type": "cache_fact",
+        "fact_id": "F5"
+       },
+       {
+        "claim": "Both Event 334 and Event 378 are AdverseOutcomes in their respective AOPs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Event 334 organ context is liver",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "Event 378 description specifies hepatocellular carcinoma as a cancer of hepatocytes in the liver",
+        "evidence_type": "quote",
+        "event_id": "378",
+        "field": "description",
+        "quote": "Hepatocellular carcinoma (HCC) is a cancer of hepatocytes"
+       },
+       {
+        "claim": "Event 334 title is 'Promotion, Hepatocelluar carcinoma' and Event 378 title is 'Tumorigenesis, Hepatocellular carcinoma'; both reference hepatocellular carcinoma with no opposing directionality",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 334 title is 'Promotion, Hepatocelluar carcinoma' and Event 378 title is 'Tumorigenesis, Hepatocellular carcinoma'; both reference hepatocellular carcinoma with no opposing directionality",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Whether 'Promotion' of HCC and 'Tumorigenesis' of HCC name the same biological process or distinct stages (promotion being an upstream step in carcinogenesis versus tumorigenesis as the net result) requires domain knowledge to resolve",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "No grounded evidence establishes that the organ, taxonomy, or cell-type applicability of Event 334 and Event 378 are disjoint",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "contradiction",
+      "checklist": {
+       "level_mismatch": "fail",
+       "role_mismatch": "pass",
+       "applicability_disjoint": "unknown",
+       "direction_mismatch": "pass",
+       "different_object_or_process": "fail"
+      },
+      "claims": [
+       {
+        "claim": "Event 719 is at the Tissue level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "Event 378 is at the Individual level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F7"
+       },
+       {
+        "claim": "Event 719 and Event 378 are at different levels of biological organization (Tissue vs Individual), which is a level mismatch",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "Both Event 719 and Event 378 serve as AdverseOutcomes in their respective AOPs, so roles are not consistently different",
+        "evidence_type": "cache_fact",
+        "fact_id": "F13"
+       },
+       {
+        "claim": "Both Event 719 and Event 378 serve as AdverseOutcomes in their respective AOPs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Event 719 title is 'Increase, hepatocellular adenomas and carcinomas', naming both adenomas and carcinomas",
+        "evidence_type": "cache_fact",
+        "fact_id": "F9"
+       },
+       {
+        "claim": "Event 378 title is 'Tumorigenesis, Hepatocellular carcinoma', naming only carcinoma",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Hepatocellular adenomas are benign tumors distinct from hepatocellular carcinomas; Event 719 explicitly includes adenomas whereas Event 378 is restricted to carcinoma, naming a different scope of biological object",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 378 description specifies hepatocellular carcinoma as the adverse outcome, not adenomas",
+        "evidence_type": "quote",
+        "event_id": "378",
+        "field": "description",
+        "quote": "Hepatocellular carcinoma (HCC) is a cancer of hepatocytes"
+       },
+       {
+        "claim": "Event 719 is associated with rodent-specific AOPs (PPAR\u03b1, CAR, androgen receptor, cytotoxicity in mouse and rat), while Event 378 describes a mutagenic MOA applicable to humans (AFB1 exposure), potentially indicating disjoint or at minimum non-overlapping applicability domains",
+        "evidence_type": "cache_fact",
+        "fact_id": "F13"
+       },
+       {
+        "claim": "Event 719 is associated with rodent-specific AOPs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F14"
+       },
+       {
+        "claim": "Event 378 AOP description references human relevance of AFB1-induced HCC",
+        "evidence_type": "quote",
+        "event_id": "378",
+        "field": "description",
+        "quote": "Hepatocellular carcinoma is detected in humans by clinical examination confirmed by pathological examination"
+       }
+      ]
+     }
+    ],
+    "proposed_title": null
+   }
   },
   {
    "family_id": "347+856+1395",

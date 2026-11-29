@@ -1,14 +1,14 @@
-family,recommendation,recommended_set,excluded,merge_strategy,keeper,content_sources,proposed_title,suggested_comment,expert_questions,flags,evidence_profile,question_verdicts
-1477+1545,merge,1477+1545,,consolidate content,1477,"1477: desc 958ch, method 382ch | 1545: desc 785ch, method 3140ch","Mitochondrial oxidative phosphorylation, decreased",1477+1545 can be merged,,,quote=10; cache_fact=4; domain_knowledge=3; voided=0,Q1[content_compare 1477+1545]: same_state
-491+774+1171,merge,491+774+1171,,consolidate content,,"491: desc 1247ch, method 449ch | 774: desc 0ch, method 0ch | 1171: desc 2975ch, method 233ch","Increase, Clonal Expansion of Altered Hepatic Foci (Preneoplastic Foci) in Liver",491+774+1171 can be merged,,no deterministic keeper: 491+774+1171 tie on integration score 6,quote=8; cache_fact=16; domain_knowledge=6; voided=0,Q1[content_compare 491+1171]: same_state | Q2[absorption 774]: no_contradiction
-1493+1496+2097+2132,partial_merge,1493+2097+2132,1496,consolidate content,1493,"1493: desc 13534ch, method 3867ch | 2097: desc 5638ch, method 3615ch | 2132: desc 0ch, method 0ch",Increased pro-inflammatory mediators (tissue level),"1493+2097+2132 can be merged, but not 1496",,,quote=9; cache_fact=8; domain_knowledge=3; voided=0,Q1[content_compare 1493]: same_state | Q2[content_compare 1496]: distinct_state
-334+378+719,unresolved,,,,,,,,,no LLM response,,
-347+856+1395,unresolved,,,,,,,,,no LLM response,,
-442+679+997,unresolved,,,,,,,,,no LLM response,,
-1291+1393+1549,unresolved,,,,,,,,,no LLM response,,
-672+681+685,unresolved,,,,,,,,,no LLM response,,
-748+1065,unresolved,,,,,,,,,no LLM response,,
-1758+1798,unresolved,,,,,,,,,no LLM response,,
-1472+1771,unresolved,,,,,,,,,no LLM response,,
-531+970+1072,unresolved,,,,,,,,,no LLM response,,
-2106+2116,unresolved,,,,,,,,,no LLM response,,
+family,recommendation,recommended_set,excluded,exclusion_reasons,merge_strategy,keeper,content_sources,proposed_title,suggested_comment,expert_questions,flags,evidence_profile,question_verdicts
+1477+1545,merge,1477+1545,,,consolidate content,1477,"1477: desc 958ch, method 382ch | 1545: desc 785ch, method 3140ch","Mitochondrial oxidative phosphorylation, decreased",1477+1545 can be merged,,,quote=10; cache_fact=4; domain_knowledge=3; voided=0,Q1[content_compare 1477+1545]: same_state
+491+774+1171,merge,491+774+1171,,,consolidate content,,"491: desc 1247ch, method 449ch | 774: desc 0ch, method 0ch | 1171: desc 2975ch, method 233ch","Increase, Clonal Expansion of Altered Hepatic Foci (Preneoplastic Foci) in Liver",491+774+1171 can be merged,,no deterministic keeper: 491+774+1171 tie on integration score 6,quote=8; cache_fact=16; domain_knowledge=6; voided=0,Q1[content_compare 491+1171]: same_state | Q2[absorption 774]: no_contradiction
+1493+1496+2097+2132,partial_merge,1493+2097+2132,1496,1496: distinct_state,consolidate content,1493,"1493: desc 13534ch, method 3867ch | 2097: desc 5638ch, method 3615ch | 2132: desc 0ch, method 0ch",Increased pro-inflammatory mediators (tissue level),"1493+2097+2132 can be merged, but not 1496",,,quote=9; cache_fact=8; domain_knowledge=3; voided=0,Q1[content_compare 1493]: same_state | Q2[content_compare 1496]: distinct_state
+334+378+719,partial_merge,334+378,719,"719: contradiction; failed: level_mismatch, different_object_or_process",absorb into 378,378,"334: desc 0ch, method 0ch | 378: desc 2857ch, method 177ch",,"334+378 can be merged, but not 719",,Q2: 1 claim(s) voided by the validator,quote=2; cache_fact=17; domain_knowledge=2; voided=1,Q1[absorption 334]: no_contradiction | Q2[absorption 719]: contradiction
+347+856+1395,unresolved,,,,,,,,,,no LLM response,,
+442+679+997,unresolved,,,,,,,,,,no LLM response,,
+1291+1393+1549,unresolved,,,,,,,,,,no LLM response,,
+672+681+685,unresolved,,,,,,,,,,no LLM response,,
+748+1065,unresolved,,,,,,,,,,no LLM response,,
+1758+1798,unresolved,,,,,,,,,,no LLM response,,
+1472+1771,unresolved,,,,,,,,,,no LLM response,,
+531+970+1072,unresolved,,,,,,,,,,no LLM response,,
+2106+2116,unresolved,,,,,,,,,,no LLM response,,

@@ -71,10 +71,34 @@ MAX_TOKENS = 4000
 
 RESOLUTION_CSV_COLUMNS = [
     "family", "recommendation", "recommended_set", "excluded",
-    "merge_strategy", "keeper", "content_sources", "proposed_title",
-    "suggested_comment", "expert_questions", "flags", "evidence_profile",
-    "question_verdicts",
+    "exclusion_reasons", "merge_strategy", "keeper", "content_sources",
+    "proposed_title", "suggested_comment", "expert_questions", "flags",
+    "evidence_profile", "question_verdicts",
 ]
+
+
+def exclusion_reasons(record: dict) -> str:
+    """One compact line per excluded member: the verdict that kept it out,
+    its direction if any, and the checklist tests that failed — so the
+    reviewer sees WHY without opening the JSON."""
+    by_subject: dict[str, dict] = {}
+    for q in record.get("question_results", []):
+        for s in q.get("subjects", []):
+            by_subject.setdefault(s, q)
+    parts = []
+    for e in record.get("excluded", []):
+        q = by_subject.get(e)
+        if q is None:
+            parts.append(f"{e}: not admitted by any question")
+            continue
+        reason = q.get("verdict") or "unanswered"
+        if q.get("direction"):
+            reason += f" ({q['direction']})"
+        failed = [t for t, v in (q.get("checklist") or {}).items() if v == "fail"]
+        if failed:
+            reason += "; failed: " + ", ".join(failed)
+        parts.append(f"{e}: {reason}")
+    return " | ".join(parts)
 
 
 # ---------------------------------------------------------------------------
@@ -680,6 +704,7 @@ def write_outputs(records: list[dict], prompts: dict[str, str],
                 "recommendation": r.get("recommendation", ""),
                 "recommended_set": "+".join(r.get("recommended_set", [])),
                 "excluded": "+".join(r.get("excluded", [])),
+                "exclusion_reasons": exclusion_reasons(r),
                 "merge_strategy": r.get("merge_strategy", ""),
                 "keeper": r.get("keeper") or "",
                 "content_sources": " | ".join(
