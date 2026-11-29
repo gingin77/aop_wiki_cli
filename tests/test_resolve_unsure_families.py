@@ -682,7 +682,9 @@ def test_annotation_tests_never_decide_an_absorption():
     response = _with_checklist(
         _response({ids["content_compare"]: "same_state",
                    ids["absorption"]: "no_contradiction"}),
-        ids["absorption"], {"level_mismatch": "fail", "role_mismatch": "fail",
+        ids["absorption"], {"level_mismatch": "fail",
+                            "applicability_disjoint": "fail",
+                            "role_mismatch": "pass",
                             "direction_mismatch": "pass",
                             "different_object_or_process": "pass"})
     rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
@@ -724,7 +726,7 @@ def test_level_contradicted_by_own_description_is_flagged_even_when_members_agre
         "which cues Tissue: tissue"]
 
 
-def test_component_term_taxonomy_and_role_deviations():
+def test_component_term_and_taxonomy_deviations_exclude_aop_role():
     from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
         annotation_deviations,
     )
@@ -739,8 +741,7 @@ def test_component_term_taxonomy_and_role_deviations():
     assert out == [
         "event components differ: 1 increased preneoplasia / abnormal cell mass"
         " | 2 increased hyperplasia / liver (none: 3)",
-        "taxonomy disjoint: 1 rat | 2 zebrafish",
-        "AOP role differs: 1 KeyEvent | 2 AdverseOutcome"]
+        "taxonomy disjoint: 1 rat | 2 zebrafish"]  # role is not an event property
 
 
 def test_member_profile_carries_components_and_level_alignment():
@@ -772,6 +773,35 @@ def test_event_components_reach_the_facts_table():
     facts = build_fact_table([p], _family("1"), None, False)
     assert any("event components: increased preneoplasia / abnormal cell mass"
                in f["text"] for f in facts)
+
+
+def test_aop_role_is_pathway_evidence_that_decides():
+    # Role says where the event sits in its AOPs: a failed role test can
+    # exclude, and an affirmative answer that fails it is undecided.
+    profiles, fam, qs, ids = _absorption_case()
+    excluded = synthesize(fam, qs, _with_checklist(
+        _response({ids["content_compare"]: "same_state",
+                   ids["absorption"]: "contradiction"}),
+        ids["absorption"], {"role_mismatch": "fail"}), profiles, {"F1"}, [])
+    assert excluded["recommendation"] == "partial_merge"
+    assert excluded["exclusion_causes"]["3"] == [
+        f"{ids['absorption']} contradiction; failed: role_mismatch"]
+    undecided = synthesize(fam, qs, _with_checklist(
+        _response({ids["content_compare"]: "same_state",
+                   ids["absorption"]: "no_contradiction"}),
+        ids["absorption"], {"role_mismatch": "fail"}), profiles, {"F1"}, [])
+    assert undecided["recommendation"] == "needs_expert_review"
+
+
+def test_prompt_keeps_aop_role_apart_from_event_annotations():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2")}
+    fam = _family("1+2", needs=("content_compare", "aop_context"))
+    qs = frame_questions(fam, profiles)
+    facts = build_fact_table(list(profiles.values()), fam, None, True)
+    prompt = build_prompt(fam, profiles, facts, qs)
+    assert "role_mismatch" in prompt
+    assert "records where\n" in prompt or "records where" in prompt
+    assert "same kind of role" in prompt
 
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):

@@ -78,11 +78,14 @@ MAX_TOKENS = 4000
 # Bumped whenever the prompt's decision rules change, so every record says
 # which rules its saved answer was produced under. 1: annotations (level,
 # role, ontology terms) were checklist tests that could exclude a member.
-# 2: content-only wording (superseded). 3: content leads; structured
-# annotations (level, event components, cell / organ / taxonomy terms,
-# AOP role) are supporting evidence, but a difference in them alone does
-# not keep events apart — it is flagged for the curator instead.
-PROMPT_VERSION = 3
+# 2: content-only wording (superseded). 3: annotations as supporting
+# evidence, role grouped with them (superseded). 4: content leads; the
+# event's own structured annotations (level, event components, cell /
+# organ / taxonomy terms) support but alone do not keep events apart —
+# they are flagged instead; AOP role is pathway-position evidence (where
+# the event sits in an AOP) and decides through the role test and the
+# AOP-context question.
+PROMPT_VERSION = 4
 
 RESOLUTION_CSV_COLUMNS = [
     "family", "recommendation", "position", "recommended_set", "excluded",
@@ -332,8 +335,10 @@ def frame_questions(family: dict, profiles: dict[str, dict]) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 _ABSORPTION_CHECKLIST = """\
-Answer each test pass / fail / unknown, each with its evidence. Judge both
-tests from the titles, descriptions and measurement methods:
+Answer each test pass / fail / unknown, each with its evidence:
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? Role records
+                         where the event sits in its AOPs. (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
@@ -381,7 +386,7 @@ _QUESTION_TEXT = {
         "Compare how the AOPs use these events, considering ONLY wired "
         "associations (facts flag orphan and zero-KER associations, which "
         "carry no pathway position). Are the events interchangeable nodes — "
-        "same kind of pathway, equivalent neighbors — or "
+        "same kind of role, same kind of pathway, equivalent neighbors — or "
         "do the AOPs deliberately distinguish them as different stages or "
         "processes? An event whose only homes carry no pathway position is "
         "structurally weak precedent. "
@@ -418,13 +423,17 @@ Respond with ONLY a JSON object:
 }
 
 Weighing the evidence: start from the events' titles, descriptions and
-measurement methods. The structured annotations in the FACTS table — level
-of biological organization, event components, cell / organ / taxonomy
-terms, AOP role — are useful supporting evidence, and you may cite them.
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
 When the content indicates the events describe the same biological state,
 an annotation difference by itself is not a reason to keep them apart:
 state the difference as a claim, and the pipeline reports it to the
 curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.
@@ -545,16 +554,18 @@ _UNDECIDED = {"insufficient_content", "insufficient_context"}
 _KNOWN_VERDICTS = _AFFIRMATIVE | _NEGATIVE | _UNDECIDED | {"broader_narrower"}
 
 
-# Checklist tests that read content. Annotation tests (level_mismatch,
-# role_mismatch, applicability_disjoint — in answers produced under
-# prompt version 1) never decide: annotation_deviations reports them.
-CONTENT_TESTS = ("direction_mismatch", "different_object_or_process")
+# Checklist tests that can decide: content (direction, object/process) and
+# pathway position (AOP role). Tests on the event's own annotations
+# (level_mismatch, applicability_disjoint — in prompt-version-1 answers)
+# never decide on their own: annotation_deviations reports them.
+DECIDING_TESTS = ("direction_mismatch", "different_object_or_process",
+                 "role_mismatch")
 
 
-def _failed_content_tests(checklist) -> list[str]:
+def _failed_deciding_tests(checklist) -> list[str]:
     if not isinstance(checklist, dict):
         return []
-    return [t for t in CONTENT_TESTS if checklist.get(t) == "fail"]
+    return [t for t in DECIDING_TESTS if checklist.get(t) == "fail"]
 
 
 def _level_support(p: dict) -> str:
@@ -571,13 +582,15 @@ def _level_support(p: dict) -> str:
 
 
 def annotation_deviations(members: list[str], profiles: dict[str, dict]) -> list[str]:
-    """Annotations that do not line up with a recommended merge.
+    """The event's own structured annotations that do not line up with a
+    recommended merge.
 
-    Titles, descriptions and methods decide a merge; annotations are often
-    assigned quickly, so a deviation is reported for the curator and never
-    blocks. Two kinds: members disagreeing on an annotation, and a member
-    whose own description contradicts its assigned level (even when every
-    member agrees — they may share the same hasty value)."""
+    Titles, descriptions and methods lead a merge decision; level, event
+    components and cell / organ / taxonomy terms support it but alone do
+    not block it, so a deviation is reported for the curator. Two kinds:
+    members disagreeing on an annotation, and a member whose own
+    description contradicts its assigned level (even when every member
+    agrees, since they may share the same value)."""
     out: list[str] = []
     ps = [profiles[e] for e in members]
 
@@ -608,27 +621,23 @@ def annotation_deviations(members: list[str], profiles: dict[str, dict]) -> list
     if any(not (taxa[a] & taxa[b]) for a in taxa for b in taxa if a < b):
         out.append("taxonomy disjoint: " + " | ".join(
             f"{e} {', '.join(sorted(t))}" for e, t in taxa.items()))
-    roles = {p["event_id"]: {a["role"] for a in p["associations"] if a["role"]}
-             for p in ps}
-    roles = {e: r for e, r in roles.items() if r}
-    if any(not (roles[a] & roles[b]) for a in roles for b in roles if a < b):
-        out.append("AOP role differs: " + " | ".join(
-            f"{e} {', '.join(sorted(r))}" for e, r in roles.items()))
+    # AOP role is not here: it is pathway-position evidence, judged by the
+    # role test and the AOP-context question, not a property of the event.
     return out
 
 
 def checklist_inconsistency(q: dict, verdict: str | None, checklist) -> str | None:
-    """An absorption verdict must agree with its own content checklist:
-    answering no_contradiction while a content test fails, or contradiction
-    with no failed content test, means the answer argued past its own
-    evidence. Returns the disagreement as text, or None when consistent."""
+    """An absorption verdict must agree with its own checklist: answering
+    no_contradiction while a deciding test fails, or contradiction with no
+    failed deciding test, means the answer argued past its own evidence.
+    Returns the disagreement as text, or None when consistent."""
     if q["kind"] != "absorption" or not isinstance(checklist, dict):
         return None
-    failed = _failed_content_tests(checklist)
+    failed = _failed_deciding_tests(checklist)
     if verdict == "no_contradiction" and failed:
         return f"no_contradiction despite failed test(s): {', '.join(failed)}"
     if verdict == "contradiction" and not failed:
-        return "contradiction with no failed content test"
+        return "contradiction with no failed test (content or AOP role)"
     return None
 
 
@@ -742,7 +751,7 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
             cause = f"{q['id']} {verdict}"
             if a.get("direction"):
                 cause += f" ({a['direction']})"
-            failed = _failed_content_tests(a.get("checklist"))
+            failed = _failed_deciding_tests(a.get("checklist"))
             if failed:
                 cause += "; failed: " + ", ".join(failed)
             keep_out(q["subjects"], cause)
