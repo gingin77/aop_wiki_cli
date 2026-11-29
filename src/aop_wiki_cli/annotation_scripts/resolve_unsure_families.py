@@ -639,6 +639,12 @@ def annotation_deviations(members: list[str], profiles: dict[str, dict]) -> list
     return out
 
 
+def _unknown_deciding_tests(checklist) -> list[str]:
+    if not isinstance(checklist, dict):
+        return []
+    return [t for t in DECIDING_TESTS if checklist.get(t) == "unknown"]
+
+
 def checklist_inconsistency(q: dict, verdict: str | None, checklist) -> str | None:
     """An absorption verdict must agree with its own checklist: answering
     no_contradiction while a deciding test fails, or contradiction with no
@@ -759,6 +765,31 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
         if verdict in _AFFIRMATIVE:
             merged.update(q["subjects"])
             merged.update(q["versus"])
+            unknown = _unknown_deciding_tests(a.get("checklist"))
+            if unknown:
+                # Not enough to block the merge, but the answer could not
+                # settle a deciding test: the curator confirms before
+                # executing, with the answer's own unverified doubts.
+                record["flags"].append(
+                    f"{q['id']}: {', '.join(unknown)} unknown — confirm before merging")
+                doubts = [c.get("claim", "") for c in domain]
+                record["expert_questions"].append(
+                    f"[confirm {q['id']} {'+'.join(q['subjects'])}] "
+                    f"{', '.join(unknown)} could not be settled"
+                    + (": " + " / ".join(doubts) if doubts else ""))
+        elif verdict in _NEGATIVE and len(q["subjects"]) > 2:
+            # A negative answer over three or more events does not say
+            # WHICH of them differ, so it cannot exclude them all: members
+            # it never distinguished would be excluded with the rest.
+            unaffirmed.update(q["subjects"])
+            needs_expert = True
+            keep_out(q["subjects"], f"{q['id']} {verdict} over "
+                     f"{len(q['subjects'])} events: which differ is undecided")
+            position = _text(response.get("position"))
+            record["expert_questions"].append(
+                f"[{q['id']} {'+'.join(q['subjects'])}] {verdict} across the "
+                "whole family does not say which members differ"
+                + (f"; the model's position: {position}" if position else ""))
         elif verdict in _NEGATIVE:
             excluded.update(q["subjects"])
             cause = f"{q['id']} {verdict}"

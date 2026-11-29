@@ -295,10 +295,10 @@
     "proposed_title": "Decreased mitochondrial oxidative phosphorylation",
     "position": "Events 1477 and 1545 describe the same biological state \u2014 impaired mitochondrial oxidative phosphorylation resulting in reduced proton motive force and ATP synthesis \u2014 measured by the same core observables (oxygen consumption rate, mitochondrial membrane potential, ATP levels); the differences are only in the level of methodological detail provided, not in the biological state being captured, and merging them would consolidate redundant descriptions of one key event."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "491+774+1171",
@@ -697,10 +697,10 @@
     "proposed_title": "Increase, Clonal Expansion of Altered Hepatic Foci (Preneoplastic Foci) in Liver",
     "position": "Events 491 and 1171 describe the same biological state\u2014growth of altered hepatic foci measured as number per liver volume or volume fraction by histological/stereological methods\u2014and should be merged; Event 774 ('Preneoplastic foci (hepatocytes)') most likely describes the same entity under a broader term, and a curator with domain expertise should confirm whether 'preneoplastic foci' in its AOP contexts (CAR, androgen receptor, cytotoxicity AOPs) is strictly synonymous with AHF before merging all three."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "1493+1496+2097+2132",
@@ -1137,10 +1137,10 @@
     "proposed_title": "Increase, pro-inflammatory mediators (tissue level)",
     "position": "Events 1493 and 2097 describe the same tissue-level biological state (net increase in pro-inflammatory mediators) using identical or near-identical mediator classes and measurement methods, and should be merged; Event 2132 lacks content but its title is consistent with this group and should be reviewed for merger as well. Event 1496 describes a distinct, upstream cellular state \u2014 the active secretion of mediators by cells \u2014 and must remain a separate key event, as confirmed by its cellular-level annotation, its secretion-focused description and measurement framing, and its established co-occurrence with 1493 as a separate node in AOP 377."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "334+378+719",
@@ -1524,10 +1524,10 @@
     "proposed_title": "Increase, hepatocellular carcinoma",
     "position": "Events 334 and 378 describe the same adverse outcome (hepatocellular carcinoma at the individual level, measured pathologically) with no grounded contradictions, and should be merged; Event 719 is broader in scope \u2014 covering both adenomas and carcinomas in rodent contexts \u2014 so merging it with 378 would collapse a biologically meaningful distinction between benign and malignant endpoints, and it should be kept separate unless the curator decides the carcinoma component alone is sufficient for equivalence."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "347+856+1395",
@@ -1903,15 +1903,17 @@
     "proposed_title": "Formation, Liver Tumors (Hepatocellular and Biliary)",
     "position": "Events 347, 856, and 1395 all describe liver tumor formation measured histologically, with 347's only annotated component (hepatocellular carcinoma) overlapping the core of both comparators; 856 is broader than 1395 by including bile duct neoplasms, and 347's title is nominally the broadest, but the curator should resolve the AOP role discrepancy (347 is a KeyEvent vs. AdverseOutcome for 856/1395) before merging, as this may reflect a genuine pathway-position difference rather than a biological-state difference."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "442+679+997",
    "flags": [],
-   "expert_questions": [],
+   "expert_questions": [
+    "[Q1 442+679+997] distinct_usage across the whole family does not say which members differ; the model's position: Events 442 and 679 are likely redundant descriptions of the same population-trajectory adverse outcome (identical event components, analogous pathway positions following fecundity endpoints) and are candidates for merging with each other; event 997, however, is titled around population size rather than population trajectory, lacks an event-component annotation, and sits in a radiation-focused AOP with a structurally different wiring pattern, so the three-way family as a whole shows distinct usage and should not be merged wholesale \u2014 the curator should first resolve 442 vs. 679, then separately evaluate whether 997 genuinely captures a different biological state or merely uses imprecise terminology."
+   ],
    "question_results": [
     {
      "id": "Q1",
@@ -2046,16 +2048,16 @@
    "annotation_deviations": [],
    "exclusion_causes": {
     "442": [
-     "Q1 distinct_usage"
+     "Q1 distinct_usage over 3 events: which differ is undecided"
     ],
     "679": [
-     "Q1 distinct_usage"
+     "Q1 distinct_usage over 3 events: which differ is undecided"
     ],
     "997": [
-     "Q1 distinct_usage"
+     "Q1 distinct_usage over 3 events: which differ is undecided"
     ]
    },
-   "recommendation": "no_merge",
+   "recommendation": "needs_expert_review",
    "evidence_profile": {
     "quote": 0,
     "cache_fact": 15,
@@ -2175,10 +2177,10 @@
     "proposed_title": null,
     "position": "Events 442 and 679 are likely redundant descriptions of the same population-trajectory adverse outcome (identical event components, analogous pathway positions following fecundity endpoints) and are candidates for merging with each other; event 997, however, is titled around population size rather than population trajectory, lacks an event-component annotation, and sits in a radiation-focused AOP with a structurally different wiring pattern, so the three-way family as a whole shows distinct usage and should not be merged wholesale \u2014 the curator should first resolve 442 vs. 679, then separately evaluate whether 997 genuinely captures a different biological state or merely uses imprecise terminology."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "1291+1393+1549",
@@ -2595,10 +2597,10 @@
     "proposed_title": "Hepatocyte cytotoxicity (hepatotoxicity)",
     "position": "Events 1291 and 1393 most likely describe the same biological state \u2014 cellular-level hepatocyte death/toxicity \u2014 and are candidates for merging with each other, while Event 1549 describes a broader organ-level state (liver injury encompassing hepatocellular, cholestatic, infiltrative, and autoimmune damage) that contains hepatocytotoxicity as a subset; merging all three into one event would collapse a meaningful scope distinction, but merging 1291 with 1393 is well supported pending curator review of the AOP-role discrepancy."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "672+681+685",
@@ -3046,10 +3048,10 @@
     "proposed_title": "Decreased, Prostaglandin F2alpha synthesis, ovary",
     "position": "Events 672, 681, and 685 are interchangeable nodes representing the same biological state \u2014 reduced prostaglandin (specifically PGF2alpha) synthesis in the ovary downstream of cyclooxygenase inhibition \u2014 created as duplicates across three parallel AOPs by the same author; 685 uses a broader class-level label ('Prostaglandins') while 672 and 681 specify PGF2alpha, so merging into the more precise title 'Decreased, Prostaglandin F2alpha synthesis, ovary' is appropriate, with a note to the curator that the merged event will need its downstream KER in AOP 63 reconnected from event 488 to pass through event 671."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "748+1065",
@@ -3424,10 +3426,10 @@
     "proposed_title": null,
     "position": "Event 748 ('Increased, Estrogen receptor (ER) activity') is broader in scope than event 1065 ('Activation, estrogen receptor alpha') because it names the generic ER family rather than ER\u03b1 specifically; merging would narrow 748 to ER\u03b1 only, which may be appropriate if its AOP 465 authors intended ER\u03b1, but this cannot be confirmed from available wiki content \u2014 the curator should verify with the AOP 465 authors whether the generic 'ER' was intended as ER\u03b1 before executing a merge."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "1758+1798",
@@ -3831,10 +3833,10 @@
     "proposed_title": "Impaired/Decreased Spermatogenesis",
     "position": "Events 1758 and 1798 represent the same biological state \u2014 a generalised reduction in spermatogenesis at the organ (testis) level \u2014 with no contradictions in directionality, biological object, or process, and their AOP wiring is functionally interchangeable (identical upstream/downstream neighbours in sibling AOPs 348/349); they should be merged, retaining event 1758's richer content."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "1472+1771",
@@ -4163,17 +4165,20 @@
     "proposed_title": null,
     "position": "Events 1472 and 1771 describe causally linked but distinct biological states \u2014 1472 represents the impaired rate/capacity of ATP production (a process), while 1771 represents the resulting net reduction in the standing ATP pool (a downstream outcome) \u2014 and their AOP usages consistently position them as separate sequential nodes rather than interchangeable events; merging them would collapse a causally meaningful distinction that multiple AOPs deliberately encode."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "531+970+1072",
    "flags": [
+    "Q1: different_object_or_process unknown \u2014 confirm before merging",
     "annotations deviate from the recommended merge (not blocking) \u2014 see annotation_deviations"
    ],
-   "expert_questions": [],
+   "expert_questions": [
+    "[confirm Q1 970] different_object_or_process could not be settled: Event 970 title also contains 'Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs', which may describe an upstream cause rather than the LH output event itself; whether this represents a distinct upstream process or merely a mechanistic qualifier of the same LH-decrease event cannot be resolved without a description. / The LH surge is a specific acute peak of LH release; 'LH release' as named in Event 970 may refer to tonic or pulsatile release more broadly, raising a possible scope difference that cannot be confirmed without a description for Event 970."
+   ],
    "question_results": [
     {
      "id": "Q1",
@@ -4639,10 +4644,10 @@
     "proposed_title": "Decreased, LH Surge from Anterior Pituitary",
     "position": "All three events describe the same measurable biological state \u2014 a decrease in the LH surge released from anterior pituitary gonadotrophs \u2014 with identical directionality, the same cellular level of organization, overlapping structured annotation components (decreased LH secretion), and equivalent wired AOP positions (downstream of reduced GnRH input, upstream of ovulation failure); merging them into a single event is well supported, with the minor caveat that Event 970's title appends a causal qualifier ('Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs') that a curator should confirm is intended as a mechanistic note rather than a distinct upstream event."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   },
   {
    "family_id": "2106+2116",
@@ -4845,10 +4850,10 @@
     "proposed_title": null,
     "position": "Because neither event has any description, measurement method, or wired KER placing it in a pathway, there is no structured evidence from which to determine whether 2106 ('Impaired, oligodendrocyte maturation') and 2116 ('Decreased, oligodendrocyte differentiation') are interchangeable or deliberately staged as distinct biological steps; the title terms suggest a possible distinction (differentiation vs. maturation as sequential lineage stages), but this rests entirely on domain knowledge and must be resolved by the expert curator \u2014 ideally by the AOP authors \u2014 before any merge decision is made."
    },
-   "prompt_version": 5,
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 5
   }
  ]
 }

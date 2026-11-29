@@ -834,6 +834,52 @@ def test_absorption_prompt_offers_nesting():
     absorption_text = prompt[prompt.index("has no document"):]
     assert "broader_narrower — SCOPE NESTING ONLY" in absorption_text
 
+
+def test_negative_answer_over_three_events_does_not_exclude_them_all():
+    # 442+679+997 shape: one distinct_usage over the whole family cannot
+    # say which members differ, so nobody is excluded on it.
+    profiles = {e: _profile(e) for e in ("1", "2", "3")}
+    fam = _family("1+2+3", needs=("aop_context",))
+    qs = frame_questions(fam, profiles)
+    q = next(q for q in qs if q["kind"] == "aop_context")
+    assert q["subjects"] == ["1", "2", "3"]
+    response = _response({q["id"]: "distinct_usage"})
+    response["position"] = "1 and 2 should merge; 3 differs."
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+    assert any("does not say which members differ" in e and "1 and 2 should merge" in e
+               for e in rec["expert_questions"])
+
+
+def test_negative_answer_over_two_events_still_excludes():
+    profiles = {e: _profile(e) for e in ("1", "2")}
+    fam = _family("1+2", needs=("aop_context",))
+    qs = frame_questions(fam, profiles)
+    q = next(q for q in qs if q["kind"] == "aop_context")
+    rec = synthesize(fam, qs, _response({q["id"]: "distinct_usage"}),
+                     profiles, {"F1"}, [])
+    assert rec["recommendation"] == "no_merge"
+
+
+def test_unknown_deciding_test_keeps_the_merge_but_asks_to_confirm():
+    # 531+970+1072 shape: no contradiction, but different_object_or_process
+    # unknown and doubts typed as domain knowledge.
+    profiles, fam, qs, ids = _absorption_case()
+    response = _with_checklist(
+        _response({ids["content_compare"]: "same_state",
+                   ids["absorption"]: "no_contradiction"}),
+        ids["absorption"], {"role_mismatch": "pass", "direction_mismatch": "pass",
+                            "different_object_or_process": "unknown"})
+    for a in response["answers"]:
+        if a["question_id"] == ids["absorption"]:
+            a["claims"].append({"claim": "the title also names an upstream cause",
+                                "evidence_type": "domain_knowledge"})
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "merge"
+    assert any("unknown — confirm before merging" in f for f in rec["flags"])
+    assert any(e.startswith(f"[confirm {ids['absorption']} 3]")
+               and "upstream cause" in e for e in rec["expert_questions"])
+
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):
         if name.startswith("test_") and callable(fn):
