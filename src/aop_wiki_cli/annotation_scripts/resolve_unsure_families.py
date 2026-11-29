@@ -86,8 +86,10 @@ MAX_TOKENS = 4000
 # the event sits in an AOP) and decides through the role test and the
 # AOP-context question. 5: absorption answers may also be broader_narrower
 # (scope nesting of an empty event), routed to the curator like the
-# content comparison's nesting.
-PROMPT_VERSION = 5
+# content comparison's nesting. 6: the wiki's HTML fields (descriptions,
+# methods, titles, AOP authors) are rendered to plain text in the prompt;
+# the decision rules are unchanged.
+PROMPT_VERSION = 6
 
 RESOLUTION_CSV_COLUMNS = [
     "family", "recommendation", "position", "recommended_set", "excluded",
@@ -139,12 +141,50 @@ def _text(value) -> str:
     return (value or "").strip()
 
 
+# A tag starts with '<' then a letter (or '/'): a literal '<' in prose is
+# stored as &lt;, and once decoded it reads "p < 0.05", which this leaves be,
+# so rendering already-plain text again is harmless.
+_TAG_RE = re.compile(r"</?[A-Za-z][^<>]*>")
+_BLOCK_TAG_RE = re.compile(r"</?(?:p|div|br|li|ul|ol|tr|table|h[1-6]|blockquote)\b[^<>]*>", re.I)
+_LIST_ITEM_RE = re.compile(r"<li\b[^<>]*>", re.I)
+# Comments, including the Word field codes pasted into some descriptions
+# (<!--[if supportFields]> ... EndNote XML ... <![endif]-->), which are
+# hidden on the wiki page; the visible citation sits outside them.
+_COMMENT_RE = re.compile(r"<!--.*?-->", re.S)
+
+
+def html_to_text(value) -> str:
+    """Render an AOP-Wiki HTML field as plain text.
+
+    The wiki stores descriptions, methods and author lists as HTML, often
+    with inline style spans that carry no content. Block tags become line
+    breaks and list items become "- " lines, so paragraphs and lists stay
+    readable; every other tag is dropped (tags can split a word, e.g.
+    "phos<span ...>phase", so they are removed without a space) and
+    entities are decoded.
+    """
+    text = _LIST_ITEM_RE.sub("\n- ", _COMMENT_RE.sub("", _text(value)))
+    text = _BLOCK_TAG_RE.sub("\n", text)
+    text = html.unescape(_TAG_RE.sub("", text)).replace("\xa0", " ")
+    lines = [re.sub(r"[ \t\r\f\v]+", " ", line).strip() for line in text.split("\n")]
+    text = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    # An item whose text sits in its own block (<li><p>…) keeps the text on
+    # its "- " line, and a list's items stay on consecutive lines.
+    text = re.sub(r"(?m)^-\n+(?=\S)", "- ", text)
+    return re.sub(r"(?m)^(- .*)\n\n(?=- )", r"\1\n", text)
+
+
+def _one_line(value) -> str:
+    """html_to_text collapsed to one line, for facts-table entries."""
+    return re.sub(r"\s+", " ", html_to_text(value)).strip()
+
+
 def member_profile(eid: str, events: dict, aops: dict,
                    wired: dict[str, set] | None) -> dict:
     """Everything the gates and prompt need to know about one event."""
     rec = events.get(eid, {})
-    description = _text(rec.get("description"))
-    method = _text(rec.get("measurement_method"))
+    description = html_to_text(rec.get("description"))
+    method = html_to_text(rec.get("measurement_method"))
     associations = []
     for aid in _sorted_ids({str(a) for a in rec.get("aop_ids", [])}):
         aop = aops.get(aid, {})
@@ -156,16 +196,16 @@ def member_profile(eid: str, events: dict, aops: dict,
             kind = "wired" if wired is not None else "unknown"
         associations.append({
             "aop_id": aid,
-            "aop_title": aop.get("title", ""),
+            "aop_title": _one_line(aop.get("title")),
             "role": (rec.get("role_in_aop") or {}).get(aid, ""),
             "classification": kind,
             "completion_percent": (aop.get("completion_score") or {}).get("percent"),
             "oecd_status": aop.get("oecd_status") or "",
-            "authors": _text(aop.get("authors"))[:200],
+            "authors": _one_line(aop.get("authors"))[:200],
         })
     return {
         "event_id": eid,
-        "title": rec.get("title", ""),
+        "title": _one_line(rec.get("title")),
         "description": description,
         "measurement_method": method,
         "documented": bool(description or method),
@@ -208,9 +248,9 @@ def ker_neighbors(eid: str, aop_id: str, kers: dict) -> list[str]:
             continue
         up, down = ker["upstream_ke"], ker["downstream_ke"]
         if str(up["id"]) == eid:
-            out.append(f"leads to {down['id']} ({down['title']})")
+            out.append(f"leads to {down['id']} ({_one_line(down['title'])})")
         elif str(down["id"]) == eid:
-            out.append(f"follows {up['id']} ({up['title']})")
+            out.append(f"follows {up['id']} ({_one_line(up['title'])})")
     return sorted(out)
 
 
@@ -498,12 +538,11 @@ def build_prompt(family: dict, profiles: dict[str, dict],
 # ---------------------------------------------------------------------------
 
 def _normalize_ws(text: str) -> str:
-    # The wiki fields hold raw HTML, so the substring check must compare
-    # rendered text: tags are stripped (they interleave mid-sentence and
-    # even mid-word, e.g. "phos<span ...>phase") and entities decoded (a
-    # model quoting "(ΔΨm)" against "(&Delta;&Psi;m)" quotes faithfully).
-    # Tags go first: a literal '<' in prose is stored as &lt; and survives.
-    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", text))).strip().lower()
+    # Profiles hold rendered text (html_to_text), but a quote may still
+    # carry markup or entities (an answer saved under an older prompt quoted
+    # the raw HTML), so both sides go through the same rendering, then
+    # whitespace is collapsed and case folded.
+    return re.sub(r"\s+", " ", html_to_text(text)).strip().lower()
 
 
 # A quote must carry enough text to identify a passage: a word or two

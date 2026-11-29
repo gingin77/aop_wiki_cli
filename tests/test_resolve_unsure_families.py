@@ -15,6 +15,7 @@ from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
     build_fact_table,
     build_prompt,
     frame_questions,
+    html_to_text,
     ker_neighbors,
     member_profile,
     resolve_family,
@@ -214,6 +215,55 @@ def test_validate_claims_strips_interleaved_markup():
          "field": "description",
          "quote": "positive for GGT, and negative for glucose-6-phosphase"}]}
     assert validate_claims(answer, profiles, set())[0]["status"] == "valid"
+
+
+def test_html_to_text_keeps_structure_and_drops_markup():
+    raw = ('<p><span style="font-family:Cambria">Altered</span> foci&nbsp;are '
+           'glucose-6-phos<span style="y">phase</span> negative.</p>\n\n'
+           '<ul>\n\t<li>GGT &amp; PCNA</li>\n\t<li>p &lt; 0.05</li>\n</ul>'
+           '<p>&nbsp;</p><p>Second<br />line</p>')
+    text = html_to_text(raw)
+    assert text == ("Altered foci are glucose-6-phosphase negative.\n\n"
+                    "- GGT & PCNA\n- p < 0.05\n\nSecond\nline")
+    # Rendering already-plain text is a no-op, even with a decoded '<'.
+    assert html_to_text(text) == text
+    # Word field codes hide in comments (event 1771); a <li><p> item keeps
+    # its text on the bullet line.
+    assert html_to_text(
+        'ATP is used <!--[if supportFields]><span>ADDIN EN.CITE &lt;EndNote&gt;'
+        '</span><![endif]-->(Bonora 2012)') == "ATP is used (Bonora 2012)"
+    assert html_to_text("<ul><li><p>First</p></li><li><p>Second</p></li></ul>") \
+        == "- First\n- Second"
+
+
+def test_member_profile_renders_html_fields_for_the_prompt():
+    events = {"1": dict(_EVENTS["1"],
+                        title="Activation, ER&alpha;",
+                        description='<p style="x">Estrogen <b>receptor</b></p><p>alpha</p>',
+                        measurement_method="<ul><li>ELISA</li></ul>")}
+    aops = dict(_AOPS, **{"10": dict(_AOPS["10"],
+                                     authors='<p><span style="font-size:12pt">Ann B</span></p><p>Cy D</p>')})
+    p = member_profile("1", events, aops, _WIRED)
+    assert p["title"] == "Activation, ERα"
+    assert p["description"] == "Estrogen receptor\n\nalpha"
+    assert p["measurement_method"] == "- ELISA"
+    assert p["associations"][0]["authors"] == "Ann B Cy D"
+    fam = _family("1", needs=("content_compare",))
+    profiles = {"1": p}
+    prompt = build_prompt(fam, profiles, build_fact_table([p], fam, _KERS, True),
+                          frame_questions(fam, profiles))
+    assert "<p" not in prompt and "<span" not in prompt and "&alpha;" not in prompt
+
+
+def test_quote_of_raw_html_still_validates_against_rendered_profile():
+    # Answers saved under prompt v5 or earlier may quote the raw markup.
+    p = member_profile("1", {"1": dict(_EVENTS["1"], description=(
+        '<p>foci are <span style="y">GGT</span> positive in rats</p>'))}, _AOPS, _WIRED)
+    answer = {"claims": [
+        {"claim": "a", "evidence_type": "quote", "event_id": "1",
+         "field": "description",
+         "quote": 'foci are <span style="y">GGT</span> positive in rats'}]}
+    assert validate_claims(answer, {"1": p}, set())[0]["status"] == "valid"
 
 
 def _response(verdicts, title="Merged title", extra_claims=None):
