@@ -70,9 +70,10 @@ OUTPUT_ROOT = Path("outputs/ke_merge_resolution")
 MAX_TOKENS = 4000
 
 RESOLUTION_CSV_COLUMNS = [
-    "family", "recommendation", "recommended_set", "excluded", "keeper",
-    "proposed_title", "suggested_comment", "expert_questions", "flags",
-    "evidence_profile", "question_verdicts",
+    "family", "recommendation", "recommended_set", "excluded",
+    "merge_strategy", "keeper", "content_sources", "proposed_title",
+    "suggested_comment", "expert_questions", "flags", "evidence_profile",
+    "question_verdicts",
 ]
 
 
@@ -509,6 +510,23 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
 
     # Popularity metrics enter ONLY here: keeper, never merge judgment.
     if len(merged) >= 2:
+        # Merge STRATEGY (content disposition) is separate from keeper
+        # (identity survival). Absorption: one member holds the only real
+        # document, so the merged record is that record. Consolidation:
+        # several members contribute content, possibly in complementary
+        # fields, and combining them is its own curation task — the keeper
+        # id then only decides which AOP/KER references need re-pointing.
+        documented = [e for e in _sorted_ids(merged) if profiles[e]["documented"]]
+        if len(documented) > 1:
+            record["merge_strategy"] = "consolidate content"
+        elif documented:
+            record["merge_strategy"] = f"absorb into {documented[0]}"
+        else:
+            record["merge_strategy"] = "titles only (no documents to merge)"
+        record["content_sources"] = {
+            e: {"description_chars": len(profiles[e]["description"]),
+                "measurement_method_chars": len(profiles[e]["measurement_method"])}
+            for e in _sorted_ids(merged)}
         ranked = sorted(merged, key=lambda e: (-profiles[e]["integration_score"],
                                                int(e)))
         top = profiles[ranked[0]]["integration_score"]
@@ -616,7 +634,12 @@ def write_outputs(records: list[dict], prompts: dict[str, str],
                 "recommendation": r.get("recommendation", ""),
                 "recommended_set": "+".join(r.get("recommended_set", [])),
                 "excluded": "+".join(r.get("excluded", [])),
+                "merge_strategy": r.get("merge_strategy", ""),
                 "keeper": r.get("keeper") or "",
+                "content_sources": " | ".join(
+                    f"{e}: desc {c['description_chars']}ch, "
+                    f"method {c['measurement_method_chars']}ch"
+                    for e, c in r.get("content_sources", {}).items()),
                 "proposed_title": _text(r.get("proposed_title")),
                 "suggested_comment": r.get("suggested_comment", ""),
                 "expert_questions": " | ".join(r.get("expert_questions", [])),

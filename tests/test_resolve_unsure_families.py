@@ -133,8 +133,24 @@ def test_synthesis_merges_and_picks_keeper_by_integration():
     assert rec["recommendation"] == "merge"
     assert rec["recommended_set"] == ["1", "2"]
     assert rec["keeper"] == "1"
+    # Both members documented -> content must be consolidated, not absorbed.
+    assert rec["merge_strategy"] == "consolidate content"
+    assert rec["content_sources"]["2"]["description_chars"] == 1
     assert rec["suggested_comment"] == "1+2 can be merged"
     assert rec["evidence_profile"]["cache_fact"] == 1
+
+
+def test_merge_strategy_absorb_when_one_member_documented():
+    profiles = {"1": _profile("1", "rich description", integration=9),
+                "2": _profile("2")}
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    rec = synthesize(fam, qs, _response({"Q1": "no_contradiction"}),
+                     profiles, {"F1"}, [])
+    assert rec["recommendation"] == "merge"
+    # One documented member: its record IS the merged record; the keeper
+    # question (which id survives) is decided separately.
+    assert rec["merge_strategy"] == "absorb into 1"
 
 
 def test_synthesis_partial_merge_comment_round_trips_the_parser():
