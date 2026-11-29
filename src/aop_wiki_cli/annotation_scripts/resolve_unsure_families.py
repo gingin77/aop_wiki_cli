@@ -675,6 +675,7 @@ def write_outputs(records: list[dict], prompts: dict[str, str],
                 "question_verdicts": " | ".join(
                     f"{q['id']}[{q['kind']} {'+'.join(q['subjects'])}]: "
                     f"{q['verdict'] or '-'}"
+                    + (f" ({q['direction']})" if q.get("direction") else "")
                     for q in r.get("question_results", [])),
             })
     return json_path, csv_path

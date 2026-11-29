@@ -327,7 +327,7 @@
        "status": "valid"
       },
       {
-       "claim": "Event 1171 measurement method quantifies clonal expansion of AHF as 'number of foci per volume of liver tissue or volume fraction of the liver'",
+       "claim": "Event 1171 measurement method quantifies clonal expansion as 'number of foci per volume of liver tissue or volume fraction of the liver'",
        "evidence_type": "quote",
        "event_id": "1171",
        "field": "measurement_method",
@@ -335,12 +335,12 @@
        "status": "valid"
       },
       {
-       "claim": "Both events measure the same observable (number of foci per liver volume and volume fraction) in the same compartment (liver)",
+       "claim": "Both events use the same two metrics \u2014 foci per liver volume and volume fraction of liver \u2014 applied to the same compartment (liver), so the measurement methods quantify the same biological observable in the same compartment",
        "evidence_type": "domain_knowledge",
        "status": "unverified"
       },
       {
-       "claim": "Event 491 uses quantitative stereology as the measurement approach",
+       "claim": "Event 491 method explicitly names quantitative stereology as the technique",
        "evidence_type": "quote",
        "event_id": "491",
        "field": "measurement_method",
@@ -348,12 +348,15 @@
        "status": "valid"
       },
       {
-       "claim": "Event 1171 uses histological measurement of foci per volume, consistent with stereological approaches used in Event 491",
-       "evidence_type": "domain_knowledge",
-       "status": "unverified"
+       "claim": "Event 1171 method specifies histological measurement, consistent with stereology-based foci counting",
+       "evidence_type": "quote",
+       "event_id": "1171",
+       "field": "measurement_method",
+       "quote": "Clonal expansion of altered hepatic foci is measure histologically",
+       "status": "valid"
       },
       {
-       "claim": "Event 491 description identifies AHF as precursors to liver tumors marked by GSTP+ and enzyme alterations",
+       "claim": "Event 491 description identifies AHF as precursors to liver tumors detected by enzyme markers including placental glutathione-S-transferase (GSTP+)",
        "evidence_type": "quote",
        "event_id": "491",
        "field": "description",
@@ -361,20 +364,15 @@
        "status": "valid"
       },
       {
-       "claim": "Event 1171 description identifies AHF as clones marked by gamma-glutamyltranspeptidase (GGT), placental glutathione transferase, and other enzyme markers",
+       "claim": "Event 1171 description identifies AHF as clones detected by the same enzyme markers including placental glutathione transferase and gamma-glutamyltranspeptidase",
        "evidence_type": "quote",
        "event_id": "1171",
        "field": "description",
-       "quote": "clones including those positive for gamma-glutamyltranspeptidase (GGT), placental glutathione transferase and negative for APTase and glucose-6-phosphase",
+       "quote": "gamma-glutamyltranspeptidase (GGT), placental glutathione transferase and negative for APTase and glucose-6-phosphase",
        "status": "valid"
       },
       {
-       "claim": "Both events describe growth of altered hepatic foci (AHF) as clonal, premalignant precursors to liver tumors in rodents",
-       "evidence_type": "domain_knowledge",
-       "status": "unverified"
-      },
-      {
-       "claim": "Event 491 invokes the Moolgavkar-Venzon-Knudson model for focal growth",
+       "claim": "Both descriptions reference the Moolgavkar model for foci growth, indicating the same conceptual framework",
        "evidence_type": "quote",
        "event_id": "491",
        "field": "measurement_method",
@@ -382,7 +380,7 @@
        "status": "valid"
       },
       {
-       "claim": "Event 1171 also references Moolgavkar and related clonal expansion models",
+       "claim": "Event 1171 description also references Moolgavkar models for clonal expansion",
        "evidence_type": "quote",
        "event_id": "1171",
        "field": "description",
@@ -390,16 +388,21 @@
        "status": "valid"
       },
       {
-       "claim": "Event 491 is at organ level (liver); Event 1171 is at cellular level with both hepatocyte and liver ontology terms \u2014 both anchor to the liver as the biological compartment measured",
+       "claim": "Both events are annotated to the liver organ",
        "evidence_type": "cache_fact",
-       "fact_id": "F2",
+       "fact_id": "F3",
        "status": "valid"
       },
       {
-       "claim": "Event 1171 has organ term: liver and cell term: hepatocyte",
+       "claim": "Event 1171 is annotated to both hepatocyte cell term and liver organ term",
        "evidence_type": "cache_fact",
        "fact_id": "F14",
        "status": "valid"
+      },
+      {
+       "claim": "'Altered hepatic foci' and 'clonal expansion of altered hepatic foci' refer to the same biological entity \u2014 foci of phenotypically altered hepatocytes that expand clonally as preneoplastic lesions in the liver",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
       }
      ]
     },
@@ -425,77 +428,105 @@
      "domain_load_bearing": false,
      "claims": [
       {
-       "claim": "Event 774 is at cellular level (F6); Event 491 is at organ level (F2); Event 1171 is at cellular level (F13) \u2014 the level mismatch between 774 and 491 exists but also exists between 491 and 1171 which are judged same_state, so this discrepancy alone does not indicate a distinct biological state",
+       "claim": "Event 774 is annotated at the Cellular level of biological organization",
        "evidence_type": "cache_fact",
        "fact_id": "F6",
        "status": "valid"
       },
       {
-       "claim": "Event 491 is at organ level",
+       "claim": "Event 491 is annotated at the Organ level of biological organization",
        "evidence_type": "cache_fact",
        "fact_id": "F2",
        "status": "valid"
       },
       {
-       "claim": "Event 1171 is at cellular level",
+       "claim": "Event 1171 is annotated at the Cellular level of biological organization",
        "evidence_type": "cache_fact",
        "fact_id": "F13",
        "status": "valid"
       },
       {
-       "claim": "All three events (491, 774, 1171) are Key Events (not Adverse Outcomes) in their respective AOPs",
-       "evidence_type": "cache_fact",
-       "fact_id": "F4",
-       "status": "valid"
+       "claim": "774 and 491 differ in annotated level (Cellular vs Organ), but this may reflect annotation inconsistency rather than a true biological difference, since the same foci phenomenon can be annotated at either level; absence of description for 774 makes this unresolvable from document evidence alone",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
       },
       {
-       "claim": "Event 774 is a Key Event in AOPs 107, 117, 118",
+       "claim": "Event 774 is a KeyEvent (not an AdverseOutcome) in AOPs 107, 117, and 118",
        "evidence_type": "cache_fact",
        "fact_id": "F9",
        "status": "valid"
       },
       {
-       "claim": "Event 1171 is a Key Event in AOP 37",
+       "claim": "Event 491 is a KeyEvent in AOP 46",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 is a KeyEvent in AOP 37",
        "evidence_type": "cache_fact",
        "fact_id": "F15",
        "status": "valid"
       },
       {
-       "claim": "No role mismatch: all three events are Key Events",
-       "evidence_type": "domain_knowledge",
-       "status": "unverified"
+       "claim": "All three events share the KeyEvent role, so no role mismatch exists",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
       },
       {
-       "claim": "Event 774 cell term is hepatocyte (liver); Event 491 organ term is liver; Event 1171 has both hepatocyte and liver \u2014 no disjoint taxonomy or organ context",
+       "claim": "Event 774 is annotated to hepatocyte cell type",
        "evidence_type": "cache_fact",
        "fact_id": "F7",
        "status": "valid"
       },
       {
-       "claim": "Event 491 organ term is liver",
+       "claim": "Event 1171 is annotated to hepatocyte cell type and liver organ",
+       "evidence_type": "cache_fact",
+       "fact_id": "F14",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 491 is annotated to liver organ",
        "evidence_type": "cache_fact",
        "fact_id": "F3",
        "status": "valid"
       },
       {
-       "claim": "Event 774 title is 'Increase, Preneoplastic foci (hepatocytes)'; Event 491 title is 'Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)'; Event 1171 title is 'Increase, Clonal Expansion of Altered Hepatic Foci' \u2014 all indicate an increase/expansion, no opposing directionality",
+       "claim": "All three events share hepatocyte/liver context; there is no disjoint taxonomy or organ applicability",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 774 title is 'Increase, Preneoplastic foci (hepatocytes)'",
        "evidence_type": "cache_fact",
        "fact_id": "F5",
        "status": "valid"
       },
       {
-       "claim": "Event 1171 title includes 'Increase'",
+       "claim": "Event 491 title is 'Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)'",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 title is 'Increase, Clonal Expansion of Altered Hepatic Foci'",
        "evidence_type": "cache_fact",
        "fact_id": "F12",
        "status": "valid"
       },
       {
-       "claim": "'Preneoplastic foci (hepatocytes)' in event 774 and 'Altered Hepatic Foci' in events 491/1171 may refer to the same biological entity \u2014 preneoplastic foci in liver and AHF are widely used as synonymous terms in rodent hepatocarcinogenesis literature",
+       "claim": "All three titles indicate an increase/expansion direction; none are in the opposite direction",
        "evidence_type": "domain_knowledge",
        "status": "unverified"
       },
       {
-       "claim": "No grounded evidence from documents or facts contradicts the equivalence of 774 with 491/1171; the unknown tests reflect absence of content in event 774 (F8), not contradicting evidence",
+       "claim": "Whether 'preneoplastic foci (hepatocytes)' (774) and 'altered hepatic foci' (491, 1171) name the same biological entity is a domain knowledge question: in hepatocarcinogenesis literature, altered hepatic foci are considered preneoplastic foci, and both terms describe the same lesion type",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 774 has no description or measurement method, so no grounded evidence exists to contradict equivalence with 491 or 1171",
        "evidence_type": "cache_fact",
        "fact_id": "F8",
        "status": "valid"
@@ -526,12 +557,12 @@
     }
    },
    "keeper": null,
-   "proposed_title": "Increase, Clonal Expansion of Preneoplastic/Altered Hepatic Foci (Hepatocytes)",
+   "proposed_title": "Increase, Clonal Expansion of Altered Hepatic Foci (Preneoplastic Foci) in Liver",
    "suggested_comment": "491+774+1171 can be merged",
    "evidence_profile": {
-    "quote": 7,
-    "cache_fact": 13,
-    "domain_knowledge": 5,
+    "quote": 8,
+    "cache_fact": 16,
+    "domain_knowledge": 6,
     "voided": 0
    },
    "questions": [
@@ -570,68 +601,71 @@
         "quote": "The growth and occurrence of foci are expressed as the number of AHF in a volume of liver, possibly the entire liver, and the volume fraction of the liver occupied by AHF."
        },
        {
-        "claim": "Event 1171 measurement method quantifies clonal expansion of AHF as 'number of foci per volume of liver tissue or volume fraction of the liver'",
+        "claim": "Event 1171 measurement method quantifies clonal expansion as 'number of foci per volume of liver tissue or volume fraction of the liver'",
         "evidence_type": "quote",
         "event_id": "1171",
         "field": "measurement_method",
         "quote": "Clonal expansion of altered hepatic foci is measure histologically as changes in the number of foci per volume of liver tissue or volume fraction of the liver"
        },
        {
-        "claim": "Both events measure the same observable (number of foci per liver volume and volume fraction) in the same compartment (liver)",
+        "claim": "Both events use the same two metrics \u2014 foci per liver volume and volume fraction of liver \u2014 applied to the same compartment (liver), so the measurement methods quantify the same biological observable in the same compartment",
         "evidence_type": "domain_knowledge"
        },
        {
-        "claim": "Event 491 uses quantitative stereology as the measurement approach",
+        "claim": "Event 491 method explicitly names quantitative stereology as the technique",
         "evidence_type": "quote",
         "event_id": "491",
         "field": "measurement_method",
         "quote": "Quantitative stereology has been used to quantify the growth of AHF."
        },
        {
-        "claim": "Event 1171 uses histological measurement of foci per volume, consistent with stereological approaches used in Event 491",
-        "evidence_type": "domain_knowledge"
+        "claim": "Event 1171 method specifies histological measurement, consistent with stereology-based foci counting",
+        "evidence_type": "quote",
+        "event_id": "1171",
+        "field": "measurement_method",
+        "quote": "Clonal expansion of altered hepatic foci is measure histologically"
        },
        {
-        "claim": "Event 491 description identifies AHF as precursors to liver tumors marked by GSTP+ and enzyme alterations",
+        "claim": "Event 491 description identifies AHF as precursors to liver tumors detected by enzyme markers including placental glutathione-S-transferase (GSTP+)",
         "evidence_type": "quote",
         "event_id": "491",
         "field": "description",
         "quote": "the occurrence of a placental form of glutathione-S-transferase (GSTP+)"
        },
        {
-        "claim": "Event 1171 description identifies AHF as clones marked by gamma-glutamyltranspeptidase (GGT), placental glutathione transferase, and other enzyme markers",
+        "claim": "Event 1171 description identifies AHF as clones detected by the same enzyme markers including placental glutathione transferase and gamma-glutamyltranspeptidase",
         "evidence_type": "quote",
         "event_id": "1171",
         "field": "description",
-        "quote": "clones including those positive for gamma-glutamyltranspeptidase (GGT), placental glutathione transferase and negative for APTase and glucose-6-phosphase"
+        "quote": "gamma-glutamyltranspeptidase (GGT), placental glutathione transferase and negative for APTase and glucose-6-phosphase"
        },
        {
-        "claim": "Both events describe growth of altered hepatic foci (AHF) as clonal, premalignant precursors to liver tumors in rodents",
-        "evidence_type": "domain_knowledge"
-       },
-       {
-        "claim": "Event 491 invokes the Moolgavkar-Venzon-Knudson model for focal growth",
+        "claim": "Both descriptions reference the Moolgavkar model for foci growth, indicating the same conceptual framework",
         "evidence_type": "quote",
         "event_id": "491",
         "field": "measurement_method",
         "quote": "Growth of foci appears to follow the Moolgavkar-Venzon-Knudson model of initiation and promotion."
        },
        {
-        "claim": "Event 1171 also references Moolgavkar and related clonal expansion models",
+        "claim": "Event 1171 description also references Moolgavkar models for clonal expansion",
         "evidence_type": "quote",
         "event_id": "1171",
         "field": "description",
         "quote": "Mathematical models of clonal formation were developed soon after suffered from non-identifiability of parameters (Moolgavkar & Lubeck 2003"
        },
        {
-        "claim": "Event 491 is at organ level (liver); Event 1171 is at cellular level with both hepatocyte and liver ontology terms \u2014 both anchor to the liver as the biological compartment measured",
+        "claim": "Both events are annotated to the liver organ",
         "evidence_type": "cache_fact",
-        "fact_id": "F2"
+        "fact_id": "F3"
        },
        {
-        "claim": "Event 1171 has organ term: liver and cell term: hepatocyte",
+        "claim": "Event 1171 is annotated to both hepatocyte cell term and liver organ term",
         "evidence_type": "cache_fact",
         "fact_id": "F14"
+       },
+       {
+        "claim": "'Altered hepatic foci' and 'clonal expansion of altered hepatic foci' refer to the same biological entity \u2014 foci of phenotypically altered hepatocytes that expand clonally as preneoplastic lesions in the liver",
+        "evidence_type": "domain_knowledge"
        }
       ]
      },
@@ -647,82 +681,310 @@
       },
       "claims": [
        {
-        "claim": "Event 774 is at cellular level (F6); Event 491 is at organ level (F2); Event 1171 is at cellular level (F13) \u2014 the level mismatch between 774 and 491 exists but also exists between 491 and 1171 which are judged same_state, so this discrepancy alone does not indicate a distinct biological state",
+        "claim": "Event 774 is annotated at the Cellular level of biological organization",
         "evidence_type": "cache_fact",
         "fact_id": "F6"
        },
        {
-        "claim": "Event 491 is at organ level",
+        "claim": "Event 491 is annotated at the Organ level of biological organization",
         "evidence_type": "cache_fact",
         "fact_id": "F2"
        },
        {
-        "claim": "Event 1171 is at cellular level",
+        "claim": "Event 1171 is annotated at the Cellular level of biological organization",
         "evidence_type": "cache_fact",
         "fact_id": "F13"
        },
        {
-        "claim": "All three events (491, 774, 1171) are Key Events (not Adverse Outcomes) in their respective AOPs",
-        "evidence_type": "cache_fact",
-        "fact_id": "F4"
+        "claim": "774 and 491 differ in annotated level (Cellular vs Organ), but this may reflect annotation inconsistency rather than a true biological difference, since the same foci phenomenon can be annotated at either level; absence of description for 774 makes this unresolvable from document evidence alone",
+        "evidence_type": "domain_knowledge"
        },
        {
-        "claim": "Event 774 is a Key Event in AOPs 107, 117, 118",
+        "claim": "Event 774 is a KeyEvent (not an AdverseOutcome) in AOPs 107, 117, and 118",
         "evidence_type": "cache_fact",
         "fact_id": "F9"
        },
        {
-        "claim": "Event 1171 is a Key Event in AOP 37",
+        "claim": "Event 491 is a KeyEvent in AOP 46",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Event 1171 is a KeyEvent in AOP 37",
         "evidence_type": "cache_fact",
         "fact_id": "F15"
        },
        {
-        "claim": "No role mismatch: all three events are Key Events",
-        "evidence_type": "domain_knowledge"
+        "claim": "All three events share the KeyEvent role, so no role mismatch exists",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
        },
        {
-        "claim": "Event 774 cell term is hepatocyte (liver); Event 491 organ term is liver; Event 1171 has both hepatocyte and liver \u2014 no disjoint taxonomy or organ context",
+        "claim": "Event 774 is annotated to hepatocyte cell type",
         "evidence_type": "cache_fact",
         "fact_id": "F7"
        },
        {
-        "claim": "Event 491 organ term is liver",
+        "claim": "Event 1171 is annotated to hepatocyte cell type and liver organ",
+        "evidence_type": "cache_fact",
+        "fact_id": "F14"
+       },
+       {
+        "claim": "Event 491 is annotated to liver organ",
         "evidence_type": "cache_fact",
         "fact_id": "F3"
        },
        {
-        "claim": "Event 774 title is 'Increase, Preneoplastic foci (hepatocytes)'; Event 491 title is 'Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)'; Event 1171 title is 'Increase, Clonal Expansion of Altered Hepatic Foci' \u2014 all indicate an increase/expansion, no opposing directionality",
+        "claim": "All three events share hepatocyte/liver context; there is no disjoint taxonomy or organ applicability",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 774 title is 'Increase, Preneoplastic foci (hepatocytes)'",
         "evidence_type": "cache_fact",
         "fact_id": "F5"
        },
        {
-        "claim": "Event 1171 title includes 'Increase'",
+        "claim": "Event 491 title is 'Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)'",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 1171 title is 'Increase, Clonal Expansion of Altered Hepatic Foci'",
         "evidence_type": "cache_fact",
         "fact_id": "F12"
        },
        {
-        "claim": "'Preneoplastic foci (hepatocytes)' in event 774 and 'Altered Hepatic Foci' in events 491/1171 may refer to the same biological entity \u2014 preneoplastic foci in liver and AHF are widely used as synonymous terms in rodent hepatocarcinogenesis literature",
+        "claim": "All three titles indicate an increase/expansion direction; none are in the opposite direction",
         "evidence_type": "domain_knowledge"
        },
        {
-        "claim": "No grounded evidence from documents or facts contradicts the equivalence of 774 with 491/1171; the unknown tests reflect absence of content in event 774 (F8), not contradicting evidence",
+        "claim": "Whether 'preneoplastic foci (hepatocytes)' (774) and 'altered hepatic foci' (491, 1171) name the same biological entity is a domain knowledge question: in hepatocarcinogenesis literature, altered hepatic foci are considered preneoplastic foci, and both terms describe the same lesion type",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 774 has no description or measurement method, so no grounded evidence exists to contradict equivalence with 491 or 1171",
         "evidence_type": "cache_fact",
         "fact_id": "F8"
        }
       ]
      }
     ],
-    "proposed_title": "Increase, Clonal Expansion of Preneoplastic/Altered Hepatic Foci (Hepatocytes)"
+    "proposed_title": "Increase, Clonal Expansion of Altered Hepatic Foci (Preneoplastic Foci) in Liver"
    }
   },
   {
    "family_id": "1493+1496+2097+2132",
-   "flags": [
-    "no LLM response"
-   ],
+   "flags": [],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "1493"
+     ],
+     "versus": [
+      "2097",
+      "2132"
+     ],
+     "verdict": "same_state",
+     "direction": "",
+     "checklist": {},
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 1493 and Event 2097 share an identical measurement method table (RT-qPCR, western blotting, whole blood stimulation, imaging, flow cytometry, ELISA, cytokine arrays, IHC), measuring the same biological observables (cytokine/chemokine mRNA and protein levels) in the same compartments (cell lysate, tissue, blood).",
+       "evidence_type": "quote",
+       "event_id": "1493",
+       "field": "measurement_method",
+       "quote": "RT-qPCR",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2097 measurement method table lists the same assays as Event 1493: RT-qPCR, immunoblotting, whole blood stimulation assay, imaging tests, flow-cytometry, immunoassays, inflammatory cytokine arrays, and IHC.",
+       "evidence_type": "quote",
+       "event_id": "2097",
+       "field": "measurement_method",
+       "quote": "RT-qPCR",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2097 description explicitly states it is adapted from KE 1493.",
+       "evidence_type": "quote",
+       "event_id": "2097",
+       "field": "description",
+       "quote": "Adapted from KE 1493 -",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2097 reproduces the same mediator taxonomy table (pro-inflammatory cytokines, prostaglandins, vasoactive amines, ROS, RNS) as Event 1493.",
+       "evidence_type": "quote",
+       "event_id": "2097",
+       "field": "description",
+       "quote": "Table 1: a non-exhaustive list of examples for pro-inflammatory mediators",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1493 mediator table lists the same classes and examples (TNF-\u03b1, ILs, IFN-\u03b3, chemokines, PGE2, bradykinin, histamine, serotonin, ROS, RNS) as Event 2097.",
+       "evidence_type": "quote",
+       "event_id": "1493",
+       "field": "description",
+       "quote": "Table1: A non-exhaustive list of examples for pro-inflammatory mediators.",
+       "status": "valid"
+      },
+      {
+       "claim": "Both Event 1493 and Event 2097 are at the tissue level of biological organization.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2097 is at the tissue level of biological organization.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F26",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2132 has no description and no measurement method, so it cannot be distinguished from Events 1493 or 2097 on content grounds; its title 'Increased pro-inflammatory cytokine expression' restricts scope to cytokines only, which is a subset of the mediators covered by 1493/2097.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F30",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2132 title refers only to 'cytokine expression', whereas Events 1493 and 2097 cover a broader set including prostaglandins, vasoactive amines, ROS, and RNS in addition to cytokines.",
+       "evidence_type": "quote",
+       "event_id": "2097",
+       "field": "description",
+       "quote": "Reactive oxygen species (ROS)",
+       "status": "valid"
+      },
+      {
+       "claim": "Because Event 2132 carries no content to differentiate it, and its title is consistent with a narrower sub-facet of the same biological state described by 1493/2097 (cytokine sub-class of pro-inflammatory mediators), merging 2132 into 1493/2097 is biologically coherent.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "content_compare",
+     "subjects": [
+      "1496"
+     ],
+     "versus": [
+      "2097",
+      "2132"
+     ],
+     "verdict": "broader_narrower",
+     "direction": "1496 narrower than 2097",
+     "checklist": {},
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 1496 is at the cellular level of biological organization, whereas Event 2097 is at the tissue level.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F12",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2097 is at the tissue level of biological organization.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F26",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1496 measurement methods include qRT-PCR and ELISA applied to cell culture supernatants, bronchoalveolar lavage fluid, and lung tissue, with explicit emphasis on secretion into the extracellular compartment.",
+       "evidence_type": "quote",
+       "event_id": "1496",
+       "field": "measurement_method",
+       "quote": "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2097 measurement methods include RT-qPCR, western blotting, whole blood stimulation, imaging, flow cytometry, ELISA, cytokine arrays, and IHC without restriction to secreted/extracellular fraction.",
+       "evidence_type": "quote",
+       "event_id": "2097",
+       "field": "measurement_method",
+       "quote": "Listed below are common methods for detecting the KE, however there may be other comparable methods that are not listed.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1496 description focuses specifically on secretion ('pro-inflammatory mediators are secreted following exposure to an inflammogen') and on pulmonary context (CNTs, bleomycin, crystalline silica, lung fibrosis).",
+       "evidence_type": "quote",
+       "event_id": "1496",
+       "field": "description",
+       "quote": "Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2097 description covers all tissues and explicitly states the event occurs equally in various tissues without tissue-specific restriction.",
+       "evidence_type": "quote",
+       "event_id": "2097",
+       "field": "description",
+       "quote": "this event occurs equally in various tissues and does not require tissue-specific descriptions",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1496 mediator coverage (cytokines, chemokines, growth factors, vasoactive amines, complement products) is comparable in breadth to 2097, so the narrowing is primarily in biological organization level (cellular vs tissue) and in operational focus (secretion/extracellular vs general increase).",
+       "evidence_type": "quote",
+       "event_id": "1496",
+       "field": "description",
+       "quote": "Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors. Blood derived pro-inflammatory mediators include vasoactive amines, complement activation products and others.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2132 has no content to compare with Event 1496 beyond its title, which refers to 'cytokine expression' \u2014 a narrower set than the full mediator spectrum covered by 1496.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F30",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 1493 and 1496 co-occur in AOP 377 as distinct pathway nodes, confirming the two events are not identical even at the AOP level; this supports that 1496 (cellular secretion) is a distinct, narrower instantiation relative to the tissue-level increase.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F32",
+       "status": "valid"
+      },
+      {
+       "claim": "A cellular-level 'secretion' event is biologically narrower than a tissue-level 'increase' event because secretion captures the efflux step at the producing cell, while the tissue-level event captures the net result of secretion, diffusion, and accumulation across multiple cell types.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [
+    "1493",
+    "2097",
+    "2132"
+   ],
+   "excluded": [
+    "1496"
+   ],
+   "recommendation": "partial_merge",
+   "merge_strategy": "consolidate content",
+   "content_sources": {
+    "1493": {
+     "description_chars": 13534,
+     "measurement_method_chars": 3867
+    },
+    "2097": {
+     "description_chars": 5638,
+     "measurement_method_chars": 3615
+    },
+    "2132": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
+    }
+   },
+   "keeper": "1493",
+   "proposed_title": "Increased pro-inflammatory mediators",
+   "suggested_comment": "1493+2097+2132 can be merged, but not 1496",
+   "evidence_profile": {
+    "quote": 11,
+    "cache_fact": 7,
+    "domain_knowledge": 2,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -747,7 +1009,147 @@
      ]
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "same_state",
+      "direction": "",
+      "checklist": {},
+      "claims": [
+       {
+        "claim": "Event 1493 and Event 2097 share an identical measurement method table (RT-qPCR, western blotting, whole blood stimulation, imaging, flow cytometry, ELISA, cytokine arrays, IHC), measuring the same biological observables (cytokine/chemokine mRNA and protein levels) in the same compartments (cell lysate, tissue, blood).",
+        "evidence_type": "quote",
+        "event_id": "1493",
+        "field": "measurement_method",
+        "quote": "RT-qPCR"
+       },
+       {
+        "claim": "Event 2097 measurement method table lists the same assays as Event 1493: RT-qPCR, immunoblotting, whole blood stimulation assay, imaging tests, flow-cytometry, immunoassays, inflammatory cytokine arrays, and IHC.",
+        "evidence_type": "quote",
+        "event_id": "2097",
+        "field": "measurement_method",
+        "quote": "RT-qPCR"
+       },
+       {
+        "claim": "Event 2097 description explicitly states it is adapted from KE 1493.",
+        "evidence_type": "quote",
+        "event_id": "2097",
+        "field": "description",
+        "quote": "Adapted from KE 1493 -"
+       },
+       {
+        "claim": "Event 2097 reproduces the same mediator taxonomy table (pro-inflammatory cytokines, prostaglandins, vasoactive amines, ROS, RNS) as Event 1493.",
+        "evidence_type": "quote",
+        "event_id": "2097",
+        "field": "description",
+        "quote": "Table 1: a non-exhaustive list of examples for pro-inflammatory mediators"
+       },
+       {
+        "claim": "Event 1493 mediator table lists the same classes and examples (TNF-\u03b1, ILs, IFN-\u03b3, chemokines, PGE2, bradykinin, histamine, serotonin, ROS, RNS) as Event 2097.",
+        "evidence_type": "quote",
+        "event_id": "1493",
+        "field": "description",
+        "quote": "Table1: A non-exhaustive list of examples for pro-inflammatory mediators."
+       },
+       {
+        "claim": "Both Event 1493 and Event 2097 are at the tissue level of biological organization.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 2097 is at the tissue level of biological organization.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F26"
+       },
+       {
+        "claim": "Event 2132 has no description and no measurement method, so it cannot be distinguished from Events 1493 or 2097 on content grounds; its title 'Increased pro-inflammatory cytokine expression' restricts scope to cytokines only, which is a subset of the mediators covered by 1493/2097.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F30"
+       },
+       {
+        "claim": "Event 2132 title refers only to 'cytokine expression', whereas Events 1493 and 2097 cover a broader set including prostaglandins, vasoactive amines, ROS, and RNS in addition to cytokines.",
+        "evidence_type": "quote",
+        "event_id": "2097",
+        "field": "description",
+        "quote": "Reactive oxygen species (ROS)"
+       },
+       {
+        "claim": "Because Event 2132 carries no content to differentiate it, and its title is consistent with a narrower sub-facet of the same biological state described by 1493/2097 (cytokine sub-class of pro-inflammatory mediators), merging 2132 into 1493/2097 is biologically coherent.",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "broader_narrower",
+      "direction": "1496 narrower than 2097",
+      "checklist": {},
+      "claims": [
+       {
+        "claim": "Event 1496 is at the cellular level of biological organization, whereas Event 2097 is at the tissue level.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F12"
+       },
+       {
+        "claim": "Event 2097 is at the tissue level of biological organization.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F26"
+       },
+       {
+        "claim": "Event 1496 measurement methods include qRT-PCR and ELISA applied to cell culture supernatants, bronchoalveolar lavage fluid, and lung tissue, with explicit emphasis on secretion into the extracellular compartment.",
+        "evidence_type": "quote",
+        "event_id": "1496",
+        "field": "measurement_method",
+        "quote": "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays."
+       },
+       {
+        "claim": "Event 2097 measurement methods include RT-qPCR, western blotting, whole blood stimulation, imaging, flow cytometry, ELISA, cytokine arrays, and IHC without restriction to secreted/extracellular fraction.",
+        "evidence_type": "quote",
+        "event_id": "2097",
+        "field": "measurement_method",
+        "quote": "Listed below are common methods for detecting the KE, however there may be other comparable methods that are not listed."
+       },
+       {
+        "claim": "Event 1496 description focuses specifically on secretion ('pro-inflammatory mediators are secreted following exposure to an inflammogen') and on pulmonary context (CNTs, bleomycin, crystalline silica, lung fibrosis).",
+        "evidence_type": "quote",
+        "event_id": "1496",
+        "field": "description",
+        "quote": "Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner."
+       },
+       {
+        "claim": "Event 2097 description covers all tissues and explicitly states the event occurs equally in various tissues without tissue-specific restriction.",
+        "evidence_type": "quote",
+        "event_id": "2097",
+        "field": "description",
+        "quote": "this event occurs equally in various tissues and does not require tissue-specific descriptions"
+       },
+       {
+        "claim": "Event 1496 mediator coverage (cytokines, chemokines, growth factors, vasoactive amines, complement products) is comparable in breadth to 2097, so the narrowing is primarily in biological organization level (cellular vs tissue) and in operational focus (secretion/extracellular vs general increase).",
+        "evidence_type": "quote",
+        "event_id": "1496",
+        "field": "description",
+        "quote": "Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors. Blood derived pro-inflammatory mediators include vasoactive amines, complement activation products and others."
+       },
+       {
+        "claim": "Event 2132 has no content to compare with Event 1496 beyond its title, which refers to 'cytokine expression' \u2014 a narrower set than the full mediator spectrum covered by 1496.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F30"
+       },
+       {
+        "claim": "Events 1493 and 1496 co-occur in AOP 377 as distinct pathway nodes, confirming the two events are not identical even at the AOP level; this supports that 1496 (cellular secretion) is a distinct, narrower instantiation relative to the tissue-level increase.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F32"
+       },
+       {
+        "claim": "A cellular-level 'secretion' event is biologically narrower than a tissue-level 'increase' event because secretion captures the efflux step at the producing cell, while the tissue-level event captures the net result of secretion, diffusion, and accumulation across multiple cell types.",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     }
+    ],
+    "proposed_title": "Increased pro-inflammatory mediators"
+   }
   },
   {
    "family_id": "334+378+719",
