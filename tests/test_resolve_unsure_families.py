@@ -642,11 +642,12 @@ def test_affirmative_absorption_with_a_failed_test_is_undecided():
     response = _with_checklist(
         _response({ids["content_compare"]: "same_state",
                    ids["absorption"]: "no_contradiction"}),
-        ids["absorption"], {"level_mismatch": "fail", "role_mismatch": "pass"})
+        ids["absorption"], {"different_object_or_process": "fail",
+                            "direction_mismatch": "pass"})
     rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
     assert rec["recommendation"] == "needs_expert_review"
     assert "3" not in rec["recommended_set"]
-    assert any("level_mismatch" in q for q in rec["expert_questions"])
+    assert any("different_object_or_process" in q for q in rec["expert_questions"])
     assert any("contradicts its checklist" in f for f in rec["flags"])
 
 
@@ -655,7 +656,8 @@ def test_contradiction_with_no_failed_test_is_undecided():
     response = _with_checklist(
         _response({ids["content_compare"]: "same_state",
                    ids["absorption"]: "contradiction"}),
-        ids["absorption"], {"level_mismatch": "pass", "role_mismatch": "unknown"})
+        ids["absorption"], {"direction_mismatch": "pass",
+                            "different_object_or_process": "unknown"})
     rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
     assert rec["recommendation"] == "needs_expert_review"
 
@@ -665,10 +667,103 @@ def test_consistent_absorption_answers_still_decide():
     response = _with_checklist(
         _response({ids["content_compare"]: "same_state",
                    ids["absorption"]: "contradiction"}),
-        ids["absorption"], {"level_mismatch": "fail"})
+        ids["absorption"], {"direction_mismatch": "fail"})
     rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
     assert rec["recommendation"] == "partial_merge"
     assert rec["recommended_set"] == ["1", "2"]
+
+
+# --- Content decides; annotations are flagged -------------------------------
+
+def test_annotation_tests_never_decide_an_absorption():
+    # Answers produced under prompt version 1 carry annotation tests. A
+    # failed level_mismatch is neither a contradiction nor an inconsistency.
+    profiles, fam, qs, ids = _absorption_case()
+    response = _with_checklist(
+        _response({ids["content_compare"]: "same_state",
+                   ids["absorption"]: "no_contradiction"}),
+        ids["absorption"], {"level_mismatch": "fail", "role_mismatch": "fail",
+                            "direction_mismatch": "pass",
+                            "different_object_or_process": "pass"})
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "merge"
+    # A contradiction resting only on annotation tests is undecided.
+    response = _with_checklist(
+        _response({ids["content_compare"]: "same_state",
+                   ids["absorption"]: "contradiction"}),
+        ids["absorption"], {"level_mismatch": "fail"})
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+
+
+def test_level_deviation_is_flagged_with_each_members_own_support():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    profiles["1"]["level"] = "Organ"
+    profiles["2"]["level_alignment"] = [
+        {"severity": "unchecked", "evidence": [], "message": "no description"}]
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    rec = synthesize(fam, qs, _response({"Q1": "same_state"}), profiles, {"F1"}, [])
+    # The merge stands; the deviation is reported, not enforced.
+    assert rec["recommendation"] == "merge"
+    assert rec["annotation_deviations"] == [
+        "level differs: 1 Organ (supported by its description) | "
+        "2 Cellular (no description, unchecked)"]
+    assert any("not blocking" in f for f in rec["flags"])
+
+
+def test_level_contradicted_by_own_description_is_flagged_even_when_members_agree():
+    from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
+        annotation_deviations,
+    )
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    profiles["1"]["level_alignment"] = [
+        {"severity": "flag", "evidence": ["Tissue: tissue"], "message": "m"}]
+    assert annotation_deviations(["1", "2"], profiles) == [
+        "level: 1 is assigned Cellular, contradicted by its description, "
+        "which cues Tissue: tissue"]
+
+
+def test_component_term_taxonomy_and_role_deviations():
+    from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
+        annotation_deviations,
+    )
+    p1, p2, p3 = _profile("1"), _profile("2"), _profile("3")
+    p1["components"], p2["components"] = ["increased preneoplasia / abnormal cell mass"], \
+        ["increased hyperplasia / liver"]
+    p1["cell_term"], p2["cell_term"] = "hepatocyte", "hepatocyte"
+    p1["taxonomy_terms"], p2["taxonomy_terms"] = ["rat"], ["zebrafish"]
+    p1["associations"] = [{"role": "KeyEvent"}]
+    p2["associations"] = [{"role": "AdverseOutcome"}]
+    out = annotation_deviations(["1", "2", "3"], {"1": p1, "2": p2, "3": p3})
+    assert out == [
+        "event components differ: 1 increased preneoplasia / abnormal cell mass"
+        " | 2 increased hyperplasia / liver (none: 3)",
+        "taxonomy disjoint: 1 rat | 2 zebrafish",
+        "AOP role differs: 1 KeyEvent | 2 AdverseOutcome"]
+
+
+def test_member_profile_carries_components_and_level_alignment():
+    events = dict(_EVENTS)
+    events["5"] = {"title": "T5", "description": "", "aop_ids": [],
+                   "level_of_biological_organization": "Cellular",
+                   "ecs": [{"biological_action": {"term": "increased"},
+                            "biological_process": {"term": "preneoplasia"},
+                            "biological_object": {"term": "abnormal cell mass"}}]}
+    p = member_profile("5", events, _AOPS, _WIRED)
+    assert p["components"] == ["increased preneoplasia / abnormal cell mass"]
+    assert [f["severity"] for f in p["level_alignment"]] == ["unchecked"]
+
+
+def test_prompt_states_that_content_decides():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    facts = build_fact_table(list(profiles.values()), fam, None, False)
+    prompt = build_prompt(fam, profiles, facts, qs)
+    assert "NOT evidence of sameness or difference" in prompt
+    assert "level_mismatch" not in prompt
+    assert "(annotation, context only)" in " ".join(f["text"] for f in facts)
 
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):

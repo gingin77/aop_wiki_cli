@@ -57,6 +57,12 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from aop_wiki_cli.analysis.event_content_internal_alignment import (
+    FLAG,
+    NOTE,
+    UNCHECKED,
+    check_event,
+)
 from aop_wiki_cli.annotation_scripts import llm
 from aop_wiki_cli.annotation_scripts.store import (
     aops_cache_file,
@@ -69,12 +75,17 @@ DEFAULT_CURATIONS = Path(
     "ke_merge_group_curations_11-28-26_v2.json")
 OUTPUT_ROOT = Path("outputs_for_vc/ke_merge_resolution")
 MAX_TOKENS = 4000
+# Bumped whenever the prompt's decision rules change, so every record says
+# which rules its saved answer was produced under. 1: annotations (level,
+# role, ontology terms) were checklist tests. 2: content decides;
+# annotations are flagged after the decision, never weighed in it.
+PROMPT_VERSION = 2
 
 RESOLUTION_CSV_COLUMNS = [
     "family", "recommendation", "position", "recommended_set", "excluded",
-    "exclusion_reasons", "merge_strategy", "keeper", "content_sources",
+    "exclusion_reasons", "annotation_deviations", "merge_strategy", "keeper", "content_sources",
     "proposed_title", "suggested_comment", "expert_questions", "flags",
-    "evidence_profile", "question_verdicts",
+    "evidence_profile", "question_verdicts", "prompt_version",
 ]
 
 
@@ -154,10 +165,31 @@ def member_profile(eid: str, events: dict, aops: dict,
         "cell_term": ((rec.get("cell_term") or {}).get("term") or ""),
         "organ_term": ((rec.get("organ_term") or {}).get("term") or ""),
         "taxonomy_terms": sorted({t.get("term", "") for t in rec.get("taxonomy_terms") or []} - {""}),
+        "components": _components(rec),
+        # The event's assigned level checked against its OWN description
+        # (event_content_internal_alignment): an annotation the event's own
+        # text contradicts is the likeliest hastily-assigned one.
+        "level_alignment": [
+            {"severity": f["severity"], "evidence": f["evidence"],
+             "message": f["message"]}
+            for f in (check_event(eid, rec) if rec else [])
+            if f["check"] == "level"],
         "integration_score": rec.get("integration_score", 0),
         "bounded_integration_percent": rec.get("percent_i_score_sans_aop_count", 0),
         "associations": associations,
     }
+
+
+def _components(rec: dict) -> list[str]:
+    """Event components as 'action process / object' strings, sorted."""
+    out = set()
+    for ec in rec.get("ecs") or []:
+        parts = [((ec.get(k) or {}).get("term") or "").strip()
+                 for k in ("biological_action", "biological_process", "biological_object")]
+        if any(parts):
+            action, process, obj = parts
+            out.add(" ".join(filter(None, [action, process])) + (f" / {obj}" if obj else ""))
+    return sorted(out)
 
 
 def ker_neighbors(eid: str, aop_id: str, kers: dict) -> list[str]:
@@ -187,14 +219,15 @@ def build_fact_table(profiles: list[dict], family: dict,
         eid = p["event_id"]
         facts.append(f"Event {eid} title: \"{p['title']}\"")
         if p["level"]:
-            facts.append(f"Event {eid} level of biological organization: {p['level']}")
+            facts.append(f"Event {eid} level of biological organization "
+                         f"(annotation, context only): {p['level']}")
         terms = "; ".join(filter(None, [
             f"cell term: {p['cell_term']}" if p["cell_term"] else "",
             f"organ term: {p['organ_term']}" if p["organ_term"] else "",
             f"taxonomy: {', '.join(p['taxonomy_terms'])}" if p["taxonomy_terms"] else "",
         ]))
         if terms:
-            facts.append(f"Event {eid} ontology annotations — {terms}")
+            facts.append(f"Event {eid} ontology annotations (context only) — {terms}")
         if not p["documented"]:
             facts.append(f"Event {eid} has no description and no measurement "
                          "method in the wiki (absence of content, not evidence "
@@ -295,11 +328,9 @@ def frame_questions(family: dict, profiles: dict[str, dict]) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 _ABSORPTION_CHECKLIST = """\
-Answer each test pass / fail / unknown, each with its evidence:
-  level_mismatch       — different level of biological organization? (facts)
-  role_mismatch        — consistently different AOP roles (e.g. always an
-                         AdverseOutcome vs always a KeyEvent)? (facts)
-  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+Answer each test pass / fail / unknown, each with its evidence. Both tests
+read CONTENT (titles, descriptions, measurement methods) — never the
+annotations (level, AOP role, ontology terms):
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
@@ -315,7 +346,7 @@ _QUESTION_TEXT = {
     "content_compare": (
         "Compare the subject events' documents, MEASUREMENT METHOD FIRST: do "
         "the methods quantify the same biological observable, in the same "
-        "compartment, at the same level? Methods that align while the "
+        "compartment, as the documents state it? Methods that align while the "
         "descriptions merely differ in wording lean same_state; descriptions "
         "that read alike while the methods measure different observables lean "
         "distinct_state. Then compare the descriptions.\n"
@@ -331,10 +362,10 @@ _QUESTION_TEXT = {
         "upstream process and its downstream net result (e.g. secretion "
         "at the producing cell versus the tissue-level increase that "
         "secretion, diffusion and accumulation produce). Causally coupled "
-        "events are distinct pathway nodes, not nested scopes. A "
-        "difference in level of biological organization is a cue to check "
-        "for this process-vs-net-result structure — never, by itself, "
-        "evidence of nesting.\n"
+        "events are distinct pathway nodes, not nested scopes. When the "
+        "DOCUMENTS describe the events at different levels of organization, "
+        "that is a cue to check for this process-vs-net-result structure — "
+        "never, by itself, evidence of nesting.\n"
         "  insufficient_content — the documents cannot support any of the "
         "above."),
     "absorption": (
@@ -347,7 +378,7 @@ _QUESTION_TEXT = {
         "Compare how the AOPs use these events, considering ONLY wired "
         "associations (facts flag orphan and zero-KER associations, which "
         "carry no pathway position). Are the events interchangeable nodes — "
-        "same kind of role, same kind of pathway, equivalent neighbors — or "
+        "same kind of pathway, equivalent neighbors — or "
         "do the AOPs deliberately distinguish them as different stages or "
         "processes? An event whose only homes carry no pathway position is "
         "structurally weak precedent. "
@@ -382,6 +413,13 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+What decides: the events' titles, descriptions and measurement methods.
+Annotations — level of biological organization, AOP role (KeyEvent /
+AdverseOutcome), cell / organ / taxonomy terms — are often assigned quickly
+and are NOT evidence of sameness or difference. Never base a verdict on
+them; the pipeline checks them separately and flags any that deviate from
+the merge for the curator.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.
@@ -502,18 +540,90 @@ _UNDECIDED = {"insufficient_content", "insufficient_context"}
 _KNOWN_VERDICTS = _AFFIRMATIVE | _NEGATIVE | _UNDECIDED | {"broader_narrower"}
 
 
+# Checklist tests that read content. Annotation tests (level_mismatch,
+# role_mismatch, applicability_disjoint — in answers produced under
+# prompt version 1) never decide: annotation_deviations reports them.
+CONTENT_TESTS = ("direction_mismatch", "different_object_or_process")
+
+
+def _failed_content_tests(checklist) -> list[str]:
+    if not isinstance(checklist, dict):
+        return []
+    return [t for t in CONTENT_TESTS if checklist.get(t) == "fail"]
+
+
+def _level_support(p: dict) -> str:
+    """How an event's own description bears on its assigned level."""
+    for f in p.get("level_alignment", []):
+        if f["severity"] == FLAG:
+            return "contradicted by its description, which cues " + ", ".join(f["evidence"])
+    for f in p.get("level_alignment", []):
+        if f["severity"] == UNCHECKED:
+            return "no description, unchecked"
+        if f["severity"] == NOTE and "no level cue words" in f["message"]:
+            return "its description has no level cue words"
+    return "supported by its description"
+
+
+def annotation_deviations(members: list[str], profiles: dict[str, dict]) -> list[str]:
+    """Annotations that do not line up with a recommended merge.
+
+    Titles, descriptions and methods decide a merge; annotations are often
+    assigned quickly, so a deviation is reported for the curator and never
+    blocks. Two kinds: members disagreeing on an annotation, and a member
+    whose own description contradicts its assigned level (even when every
+    member agrees — they may share the same hasty value)."""
+    out: list[str] = []
+    ps = [profiles[e] for e in members]
+
+    def differs(label: str, values: dict[str, str]) -> None:
+        present = {e: v for e, v in values.items() if v}
+        if len(set(present.values())) > 1:
+            missing = [e for e in members if e not in present]
+            verb = "differ" if label.endswith("s") else "differs"
+            out.append(f"{label} {verb}: " + " | ".join(
+                f"{e} {v}" for e, v in present.items())
+                + (f" (none: {', '.join(missing)})" if missing else ""))
+
+    levels = {p["event_id"]: p["level"] for p in ps if p["level"]}
+    if len(set(levels.values())) > 1:
+        out.append("level differs: " + " | ".join(
+            f"{e} {lvl} ({_level_support(profiles[e])})" for e, lvl in levels.items()))
+    else:
+        for p in ps:
+            support = _level_support(p)
+            if support.startswith("contradicted"):
+                out.append(f"level: {p['event_id']} is assigned {p['level']}, "
+                           f"{support}")
+    differs("event components",
+            {p["event_id"]: "; ".join(p.get("components", [])) for p in ps})
+    differs("cell term", {p["event_id"]: p["cell_term"] for p in ps})
+    differs("organ term", {p["event_id"]: p["organ_term"] for p in ps})
+    taxa = {p["event_id"]: set(p["taxonomy_terms"]) for p in ps if p["taxonomy_terms"]}
+    if any(not (taxa[a] & taxa[b]) for a in taxa for b in taxa if a < b):
+        out.append("taxonomy disjoint: " + " | ".join(
+            f"{e} {', '.join(sorted(t))}" for e, t in taxa.items()))
+    roles = {p["event_id"]: {a["role"] for a in p["associations"] if a["role"]}
+             for p in ps}
+    roles = {e: r for e, r in roles.items() if r}
+    if any(not (roles[a] & roles[b]) for a in roles for b in roles if a < b):
+        out.append("AOP role differs: " + " | ".join(
+            f"{e} {', '.join(sorted(r))}" for e, r in roles.items()))
+    return out
+
+
 def checklist_inconsistency(q: dict, verdict: str | None, checklist) -> str | None:
-    """An absorption verdict must agree with its own checklist: answering
-    no_contradiction while a test fails, or contradiction with no failed
-    test, means the answer argued past its own evidence. Returns the
-    disagreement as text, or None when the answer is self-consistent."""
+    """An absorption verdict must agree with its own content checklist:
+    answering no_contradiction while a content test fails, or contradiction
+    with no failed content test, means the answer argued past its own
+    evidence. Returns the disagreement as text, or None when consistent."""
     if q["kind"] != "absorption" or not isinstance(checklist, dict):
         return None
-    failed = [t for t, v in checklist.items() if v == "fail"]
+    failed = _failed_content_tests(checklist)
     if verdict == "no_contradiction" and failed:
         return f"no_contradiction despite failed test(s): {', '.join(failed)}"
     if verdict == "contradiction" and not failed:
-        return "contradiction with no failed test"
+        return "contradiction with no failed content test"
     return None
 
 
@@ -627,9 +737,7 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
             cause = f"{q['id']} {verdict}"
             if a.get("direction"):
                 cause += f" ({a['direction']})"
-            checklist = a.get("checklist")
-            failed = ([t for t, v in checklist.items() if v == "fail"]
-                      if isinstance(checklist, dict) else [])
+            failed = _failed_content_tests(a.get("checklist"))
             if failed:
                 cause += "; failed: " + ", ".join(failed)
             keep_out(q["subjects"], cause)
@@ -687,6 +795,13 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
     record["position"] = _text(response.get("position")) or None
     record["recommended_set"] = _sorted_ids(merged) if len(merged) >= 2 else []
     record["excluded"] = _sorted_ids(set(pool) - merged)
+    record["annotation_deviations"] = (
+        annotation_deviations(record["recommended_set"], profiles)
+        if record["recommended_set"] else [])
+    if record["annotation_deviations"]:
+        record["flags"].append(
+            "annotations deviate from the recommended merge (not blocking) — "
+            "see annotation_deviations")
     record["exclusion_causes"] = {
         e: causes.get(e) or ["not admitted by any question"]
         for e in record["excluded"]}
@@ -815,6 +930,7 @@ def resolve_family(family: dict, events: dict, aops: dict, kers: dict | None,
     record["questions"] = [{k: q[k] for k in ("id", "kind", "subjects", "versus")}
                            for q in questions]
     record["raw_response"] = response
+    record["prompt_version"] = PROMPT_VERSION
     return record, prompt
 
 
@@ -899,6 +1015,7 @@ def write_outputs(records: list[dict], prompts: dict[str, str],
                 "excluded": "+".join(r.get("excluded", [])),
                 "position": _text(r.get("position")),
                 "exclusion_reasons": exclusion_reasons(r),
+                "annotation_deviations": " | ".join(r.get("annotation_deviations", [])),
                 "merge_strategy": r.get("merge_strategy", ""),
                 "keeper": r.get("keeper") or "",
                 "content_sources": " | ".join(
@@ -916,6 +1033,7 @@ def write_outputs(records: list[dict], prompts: dict[str, str],
                     f"{q['verdict'] or '-'}"
                     + (f" ({q['direction']})" if q.get("direction") else "")
                     for q in r.get("question_results", [])),
+                "prompt_version": r.get("prompt_version", ""),
             })
     return json_path, csv_path
 

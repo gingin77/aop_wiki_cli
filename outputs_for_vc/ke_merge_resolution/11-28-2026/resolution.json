@@ -141,6 +141,7 @@
     "1545"
    ],
    "excluded": [],
+   "annotation_deviations": [],
    "exclusion_causes": {},
    "recommendation": "merge",
    "merge_strategy": "consolidate content",
@@ -284,17 +285,16 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "491+774+1171",
    "flags": [
-    "Q2: verdict contradicts its checklist",
-    "no deterministic keeper: 491+1171 tie on integration score 6"
+    "annotations deviate from the recommended merge (not blocking) \u2014 see annotation_deviations",
+    "no deterministic keeper: 491+774+1171 tie on integration score 6"
    ],
-   "expert_questions": [
-    "[Q2 774] no_contradiction despite failed test(s): level_mismatch \u2014 the answer and its own checklist disagree"
-   ],
+   "expert_questions": [],
    "question_results": [
     {
      "id": "Q1",
@@ -402,7 +402,7 @@
       "different_object_or_process": "unknown"
      },
      "domain_load_bearing": false,
-     "checklist_inconsistency": "no_contradiction despite failed test(s): level_mismatch",
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 774 is annotated at Cellular level; Events 491 and 1171 are annotated at Organ and Cellular levels respectively \u2014 774 vs 491 differs in level.",
@@ -479,22 +479,25 @@
    "position": "Events 491, 774, and 1171 all describe the same biological state \u2014 the clonal expansion and accumulation of altered (preneoplastic) hepatic foci in rodent liver, quantified by foci number per unit volume and volume fraction \u2014 and should be merged, with the level-of-organization annotation harmonized to Cellular/Organ and the title unified to reflect both terminological conventions ('altered hepatic foci' and 'preneoplastic foci').",
    "recommended_set": [
     "491",
+    "774",
     "1171"
    ],
-   "excluded": [
-    "774"
+   "excluded": [],
+   "annotation_deviations": [
+    "level differs: 491 Organ (supported by its description) | 774 Cellular (no description, unchecked) | 1171 Cellular (supported by its description)",
+    "event components differ: 491 increased hepatocyte proliferation / hepatocyte | 774 increased preneoplasia / abnormal cell mass (none: 1171)"
    ],
-   "exclusion_causes": {
-    "774": [
-     "Q2 no_contradiction despite failed test(s): level_mismatch: undecided"
-    ]
-   },
-   "recommendation": "needs_expert_review",
+   "exclusion_causes": {},
+   "recommendation": "merge",
    "merge_strategy": "consolidate content",
    "content_sources": {
     "491": {
      "description_chars": 1247,
      "measurement_method_chars": 449
+    },
+    "774": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
     },
     "1171": {
      "description_chars": 2975,
@@ -503,7 +506,7 @@
    },
    "keeper": null,
    "proposed_title": "Increase, Clonal Expansion of Altered Hepatic Foci (Preneoplastic Foci) in Liver",
-   "suggested_comment": "491+1171 can be merged, but not 774",
+   "suggested_comment": "491+774+1171 can be merged",
    "evidence_profile": {
     "quote": 6,
     "cache_fact": 11,
@@ -676,12 +679,14 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "1493+1496+2097+2132",
    "flags": [
-    "Q1: 2 claim(s) voided by the validator"
+    "Q1: 2 claim(s) voided by the validator",
+    "annotations deviate from the recommended merge (not blocking) \u2014 see annotation_deviations"
    ],
    "expert_questions": [],
    "question_results": [
@@ -877,6 +882,10 @@
    ],
    "excluded": [
     "1496"
+   ],
+   "annotation_deviations": [
+    "level differs: 1493 Tissue (supported by its description) | 2097 Tissue (supported by its description) | 2132 Cellular (no description, unchecked)",
+    "event components differ: 1493 increased acute inflammatory response | 2097 increased inflammatory response (none: 2132)"
    ],
    "exclusion_causes": {
     "1496": [
@@ -1082,11 +1091,14 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "334+378+719",
-   "flags": [],
+   "flags": [
+    "annotations deviate from the recommended merge (not blocking) \u2014 see annotation_deviations"
+   ],
    "expert_questions": [],
    "question_results": [
     {
@@ -1314,9 +1326,12 @@
    "excluded": [
     "719"
    ],
+   "annotation_deviations": [
+    "event components differ: 334 increased hepatocellular carcinoma | 378 increased / hepatocellular carcinoma"
+   ],
    "exclusion_causes": {
     "719": [
-     "Q2 contradiction; failed: level_mismatch, different_object_or_process"
+     "Q2 contradiction; failed: different_object_or_process"
     ]
    },
    "recommendation": "partial_merge",
@@ -1538,16 +1553,14 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "347+856+1395",
-   "flags": [
-    "Q2: verdict contradicts its checklist"
-   ],
+   "flags": [],
    "expert_questions": [
-    "[Q1 856+1395] broader_narrower (1395 narrower than 856) \u2014 folding a narrower event into a broader one is a policy decision for the curator",
-    "[Q2 347] no_contradiction despite failed test(s): level_mismatch, role_mismatch \u2014 the answer and its own checklist disagree"
+    "[Q1 856+1395] broader_narrower (1395 narrower than 856) \u2014 folding a narrower event into a broader one is a policy decision for the curator"
    ],
    "question_results": [
     {
@@ -1649,7 +1662,7 @@
       "different_object_or_process": "pass"
      },
      "domain_load_bearing": false,
-     "checklist_inconsistency": "no_contradiction despite failed test(s): level_mismatch, role_mismatch",
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 347 is at the Individual level of biological organization, while Events 856 and 1395 are at the Organ level \u2014 a potential mismatch.",
@@ -1732,14 +1745,11 @@
    "position": "Events 347, 856, and 1395 all describe the same adverse biological endpoint \u2014 the formation of malignant and/or benign neoplasms in the liver \u2014 with 856 being the broadest (hepatocellular + bile duct tumors), 1395 narrower (hepatocellular only), and 347 undocumented but titled consistently; merging all three under a single hepatobiliary tumor formation event is biologically justified, with the scope set by 856, subject to expert review of the Individual vs Organ level annotation discrepancy in 347.",
    "recommended_set": [],
    "excluded": [
-    "347",
     "856",
     "1395"
    ],
+   "annotation_deviations": [],
    "exclusion_causes": {
-    "347": [
-     "Q2 no_contradiction despite failed test(s): level_mismatch, role_mismatch: undecided"
-    ],
     "856": [
      "Q1 broader_narrower (1395 narrower than 856): curator policy decision"
     ],
@@ -1921,7 +1931,8 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "442+679+997",
@@ -2049,6 +2060,7 @@
     "679",
     "997"
    ],
+   "annotation_deviations": [],
    "exclusion_causes": {
     "442": [
      "Q1 insufficient_context: undecided"
@@ -2173,13 +2185,17 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "1291+1393+1549",
-   "flags": [],
+   "flags": [
+    "Q2: verdict contradicts its checklist"
+   ],
    "expert_questions": [
-    "[Q1 1393+1549] broader_narrower (1393 narrower than 1549) \u2014 folding a narrower event into a broader one is a policy decision for the curator"
+    "[Q1 1393+1549] broader_narrower (1393 narrower than 1549) \u2014 folding a narrower event into a broader one is a policy decision for the curator",
+    "[Q2 1291] contradiction with no failed content test \u2014 the answer and its own checklist disagree"
    ],
    "question_results": [
     {
@@ -2281,7 +2297,7 @@
       "different_object_or_process": "unknown"
      },
      "domain_load_bearing": false,
-     "checklist_inconsistency": null,
+     "checklist_inconsistency": "contradiction with no failed content test",
      "claims": [
       {
        "claim": "Event 1291 is annotated at the Cellular level of biological organization.",
@@ -2350,9 +2366,10 @@
     "1393",
     "1549"
    ],
+   "annotation_deviations": [],
    "exclusion_causes": {
     "1291": [
-     "Q2 contradiction; failed: level_mismatch"
+     "Q2 contradiction with no failed content test: undecided"
     ],
     "1393": [
      "Q1 broader_narrower (1393 narrower than 1549): curator policy decision"
@@ -2520,7 +2537,8 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "672+681+685",
@@ -2714,6 +2732,7 @@
    "excluded": [
     "685"
    ],
+   "annotation_deviations": [],
    "exclusion_causes": {
     "685": [
      "Q1 contradiction; failed: different_object_or_process",
@@ -2903,7 +2922,8 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "748+1065",
@@ -3091,6 +3111,7 @@
     "748",
     "1065"
    ],
+   "annotation_deviations": [],
    "exclusion_causes": {
     "748": [
      "Q1 no_contradiction despite failed test(s): direction_mismatch, different_object_or_process: undecided",
@@ -3264,11 +3285,14 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "1758+1798",
-   "flags": [],
+   "flags": [
+    "annotations deviate from the recommended merge (not blocking) \u2014 see annotation_deviations"
+   ],
    "expert_questions": [],
    "question_results": [
     {
@@ -3443,6 +3467,9 @@
     "1798"
    ],
    "excluded": [],
+   "annotation_deviations": [
+    "level: 1758 is assigned Organ, contradicted by its description, which cues Cellular: proliferation, Cellular: differentiation, Cellular: process, Tissue: tissue, Tissue: produces, Individual: reproduction, Individual: signs"
+   ],
    "exclusion_causes": {},
    "recommendation": "merge",
    "merge_strategy": "absorb into 1758",
@@ -3618,7 +3645,8 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "1472+1771",
@@ -3799,13 +3827,14 @@
     "1472",
     "1771"
    ],
+   "annotation_deviations": [],
    "exclusion_causes": {
     "1472": [
-     "Q1 distinct_state; failed: same_observable, descriptions_congruent",
+     "Q1 distinct_state",
      "Q2 distinct_usage"
     ],
     "1771": [
-     "Q1 distinct_state; failed: same_observable, descriptions_congruent",
+     "Q1 distinct_state",
      "Q2 distinct_usage"
     ]
    },
@@ -3971,7 +4000,8 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "531+970+1072",
@@ -4271,6 +4301,7 @@
     "970",
     "1072"
    ],
+   "annotation_deviations": [],
    "exclusion_causes": {
     "531": [
      "Q3 insufficient_context: undecided"
@@ -4542,7 +4573,8 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   },
   {
    "family_id": "2106+2116",
@@ -4651,6 +4683,7 @@
     "2106",
     "2116"
    ],
+   "annotation_deviations": [],
    "exclusion_causes": {
     "2106": [
      "Q1 insufficient_context: undecided"
@@ -4757,7 +4790,8 @@
    },
    "generated": "11-29-2026",
    "mode": "live",
-   "model": "claude-sonnet-4-6"
+   "model": "claude-sonnet-4-6",
+   "prompt_version": 1
   }
  ]
 }
