@@ -41,7 +41,12 @@ F13. Event 1395 is a AdverseOutcome in AOP 638 ("Co-exposure to microplastics an
 ## Questions
 
 Q1 [content_compare] Subject: 856+1395
-Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions. Verdict: same_state | broader_narrower (give "direction") | distinct_state | insufficient_content.
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
+Verdicts:
+  same_state — the documents describe one biological state.
+  broader_narrower — SCOPE NESTING ONLY: one event's state is a subset of the other's state of the SAME kind of observable (e.g. its mediator set, tissue range or applicability is contained in the other's). Give "direction" and ground it in a quote or fact; if you cannot, use distinct_state instead. NEVER use this verdict for causally linked events.
+  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. A difference in level of biological organization is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
+  insufficient_content — the documents cannot support any of the above.
 
 Q2 [absorption] Subject: 347 versus 856+1395
 The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
@@ -52,10 +57,14 @@ Answer each test pass / fail / unknown, each with its evidence:
   applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
-                         object or process than the comparison events? If two
-                         differently-named entities are in fact the same
-                         thing, that equivalence is domain_knowledge and must
-                         be typed as such.
+                         object or process than the comparison events? An
+                         upstream process versus its downstream net result
+                         (e.g. cellular secretion versus the tissue-level
+                         increase it produces) ARE different events: that is
+                         a fail, not a nesting. If two differently-named
+                         entities are in fact the same thing, that
+                         equivalence is domain_knowledge and must be typed
+                         as such.
 
 ## Response format
 

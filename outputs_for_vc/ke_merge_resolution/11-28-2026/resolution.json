@@ -788,12 +788,12 @@
       "2132"
      ],
      "verdict": "same_state",
-     "direction": "",
-     "checklist": {},
+     "direction": null,
+     "checklist": null,
      "domain_load_bearing": false,
      "claims": [
       {
-       "claim": "Event 1493 and Event 2097 share an identical measurement method table (RT-qPCR, western blotting, whole blood stimulation, imaging, flow cytometry, ELISA, cytokine arrays, IHC), measuring the same biological observables (cytokine/chemokine mRNA and protein levels) in the same compartments (cell lysate, tissue, blood).",
+       "claim": "Event 1493 and Event 2097 share an identical measurement method table (RT-qPCR, western blotting, whole blood stimulation assay, imaging tests, flow cytometry, immunoassays, cytokine arrays, IHC), targeting the same biological observables (mRNA expression and protein levels of pro-inflammatory mediators).",
        "evidence_type": "quote",
        "event_id": "1493",
        "field": "measurement_method",
@@ -801,7 +801,7 @@
        "status": "valid"
       },
       {
-       "claim": "Event 2097 measurement method table lists the same assays as Event 1493: RT-qPCR, immunoblotting, whole blood stimulation assay, imaging tests, flow-cytometry, immunoassays, inflammatory cytokine arrays, and IHC.",
+       "claim": "Event 2097 measurement method table is identical in content to 1493, listing the same assays for the same observables.",
        "evidence_type": "quote",
        "event_id": "2097",
        "field": "measurement_method",
@@ -809,7 +809,7 @@
        "status": "valid"
       },
       {
-       "claim": "Event 2097 description explicitly states it is adapted from KE 1493.",
+       "claim": "Event 2097 description is explicitly marked as adapted from KE 1493.",
        "evidence_type": "quote",
        "event_id": "2097",
        "field": "description",
@@ -817,49 +817,46 @@
        "status": "valid"
       },
       {
-       "claim": "Event 2097 reproduces the same mediator taxonomy table (pro-inflammatory cytokines, prostaglandins, vasoactive amines, ROS, RNS) as Event 1493.",
-       "evidence_type": "quote",
-       "event_id": "2097",
-       "field": "description",
-       "quote": "Table 1: a non-exhaustive list of examples for pro-inflammatory mediators",
-       "status": "valid"
-      },
-      {
-       "claim": "Event 1493 mediator table lists the same classes and examples (TNF-\u03b1, ILs, IFN-\u03b3, chemokines, PGE2, bradykinin, histamine, serotonin, ROS, RNS) as Event 2097.",
+       "claim": "Both 1493 and 2097 describe the same mediator classes (cytokines, prostaglandins, vasoactive amines, ROS, RNS) with the same exemplars (TNF-\u03b1, IL-1, IL-6, IL-8, IFN-\u03b3, PGE2, histamine, serotonin, O2-, H2O2, NO, iNOS).",
        "evidence_type": "quote",
        "event_id": "1493",
        "field": "description",
-       "quote": "Table1: A non-exhaustive list of examples for pro-inflammatory mediators.",
+       "quote": "TNF-a, Interleukins (IL-1, IL-6, IL-8), Interferons  (IFN-g), chemokines (CXCL, CCL, GRO-\u03b1, MCP-1), GM-CSF",
        "status": "valid"
       },
       {
-       "claim": "Both Event 1493 and Event 2097 are at the tissue level of biological organization.",
+       "claim": "Both 1493 and 2097 share the same level of biological organisation (Tissue).",
        "evidence_type": "cache_fact",
        "fact_id": "F2",
        "status": "valid"
       },
       {
-       "claim": "Event 2097 is at the tissue level of biological organization.",
+       "claim": "Both 1493 and 2097 share the same level of biological organisation (Tissue).",
        "evidence_type": "cache_fact",
        "fact_id": "F26",
        "status": "valid"
       },
       {
-       "claim": "Event 2132 has no description and no measurement method, so it cannot be distinguished from Events 1493 or 2097 on content grounds; its title 'Increased pro-inflammatory cytokine expression' restricts scope to cytokines only, which is a subset of the mediators covered by 1493/2097.",
+       "claim": "Both 1493 and 2097 characterise the event as occurring across multiple tissues without tissue-specific restriction.",
+       "evidence_type": "quote",
+       "event_id": "1493",
+       "field": "description",
+       "quote": "this event occurs equally in various tissues and does not require tissue-specific descriptions",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2132 has no description or measurement method, making it impossible to distinguish it from 1493/2097 on content grounds.",
        "evidence_type": "cache_fact",
        "fact_id": "F30",
        "status": "valid"
       },
       {
-       "claim": "Event 2132 title refers only to 'cytokine expression', whereas Events 1493 and 2097 cover a broader set including prostaglandins, vasoactive amines, ROS, and RNS in addition to cytokines.",
-       "evidence_type": "quote",
-       "event_id": "2097",
-       "field": "description",
-       "quote": "Reactive oxygen species (ROS)",
-       "status": "valid"
+       "claim": "Event 2132 title 'Increased pro-inflammatory cytokine expression' is narrower in mediator scope (cytokines only) than 1493/2097 (cytokines plus prostaglandins, vasoactive amines, ROS, RNS), but the absence of description means no distinct biological state can be confirmed; the title alone is insufficient to establish a distinct state given the measurement methods of 1493/2097 already measure cytokine expression as a primary observable.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
       },
       {
-       "claim": "Because Event 2132 carries no content to differentiate it, and its title is consistent with a narrower sub-facet of the same biological state described by 1493/2097 (cytokine sub-class of pro-inflammatory mediators), merging 2132 into 1493/2097 is biologically coherent.",
+       "claim": "RT-qPCR and ELISA as listed in both 1493 and 2097 measure the same biological observable (mRNA abundance and protein secretion/presence of pro-inflammatory mediators) in the same compartment (cell/tissue lysate or supernatant at the tissue level).",
        "evidence_type": "domain_knowledge",
        "status": "unverified"
       }
@@ -875,41 +872,25 @@
       "2097",
       "2132"
      ],
-     "verdict": "broader_narrower",
-     "direction": "1496 narrower than 2097",
-     "checklist": {},
+     "verdict": "distinct_state",
+     "direction": null,
+     "checklist": null,
      "domain_load_bearing": false,
      "claims": [
       {
-       "claim": "Event 1496 is at the cellular level of biological organization, whereas Event 2097 is at the tissue level.",
+       "claim": "Event 1496 is annotated at the Cellular level of biological organisation, whereas Event 2097 is annotated at the Tissue level.",
        "evidence_type": "cache_fact",
        "fact_id": "F12",
        "status": "valid"
       },
       {
-       "claim": "Event 2097 is at the tissue level of biological organization.",
+       "claim": "Event 2097 is annotated at the Tissue level of biological organisation.",
        "evidence_type": "cache_fact",
        "fact_id": "F26",
        "status": "valid"
       },
       {
-       "claim": "Event 1496 measurement methods include qRT-PCR and ELISA applied to cell culture supernatants, bronchoalveolar lavage fluid, and lung tissue, with explicit emphasis on secretion into the extracellular compartment.",
-       "evidence_type": "quote",
-       "event_id": "1496",
-       "field": "measurement_method",
-       "quote": "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays.",
-       "status": "valid"
-      },
-      {
-       "claim": "Event 2097 measurement methods include RT-qPCR, western blotting, whole blood stimulation, imaging, flow cytometry, ELISA, cytokine arrays, and IHC without restriction to secreted/extracellular fraction.",
-       "evidence_type": "quote",
-       "event_id": "2097",
-       "field": "measurement_method",
-       "quote": "Listed below are common methods for detecting the KE, however there may be other comparable methods that are not listed.",
-       "status": "valid"
-      },
-      {
-       "claim": "Event 1496 description focuses specifically on secretion ('pro-inflammatory mediators are secreted following exposure to an inflammogen') and on pulmonary context (CNTs, bleomycin, crystalline silica, lung fibrosis).",
+       "claim": "Event 1496 describes the cellular act of secretion ('secreted following exposure to an inflammogen'), which is the upstream process of active release by individual cells.",
        "evidence_type": "quote",
        "event_id": "1496",
        "field": "description",
@@ -917,37 +898,51 @@
        "status": "valid"
       },
       {
-       "claim": "Event 2097 description covers all tissues and explicitly states the event occurs equally in various tissues without tissue-specific restriction.",
+       "claim": "Event 2097 description focuses on the tissue-level increase in pro-inflammatory mediator levels and downstream consequences (cell death, neurogenesis impairment, M1 polarisation), not on the act of secretion itself.",
        "evidence_type": "quote",
        "event_id": "2097",
        "field": "description",
-       "quote": "this event occurs equally in various tissues and does not require tissue-specific descriptions",
+       "quote": "The increased production of pro-inflammatory mediators can have negative consequences on the parenchymal cells leading even to cell death",
        "status": "valid"
       },
       {
-       "claim": "Event 1496 mediator coverage (cytokines, chemokines, growth factors, vasoactive amines, complement products) is comparable in breadth to 2097, so the narrowing is primarily in biological organization level (cellular vs tissue) and in operational focus (secretion/extracellular vs general increase).",
-       "evidence_type": "quote",
-       "event_id": "1496",
-       "field": "description",
-       "quote": "Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors. Blood derived pro-inflammatory mediators include vasoactive amines, complement activation products and others.",
-       "status": "valid"
+       "claim": "Cellular secretion (the active release process by a cell) and the tissue-level accumulation/increase of mediators that results from secretion, diffusion and accumulation are causally linked but distinct biological states.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
       },
       {
-       "claim": "Event 2132 has no content to compare with Event 1496 beyond its title, which refers to 'cytokine expression' \u2014 a narrower set than the full mediator spectrum covered by 1496.",
-       "evidence_type": "cache_fact",
-       "fact_id": "F30",
-       "status": "valid"
-      },
-      {
-       "claim": "Events 1493 and 1496 co-occur in AOP 377 as distinct pathway nodes, confirming the two events are not identical even at the AOP level; this supports that 1496 (cellular secretion) is a distinct, narrower instantiation relative to the tissue-level increase.",
+       "claim": "Events 1493 and 1496 co-occur as distinct nodes in AOP 377, confirming that secretion at the cellular level (1496) and the tissue-level increase (1493/2097) are treated as separate key events in a pathway.",
        "evidence_type": "cache_fact",
        "fact_id": "F32",
        "status": "valid"
       },
       {
-       "claim": "A cellular-level 'secretion' event is biologically narrower than a tissue-level 'increase' event because secretion captures the efflux step at the producing cell, while the tissue-level event captures the net result of secretion, diffusion, and accumulation across multiple cell types.",
-       "evidence_type": "domain_knowledge",
-       "status": "unverified"
+       "claim": "Event 1496 measurement methods include ELISA on cell culture supernatants and qRT-PCR specifically contextualised for in vitro cell culture models measuring secreted mediators from individual cell types.",
+       "evidence_type": "quote",
+       "event_id": "1496",
+       "field": "measurement_method",
+       "quote": "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2097 measurement methods are framed at the tissue/multi-cell level (whole blood stimulation assay, IHC on immobilised tissue, imaging of tissue), consistent with measuring net tissue-level mediator increases rather than cell-level secretion.",
+       "evidence_type": "quote",
+       "event_id": "2097",
+       "field": "measurement_method",
+       "quote": "Whole blood stimulation assay",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2132 has no description or measurement method, making content-based comparison with 1496 impossible beyond title-level inference.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F30",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 2132 title 'Increased pro-inflammatory cytokine expression' and cellular level of organisation could overlap with 1496 (cellular secretion) in scope, but without description or methods, a verdict of same_state cannot be supported; distinct_state is therefore the appropriate conservative verdict for 1496 versus 2132 as well.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F29",
+       "status": "valid"
       }
      ]
     }
@@ -977,12 +972,12 @@
     }
    },
    "keeper": "1493",
-   "proposed_title": "Increased pro-inflammatory mediators",
+   "proposed_title": "Increased pro-inflammatory mediators (tissue level)",
    "suggested_comment": "1493+2097+2132 can be merged, but not 1496",
    "evidence_profile": {
-    "quote": 11,
-    "cache_fact": 7,
-    "domain_knowledge": 2,
+    "quote": 9,
+    "cache_fact": 8,
+    "domain_knowledge": 3,
     "voided": 0
    },
    "questions": [
@@ -1014,141 +1009,136 @@
      {
       "question_id": "Q1",
       "verdict": "same_state",
-      "direction": "",
-      "checklist": {},
+      "direction": null,
+      "checklist": null,
       "claims": [
        {
-        "claim": "Event 1493 and Event 2097 share an identical measurement method table (RT-qPCR, western blotting, whole blood stimulation, imaging, flow cytometry, ELISA, cytokine arrays, IHC), measuring the same biological observables (cytokine/chemokine mRNA and protein levels) in the same compartments (cell lysate, tissue, blood).",
+        "claim": "Event 1493 and Event 2097 share an identical measurement method table (RT-qPCR, western blotting, whole blood stimulation assay, imaging tests, flow cytometry, immunoassays, cytokine arrays, IHC), targeting the same biological observables (mRNA expression and protein levels of pro-inflammatory mediators).",
         "evidence_type": "quote",
         "event_id": "1493",
         "field": "measurement_method",
         "quote": "RT-qPCR"
        },
        {
-        "claim": "Event 2097 measurement method table lists the same assays as Event 1493: RT-qPCR, immunoblotting, whole blood stimulation assay, imaging tests, flow-cytometry, immunoassays, inflammatory cytokine arrays, and IHC.",
+        "claim": "Event 2097 measurement method table is identical in content to 1493, listing the same assays for the same observables.",
         "evidence_type": "quote",
         "event_id": "2097",
         "field": "measurement_method",
         "quote": "RT-qPCR"
        },
        {
-        "claim": "Event 2097 description explicitly states it is adapted from KE 1493.",
+        "claim": "Event 2097 description is explicitly marked as adapted from KE 1493.",
         "evidence_type": "quote",
         "event_id": "2097",
         "field": "description",
         "quote": "Adapted from KE 1493 -"
        },
        {
-        "claim": "Event 2097 reproduces the same mediator taxonomy table (pro-inflammatory cytokines, prostaglandins, vasoactive amines, ROS, RNS) as Event 1493.",
-        "evidence_type": "quote",
-        "event_id": "2097",
-        "field": "description",
-        "quote": "Table 1: a non-exhaustive list of examples for pro-inflammatory mediators"
-       },
-       {
-        "claim": "Event 1493 mediator table lists the same classes and examples (TNF-\u03b1, ILs, IFN-\u03b3, chemokines, PGE2, bradykinin, histamine, serotonin, ROS, RNS) as Event 2097.",
+        "claim": "Both 1493 and 2097 describe the same mediator classes (cytokines, prostaglandins, vasoactive amines, ROS, RNS) with the same exemplars (TNF-\u03b1, IL-1, IL-6, IL-8, IFN-\u03b3, PGE2, histamine, serotonin, O2-, H2O2, NO, iNOS).",
         "evidence_type": "quote",
         "event_id": "1493",
         "field": "description",
-        "quote": "Table1: A non-exhaustive list of examples for pro-inflammatory mediators."
+        "quote": "TNF-a, Interleukins (IL-1, IL-6, IL-8), Interferons  (IFN-g), chemokines (CXCL, CCL, GRO-\u03b1, MCP-1), GM-CSF"
        },
        {
-        "claim": "Both Event 1493 and Event 2097 are at the tissue level of biological organization.",
+        "claim": "Both 1493 and 2097 share the same level of biological organisation (Tissue).",
         "evidence_type": "cache_fact",
         "fact_id": "F2"
        },
        {
-        "claim": "Event 2097 is at the tissue level of biological organization.",
+        "claim": "Both 1493 and 2097 share the same level of biological organisation (Tissue).",
         "evidence_type": "cache_fact",
         "fact_id": "F26"
        },
        {
-        "claim": "Event 2132 has no description and no measurement method, so it cannot be distinguished from Events 1493 or 2097 on content grounds; its title 'Increased pro-inflammatory cytokine expression' restricts scope to cytokines only, which is a subset of the mediators covered by 1493/2097.",
+        "claim": "Both 1493 and 2097 characterise the event as occurring across multiple tissues without tissue-specific restriction.",
+        "evidence_type": "quote",
+        "event_id": "1493",
+        "field": "description",
+        "quote": "this event occurs equally in various tissues and does not require tissue-specific descriptions"
+       },
+       {
+        "claim": "Event 2132 has no description or measurement method, making it impossible to distinguish it from 1493/2097 on content grounds.",
         "evidence_type": "cache_fact",
         "fact_id": "F30"
        },
        {
-        "claim": "Event 2132 title refers only to 'cytokine expression', whereas Events 1493 and 2097 cover a broader set including prostaglandins, vasoactive amines, ROS, and RNS in addition to cytokines.",
-        "evidence_type": "quote",
-        "event_id": "2097",
-        "field": "description",
-        "quote": "Reactive oxygen species (ROS)"
+        "claim": "Event 2132 title 'Increased pro-inflammatory cytokine expression' is narrower in mediator scope (cytokines only) than 1493/2097 (cytokines plus prostaglandins, vasoactive amines, ROS, RNS), but the absence of description means no distinct biological state can be confirmed; the title alone is insufficient to establish a distinct state given the measurement methods of 1493/2097 already measure cytokine expression as a primary observable.",
+        "evidence_type": "domain_knowledge"
        },
        {
-        "claim": "Because Event 2132 carries no content to differentiate it, and its title is consistent with a narrower sub-facet of the same biological state described by 1493/2097 (cytokine sub-class of pro-inflammatory mediators), merging 2132 into 1493/2097 is biologically coherent.",
+        "claim": "RT-qPCR and ELISA as listed in both 1493 and 2097 measure the same biological observable (mRNA abundance and protein secretion/presence of pro-inflammatory mediators) in the same compartment (cell/tissue lysate or supernatant at the tissue level).",
         "evidence_type": "domain_knowledge"
        }
       ]
      },
      {
       "question_id": "Q2",
-      "verdict": "broader_narrower",
-      "direction": "1496 narrower than 2097",
-      "checklist": {},
+      "verdict": "distinct_state",
+      "direction": null,
+      "checklist": null,
       "claims": [
        {
-        "claim": "Event 1496 is at the cellular level of biological organization, whereas Event 2097 is at the tissue level.",
+        "claim": "Event 1496 is annotated at the Cellular level of biological organisation, whereas Event 2097 is annotated at the Tissue level.",
         "evidence_type": "cache_fact",
         "fact_id": "F12"
        },
        {
-        "claim": "Event 2097 is at the tissue level of biological organization.",
+        "claim": "Event 2097 is annotated at the Tissue level of biological organisation.",
         "evidence_type": "cache_fact",
         "fact_id": "F26"
        },
        {
-        "claim": "Event 1496 measurement methods include qRT-PCR and ELISA applied to cell culture supernatants, bronchoalveolar lavage fluid, and lung tissue, with explicit emphasis on secretion into the extracellular compartment.",
-        "evidence_type": "quote",
-        "event_id": "1496",
-        "field": "measurement_method",
-        "quote": "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays."
-       },
-       {
-        "claim": "Event 2097 measurement methods include RT-qPCR, western blotting, whole blood stimulation, imaging, flow cytometry, ELISA, cytokine arrays, and IHC without restriction to secreted/extracellular fraction.",
-        "evidence_type": "quote",
-        "event_id": "2097",
-        "field": "measurement_method",
-        "quote": "Listed below are common methods for detecting the KE, however there may be other comparable methods that are not listed."
-       },
-       {
-        "claim": "Event 1496 description focuses specifically on secretion ('pro-inflammatory mediators are secreted following exposure to an inflammogen') and on pulmonary context (CNTs, bleomycin, crystalline silica, lung fibrosis).",
+        "claim": "Event 1496 describes the cellular act of secretion ('secreted following exposure to an inflammogen'), which is the upstream process of active release by individual cells.",
         "evidence_type": "quote",
         "event_id": "1496",
         "field": "description",
         "quote": "Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner."
        },
        {
-        "claim": "Event 2097 description covers all tissues and explicitly states the event occurs equally in various tissues without tissue-specific restriction.",
+        "claim": "Event 2097 description focuses on the tissue-level increase in pro-inflammatory mediator levels and downstream consequences (cell death, neurogenesis impairment, M1 polarisation), not on the act of secretion itself.",
         "evidence_type": "quote",
         "event_id": "2097",
         "field": "description",
-        "quote": "this event occurs equally in various tissues and does not require tissue-specific descriptions"
+        "quote": "The increased production of pro-inflammatory mediators can have negative consequences on the parenchymal cells leading even to cell death"
        },
        {
-        "claim": "Event 1496 mediator coverage (cytokines, chemokines, growth factors, vasoactive amines, complement products) is comparable in breadth to 2097, so the narrowing is primarily in biological organization level (cellular vs tissue) and in operational focus (secretion/extracellular vs general increase).",
-        "evidence_type": "quote",
-        "event_id": "1496",
-        "field": "description",
-        "quote": "Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors. Blood derived pro-inflammatory mediators include vasoactive amines, complement activation products and others."
+        "claim": "Cellular secretion (the active release process by a cell) and the tissue-level accumulation/increase of mediators that results from secretion, diffusion and accumulation are causally linked but distinct biological states.",
+        "evidence_type": "domain_knowledge"
        },
        {
-        "claim": "Event 2132 has no content to compare with Event 1496 beyond its title, which refers to 'cytokine expression' \u2014 a narrower set than the full mediator spectrum covered by 1496.",
-        "evidence_type": "cache_fact",
-        "fact_id": "F30"
-       },
-       {
-        "claim": "Events 1493 and 1496 co-occur in AOP 377 as distinct pathway nodes, confirming the two events are not identical even at the AOP level; this supports that 1496 (cellular secretion) is a distinct, narrower instantiation relative to the tissue-level increase.",
+        "claim": "Events 1493 and 1496 co-occur as distinct nodes in AOP 377, confirming that secretion at the cellular level (1496) and the tissue-level increase (1493/2097) are treated as separate key events in a pathway.",
         "evidence_type": "cache_fact",
         "fact_id": "F32"
        },
        {
-        "claim": "A cellular-level 'secretion' event is biologically narrower than a tissue-level 'increase' event because secretion captures the efflux step at the producing cell, while the tissue-level event captures the net result of secretion, diffusion, and accumulation across multiple cell types.",
-        "evidence_type": "domain_knowledge"
+        "claim": "Event 1496 measurement methods include ELISA on cell culture supernatants and qRT-PCR specifically contextualised for in vitro cell culture models measuring secreted mediators from individual cell types.",
+        "evidence_type": "quote",
+        "event_id": "1496",
+        "field": "measurement_method",
+        "quote": "Both ELISA and qRT-PCR assays are used in vivo and are readily applicable to in vitro cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays."
+       },
+       {
+        "claim": "Event 2097 measurement methods are framed at the tissue/multi-cell level (whole blood stimulation assay, IHC on immobilised tissue, imaging of tissue), consistent with measuring net tissue-level mediator increases rather than cell-level secretion.",
+        "evidence_type": "quote",
+        "event_id": "2097",
+        "field": "measurement_method",
+        "quote": "Whole blood stimulation assay"
+       },
+       {
+        "claim": "Event 2132 has no description or measurement method, making content-based comparison with 1496 impossible beyond title-level inference.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F30"
+       },
+       {
+        "claim": "Event 2132 title 'Increased pro-inflammatory cytokine expression' and cellular level of organisation could overlap with 1496 (cellular secretion) in scope, but without description or methods, a verdict of same_state cannot be supported; distinct_state is therefore the appropriate conservative verdict for 1496 versus 2132 as well.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F29"
        }
       ]
      }
     ],
-    "proposed_title": "Increased pro-inflammatory mediators"
+    "proposed_title": "Increased pro-inflammatory mediators (tissue level)"
    }
   },
   {

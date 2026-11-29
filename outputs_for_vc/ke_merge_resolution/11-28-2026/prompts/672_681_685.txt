@@ -49,10 +49,14 @@ Answer each test pass / fail / unknown, each with its evidence:
   applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
-                         object or process than the comparison events? If two
-                         differently-named entities are in fact the same
-                         thing, that equivalence is domain_knowledge and must
-                         be typed as such.
+                         object or process than the comparison events? An
+                         upstream process versus its downstream net result
+                         (e.g. cellular secretion versus the tissue-level
+                         increase it produces) ARE different events: that is
+                         a fail, not a nesting. If two differently-named
+                         entities are in fact the same thing, that
+                         equivalence is domain_knowledge and must be typed
+                         as such.
 
 Q2 [aop_context] Subject: 672+681+685
 Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
