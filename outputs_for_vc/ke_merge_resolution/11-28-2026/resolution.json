@@ -1,8 +1,7 @@
 {
  "metadata": {
-  "generated": "11-29-2026",
-  "mode": "live",
-  "model": "claude-sonnet-4-6"
+  "last_written": "11-29-2026",
+  "curations": "inputs/manual_curations/ke_merge_group_curations_11-28-26_v2.json"
  },
  "families": [
   {
@@ -141,6 +140,7 @@
     "1545"
    ],
    "excluded": [],
+   "exclusion_causes": {},
    "recommendation": "merge",
    "merge_strategy": "consolidate content",
    "content_sources": {
@@ -280,7 +280,10 @@
     ],
     "proposed_title": "Decreased mitochondrial oxidative phosphorylation",
     "position": "Events 1477 and 1545 describe the same biological state \u2014 impaired mitochondrial oxidative phosphorylation resulting in reduced proton motive force and ATP synthesis \u2014 measured by the same core observables (oxygen consumption rate, mitochondrial membrane potential, ATP levels) in the same cellular compartment; merging them would consolidate redundant descriptions of one key event without loss of biological specificity."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "491+774+1171",
@@ -474,6 +477,7 @@
     "1171"
    ],
    "excluded": [],
+   "exclusion_causes": {},
    "recommendation": "merge",
    "merge_strategy": "consolidate content",
    "content_sources": {
@@ -662,11 +666,16 @@
     ],
     "proposed_title": "Increase, Clonal Expansion of Altered Hepatic Foci (Preneoplastic Foci) in Liver",
     "position": "Events 491, 774, and 1171 all describe the same biological state \u2014 the clonal expansion and accumulation of altered (preneoplastic) hepatic foci in rodent liver, quantified by foci number per unit volume and volume fraction \u2014 and should be merged, with the level-of-organization annotation harmonized to Cellular/Organ and the title unified to reflect both terminological conventions ('altered hepatic foci' and 'preneoplastic foci')."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "1493+1496+2097+2132",
-   "flags": [],
+   "flags": [
+    "Q1: 2 claim(s) voided by the validator"
+   ],
    "expert_questions": [],
    "question_results": [
     {
@@ -690,7 +699,7 @@
        "event_id": "1493",
        "field": "measurement_method",
        "quote": "RT-qPCR",
-       "status": "valid"
+       "status": "voided"
       },
       {
        "claim": "Event 2097 measurement methods are identical to those of 1493, including RT-qPCR, immunoassays (ELISA, ELISpot, radioimmunoassay), flow cytometry, IHC, and cytokine arrays.",
@@ -698,7 +707,7 @@
        "event_id": "2097",
        "field": "measurement_method",
        "quote": "RT-qPCR",
-       "status": "valid"
+       "status": "voided"
       },
       {
        "claim": "Event 2097 explicitly states it is adapted from KE 1493, indicating the authors considered them to describe the same biological state.",
@@ -860,6 +869,11 @@
    "excluded": [
     "1496"
    ],
+   "exclusion_causes": {
+    "1496": [
+     "Q2 distinct_state"
+    ]
+   },
    "recommendation": "partial_merge",
    "merge_strategy": "consolidate content",
    "content_sources": {
@@ -880,10 +894,10 @@
    "proposed_title": "Increased pro-inflammatory mediators (tissue level)",
    "suggested_comment": "1493+2097+2132 can be merged, but not 1496",
    "evidence_profile": {
-    "quote": 11,
+    "quote": 9,
     "cache_fact": 9,
     "domain_knowledge": 1,
-    "voided": 0
+    "voided": 2
    },
    "questions": [
     {
@@ -1056,7 +1070,10 @@
     ],
     "proposed_title": "Increased pro-inflammatory mediators (tissue level)",
     "position": "Events 1493 and 2097 describe the same biological state (tissue-level accumulation of pro-inflammatory mediators, measured by identical methods) and should be merged; Event 1496 describes a causally upstream but distinct state (the cellular secretion process) and must remain separate; Event 2132 lacks sufficient content for a content-based verdict and should be reviewed by a human expert before any merging decision."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "334+378+719",
@@ -1286,6 +1303,11 @@
    "excluded": [
     "719"
    ],
+   "exclusion_causes": {
+    "719": [
+     "Q2 contradiction; failed: level_mismatch, different_object_or_process"
+    ]
+   },
    "recommendation": "partial_merge",
    "merge_strategy": "absorb into 378",
    "content_sources": {
@@ -1502,7 +1524,10 @@
     ],
     "proposed_title": "Hepatocellular carcinoma (adverse outcome)",
     "position": "Events 334 and 378 show no grounded contradiction and are plausible candidates for merging (both are Individual-level AdverseOutcomes for HCC in the liver), though a domain expert should confirm whether 'Promotion' and 'Tumorigenesis' denote the same biological stage; Event 719 should NOT be merged with 378 because it differs in level of biological organization (Tissue vs Individual) and names a broader set of lesions (adenomas and carcinomas) rather than carcinoma alone."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "347+856+1395",
@@ -1694,6 +1719,14 @@
     "856",
     "1395"
    ],
+   "exclusion_causes": {
+    "856": [
+     "Q1 broader_narrower (1395 narrower than 856): curator policy decision"
+    ],
+    "1395": [
+     "Q1 broader_narrower (1395 narrower than 856): curator policy decision"
+    ]
+   },
    "recommendation": "needs_expert_review",
    "evidence_profile": {
     "quote": 5,
@@ -1865,12 +1898,17 @@
     ],
     "proposed_title": "Formation, Liver Tumors (Hepatocellular and Biliary)",
     "position": "Events 347, 856, and 1395 all describe the same adverse biological endpoint \u2014 the formation of malignant and/or benign neoplasms in the liver \u2014 with 856 being the broadest (hepatocellular + bile duct tumors), 1395 narrower (hepatocellular only), and 347 undocumented but titled consistently; merging all three under a single hepatobiliary tumor formation event is biologically justified, with the scope set by 856, subject to expert review of the Individual vs Organ level annotation discrepancy in 347."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "442+679+997",
    "flags": [],
-   "expert_questions": [],
+   "expert_questions": [
+    "[Q1 442+679+997] insufficient_context \u2014 the evidence available could not answer this question"
+   ],
    "question_results": [
     {
      "id": "Q1",
@@ -1990,7 +2028,18 @@
     "679",
     "997"
    ],
-   "recommendation": "no_merge",
+   "exclusion_causes": {
+    "442": [
+     "Q1 insufficient_context: undecided"
+    ],
+    "679": [
+     "Q1 insufficient_context: undecided"
+    ],
+    "997": [
+     "Q1 insufficient_context: undecided"
+    ]
+   },
+   "recommendation": "needs_expert_review",
    "evidence_profile": {
     "quote": 0,
     "cache_fact": 14,
@@ -2100,7 +2149,10 @@
     ],
     "proposed_title": null,
     "position": "The three events (442, 679, 997) share the same biological organization level and all function as terminal adverse outcomes following reproductive decline, with 679 and 997 even sharing the same upstream neighbor (event 1696); however, the complete absence of descriptions and measurement methods for all three events, combined with the title distinction between 'trajectory' and 'size', means there is insufficient wiki content to confidently rule that they describe identical biological states, and a human expert should verify whether population trajectory and population size are operationally equivalent before executing any merge."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "1291+1393+1549",
@@ -2275,6 +2327,17 @@
     "1393",
     "1549"
    ],
+   "exclusion_causes": {
+    "1291": [
+     "Q2 contradiction; failed: level_mismatch"
+    ],
+    "1393": [
+     "Q1 broader_narrower (1393 narrower than 1549): curator policy decision"
+    ],
+    "1549": [
+     "Q1 broader_narrower (1393 narrower than 1549): curator policy decision"
+    ]
+   },
    "recommendation": "needs_expert_review",
    "evidence_profile": {
     "quote": 5,
@@ -2431,7 +2494,10 @@
     ],
     "proposed_title": "Hepatocyte Cytotoxicity (Cell Death in Liver)",
     "position": "Events 1393 (Hepatocytotoxicity, Cellular) and 1291 (Hepatotoxicity, Cellular) may be mergeable with each other given identical level of organization and overlapping terminology, but Event 1549 (Liver Injury, Organ) describes a broader, organ-level state that encompasses but is not identical to hepatocyte cell death, and the level mismatch between 1291 and 1549 raises a process-vs-net-result concern that prevents confident three-way merging without expert review."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "672+681+685",
@@ -2623,6 +2689,12 @@
    "excluded": [
     "685"
    ],
+   "exclusion_causes": {
+    "685": [
+     "Q1 contradiction; failed: different_object_or_process",
+     "Q2 distinct_usage"
+    ]
+   },
    "recommendation": "partial_merge",
    "merge_strategy": "titles only (no documents to merge)",
    "content_sources": {
@@ -2803,7 +2875,10 @@
     ],
     "proposed_title": "Decreased, Prostaglandin F2alpha synthesis, ovary",
     "position": "Events 672 and 681 are functionally identical (same title meaning, same organ, same upstream MIE 79, same downstream event 671, same author, same AOP completion) and should be merged; event 685 names a broader biological object ('Prostaglandins' rather than specifically PGF2alpha) and connects to a different downstream event (488 rather than 671), so it should NOT be merged with 672/681 without expert confirmation that the scope difference is intentional or trivial."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "748+1065",
@@ -2985,6 +3060,14 @@
     "748",
     "1065"
    ],
+   "exclusion_causes": {
+    "748": [
+     "Q2 distinct_usage"
+    ],
+    "1065": [
+     "Q2 distinct_usage"
+    ]
+   },
    "recommendation": "no_merge",
    "evidence_profile": {
     "quote": 1,
@@ -3146,7 +3229,10 @@
     ],
     "proposed_title": null,
     "position": "Events 748 and 1065 share the same level of biological organization but differ in specificity (generic ER vs. ER\u03b1), directionality framing ('increased activity' vs. 'activation'), and AOP context (a fish alcohol-dehydrogenase/vitellogenin pathway vs. multiple mammalian estrogenic neuroendocrine and uterine pathways), making merging inadvisable without expert confirmation that 'Increased ER activity' in AOP 465 is in fact ER\u03b1-specific and biologically equivalent to ER\u03b1 activation as defined in event 1065."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "1758+1798",
@@ -3323,6 +3409,7 @@
     "1798"
    ],
    "excluded": [],
+   "exclusion_causes": {},
    "recommendation": "merge",
    "merge_strategy": "absorb into 1758",
    "content_sources": {
@@ -3494,7 +3581,10 @@
     ],
     "proposed_title": "Decreased, Spermatogenesis",
     "position": "The evidence supports merging events 1758 and 1798: both are Organ-level key events describing a reduction in the same biological process (spermatogenesis), their titles are directionally and conceptually equivalent ('Impaired' \u2248 'Decreased'), and in the most directly comparable AOPs (348 vs 349) they occupy structurally identical node positions between the same upstream and downstream neighbors, indicating they were created in parallel to describe the same biological state rather than deliberately distinct stages."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "1472+1771",
@@ -3673,6 +3763,16 @@
     "1472",
     "1771"
    ],
+   "exclusion_causes": {
+    "1472": [
+     "Q1 distinct_state; failed: same_observable, descriptions_congruent",
+     "Q2 distinct_usage"
+    ],
+    "1771": [
+     "Q1 distinct_state; failed: same_observable, descriptions_congruent",
+     "Q2 distinct_usage"
+    ]
+   },
    "recommendation": "no_merge",
    "evidence_profile": {
     "quote": 6,
@@ -3832,12 +3932,17 @@
      }
     ],
     "position": "Events 1472 and 1771 should not be merged: 1472 represents the upstream process of impaired ATP synthesis (a rate/capacity defect, measured by synthase activity and production assays), while 1771 represents the downstream net result \u2014 a depleted steady-state ATP pool arising from any imbalance between synthesis and consumption \u2014 and the AOPs consistently wire them as causally ordered, distinct pathway nodes rather than interchangeable representations of the same biological state."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "531+970+1072",
    "flags": [],
-   "expert_questions": [],
+   "expert_questions": [
+    "[Q3 531+970+1072] insufficient_context \u2014 the evidence available could not answer this question"
+   ],
    "question_results": [
     {
      "id": "Q1",
@@ -4118,31 +4223,24 @@
     }
    ],
    "position": "Events 531 and 1072 describe the same biological state (the preovulatory LH surge decrease, originating from the anterior pituitary) with structurally analogous AOP positions and no contradicting evidence, and are strong candidates for merging; event 970 is a weaker candidate because its title conflates two processes (LH release and GnRH stimulation of gonadotrophs) and it has no wired pathway context, so a human expert should verify whether 970 truly represents the same endpoint before including it in any merge.",
-   "recommended_set": [
+   "recommended_set": [],
+   "excluded": [
     "531",
     "970",
     "1072"
    ],
-   "excluded": [],
-   "recommendation": "merge",
-   "merge_strategy": "absorb into 531",
-   "content_sources": {
-    "531": {
-     "description_chars": 1574,
-     "measurement_method_chars": 1748
-    },
-    "970": {
-     "description_chars": 0,
-     "measurement_method_chars": 0
-    },
-    "1072": {
-     "description_chars": 0,
-     "measurement_method_chars": 0
-    }
+   "exclusion_causes": {
+    "531": [
+     "Q3 insufficient_context: undecided"
+    ],
+    "970": [
+     "Q3 insufficient_context: undecided"
+    ],
+    "1072": [
+     "Q3 insufficient_context: undecided"
+    ]
    },
-   "keeper": "531",
-   "proposed_title": "Decreased, LH Surge from Anterior Pituitary",
-   "suggested_comment": "531+970+1072 can be merged",
+   "recommendation": "needs_expert_review",
    "evidence_profile": {
     "quote": 0,
     "cache_fact": 32,
@@ -4398,12 +4496,17 @@
     ],
     "proposed_title": "Decreased, LH Surge from Anterior Pituitary",
     "position": "Events 531 and 1072 describe the same biological state (the preovulatory LH surge decrease, originating from the anterior pituitary) with structurally analogous AOP positions and no contradicting evidence, and are strong candidates for merging; event 970 is a weaker candidate because its title conflates two processes (LH release and GnRH stimulation of gonadotrophs) and it has no wired pathway context, so a human expert should verify whether 970 truly represents the same endpoint before including it in any merge."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   },
   {
    "family_id": "2106+2116",
    "flags": [],
-   "expert_questions": [],
+   "expert_questions": [
+    "[Q1 2106+2116] insufficient_context \u2014 the evidence available could not answer this question"
+   ],
    "question_results": [
     {
      "id": "Q1",
@@ -4504,7 +4607,15 @@
     "2106",
     "2116"
    ],
-   "recommendation": "no_merge",
+   "exclusion_causes": {
+    "2106": [
+     "Q1 insufficient_context: undecided"
+    ],
+    "2116": [
+     "Q1 insufficient_context: undecided"
+    ]
+   },
+   "recommendation": "needs_expert_review",
    "evidence_profile": {
     "quote": 0,
     "cache_fact": 12,
@@ -4599,7 +4710,10 @@
     ],
     "proposed_title": null,
     "position": "Because every AOP hosting these events has zero Key Event Relationships, neither event holds a wired pathway position, and because both events lack descriptions or measurement methods, there is no structural or content-based evidence to resolve whether 'oligodendrocyte maturation' and 'oligodendrocyte differentiation' are synonymous or represent distinct sequential stages; a human expert with domain knowledge of oligodendrocyte biology must decide before any merge is executed."
-   }
+   },
+   "generated": "11-29-2026",
+   "mode": "live",
+   "model": "claude-sonnet-4-6"
   }
  ]
 }

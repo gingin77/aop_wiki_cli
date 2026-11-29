@@ -65,7 +65,7 @@ from aop_wiki_cli.annotation_scripts.store import (
 )
 
 DEFAULT_CURATIONS = Path(
-    "inputs/manual_curations/ke_merge_group_curations_11-28-26.json")
+    "inputs/manual_curations/ke_merge_group_curations_11-28-26_v2.json")
 OUTPUT_ROOT = Path("outputs_for_vc/ke_merge_resolution")
 MAX_TOKENS = 4000
 
@@ -80,7 +80,13 @@ RESOLUTION_CSV_COLUMNS = [
 def exclusion_reasons(record: dict) -> str:
     """One compact line per excluded member: the verdict that kept it out,
     its direction if any, and the checklist tests that failed — so the
-    reviewer sees WHY without opening the JSON."""
+    reviewer sees WHY without opening the JSON. Renders the causes recorded
+    by synthesize; records synthesized before those were kept fall back to
+    the member's first question."""
+    recorded = record.get("exclusion_causes")
+    if recorded is not None:
+        return " | ".join(f"{e}: {'; '.join(recorded.get(e, []))}"
+                          for e in record.get("excluded", []))
     by_subject: dict[str, dict] = {}
     for q in record.get("question_results", []):
         for s in q.get("subjects", []):
@@ -434,22 +440,43 @@ def _normalize_ws(text: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", text))).strip().lower()
 
 
+# A quote must carry enough text to identify a passage: a word or two
+# matches almost any document and proves nothing.
+MIN_QUOTE_CHARS = 20
+_QUOTE_FIELDS = ("description", "measurement_method", "title")
+
+
+def _quote_is_valid(c: dict, profiles: dict[str, dict]) -> bool:
+    quote, field = c.get("quote"), c.get("field")
+    p = profiles.get(str(c.get("event_id", "")))
+    if p is None or field not in _QUOTE_FIELDS or not isinstance(quote, str):
+        return False  # unknown event or field, or a non-string quote
+    needle = _normalize_ws(quote)
+    if len(needle) < MIN_QUOTE_CHARS:
+        return False
+    return needle in _normalize_ws(p.get(field) or "")
+
+
 def validate_claims(answer: dict, profiles: dict[str, dict],
                     fact_ids: set[str]) -> list[dict]:
-    """Type-check every claim; each gains status valid | voided | unverified."""
+    """Type-check every claim; each gains status valid | voided | unverified.
+    A malformed claim is voided, never raised: one bad shape must not cost
+    the run's other, already-paid answers."""
+    claims = answer.get("claims") if isinstance(answer, dict) else None
     out = []
-    for claim in answer.get("claims", []):
+    for claim in claims if isinstance(claims, list) else []:
+        if not isinstance(claim, dict):
+            out.append({"raw": claim, "status": "voided",
+                        "void_reason": "claim is not an object"})
+            continue
         c = dict(claim)
         etype = c.get("evidence_type")
         if etype == "quote":
-            p = profiles.get(str(c.get("event_id", "")))
-            field = c.get("field", "")
-            source = ("" if p is None or field not in (
-                "description", "measurement_method", "title") else p[field])
-            ok = bool(c.get("quote")) and _normalize_ws(c["quote"]) in _normalize_ws(source)
-            c["status"] = "valid" if ok else "voided"
+            c["status"] = "valid" if _quote_is_valid(c, profiles) else "voided"
         elif etype == "cache_fact":
-            c["status"] = "valid" if c.get("fact_id") in fact_ids else "voided"
+            fid = c.get("fact_id")
+            c["status"] = ("valid" if isinstance(fid, str) and fid in fact_ids
+                           else "voided")
         elif etype == "domain_knowledge":
             c["status"] = "unverified"
         else:
@@ -464,6 +491,9 @@ def _violates(members: set[str], constraints: list[tuple[str, str]]) -> bool:
 
 _AFFIRMATIVE = {"same_state", "no_contradiction", "interchangeable"}
 _NEGATIVE = {"distinct_state", "contradiction", "distinct_usage"}
+# The model's own "I cannot answer this" verdicts: never a recommendation.
+_UNDECIDED = {"insufficient_content", "insufficient_context"}
+_KNOWN_VERDICTS = _AFFIRMATIVE | _NEGATIVE | _UNDECIDED | {"broader_narrower"}
 
 
 def synthesize(family: dict, questions: list[dict], response: dict | None,
@@ -480,10 +510,20 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
         record["flags"].append("no LLM response")
         return record
 
-    answers = {a.get("question_id"): a for a in response.get("answers", [])
+    raw_answers = response.get("answers") if isinstance(response, dict) else None
+    answers = {a.get("question_id"): a
+               for a in (raw_answers if isinstance(raw_answers, list) else [])
                if isinstance(a, dict)}
     merged: set[str] = set()
     excluded: set[str] = set()
+    # Why each member was kept out, recorded where the decision is made so
+    # the review CSV never has to guess it back from the first question.
+    causes: dict[str, list[str]] = {}
+
+    def keep_out(subjects, cause):
+        for s in subjects:
+            causes.setdefault(s, []).append(cause)
+
     # Members whose own question did NOT affirm sameness: they must not be
     # admitted through the back door of another question's comparison
     # targets (an absorption answered "versus" them).
@@ -504,12 +544,16 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
         if a is None:
             record["flags"].append(f"{q['id']} unanswered")
             needs_expert = True
+            unaffirmed.update(q["subjects"])
+            keep_out(q["subjects"], f"{q['id']} unanswered")
             record["question_results"].append(
                 {"id": q["id"], "kind": q["kind"], "subjects": q["subjects"],
                  "verdict": None, "claims": []})
             continue
         claims = validate_claims(a, profiles, fact_ids)
         verdict = a.get("verdict")
+        if not isinstance(verdict, str):
+            verdict = None if verdict is None else repr(verdict)
         grounded = [c for c in claims if c["status"] == "valid"]
         domain = [c for c in claims if c["status"] == "unverified"]
         voided = [c for c in claims if c["status"] == "voided"]
@@ -536,26 +580,60 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
              "direction": a.get("direction"), "checklist": a.get("checklist"),
              "domain_load_bearing": load_bearing, "claims": claims})
         if load_bearing:
-            continue  # this answer cannot move members
+            # No grounded support: the subjects were never affirmed, so no
+            # other question may admit them either.
+            unaffirmed.update(q["subjects"])
+            keep_out(q["subjects"], f"{q['id']} {verdict}: no grounded evidence")
+            continue
         if verdict in _AFFIRMATIVE:
             merged.update(q["subjects"])
             merged.update(q["versus"])
         elif verdict in _NEGATIVE:
             excluded.update(q["subjects"])
+            cause = f"{q['id']} {verdict}"
+            if a.get("direction"):
+                cause += f" ({a['direction']})"
+            checklist = a.get("checklist")
+            failed = ([t for t, v in checklist.items() if v == "fail"]
+                      if isinstance(checklist, dict) else [])
+            if failed:
+                cause += "; failed: " + ", ".join(failed)
+            keep_out(q["subjects"], cause)
         elif verdict == "broader_narrower":
             # Folding a narrower event into a broader one is the curator's
             # policy decision, never inferred: the subjects are neither
             # admitted nor asserted distinct — the question goes to her.
             unaffirmed.update(q["subjects"])
             needs_expert = True
+            keep_out(q["subjects"], f"{q['id']} broader_narrower"
+                     + (f" ({a['direction']})" if a.get("direction") else "")
+                     + ": curator policy decision")
             record["expert_questions"].append(
                 f"[{q['id']} {'+'.join(q['subjects'])}] broader_narrower"
                 + (f" ({a.get('direction')})" if a.get("direction") else "")
                 + " — folding a narrower event into a broader one is a"
                 " policy decision for the curator")
+        else:
+            # The model said it could not decide, or returned a verdict
+            # outside the vocabulary: undecided either way, never a
+            # recommendation. The curator gets the question.
+            unaffirmed.update(q["subjects"])
+            needs_expert = True
+            keep_out(q["subjects"], f"{q['id']} {verdict or 'no verdict'}: undecided")
+            if verdict in _UNDECIDED:
+                record["expert_questions"].append(
+                    f"[{q['id']} {'+'.join(q['subjects'])}] {verdict} — the"
+                    " evidence available could not answer this question")
+            else:
+                record["flags"].append(
+                    f"{q['id']}: unknown verdict {verdict!r}")
+                record["expert_questions"].append(
+                    f"[{q['id']} {'+'.join(q['subjects'])}] unknown verdict"
+                    f" {verdict!r} — treated as undecided")
 
-    # An aop_context question covering the whole pool corroborates; it only
-    # merges on its own when no other question touched the members.
+    # Subtraction runs after every answer is read, so no affirmative answer
+    # (an aop_context "interchangeable" over the whole pool included) can
+    # admit a member another question excluded or failed to affirm.
     merged -= excluded
     merged -= unaffirmed
     if yes_core:
@@ -569,10 +647,15 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
             "Which of the mutually exclusive co-occurring events should join "
             f"the merge: {', '.join(sorted(a + '/' + b for a, b in constraints))}?")
         merged = set(yes_core or [])
+        keep_out(sorted({m for pair in constraints for m in pair}),
+                 "co-occurrence constraint conflict")
 
     record["position"] = _text(response.get("position")) or None
     record["recommended_set"] = _sorted_ids(merged) if len(merged) >= 2 else []
     record["excluded"] = _sorted_ids(set(pool) - merged)
+    record["exclusion_causes"] = {
+        e: causes.get(e) or ["not admitted by any question"]
+        for e in record["excluded"]}
     if needs_expert:
         record["recommendation"] = "needs_expert_review"
     elif len(merged) >= 2 and not record["excluded"]:
@@ -645,17 +728,30 @@ def suggest_comment(recommended: list[str], excluded: list[str]) -> str:
 # Orchestration and output
 # ---------------------------------------------------------------------------
 
-def _load_caches() -> tuple[dict, dict, dict | None, dict[str, set] | None]:
-    events_cache = find_cache_file()
+def _load_caches(inputs: dict | None = None
+                 ) -> tuple[dict, dict, dict | None, dict[str, set] | None]:
+    """Load the caches the extraction's unsure analysis was built from
+    (``unsure_analysis.inputs``), so the topology the prompts describe is the
+    topology the families were segmented on. Falls back to the latest cache
+    only when the extraction does not name one or it is gone."""
+    inputs = inputs or {}
+    events_cache = inputs.get("events_cache")
+    if not (events_cache and Path(events_cache).exists()):
+        events_cache = find_cache_file()
     if not events_cache:
         sys.exit("Error: no event cache under outputs/cache")
     m = re.search(r"(\d{2}-\d{2}-\d{4})", events_cache)
     with open(events_cache) as f:
         events = json.load(f)
-    with open(aops_cache_file(m.group(1))) as f:
+    apath = inputs.get("aops_cache")
+    if not (apath and Path(apath).exists()):
+        apath = aops_cache_file(m.group(1))
+    with open(apath) as f:
         aops = json.load(f)
     kers = wired = None
-    kpath = kers_cache_file(m.group(1))
+    kpath = inputs.get("kers_cache")
+    if not (kpath and Path(kpath).exists()):
+        kpath = kers_cache_file(m.group(1))
     if Path(kpath).exists():
         with open(kpath) as f:
             kers = json.load(f)
@@ -688,25 +784,49 @@ def resolve_family(family: dict, events: dict, aops: dict, kers: dict | None,
     return record, prompt
 
 
+def _prompt_path(prompt_dir: Path, fid: str) -> Path:
+    return prompt_dir / f"{fid.replace('+', '_')}.txt"
+
+
 def write_outputs(records: list[dict], prompts: dict[str, str],
-                  out_dir: Path, live: bool) -> tuple[Path, Path]:
+                  out_dir: Path, live: bool,
+                  current_family_ids: set[str] | None = None,
+                  curations: str | None = None) -> tuple[Path, Path]:
     """Write/refresh the resolution JSON and review CSV.
 
     The outputs ACCUMULATE across runs: a --family run replaces only the
     records for the families it resolved, keeping every other family's
     record (and row order) intact, so the review CSV always shows the whole
-    worklist."""
+    worklist. Provenance (generated / mode / model) lives on each record,
+    because a kept record was produced by an earlier run than the file.
+    A prompt file is written only when its record is the one stored, so
+    the prompt on disk is always the one behind that record's
+    raw_response. When ``current_family_ids`` is given, families the
+    extraction no longer holds (settled and retired) are dropped."""
     out_dir.mkdir(parents=True, exist_ok=True)
     prompt_dir = out_dir / "prompts"
     prompt_dir.mkdir(exist_ok=True)
-    for fid, prompt in prompts.items():
-        (prompt_dir / f"{fid.replace('+', '_')}.txt").write_text(prompt)
+    provenance = {"generated": date.today().strftime("%m-%d-%Y"),
+                  "mode": "live" if live else "prompts-only",
+                  "model": llm.LLM_MODEL if live else None}
+    for r in records:
+        for k, v in provenance.items():
+            r.setdefault(k, v)
 
     json_path = out_dir / "resolution.json"
+    fresh = {r["family_id"]: r for r in records}
+    stored_fresh = set(fresh)
     if json_path.exists():
         with open(json_path) as f:
-            existing = {r["family_id"]: r for r in json.load(f).get("families", [])}
-        fresh = {r["family_id"]: r for r in records}
+            old_doc = json.load(f)
+        old_meta = old_doc.get("metadata", {})
+        existing = {}
+        for r in old_doc.get("families", []):
+            # Records written before provenance moved per record inherit
+            # the file header that described them.
+            for k in ("generated", "mode", "model"):
+                r.setdefault(k, old_meta.get(k))
+            existing[r["family_id"]] = r
 
         def merged(fid: str, old: dict) -> dict:
             new = fresh.pop(fid, None)
@@ -715,15 +835,23 @@ def write_outputs(records: list[dict], prompts: dict[str, str],
             # A prompts-only skeleton never clobbers a resolved record.
             if (new.get("recommendation") == "unresolved"
                     and old.get("recommendation") not in (None, "unresolved")):
+                stored_fresh.discard(fid)
                 return old
             return new
 
         records = [merged(fid, rec) for fid, rec in existing.items()]
         records.extend(fresh.values())
+    if current_family_ids is not None:
+        for r in records:
+            if r["family_id"] not in current_family_ids:
+                _prompt_path(prompt_dir, r["family_id"]).unlink(missing_ok=True)
+        records = [r for r in records if r["family_id"] in current_family_ids]
+    for fid in stored_fresh:
+        if fid in prompts:
+            _prompt_path(prompt_dir, fid).write_text(prompts[fid])
     with open(json_path, "w") as f:
-        json.dump({"metadata": {"generated": date.today().strftime("%m-%d-%Y"),
-                                "mode": "live" if live else "prompts-only",
-                                "model": llm.LLM_MODEL if live else None},
+        json.dump({"metadata": {"last_written": provenance["generated"],
+                                "curations": curations},
                    "families": records}, f, indent=1)
     csv_path = out_dir / "resolution_review.csv"
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
@@ -758,6 +886,16 @@ def write_outputs(records: list[dict], prompts: dict[str, str],
     return json_path, csv_path
 
 
+def default_output_dir(curations: str | Path) -> Path:
+    """The resolution directory belongs to the extraction it resolves, not
+    to the calendar day it ran: keyed to the curations file's date, so a
+    run on a later day still accumulates into the same outputs."""
+    m = re.search(r"(\d{2})-(\d{2})-(\d{2})(?!\d)", Path(curations).stem)
+    if m:
+        return OUTPUT_ROOT / f"{m.group(1)}-{m.group(2)}-20{m.group(3)}"
+    return OUTPUT_ROOT / date.today().strftime("%m-%d-%Y")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Resolve unsure merge families into recommendations.")
@@ -787,25 +925,36 @@ def main() -> None:
             sys.exit("Error: --live requires ANTHROPIC_API_KEY "
                      "(in the environment or .env)")
 
-    events, aops, kers, wired = _load_caches()
-    out_dir = Path(args.output_dir) if args.output_dir else (
-        OUTPUT_ROOT / date.today().strftime("%m-%d-%Y"))
+    events, aops, kers, wired = _load_caches(
+        extraction.get("unsure_analysis", {}).get("inputs"))
+    out_dir = (Path(args.output_dir) if args.output_dir
+               else default_output_dir(args.curations))
+    current = {f["family_id"]
+               for f in extraction.get("unsure_analysis", {}).get("families", [])}
 
-    records, prompts = [], {}
+    n = 0
     for family in families:
         fid = family["family_id"]
         print(f"  {fid} ...", flush=True)
-        record, prompt = resolve_family(family, events, aops, kers, wired, client)
-        records.append(record)
-        prompts[fid] = prompt
+        try:
+            record, prompt = resolve_family(family, events, aops, kers, wired, client)
+        except Exception as exc:  # one family's failure must not cost the rest
+            record = {"family_id": fid, "recommendation": "unresolved",
+                      "flags": [f"resolution failed: {type(exc).__name__}: {exc}"],
+                      "expert_questions": [], "question_results": []}
+            prompt = None
+        # Written per family, so an interrupted run keeps the answers paid for.
+        json_path, csv_path = write_outputs(
+            [record], {fid: prompt} if prompt else {}, out_dir, args.live,
+            current_family_ids=current, curations=args.curations)
+        n += 1
         if args.live:
             print(f"    -> {record['recommendation']}"
                   + (f" {'+'.join(record['recommended_set'])}"
                      if record.get("recommended_set") else ""))
 
-    json_path, csv_path = write_outputs(records, prompts, out_dir, args.live)
     print(f"\n{'Resolved' if args.live else 'Assembled prompts for'} "
-          f"{len(records)} families")
+          f"{n} families")
     print(f"JSON:    {json_path}\nCSV:     {csv_path}\nPrompts: {out_dir / 'prompts'}")
     if not args.live:
         print("Prompts-only run: review the prompts, then re-run with --live.")

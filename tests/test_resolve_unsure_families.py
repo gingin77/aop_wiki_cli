@@ -172,10 +172,10 @@ def test_fact_table_marks_gaps_and_constraints():
 
 
 def test_validate_claims_types_and_checks_each_source():
-    profiles = {"1": _profile("1", description="Measured by qPCR in liver.")}
+    profiles = {"1": _profile("1", description="Measured by qPCR in liver tissue.")}
     answer = {"claims": [
         {"claim": "a", "evidence_type": "quote", "event_id": "1",
-         "field": "description", "quote": "measured by  qPCR"},
+         "field": "description", "quote": "measured by  qPCR in liver"},
         {"claim": "b", "evidence_type": "quote", "event_id": "1",
          "field": "description", "quote": "not in the text"},
         {"claim": "c", "evidence_type": "cache_fact", "fact_id": "F2"},
@@ -330,12 +330,12 @@ def test_all_claims_voided_goes_to_expert_not_no_merge():
 def test_voided_claim_beside_grounded_support_still_counts():
     # One bad quote discards that claim, not the whole grounded verdict;
     # the flag stays visible for the reviewer.
-    profiles = {"1": _profile("1", "good text here"), "2": _profile("2", "d")}
+    profiles = {"1": _profile("1", "good text here, long enough to quote"), "2": _profile("2", "d")}
     fam = _family("1+2")
     qs = frame_questions(fam, profiles)
     claims = [
         {"claim": "ok", "evidence_type": "quote", "event_id": "1",
-         "field": "description", "quote": "good text"},
+         "field": "description", "quote": "good text here, long enough"},
         {"claim": "bad", "evidence_type": "quote", "event_id": "1",
          "field": "description", "quote": "never said this"},
     ]
@@ -422,6 +422,189 @@ def test_suggest_comment_phrasings():
     assert suggest_comment(["414", "754"], ["1050"]) == \
         "414+754 can be merged, but not 1050"
 
+
+
+# --- Review of PR #35: one regression test per finding ----------------------
+
+def test_insufficient_verdict_routes_to_expert_not_no_merge():
+    # The model saying it cannot answer is not a no_merge finding.
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    for verdict in ("insufficient_content", "insufficient_context"):
+        rec = synthesize(fam, qs, _response({"Q1": verdict}), profiles, {"F1"}, [])
+        assert rec["recommendation"] == "needs_expert_review"
+        assert any(verdict in q for q in rec["expert_questions"])
+
+
+def test_unknown_verdict_is_flagged_and_undecided():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    rec = synthesize(fam, qs, _response({"Q1": "same_stat"}), profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+    assert any("unknown verdict 'same_stat'" in f for f in rec["flags"])
+
+
+def test_insufficient_answer_blocks_a_merge_other_answers_affirm():
+    # 531+970+1072 shape: content questions affirm, the aop_context question
+    # could not decide — the merge must not be reported clean.
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    fam = _family("1+2", needs=("content_compare", "aop_context"))
+    qs = frame_questions(fam, profiles)
+    kinds = {q["kind"]: q["id"] for q in qs}
+    assert "aop_context" in kinds
+    verdicts = {q["id"]: "same_state" for q in qs}
+    verdicts[kinds["aop_context"]] = "insufficient_context"
+    rec = synthesize(fam, qs, _response(verdicts), profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+
+
+def test_unaffirmed_subject_is_not_admitted_through_versus():
+    # Q1 content_compare(1,2) has only fabricated quotes; Q2 absorption of
+    # the empty 3 versus [1,2] affirms. 1 and 2 were never affirmed, so the
+    # absorption must not pull them in.
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d"),
+                "3": _profile("3")}
+    fam = _family("1+2+3")
+    qs = frame_questions(fam, profiles)
+    by_kind = {q["kind"]: q for q in qs}
+    assert {"content_compare", "absorption"} <= set(by_kind)
+    fabricated = {"claim": "x", "evidence_type": "quote", "event_id": "1",
+                  "field": "description", "quote": "never said anything like this"}
+    grounded = {"claim": "g", "evidence_type": "cache_fact", "fact_id": "F1"}
+    response = {"answers": [
+        {"question_id": by_kind["content_compare"]["id"], "verdict": "same_state",
+         "claims": [fabricated]},
+        {"question_id": by_kind["absorption"]["id"], "verdict": "no_contradiction",
+         "claims": [grounded]}], "proposed_title": "t"}
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+    assert not set(by_kind["content_compare"]["subjects"]) & set(rec["recommended_set"])
+
+
+def test_unanswered_question_blocks_its_subjects():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d"),
+                "3": _profile("3")}
+    fam = _family("1+2+3")
+    qs = frame_questions(fam, profiles)
+    absorption = next(q for q in qs if q["kind"] == "absorption")
+    rec = synthesize(fam, qs, _response({absorption["id"]: "no_contradiction"}),
+                     profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+    assert rec["recommended_set"] == []
+
+
+def test_quote_without_real_text_is_voided():
+    profiles = {"1": _profile("1", description="Measured by qPCR in liver tissue.")}
+    answer = {"claims": [
+        # whitespace-only quote normalizes to "" — must not pass
+        {"evidence_type": "quote", "event_id": "1", "field": "description",
+         "quote": "   "},
+        # unknown event id: no source to check against
+        {"evidence_type": "quote", "event_id": "999", "field": "description",
+         "quote": "measured by qPCR in liver"},
+        # unknown field
+        {"evidence_type": "quote", "event_id": "1", "field": "notes",
+         "quote": "measured by qPCR in liver"},
+        # a single word matches almost any document
+        {"evidence_type": "quote", "event_id": "1", "field": "description",
+         "quote": "liver"},
+    ]}
+    assert [c["status"] for c in validate_claims(answer, profiles, set())] == \
+        ["voided"] * 4
+
+
+def test_malformed_claims_are_voided_not_raised():
+    profiles = {"1": _profile("1", description="Measured by qPCR in liver tissue.")}
+    answer = {"claims": [
+        "a bare string",
+        {"evidence_type": "cache_fact", "fact_id": ["F1", "F2"]},
+        {"evidence_type": "quote", "event_id": "1", "field": "description",
+         "quote": ["measured by qPCR"]},
+        {"evidence_type": "quote", "event_id": "1", "field": "description",
+         "quote": 42},
+    ]}
+    assert [c["status"] for c in validate_claims(answer, profiles, {"F1"})] == \
+        ["voided"] * 4
+    assert validate_claims({"claims": None}, profiles, set()) == []
+
+
+def test_null_answers_do_not_crash_synthesis():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    rec = synthesize(fam, qs, {"answers": None}, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+    rec = synthesize(fam, qs, {"answers": [{"question_id": "Q1",
+                                            "verdict": "same_state",
+                                            "claims": None}]},
+                     profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+
+
+def test_exclusion_reason_names_the_question_that_excluded():
+    # 748+1065 shape: the member's first question affirmed, a later one
+    # excluded it — the reason must cite the later, negative verdict.
+    from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
+        exclusion_reasons,
+    )
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    fam = _family("1+2", needs=("content_compare", "aop_context"))
+    qs = frame_questions(fam, profiles)
+    ids = [q["id"] for q in qs]
+    verdicts = {ids[0]: "same_state"}
+    verdicts.update({i: "distinct_usage" for i in ids[1:]})
+    rec = synthesize(fam, qs, _response(verdicts), profiles, {"F1"}, [])
+    reasons = exclusion_reasons(rec)
+    assert "distinct_usage" in reasons
+    assert "same_state" not in reasons
+
+
+def _stored(tmp_path):
+    import json
+    return json.load(open(tmp_path / "resolution.json"))
+
+
+def test_provenance_is_per_record_and_kept_prompts_are_not_rewritten(tmp_path):
+    from aop_wiki_cli.annotation_scripts.resolve_unsure_families import write_outputs
+    resolved = {"family_id": "1+2", "recommendation": "merge", "flags": [],
+                "expert_questions": [], "question_results": []}
+    write_outputs([resolved], {"1+2": "LIVE PROMPT"}, tmp_path, live=True)
+    skeleton = {"family_id": "1+2", "recommendation": "unresolved", "flags": [],
+                "expert_questions": [], "question_results": []}
+    write_outputs([skeleton], {"1+2": "NEWER PROMPT"}, tmp_path, live=False)
+    rec = _stored(tmp_path)["families"][0]
+    # The kept record still says how it was produced ...
+    assert rec["recommendation"] == "merge" and rec["mode"] == "live"
+    # ... and the prompt on disk is still the one behind its raw_response.
+    assert (tmp_path / "prompts" / "1_2.txt").read_text() == "LIVE PROMPT"
+
+
+def test_retired_families_are_dropped(tmp_path):
+    from aop_wiki_cli.annotation_scripts.resolve_unsure_families import write_outputs
+
+    def _rec(fid):
+        return {"family_id": fid, "recommendation": "merge", "flags": [],
+                "expert_questions": [], "question_results": []}
+    write_outputs([_rec("1+2"), _rec("3+4")], {"1+2": "p", "3+4": "p"},
+                  tmp_path, live=True)
+    write_outputs([_rec("1+2")], {"1+2": "p"}, tmp_path, live=True,
+                  current_family_ids={"1+2"})
+    assert [r["family_id"] for r in _stored(tmp_path)["families"]] == ["1+2"]
+    assert not (tmp_path / "prompts" / "3_4.txt").exists()
+
+
+def test_default_output_dir_is_keyed_to_the_curations_file():
+    from pathlib import Path
+    from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
+        OUTPUT_ROOT,
+        default_output_dir,
+    )
+    assert default_output_dir(
+        "inputs/manual_curations/ke_merge_group_curations_11-28-26_v2.json") == \
+        OUTPUT_ROOT / "11-28-2026"
+    assert default_output_dir(Path("x_11-28-26.json")) == OUTPUT_ROOT / "11-28-2026"
 
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):
