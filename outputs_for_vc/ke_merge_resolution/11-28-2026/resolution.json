@@ -1,8 +1,8 @@
 {
  "metadata": {
   "generated": "11-28-2026",
-  "mode": "prompts-only",
-  "model": null
+  "mode": "live",
+  "model": "claude-sonnet-4-6"
  },
  "families": [
   {
@@ -301,11 +301,239 @@
   {
    "family_id": "491+774+1171",
    "flags": [
-    "no LLM response"
+    "no deterministic keeper: 491+774+1171 tie on integration score 6"
    ],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "491",
+      "1171"
+     ],
+     "versus": [],
+     "verdict": "same_state",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 491 measurement method quantifies AHF as 'number of AHF in a volume of liver' and 'volume fraction of the liver occupied by AHF'",
+       "evidence_type": "quote",
+       "event_id": "491",
+       "field": "description",
+       "quote": "The growth and occurrence of foci are expressed as the number of AHF in a volume of liver, possibly the entire liver, and the volume fraction of the liver occupied by AHF.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 measurement method quantifies clonal expansion of AHF as 'number of foci per volume of liver tissue or volume fraction of the liver'",
+       "evidence_type": "quote",
+       "event_id": "1171",
+       "field": "measurement_method",
+       "quote": "Clonal expansion of altered hepatic foci is measure histologically as changes in the number of foci per volume of liver tissue or volume fraction of the liver",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events measure the same observable (number of foci per liver volume and volume fraction) in the same compartment (liver)",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 491 uses quantitative stereology as the measurement approach",
+       "evidence_type": "quote",
+       "event_id": "491",
+       "field": "measurement_method",
+       "quote": "Quantitative stereology has been used to quantify the growth of AHF.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 uses histological measurement of foci per volume, consistent with stereological approaches used in Event 491",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 491 description identifies AHF as precursors to liver tumors marked by GSTP+ and enzyme alterations",
+       "evidence_type": "quote",
+       "event_id": "491",
+       "field": "description",
+       "quote": "the occurrence of a placental form of glutathione-S-transferase (GSTP+)",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 description identifies AHF as clones marked by gamma-glutamyltranspeptidase (GGT), placental glutathione transferase, and other enzyme markers",
+       "evidence_type": "quote",
+       "event_id": "1171",
+       "field": "description",
+       "quote": "clones including those positive for gamma-glutamyltranspeptidase (GGT), placental glutathione transferase and negative for APTase and glucose-6-phosphase",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events describe growth of altered hepatic foci (AHF) as clonal, premalignant precursors to liver tumors in rodents",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 491 invokes the Moolgavkar-Venzon-Knudson model for focal growth",
+       "evidence_type": "quote",
+       "event_id": "491",
+       "field": "measurement_method",
+       "quote": "Growth of foci appears to follow the Moolgavkar-Venzon-Knudson model of initiation and promotion.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 also references Moolgavkar and related clonal expansion models",
+       "evidence_type": "quote",
+       "event_id": "1171",
+       "field": "description",
+       "quote": "Mathematical models of clonal formation were developed soon after suffered from non-identifiability of parameters (Moolgavkar & Lubeck 2003",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 491 is at organ level (liver); Event 1171 is at cellular level with both hepatocyte and liver ontology terms \u2014 both anchor to the liver as the biological compartment measured",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 has organ term: liver and cell term: hepatocyte",
+       "evidence_type": "cache_fact",
+       "fact_id": "F14",
+       "status": "valid"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "774"
+     ],
+     "versus": [
+      "491",
+      "1171"
+     ],
+     "verdict": "no_contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "unknown",
+      "role_mismatch": "pass",
+      "applicability_disjoint": "pass",
+      "direction_mismatch": "pass",
+      "different_object_or_process": "unknown"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 774 is at cellular level (F6); Event 491 is at organ level (F2); Event 1171 is at cellular level (F13) \u2014 the level mismatch between 774 and 491 exists but also exists between 491 and 1171 which are judged same_state, so this discrepancy alone does not indicate a distinct biological state",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 491 is at organ level",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 is at cellular level",
+       "evidence_type": "cache_fact",
+       "fact_id": "F13",
+       "status": "valid"
+      },
+      {
+       "claim": "All three events (491, 774, 1171) are Key Events (not Adverse Outcomes) in their respective AOPs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 774 is a Key Event in AOPs 107, 117, 118",
+       "evidence_type": "cache_fact",
+       "fact_id": "F9",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 is a Key Event in AOP 37",
+       "evidence_type": "cache_fact",
+       "fact_id": "F15",
+       "status": "valid"
+      },
+      {
+       "claim": "No role mismatch: all three events are Key Events",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 774 cell term is hepatocyte (liver); Event 491 organ term is liver; Event 1171 has both hepatocyte and liver \u2014 no disjoint taxonomy or organ context",
+       "evidence_type": "cache_fact",
+       "fact_id": "F7",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 491 organ term is liver",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 774 title is 'Increase, Preneoplastic foci (hepatocytes)'; Event 491 title is 'Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)'; Event 1171 title is 'Increase, Clonal Expansion of Altered Hepatic Foci' \u2014 all indicate an increase/expansion, no opposing directionality",
+       "evidence_type": "cache_fact",
+       "fact_id": "F5",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1171 title includes 'Increase'",
+       "evidence_type": "cache_fact",
+       "fact_id": "F12",
+       "status": "valid"
+      },
+      {
+       "claim": "'Preneoplastic foci (hepatocytes)' in event 774 and 'Altered Hepatic Foci' in events 491/1171 may refer to the same biological entity \u2014 preneoplastic foci in liver and AHF are widely used as synonymous terms in rodent hepatocarcinogenesis literature",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "No grounded evidence from documents or facts contradicts the equivalence of 774 with 491/1171; the unknown tests reflect absence of content in event 774 (F8), not contradicting evidence",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [
+    "491",
+    "774",
+    "1171"
+   ],
+   "excluded": [],
+   "recommendation": "merge",
+   "merge_strategy": "consolidate content",
+   "content_sources": {
+    "491": {
+     "description_chars": 1247,
+     "measurement_method_chars": 449
+    },
+    "774": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
+    },
+    "1171": {
+     "description_chars": 2975,
+     "measurement_method_chars": 233
+    }
+   },
+   "keeper": null,
+   "proposed_title": "Increase, Clonal Expansion of Preneoplastic/Altered Hepatic Foci (Hepatocytes)",
+   "suggested_comment": "491+774+1171 can be merged",
+   "evidence_profile": {
+    "quote": 7,
+    "cache_fact": 13,
+    "domain_knowledge": 5,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -328,7 +556,164 @@
      ]
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "same_state",
+      "claims": [
+       {
+        "claim": "Event 491 measurement method quantifies AHF as 'number of AHF in a volume of liver' and 'volume fraction of the liver occupied by AHF'",
+        "evidence_type": "quote",
+        "event_id": "491",
+        "field": "description",
+        "quote": "The growth and occurrence of foci are expressed as the number of AHF in a volume of liver, possibly the entire liver, and the volume fraction of the liver occupied by AHF."
+       },
+       {
+        "claim": "Event 1171 measurement method quantifies clonal expansion of AHF as 'number of foci per volume of liver tissue or volume fraction of the liver'",
+        "evidence_type": "quote",
+        "event_id": "1171",
+        "field": "measurement_method",
+        "quote": "Clonal expansion of altered hepatic foci is measure histologically as changes in the number of foci per volume of liver tissue or volume fraction of the liver"
+       },
+       {
+        "claim": "Both events measure the same observable (number of foci per liver volume and volume fraction) in the same compartment (liver)",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 491 uses quantitative stereology as the measurement approach",
+        "evidence_type": "quote",
+        "event_id": "491",
+        "field": "measurement_method",
+        "quote": "Quantitative stereology has been used to quantify the growth of AHF."
+       },
+       {
+        "claim": "Event 1171 uses histological measurement of foci per volume, consistent with stereological approaches used in Event 491",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 491 description identifies AHF as precursors to liver tumors marked by GSTP+ and enzyme alterations",
+        "evidence_type": "quote",
+        "event_id": "491",
+        "field": "description",
+        "quote": "the occurrence of a placental form of glutathione-S-transferase (GSTP+)"
+       },
+       {
+        "claim": "Event 1171 description identifies AHF as clones marked by gamma-glutamyltranspeptidase (GGT), placental glutathione transferase, and other enzyme markers",
+        "evidence_type": "quote",
+        "event_id": "1171",
+        "field": "description",
+        "quote": "clones including those positive for gamma-glutamyltranspeptidase (GGT), placental glutathione transferase and negative for APTase and glucose-6-phosphase"
+       },
+       {
+        "claim": "Both events describe growth of altered hepatic foci (AHF) as clonal, premalignant precursors to liver tumors in rodents",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 491 invokes the Moolgavkar-Venzon-Knudson model for focal growth",
+        "evidence_type": "quote",
+        "event_id": "491",
+        "field": "measurement_method",
+        "quote": "Growth of foci appears to follow the Moolgavkar-Venzon-Knudson model of initiation and promotion."
+       },
+       {
+        "claim": "Event 1171 also references Moolgavkar and related clonal expansion models",
+        "evidence_type": "quote",
+        "event_id": "1171",
+        "field": "description",
+        "quote": "Mathematical models of clonal formation were developed soon after suffered from non-identifiability of parameters (Moolgavkar & Lubeck 2003"
+       },
+       {
+        "claim": "Event 491 is at organ level (liver); Event 1171 is at cellular level with both hepatocyte and liver ontology terms \u2014 both anchor to the liver as the biological compartment measured",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 1171 has organ term: liver and cell term: hepatocyte",
+        "evidence_type": "cache_fact",
+        "fact_id": "F14"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "no_contradiction",
+      "checklist": {
+       "level_mismatch": "unknown",
+       "role_mismatch": "pass",
+       "applicability_disjoint": "pass",
+       "direction_mismatch": "pass",
+       "different_object_or_process": "unknown"
+      },
+      "claims": [
+       {
+        "claim": "Event 774 is at cellular level (F6); Event 491 is at organ level (F2); Event 1171 is at cellular level (F13) \u2014 the level mismatch between 774 and 491 exists but also exists between 491 and 1171 which are judged same_state, so this discrepancy alone does not indicate a distinct biological state",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Event 491 is at organ level",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 1171 is at cellular level",
+        "evidence_type": "cache_fact",
+        "fact_id": "F13"
+       },
+       {
+        "claim": "All three events (491, 774, 1171) are Key Events (not Adverse Outcomes) in their respective AOPs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Event 774 is a Key Event in AOPs 107, 117, 118",
+        "evidence_type": "cache_fact",
+        "fact_id": "F9"
+       },
+       {
+        "claim": "Event 1171 is a Key Event in AOP 37",
+        "evidence_type": "cache_fact",
+        "fact_id": "F15"
+       },
+       {
+        "claim": "No role mismatch: all three events are Key Events",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 774 cell term is hepatocyte (liver); Event 491 organ term is liver; Event 1171 has both hepatocyte and liver \u2014 no disjoint taxonomy or organ context",
+        "evidence_type": "cache_fact",
+        "fact_id": "F7"
+       },
+       {
+        "claim": "Event 491 organ term is liver",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "Event 774 title is 'Increase, Preneoplastic foci (hepatocytes)'; Event 491 title is 'Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)'; Event 1171 title is 'Increase, Clonal Expansion of Altered Hepatic Foci' \u2014 all indicate an increase/expansion, no opposing directionality",
+        "evidence_type": "cache_fact",
+        "fact_id": "F5"
+       },
+       {
+        "claim": "Event 1171 title includes 'Increase'",
+        "evidence_type": "cache_fact",
+        "fact_id": "F12"
+       },
+       {
+        "claim": "'Preneoplastic foci (hepatocytes)' in event 774 and 'Altered Hepatic Foci' in events 491/1171 may refer to the same biological entity \u2014 preneoplastic foci in liver and AHF are widely used as synonymous terms in rodent hepatocarcinogenesis literature",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "No grounded evidence from documents or facts contradicts the equivalence of 774 with 491/1171; the unknown tests reflect absence of content in event 774 (F8), not contradicting evidence",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       }
+      ]
+     }
+    ],
+    "proposed_title": "Increase, Clonal Expansion of Preneoplastic/Altered Hepatic Foci (Hepatocytes)"
+   }
   },
   {
    "family_id": "1493+1496+2097+2132",

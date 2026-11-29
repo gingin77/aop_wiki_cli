@@ -378,10 +378,12 @@ def build_prompt(family: dict, profiles: dict[str, dict],
 # ---------------------------------------------------------------------------
 
 def _normalize_ws(text: str) -> str:
-    # The wiki fields hold raw HTML, so entities must be decoded before the
-    # substring check: a model quoting "(ΔΨm)" against a source holding
-    # "(&Delta;&Psi;m)" is quoting faithfully.
-    return re.sub(r"\s+", " ", html.unescape(text)).strip().lower()
+    # The wiki fields hold raw HTML, so the substring check must compare
+    # rendered text: tags are stripped (they interleave mid-sentence and
+    # even mid-word, e.g. "phos<span ...>phase") and entities decoded (a
+    # model quoting "(ΔΨm)" against "(&Delta;&Psi;m)" quotes faithfully).
+    # Tags go first: a literal '<' in prose is stored as &lt; and survives.
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", text))).strip().lower()
 
 
 def validate_claims(answer: dict, profiles: dict[str, dict],

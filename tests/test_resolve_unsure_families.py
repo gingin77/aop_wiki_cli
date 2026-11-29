@@ -114,6 +114,20 @@ def test_validate_claims_decodes_html_entities():
     assert validate_claims(answer, profiles, set())[0]["status"] == "valid"
 
 
+def test_validate_claims_strips_interleaved_markup():
+    # Wiki HTML interrupts sentences and even words with inline tags; a
+    # model quoting the rendered text must validate (491-family false
+    # positive: "glucose-6-phos<span ...>phase").
+    profiles = {"1": _profile(
+        "1", description='positive for <span style="x">GGT</span>, and '
+        'negative for glucose-6-phos<span style="y">phase (Pitot, 1990)</span>')}
+    answer = {"claims": [
+        {"claim": "a", "evidence_type": "quote", "event_id": "1",
+         "field": "description",
+         "quote": "positive for GGT, and negative for glucose-6-phosphase"}]}
+    assert validate_claims(answer, profiles, set())[0]["status"] == "valid"
+
+
 def _response(verdicts, title="Merged title", extra_claims=None):
     return {"answers": [
         {"question_id": qid, "verdict": v,

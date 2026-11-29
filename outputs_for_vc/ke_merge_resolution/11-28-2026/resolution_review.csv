@@ -1,6 +1,6 @@
 family,recommendation,recommended_set,excluded,merge_strategy,keeper,content_sources,proposed_title,suggested_comment,expert_questions,flags,evidence_profile,question_verdicts
 1477+1545,merge,1477+1545,,consolidate content,1477,"1477: desc 958ch, method 382ch | 1545: desc 785ch, method 3140ch","Mitochondrial oxidative phosphorylation, decreased",1477+1545 can be merged,,,quote=10; cache_fact=4; domain_knowledge=3; voided=0,Q1[content_compare 1477+1545]: same_state
-491+774+1171,unresolved,,,,,,,,,no LLM response,,
+491+774+1171,merge,491+774+1171,,consolidate content,,"491: desc 1247ch, method 449ch | 774: desc 0ch, method 0ch | 1171: desc 2975ch, method 233ch","Increase, Clonal Expansion of Preneoplastic/Altered Hepatic Foci (Hepatocytes)",491+774+1171 can be merged,,no deterministic keeper: 491+774+1171 tie on integration score 6,quote=7; cache_fact=13; domain_knowledge=5; voided=0,Q1[content_compare 491+1171]: same_state | Q2[absorption 774]: no_contradiction
 1493+1496+2097+2132,unresolved,,,,,,,,,no LLM response,,
 334+378+719,unresolved,,,,,,,,,no LLM response,,
 347+856+1395,unresolved,,,,,,,,,no LLM response,,
