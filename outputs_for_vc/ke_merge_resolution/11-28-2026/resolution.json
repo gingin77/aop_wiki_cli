@@ -3929,12 +3929,304 @@
   },
   {
    "family_id": "531+970+1072",
-   "flags": [
-    "no LLM response"
-   ],
+   "flags": [],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "970"
+     ],
+     "versus": [
+      "531"
+     ],
+     "verdict": "no_contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "pass",
+      "role_mismatch": "pass",
+      "applicability_disjoint": "unknown",
+      "direction_mismatch": "pass",
+      "different_object_or_process": "fail"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 531 and Event 970 share the same level of biological organization: Cellular",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 970 level of biological organization is Cellular",
+       "evidence_type": "cache_fact",
+       "fact_id": "F15",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events are listed as KeyEvents (not AdverseOutcomes) in their respective AOPs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 970 is a KeyEvent in AOP 153",
+       "evidence_type": "cache_fact",
+       "fact_id": "F17",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 531 ontology includes pituitary gland and gonadotroph cell, providing organ/cell context",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 970 has no ontology annotations available to confirm or deny disjoint taxonomy/cell/organ context",
+       "evidence_type": "cache_fact",
+       "fact_id": "F16",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 531 title is 'Decreased, LH Surge' and Event 970 title is 'Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs'; both describe decreases, so directionality matches",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 970 title is 'Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs'",
+       "evidence_type": "cache_fact",
+       "fact_id": "F14",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 970 title names two distinct biological elements: 'Decreased LH release from Anterior Pituitary' (the downstream LH output) AND 'Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs' (an upstream receptor-level stimulus event); these are mechanistically distinct from each other and from an 'LH Surge'",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "An 'LH Surge' is a specific, temporally defined peak in LH secretion associated with the preovulatory phase, whereas 'LH release' is a broader term encompassing tonic and pulsatile LH secretion; these may not be identical biological states",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "'GnRH stimulation of Anterior Pituitary Gonadotrophs' is an upstream receptor-activation process, distinct from the downstream LH secretion event it produces; bundling them in one event title conflates two separable biological processes",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 531 description notes LH and FSH are secreted from the anterior pituitary in response to GnRH, confirming GnRH stimulation and LH release are described as cause and effect, not the same event",
+       "evidence_type": "quote",
+       "event_id": "531",
+       "field": "description",
+       "quote": "LH and FSH are secreted from the anterior pituitary gland in response to GnRH",
+       "status": "valid"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "1072"
+     ],
+     "versus": [
+      "531"
+     ],
+     "verdict": "no_contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "pass",
+      "role_mismatch": "pass",
+      "applicability_disjoint": "unknown",
+      "direction_mismatch": "pass",
+      "different_object_or_process": "unknown"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 531 level of biological organization is Cellular",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1072 level of biological organization is Cellular",
+       "evidence_type": "cache_fact",
+       "fact_id": "F20",
+       "status": "valid"
+      },
+      {
+       "claim": "Both Event 531 and Event 1072 are listed as KeyEvents in their respective AOPs, not as AdverseOutcomes",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1072 is a KeyEvent in AOP 168 and AOP 169",
+       "evidence_type": "cache_fact",
+       "fact_id": "F22",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 531 title is 'Decreased, LH Surge'; Event 1072 title is 'Decreased, LH Surge from anterior pituitary'; both describe a decrease in the LH surge",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1072 title is 'Decreased, LH Surge from anterior pituitary'",
+       "evidence_type": "cache_fact",
+       "fact_id": "F19",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 531 ontology specifies pituitary gland and gonadotroph as cell/organ context",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1072 title explicitly names 'anterior pituitary' as the organ context, consistent with Event 531's ontology annotation of pituitary gland",
+       "evidence_type": "cache_fact",
+       "fact_id": "F19",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1072 has no ontology annotations to confirm or deny disjoint taxonomy context",
+       "evidence_type": "cache_fact",
+       "fact_id": "F21",
+       "status": "valid"
+      },
+      {
+       "claim": "In AOP 566, Event 531 follows Decreased GnRH pulsatility/release (530) and leads to Impaired ovulation (1695), a pathway position structurally analogous to Event 1072 in AOPs 168/169",
+       "evidence_type": "cache_fact",
+       "fact_id": "F11",
+       "status": "valid"
+      },
+      {
+       "claim": "In AOP 168, Event 1072 follows Decreased GnRH pulsatility/release in hypothalamus (1071) and leads to interruption of Ovulation (1074), which is structurally equivalent to Event 531's position in AOP 566",
+       "evidence_type": "cache_fact",
+       "fact_id": "F23",
+       "status": "valid"
+      },
+      {
+       "claim": "Whether 'LH Surge' in Event 531 and 'LH Surge from anterior pituitary' in Event 1072 name the same biological state or whether the qualifier 'from anterior pituitary' introduces a meaningful distinction requires domain judgment; the pituitary is the standard origin of LH surges",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    },
+    {
+     "id": "Q3",
+     "kind": "aop_context",
+     "subjects": [
+      "531",
+      "970",
+      "1072"
+     ],
+     "versus": [],
+     "verdict": "insufficient_context",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 531 has wired (KER-supported) pathway position only in AOP 566, where it follows Event 530 and precedes Event 1695",
+       "evidence_type": "cache_fact",
+       "fact_id": "F11",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 531's presence in AOPs 73, 126, and 512 carries no pathway position because those AOPs have no KERs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 531's presence in AOPs 73, 126, and 512 carries no pathway position because those AOPs have no KERs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 531's presence in AOPs 73, 126, and 512 carries no pathway position because those AOPs have no KERs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 970's only home is AOP 153, which has no KERs; therefore Event 970 has no wired pathway position at all",
+       "evidence_type": "cache_fact",
+       "fact_id": "F17",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1072 has wired pathway positions in AOPs 168 and 169, following Event 1071 and preceding Events 1074 and 1075",
+       "evidence_type": "cache_fact",
+       "fact_id": "F23",
+       "status": "valid"
+      },
+      {
+       "claim": "In AOP 168, Event 1072 follows Decreased GnRH pulsatility/release in hypothalamus (1071), structurally mirroring Event 531 in AOP 566 which follows Decreased GnRH pulsatility/release (530)",
+       "evidence_type": "cache_fact",
+       "fact_id": "F28",
+       "status": "valid"
+      },
+      {
+       "claim": "In AOP 168, Event 1072 leads to interruption of ovulation (1074) and prolonged estrus cycle (1075), functionally comparable to Event 531 leading to Impaired ovulation (1695) in AOP 566",
+       "evidence_type": "cache_fact",
+       "fact_id": "F24",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 970 is structurally a weak precedent because its only AOP home has no KERs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F17",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 531 and 1072 occupy analogous wired positions (downstream of decreased GnRH, upstream of impaired ovulation), but Event 970 provides no wired context to compare, making a three-way interchangeability verdict impossible",
+       "evidence_type": "cache_fact",
+       "fact_id": "F12",
+       "status": "valid"
+      }
+     ]
+    }
+   ],
+   "position": "Events 531 and 1072 describe the same biological state (a decreased preovulatory LH surge originating from the anterior pituitary) and occupy structurally equivalent wired positions in their AOPs (downstream of decreased GnRH, upstream of impaired ovulation), supporting merging under the title 'Decreased, LH Surge from anterior pituitary'; Event 970 cannot be merged into this group without human expert review because its title conflates two distinct mechanistic steps (decreased GnRH stimulation and decreased LH release) into a single event, its only AOP home carries no pathway position, and it has no descriptive content to resolve the ambiguity.",
+   "recommended_set": [
+    "531",
+    "970",
+    "1072"
+   ],
+   "excluded": [],
+   "recommendation": "merge",
+   "merge_strategy": "absorb into 531",
+   "content_sources": {
+    "531": {
+     "description_chars": 1574,
+     "measurement_method_chars": 1748
+    },
+    "970": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
+    },
+    "1072": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
+    }
+   },
+   "keeper": "531",
+   "proposed_title": "Decreased, LH Surge from anterior pituitary",
+   "suggested_comment": "531+970+1072 can be merged",
+   "evidence_profile": {
+    "quote": 1,
+    "cache_fact": 29,
+    "domain_knowledge": 4,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -3967,16 +4259,317 @@
      "versus": []
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "no_contradiction",
+      "checklist": {
+       "level_mismatch": "pass",
+       "role_mismatch": "pass",
+       "applicability_disjoint": "unknown",
+       "direction_mismatch": "pass",
+       "different_object_or_process": "fail"
+      },
+      "claims": [
+       {
+        "claim": "Event 531 and Event 970 share the same level of biological organization: Cellular",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 970 level of biological organization is Cellular",
+        "evidence_type": "cache_fact",
+        "fact_id": "F15"
+       },
+       {
+        "claim": "Both events are listed as KeyEvents (not AdverseOutcomes) in their respective AOPs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Event 970 is a KeyEvent in AOP 153",
+        "evidence_type": "cache_fact",
+        "fact_id": "F17"
+       },
+       {
+        "claim": "Event 531 ontology includes pituitary gland and gonadotroph cell, providing organ/cell context",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "Event 970 has no ontology annotations available to confirm or deny disjoint taxonomy/cell/organ context",
+        "evidence_type": "cache_fact",
+        "fact_id": "F16"
+       },
+       {
+        "claim": "Event 531 title is 'Decreased, LH Surge' and Event 970 title is 'Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs'; both describe decreases, so directionality matches",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 970 title is 'Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs'",
+        "evidence_type": "cache_fact",
+        "fact_id": "F14"
+       },
+       {
+        "claim": "Event 970 title names two distinct biological elements: 'Decreased LH release from Anterior Pituitary' (the downstream LH output) AND 'Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs' (an upstream receptor-level stimulus event); these are mechanistically distinct from each other and from an 'LH Surge'",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "An 'LH Surge' is a specific, temporally defined peak in LH secretion associated with the preovulatory phase, whereas 'LH release' is a broader term encompassing tonic and pulsatile LH secretion; these may not be identical biological states",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "'GnRH stimulation of Anterior Pituitary Gonadotrophs' is an upstream receptor-activation process, distinct from the downstream LH secretion event it produces; bundling them in one event title conflates two separable biological processes",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 531 description notes LH and FSH are secreted from the anterior pituitary in response to GnRH, confirming GnRH stimulation and LH release are described as cause and effect, not the same event",
+        "evidence_type": "quote",
+        "event_id": "531",
+        "field": "description",
+        "quote": "LH and FSH are secreted from the anterior pituitary gland in response to GnRH"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "no_contradiction",
+      "checklist": {
+       "level_mismatch": "pass",
+       "role_mismatch": "pass",
+       "applicability_disjoint": "unknown",
+       "direction_mismatch": "pass",
+       "different_object_or_process": "unknown"
+      },
+      "claims": [
+       {
+        "claim": "Event 531 level of biological organization is Cellular",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 1072 level of biological organization is Cellular",
+        "evidence_type": "cache_fact",
+        "fact_id": "F20"
+       },
+       {
+        "claim": "Both Event 531 and Event 1072 are listed as KeyEvents in their respective AOPs, not as AdverseOutcomes",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "Event 1072 is a KeyEvent in AOP 168 and AOP 169",
+        "evidence_type": "cache_fact",
+        "fact_id": "F22"
+       },
+       {
+        "claim": "Event 531 title is 'Decreased, LH Surge'; Event 1072 title is 'Decreased, LH Surge from anterior pituitary'; both describe a decrease in the LH surge",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 1072 title is 'Decreased, LH Surge from anterior pituitary'",
+        "evidence_type": "cache_fact",
+        "fact_id": "F19"
+       },
+       {
+        "claim": "Event 531 ontology specifies pituitary gland and gonadotroph as cell/organ context",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "Event 1072 title explicitly names 'anterior pituitary' as the organ context, consistent with Event 531's ontology annotation of pituitary gland",
+        "evidence_type": "cache_fact",
+        "fact_id": "F19"
+       },
+       {
+        "claim": "Event 1072 has no ontology annotations to confirm or deny disjoint taxonomy context",
+        "evidence_type": "cache_fact",
+        "fact_id": "F21"
+       },
+       {
+        "claim": "In AOP 566, Event 531 follows Decreased GnRH pulsatility/release (530) and leads to Impaired ovulation (1695), a pathway position structurally analogous to Event 1072 in AOPs 168/169",
+        "evidence_type": "cache_fact",
+        "fact_id": "F11"
+       },
+       {
+        "claim": "In AOP 168, Event 1072 follows Decreased GnRH pulsatility/release in hypothalamus (1071) and leads to interruption of Ovulation (1074), which is structurally equivalent to Event 531's position in AOP 566",
+        "evidence_type": "cache_fact",
+        "fact_id": "F23"
+       },
+       {
+        "claim": "Whether 'LH Surge' in Event 531 and 'LH Surge from anterior pituitary' in Event 1072 name the same biological state or whether the qualifier 'from anterior pituitary' introduces a meaningful distinction requires domain judgment; the pituitary is the standard origin of LH surges",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     },
+     {
+      "question_id": "Q3",
+      "verdict": "insufficient_context",
+      "claims": [
+       {
+        "claim": "Event 531 has wired (KER-supported) pathway position only in AOP 566, where it follows Event 530 and precedes Event 1695",
+        "evidence_type": "cache_fact",
+        "fact_id": "F11"
+       },
+       {
+        "claim": "Event 531's presence in AOPs 73, 126, and 512 carries no pathway position because those AOPs have no KERs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Event 531's presence in AOPs 73, 126, and 512 carries no pathway position because those AOPs have no KERs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Event 531's presence in AOPs 73, 126, and 512 carries no pathway position because those AOPs have no KERs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Event 970's only home is AOP 153, which has no KERs; therefore Event 970 has no wired pathway position at all",
+        "evidence_type": "cache_fact",
+        "fact_id": "F17"
+       },
+       {
+        "claim": "Event 1072 has wired pathway positions in AOPs 168 and 169, following Event 1071 and preceding Events 1074 and 1075",
+        "evidence_type": "cache_fact",
+        "fact_id": "F23"
+       },
+       {
+        "claim": "In AOP 168, Event 1072 follows Decreased GnRH pulsatility/release in hypothalamus (1071), structurally mirroring Event 531 in AOP 566 which follows Decreased GnRH pulsatility/release (530)",
+        "evidence_type": "cache_fact",
+        "fact_id": "F28"
+       },
+       {
+        "claim": "In AOP 168, Event 1072 leads to interruption of ovulation (1074) and prolonged estrus cycle (1075), functionally comparable to Event 531 leading to Impaired ovulation (1695) in AOP 566",
+        "evidence_type": "cache_fact",
+        "fact_id": "F24"
+       },
+       {
+        "claim": "Event 970 is structurally a weak precedent because its only AOP home has no KERs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F17"
+       },
+       {
+        "claim": "Events 531 and 1072 occupy analogous wired positions (downstream of decreased GnRH, upstream of impaired ovulation), but Event 970 provides no wired context to compare, making a three-way interchangeability verdict impossible",
+        "evidence_type": "cache_fact",
+        "fact_id": "F12"
+       }
+      ]
+     }
+    ],
+    "proposed_title": "Decreased, LH Surge from anterior pituitary",
+    "position": "Events 531 and 1072 describe the same biological state (a decreased preovulatory LH surge originating from the anterior pituitary) and occupy structurally equivalent wired positions in their AOPs (downstream of decreased GnRH, upstream of impaired ovulation), supporting merging under the title 'Decreased, LH Surge from anterior pituitary'; Event 970 cannot be merged into this group without human expert review because its title conflates two distinct mechanistic steps (decreased GnRH stimulation and decreased LH release) into a single event, its only AOP home carries no pathway position, and it has no descriptive content to resolve the ambiguity."
+   }
   },
   {
    "family_id": "2106+2116",
-   "flags": [
-    "no LLM response"
-   ],
+   "flags": [],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "aop_context",
+     "subjects": [
+      "2106",
+      "2116"
+     ],
+     "versus": [],
+     "verdict": "insufficient_context",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Every AOP in which Event 2106 appears has zero KERs, meaning 2106 carries no wired pathway position.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Every AOP in which Event 2106 appears has zero KERs, meaning 2106 carries no wired pathway position (AOP 605).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Every AOP in which Event 2106 appears has zero KERs, meaning 2106 carries no wired pathway position (AOP 608).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Every AOP in which Event 2116 appears has zero KERs, meaning 2116 carries no wired pathway position.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F13",
+       "status": "valid"
+      },
+      {
+       "claim": "Every AOP in which Event 2116 appears has zero KERs, meaning 2116 carries no wired pathway position (AOP 488).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F15",
+       "status": "valid"
+      },
+      {
+       "claim": "Every AOP in which Event 2116 appears has zero KERs, meaning 2116 carries no wired pathway position (AOP 489).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F17",
+       "status": "valid"
+      },
+      {
+       "claim": "Neither event has a description or measurement method in the wiki, so no internal documentation distinguishes them.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "Neither event has a description or measurement method in the wiki (2116).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F12",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events share the same level of biological organisation (Cellular).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events share the same level of biological organisation (Cellular) \u2014 confirmed for 2116.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F11",
+       "status": "valid"
+      },
+      {
+       "claim": "Without KERs, no upstream or downstream neighbors are recorded for either event, so equivalence or distinction of pathway role cannot be established from wired evidence.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "'Maturation' and 'differentiation' of oligodendrocytes are related but potentially distinct biological stages; whether these titles denote the same measurable state requires expert judgment and primary literature review.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    }
+   ],
+   "position": "Because every hosting AOP for both Event 2106 and Event 2116 contains zero Key Event Relationships, neither event has any wired pathway context (upstream triggers, downstream consequences, or neighboring nodes), and neither has a wiki description or measurement method; the structural evidence is therefore too thin to determine whether these events are interchangeable nodes or deliberately distinguished stages of oligodendrocyte development, and the decision must be routed to a domain expert who can assess primary literature on oligodendrocyte maturation versus differentiation.",
+   "recommended_set": [],
+   "excluded": [
+    "2106",
+    "2116"
+   ],
+   "recommendation": "no_merge",
+   "evidence_profile": {
+    "quote": 0,
+    "cache_fact": 10,
+    "domain_knowledge": 2,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -3988,7 +4581,78 @@
      "versus": []
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "insufficient_context",
+      "direction": null,
+      "checklist": null,
+      "claims": [
+       {
+        "claim": "Every AOP in which Event 2106 appears has zero KERs, meaning 2106 carries no wired pathway position.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Every AOP in which Event 2106 appears has zero KERs, meaning 2106 carries no wired pathway position (AOP 605).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Every AOP in which Event 2106 appears has zero KERs, meaning 2106 carries no wired pathway position (AOP 608).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Every AOP in which Event 2116 appears has zero KERs, meaning 2116 carries no wired pathway position.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F13"
+       },
+       {
+        "claim": "Every AOP in which Event 2116 appears has zero KERs, meaning 2116 carries no wired pathway position (AOP 488).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F15"
+       },
+       {
+        "claim": "Every AOP in which Event 2116 appears has zero KERs, meaning 2116 carries no wired pathway position (AOP 489).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F17"
+       },
+       {
+        "claim": "Neither event has a description or measurement method in the wiki, so no internal documentation distinguishes them.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "Neither event has a description or measurement method in the wiki (2116).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F12"
+       },
+       {
+        "claim": "Both events share the same level of biological organisation (Cellular).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Both events share the same level of biological organisation (Cellular) \u2014 confirmed for 2116.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F11"
+       },
+       {
+        "claim": "Without KERs, no upstream or downstream neighbors are recorded for either event, so equivalence or distinction of pathway role cannot be established from wired evidence.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "'Maturation' and 'differentiation' of oligodendrocytes are related but potentially distinct biological stages; whether these titles denote the same measurable state requires expert judgment and primary literature review.",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     }
+    ],
+    "proposed_title": null,
+    "position": "Because every hosting AOP for both Event 2106 and Event 2116 contains zero Key Event Relationships, neither event has any wired pathway context (upstream triggers, downstream consequences, or neighboring nodes), and neither has a wiki description or measurement method; the structural evidence is therefore too thin to determine whether these events are interchangeable nodes or deliberately distinguished stages of oligodendrocyte development, and the decision must be routed to a domain expert who can assess primary literature on oligodendrocyte maturation versus differentiation."
+   }
   }
  ]
 }
