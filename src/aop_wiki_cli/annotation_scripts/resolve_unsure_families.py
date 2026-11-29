@@ -77,9 +77,12 @@ OUTPUT_ROOT = Path("outputs_for_vc/ke_merge_resolution")
 MAX_TOKENS = 4000
 # Bumped whenever the prompt's decision rules change, so every record says
 # which rules its saved answer was produced under. 1: annotations (level,
-# role, ontology terms) were checklist tests. 2: content decides;
-# annotations are flagged after the decision, never weighed in it.
-PROMPT_VERSION = 2
+# role, ontology terms) were checklist tests that could exclude a member.
+# 2: content-only wording (superseded). 3: content leads; structured
+# annotations (level, event components, cell / organ / taxonomy terms,
+# AOP role) are supporting evidence, but a difference in them alone does
+# not keep events apart — it is flagged for the curator instead.
+PROMPT_VERSION = 3
 
 RESOLUTION_CSV_COLUMNS = [
     "family", "recommendation", "position", "recommended_set", "excluded",
@@ -220,14 +223,15 @@ def build_fact_table(profiles: list[dict], family: dict,
         facts.append(f"Event {eid} title: \"{p['title']}\"")
         if p["level"]:
             facts.append(f"Event {eid} level of biological organization "
-                         f"(annotation, context only): {p['level']}")
+                         f"(structured annotation): {p['level']}")
         terms = "; ".join(filter(None, [
             f"cell term: {p['cell_term']}" if p["cell_term"] else "",
             f"organ term: {p['organ_term']}" if p["organ_term"] else "",
             f"taxonomy: {', '.join(p['taxonomy_terms'])}" if p["taxonomy_terms"] else "",
+            f"event components: {'; '.join(p['components'])}" if p.get("components") else "",
         ]))
         if terms:
-            facts.append(f"Event {eid} ontology annotations (context only) — {terms}")
+            facts.append(f"Event {eid} structured annotations — {terms}")
         if not p["documented"]:
             facts.append(f"Event {eid} has no description and no measurement "
                          "method in the wiki (absence of content, not evidence "
@@ -328,9 +332,8 @@ def frame_questions(family: dict, profiles: dict[str, dict]) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 _ABSORPTION_CHECKLIST = """\
-Answer each test pass / fail / unknown, each with its evidence. Both tests
-read CONTENT (titles, descriptions, measurement methods) — never the
-annotations (level, AOP role, ontology terms):
+Answer each test pass / fail / unknown, each with its evidence. Judge both
+tests from the titles, descriptions and measurement methods:
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
@@ -414,12 +417,14 @@ Respond with ONLY a JSON object:
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
 
-What decides: the events' titles, descriptions and measurement methods.
-Annotations — level of biological organization, AOP role (KeyEvent /
-AdverseOutcome), cell / organ / taxonomy terms — are often assigned quickly
-and are NOT evidence of sameness or difference. Never base a verdict on
-them; the pipeline checks them separately and flags any that deviate from
-the merge for the curator.
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The structured annotations in the FACTS table — level
+of biological organization, event components, cell / organ / taxonomy
+terms, AOP role — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

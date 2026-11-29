@@ -761,9 +761,17 @@ def test_prompt_states_that_content_decides():
     qs = frame_questions(fam, profiles)
     facts = build_fact_table(list(profiles.values()), fam, None, False)
     prompt = build_prompt(fam, profiles, facts, qs)
-    assert "NOT evidence of sameness or difference" in prompt
+    assert "an annotation difference by itself is not a reason" in prompt
     assert "level_mismatch" not in prompt
-    assert "(annotation, context only)" in " ".join(f["text"] for f in facts)
+    assert "(structured annotation)" in " ".join(f["text"] for f in facts)
+
+
+def test_event_components_reach_the_facts_table():
+    p = _profile("1", "d")
+    p["components"] = ["increased preneoplasia / abnormal cell mass"]
+    facts = build_fact_table([p], _family("1"), None, False)
+    assert any("event components: increased preneoplasia / abnormal cell mass"
+               in f["text"] for f in facts)
 
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):
