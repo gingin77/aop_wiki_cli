@@ -284,6 +284,33 @@ def test_write_outputs_accumulates_across_partial_runs(tmp_path):
         ("1+2", "merge"), ("3+4", "unresolved"), ("5+6", "unresolved")]
 
 
+def test_broader_narrower_routes_to_expert_and_blocks_backdoor_admission():
+    # Core pair 1+2 came back broader_narrower; the empty member 3 absorbed
+    # "versus" them. The pair must NOT be admitted through that back door,
+    # and the nesting question goes to the curator.
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d"),
+                "3": _profile("3")}
+    fam = _family("1+2+3")
+    qs = frame_questions(fam, profiles)
+    resp = _response({"Q1": "broader_narrower", "Q2": "no_contradiction"})
+    resp["answers"][0]["direction"] = "1 narrower than 2"
+    rec = synthesize(fam, qs, resp, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+    assert rec["recommended_set"] == []
+    assert any("policy decision" in q and "1 narrower than 2" in q
+               for q in rec["expert_questions"])
+
+
+def test_merge_without_proposed_title_is_flagged():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d")}
+    fam = _family("1+2")
+    qs = frame_questions(fam, profiles)
+    rec = synthesize(fam, qs, _response({"Q1": "same_state"}, title=None),
+                     profiles, {"F1"}, [])
+    assert rec["recommendation"] == "merge"
+    assert any("without a proposed title" in f for f in rec["flags"])
+
+
 def test_exclusion_reasons_summarize_verdict_and_failed_tests():
     from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
         exclusion_reasons,

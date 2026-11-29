@@ -480,9 +480,20 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
                if isinstance(a, dict)}
     merged: set[str] = set()
     excluded: set[str] = set()
+    # Members whose own question did NOT affirm sameness: they must not be
+    # admitted through the back door of another question's comparison
+    # targets (an absorption answered "versus" them).
+    unaffirmed: set[str] = set()
     needs_expert = False
-    yes_core = next((q["versus"] for q in questions
-                     if q["versus"] and q["kind"] != "aop_context"), None)
+    # The approved core comes from the family's inherited yes verdicts —
+    # never inferred from question shape, since open families' absorption
+    # questions also carry a "versus" (their content anchor, not a core).
+    yes_core = None
+    for v in family.get("inherited_verdicts", []):
+        members = v["set_id"].split("+")
+        if v["verdict"] == "yes" and set(members) <= set(pool):
+            if yes_core is None or len(members) > len(yes_core):
+                yes_core = _sorted_ids(members)
 
     for q in questions:
         a = answers.get(q["id"])
@@ -527,10 +538,22 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
             merged.update(q["versus"])
         elif verdict in _NEGATIVE:
             excluded.update(q["subjects"])
+        elif verdict == "broader_narrower":
+            # Folding a narrower event into a broader one is the curator's
+            # policy decision, never inferred: the subjects are neither
+            # admitted nor asserted distinct — the question goes to her.
+            unaffirmed.update(q["subjects"])
+            needs_expert = True
+            record["expert_questions"].append(
+                f"[{q['id']} {'+'.join(q['subjects'])}] broader_narrower"
+                + (f" ({a.get('direction')})" if a.get("direction") else "")
+                + " — folding a narrower event into a broader one is a"
+                " policy decision for the curator")
 
     # An aop_context question covering the whole pool corroborates; it only
     # merges on its own when no other question touched the members.
     merged -= excluded
+    merged -= unaffirmed
     if yes_core:
         merged.update(yes_core)
     if _violates(merged, constraints):
@@ -585,6 +608,9 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
         else:
             record["keeper"] = ranked[0]
         record["proposed_title"] = response.get("proposed_title")
+        if not _text(record["proposed_title"]):
+            record["flags"].append(
+                "merge recommended without a proposed title")
         record["suggested_comment"] = suggest_comment(
             record["recommended_set"], record["excluded"])
 

@@ -1144,7 +1144,8 @@
   {
    "family_id": "334+378+719",
    "flags": [
-    "Q2: 1 claim(s) voided by the validator"
+    "Q2: 1 claim(s) voided by the validator",
+    "merge recommended without a proposed title"
    ],
    "expert_questions": [],
    "question_results": [
@@ -1527,12 +1528,214 @@
   },
   {
    "family_id": "347+856+1395",
-   "flags": [
-    "no LLM response"
+   "flags": [],
+   "expert_questions": [
+    "[Q1 856+1395] broader_narrower (856 narrower than 1395) \u2014 folding a narrower event into a broader one is a policy decision for the curator"
    ],
-   "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "856",
+      "1395"
+     ],
+     "versus": [],
+     "verdict": "broader_narrower",
+     "direction": "856 narrower than 1395",
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 856 measurement method uses histopathological examination in lifetime cancer bioassays to detect tumors",
+       "evidence_type": "quote",
+       "event_id": "856",
+       "field": "measurement_method",
+       "quote": "Histopathological examination is a necessary part of lifetime cancer bioassays. This type of examination is used to detect tumors.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1395 measurement method in animal models uses histological examination following the standard two-year rodent bioassay",
+       "evidence_type": "quote",
+       "event_id": "1395",
+       "field": "measurement_method",
+       "quote": "In animal models, the presence of HCA and HCC are measured histologically following the standard two-year rodent bioassay, which is conducted according to OECD Test Guideline 451 (OECD 2009).",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1395 measurement method also includes human clinical detection via CT scan, biopsy and pathological examination, which Event 856 does not mention",
+       "evidence_type": "quote",
+       "event_id": "1395",
+       "field": "measurement_method",
+       "quote": "In humans, liver cancer is detected by abdominal CT scan followed by biopsy and pathological examination.",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events measure the same biological observable (liver tumor formation) in the same compartment (liver/hepatobiliary system) using histopathology as the core method",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 856 describes hepatocellular adenomas/carcinomas AND cholangiocarcinomas (bile duct tumors), thus explicitly including bile duct tumors",
+       "evidence_type": "quote",
+       "event_id": "856",
+       "field": "description",
+       "quote": "hepatocellular adenomas/carcinomas and cholangiocarcinomas develop",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1395 description focuses on hepatocellular carcinoma and hepatocellular adenoma, with no explicit mention of cholangiocarcinoma/bile duct tumors",
+       "evidence_type": "quote",
+       "event_id": "1395",
+       "field": "description",
+       "quote": "Hepatocellular carcinoma (HCC) is a primary cancer of the hepatocytes that is typically a progression from the benign hepatocellular adenoma (HCA).",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 856 is scoped to rodent/AhR-activation context and 30-week duration, making it a subset of Event 1395 which covers liver cancer more broadly including human context and multiple etiologies",
+       "evidence_type": "quote",
+       "event_id": "856",
+       "field": "description",
+       "quote": "If AHR activation is sustained for a period of more than 30 weeks or 30% of a rat's lifespan, hepatocellular adenomas/carcinomas and cholangiocarcinomas develop.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1395 covers multiple etiologies including viral hepatitis, alcoholism, obesity, and chemical exposure, while Event 856 is restricted to AhR-activation context",
+       "evidence_type": "quote",
+       "event_id": "1395",
+       "field": "description",
+       "quote": "The most common risk factor for developing hepatocellular carcinoma is chronic liver injury and inflammation (caused by persistent infection, fatty liver disease, or chemical exposure).",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 856 organ ontology is hepatobiliary system, encompassing liver and bile ducts, while Event 1395 organ ontology is liver only",
+       "evidence_type": "cache_fact",
+       "fact_id": "F7",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1395 organ ontology is liver",
+       "evidence_type": "cache_fact",
+       "fact_id": "F11",
+       "status": "valid"
+      },
+      {
+       "claim": "The hepatobiliary system (Event 856) is a broader anatomical scope than liver alone (Event 1395), meaning 856's tumor scope (including bile duct tumors) is not fully contained within 1395's scope (hepatocellular tumors); however, 1395's broader etiological and species scope makes 856 the narrower event overall in terms of applicability",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "347"
+     ],
+     "versus": [
+      "856",
+      "1395"
+     ],
+     "verdict": "no_contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "fail",
+      "role_mismatch": "fail",
+      "applicability_disjoint": "pass",
+      "direction_mismatch": "pass",
+      "different_object_or_process": "pass"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 347 is at level Individual, while Events 856 and 1395 are at level Organ \u2014 this is a level mismatch",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 856 is at level Organ",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1395 is at level Organ",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "A level difference between Individual and Organ may reflect different granularity of annotation rather than a different biological state for a tumor adverse outcome, so this does not constitute a definitive contradiction",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 347 has the AOP role of KeyEvent (not AdverseOutcome), while Events 856 and 1395 are both AdverseOutcomes \u2014 this is a role mismatch",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 856 is an AdverseOutcome",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1395 is an AdverseOutcome",
+       "evidence_type": "cache_fact",
+       "fact_id": "F12",
+       "status": "valid"
+      },
+      {
+       "claim": "A liver tumor formation event can legitimately serve as a KeyEvent in one AOP and an AdverseOutcome in another depending on AOP framing; role difference alone is not a biological contradiction",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 347 title is 'Formation, Liver tumor'; Event 856 title is 'Formation, Hepatocellular and Bile duct tumors'; Event 1395 title is 'Liver Cancer' \u2014 all name formation/presence of malignant or neoplastic lesions in the liver, with no opposite directionality",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 856 title names the same directional process (formation) as Event 347",
+       "evidence_type": "cache_fact",
+       "fact_id": "F5",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1395 title 'Liver Cancer' refers to the same biological end-state as 'Formation, Liver tumor' and 'Formation, Hepatocellular and Bile duct tumors'",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "No applicability disjointness is evident: all three events concern liver neoplasia in mammalian (rodent/human) models",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 347 has no description or measurement method, so no content contradicts the comparison events",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [],
+   "excluded": [
+    "856",
+    "1395"
+   ],
+   "recommendation": "needs_expert_review",
+   "evidence_profile": {
+    "quote": 7,
+    "cache_fact": 11,
+    "domain_knowledge": 6,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -1555,16 +1758,289 @@
      ]
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "broader_narrower",
+      "direction": "856 narrower than 1395",
+      "checklist": null,
+      "claims": [
+       {
+        "claim": "Event 856 measurement method uses histopathological examination in lifetime cancer bioassays to detect tumors",
+        "evidence_type": "quote",
+        "event_id": "856",
+        "field": "measurement_method",
+        "quote": "Histopathological examination is a necessary part of lifetime cancer bioassays. This type of examination is used to detect tumors."
+       },
+       {
+        "claim": "Event 1395 measurement method in animal models uses histological examination following the standard two-year rodent bioassay",
+        "evidence_type": "quote",
+        "event_id": "1395",
+        "field": "measurement_method",
+        "quote": "In animal models, the presence of HCA and HCC are measured histologically following the standard two-year rodent bioassay, which is conducted according to OECD Test Guideline 451 (OECD 2009)."
+       },
+       {
+        "claim": "Event 1395 measurement method also includes human clinical detection via CT scan, biopsy and pathological examination, which Event 856 does not mention",
+        "evidence_type": "quote",
+        "event_id": "1395",
+        "field": "measurement_method",
+        "quote": "In humans, liver cancer is detected by abdominal CT scan followed by biopsy and pathological examination."
+       },
+       {
+        "claim": "Both events measure the same biological observable (liver tumor formation) in the same compartment (liver/hepatobiliary system) using histopathology as the core method",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 856 describes hepatocellular adenomas/carcinomas AND cholangiocarcinomas (bile duct tumors), thus explicitly including bile duct tumors",
+        "evidence_type": "quote",
+        "event_id": "856",
+        "field": "description",
+        "quote": "hepatocellular adenomas/carcinomas and cholangiocarcinomas develop"
+       },
+       {
+        "claim": "Event 1395 description focuses on hepatocellular carcinoma and hepatocellular adenoma, with no explicit mention of cholangiocarcinoma/bile duct tumors",
+        "evidence_type": "quote",
+        "event_id": "1395",
+        "field": "description",
+        "quote": "Hepatocellular carcinoma (HCC) is a primary cancer of the hepatocytes that is typically a progression from the benign hepatocellular adenoma (HCA)."
+       },
+       {
+        "claim": "Event 856 is scoped to rodent/AhR-activation context and 30-week duration, making it a subset of Event 1395 which covers liver cancer more broadly including human context and multiple etiologies",
+        "evidence_type": "quote",
+        "event_id": "856",
+        "field": "description",
+        "quote": "If AHR activation is sustained for a period of more than 30 weeks or 30% of a rat's lifespan, hepatocellular adenomas/carcinomas and cholangiocarcinomas develop."
+       },
+       {
+        "claim": "Event 1395 covers multiple etiologies including viral hepatitis, alcoholism, obesity, and chemical exposure, while Event 856 is restricted to AhR-activation context",
+        "evidence_type": "quote",
+        "event_id": "1395",
+        "field": "description",
+        "quote": "The most common risk factor for developing hepatocellular carcinoma is chronic liver injury and inflammation (caused by persistent infection, fatty liver disease, or chemical exposure)."
+       },
+       {
+        "claim": "Event 856 organ ontology is hepatobiliary system, encompassing liver and bile ducts, while Event 1395 organ ontology is liver only",
+        "evidence_type": "cache_fact",
+        "fact_id": "F7"
+       },
+       {
+        "claim": "Event 1395 organ ontology is liver",
+        "evidence_type": "cache_fact",
+        "fact_id": "F11"
+       },
+       {
+        "claim": "The hepatobiliary system (Event 856) is a broader anatomical scope than liver alone (Event 1395), meaning 856's tumor scope (including bile duct tumors) is not fully contained within 1395's scope (hepatocellular tumors); however, 1395's broader etiological and species scope makes 856 the narrower event overall in terms of applicability",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "no_contradiction",
+      "checklist": {
+       "level_mismatch": "fail",
+       "role_mismatch": "fail",
+       "applicability_disjoint": "pass",
+       "direction_mismatch": "pass",
+       "different_object_or_process": "pass"
+      },
+      "claims": [
+       {
+        "claim": "Event 347 is at level Individual, while Events 856 and 1395 are at level Organ \u2014 this is a level mismatch",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 856 is at level Organ",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Event 1395 is at level Organ",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "A level difference between Individual and Organ may reflect different granularity of annotation rather than a different biological state for a tumor adverse outcome, so this does not constitute a definitive contradiction",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 347 has the AOP role of KeyEvent (not AdverseOutcome), while Events 856 and 1395 are both AdverseOutcomes \u2014 this is a role mismatch",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Event 856 is an AdverseOutcome",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Event 1395 is an AdverseOutcome",
+        "evidence_type": "cache_fact",
+        "fact_id": "F12"
+       },
+       {
+        "claim": "A liver tumor formation event can legitimately serve as a KeyEvent in one AOP and an AdverseOutcome in another depending on AOP framing; role difference alone is not a biological contradiction",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 347 title is 'Formation, Liver tumor'; Event 856 title is 'Formation, Hepatocellular and Bile duct tumors'; Event 1395 title is 'Liver Cancer' \u2014 all name formation/presence of malignant or neoplastic lesions in the liver, with no opposite directionality",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 856 title names the same directional process (formation) as Event 347",
+        "evidence_type": "cache_fact",
+        "fact_id": "F5"
+       },
+       {
+        "claim": "Event 1395 title 'Liver Cancer' refers to the same biological end-state as 'Formation, Liver tumor' and 'Formation, Hepatocellular and Bile duct tumors'",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "No applicability disjointness is evident: all three events concern liver neoplasia in mammalian (rodent/human) models",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 347 has no description or measurement method, so no content contradicts the comparison events",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       }
+      ]
+     }
+    ],
+    "proposed_title": "Formation, Liver Tumors (Hepatocellular and Biliary)"
+   }
   },
   {
    "family_id": "442+679+997",
-   "flags": [
-    "no LLM response"
-   ],
+   "flags": [],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "aop_context",
+     "subjects": [
+      "442",
+      "679",
+      "997"
+     ],
+     "versus": [],
+     "verdict": "insufficient_context",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 442 has no description and no measurement method, so its biological content cannot be assessed from the wiki record alone.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 679 has no description and no measurement method, so its biological content cannot be assessed from the wiki record alone.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F15",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 997 has no description and no measurement method, so its biological content cannot be assessed from the wiki record alone.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F21",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 442 is wired as an AdverseOutcome in AOP 496, following event 78 (Reduction, Cumulative fecundity and spawning).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 442 is wired as an AdverseOutcome in AOP 549, also following event 78 (Reduction, Cumulative fecundity and spawning).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F11",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 442 is wired as an AdverseOutcome in AOP 435, following event 1863 (Decrease, Reproduction).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F5",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 679 is wired as an AdverseOutcome in AOP 309, following event 1696 (Decrease of egg production and cumulative fecundity).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F17",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 997 is wired as an AdverseOutcome in AOP 396, following both event 1550 (Deposition of Ionizing Energy) and event 1696 (Decrease of egg production and cumulative fecundity).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F23",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 997 is wired as an AdverseOutcome in AOP 396, following event 1696 (Decrease of egg production and cumulative fecundity), the same upstream neighbor shared with Event 679 in AOP 309.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F24",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 442, 679, and 997 all sit at the population level of biological organization as terminal AdverseOutcomes.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 442, 679, and 997 all sit at the population level of biological organization as terminal AdverseOutcomes.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F14",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 442, 679, and 997 all sit at the population level of biological organization as terminal AdverseOutcomes.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F20",
+       "status": "valid"
+      },
+      {
+       "claim": "The titles 'Decreased, Population trajectory' (442), 'Decline, Population trajectory' (679), and 'Decreased, Population size' (997) differ in the measured object ('trajectory' vs 'size'), which may reflect a deliberate conceptual distinction between a dynamic rate-of-change metric and a static abundance metric, but cannot be confirmed without descriptions.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Events 442 and 679 share the same measured object ('Population trajectory') and differ only in the verb ('Decreased' vs 'Decline'), suggesting they may be synonymous editorial variants rather than biologically distinct states, but absence of descriptions prevents confirmation.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "The partial overlap of upstream neighbors (event 1696 feeds both 679 in AOP 309 and 997 in AOP 396) is consistent with interchangeability between 679 and 997 but does not prove it, since AOP context alone cannot substitute for missing event-level descriptions.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F16",
+       "status": "valid"
+      },
+      {
+       "claim": "Without descriptions or measurement methods for any of the three events, AOP wiring context alone is insufficient to render a confident verdict of interchangeable or distinct_usage.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [],
+   "excluded": [
+    "442",
+    "679",
+    "997"
+   ],
+   "recommendation": "no_merge",
+   "evidence_profile": {
+    "quote": 0,
+    "cache_fact": 13,
+    "domain_knowledge": 3,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -1577,16 +2053,299 @@
      "versus": []
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "insufficient_context",
+      "direction": null,
+      "checklist": null,
+      "claims": [
+       {
+        "claim": "Event 442 has no description and no measurement method, so its biological content cannot be assessed from the wiki record alone.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "Event 679 has no description and no measurement method, so its biological content cannot be assessed from the wiki record alone.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F15"
+       },
+       {
+        "claim": "Event 997 has no description and no measurement method, so its biological content cannot be assessed from the wiki record alone.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F21"
+       },
+       {
+        "claim": "Event 442 is wired as an AdverseOutcome in AOP 496, following event 78 (Reduction, Cumulative fecundity and spawning).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Event 442 is wired as an AdverseOutcome in AOP 549, also following event 78 (Reduction, Cumulative fecundity and spawning).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F11"
+       },
+       {
+        "claim": "Event 442 is wired as an AdverseOutcome in AOP 435, following event 1863 (Decrease, Reproduction).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F5"
+       },
+       {
+        "claim": "Event 679 is wired as an AdverseOutcome in AOP 309, following event 1696 (Decrease of egg production and cumulative fecundity).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F17"
+       },
+       {
+        "claim": "Event 997 is wired as an AdverseOutcome in AOP 396, following both event 1550 (Deposition of Ionizing Energy) and event 1696 (Decrease of egg production and cumulative fecundity).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F23"
+       },
+       {
+        "claim": "Event 997 is wired as an AdverseOutcome in AOP 396, following event 1696 (Decrease of egg production and cumulative fecundity), the same upstream neighbor shared with Event 679 in AOP 309.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F24"
+       },
+       {
+        "claim": "Events 442, 679, and 997 all sit at the population level of biological organization as terminal AdverseOutcomes.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Events 442, 679, and 997 all sit at the population level of biological organization as terminal AdverseOutcomes.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F14"
+       },
+       {
+        "claim": "Events 442, 679, and 997 all sit at the population level of biological organization as terminal AdverseOutcomes.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F20"
+       },
+       {
+        "claim": "The titles 'Decreased, Population trajectory' (442), 'Decline, Population trajectory' (679), and 'Decreased, Population size' (997) differ in the measured object ('trajectory' vs 'size'), which may reflect a deliberate conceptual distinction between a dynamic rate-of-change metric and a static abundance metric, but cannot be confirmed without descriptions.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Events 442 and 679 share the same measured object ('Population trajectory') and differ only in the verb ('Decreased' vs 'Decline'), suggesting they may be synonymous editorial variants rather than biologically distinct states, but absence of descriptions prevents confirmation.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "The partial overlap of upstream neighbors (event 1696 feeds both 679 in AOP 309 and 997 in AOP 396) is consistent with interchangeability between 679 and 997 but does not prove it, since AOP context alone cannot substitute for missing event-level descriptions.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F16"
+       },
+       {
+        "claim": "Without descriptions or measurement methods for any of the three events, AOP wiring context alone is insufficient to render a confident verdict of interchangeable or distinct_usage.",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     }
+    ],
+    "proposed_title": null
+   }
   },
   {
    "family_id": "1291+1393+1549",
-   "flags": [
-    "no LLM response"
+   "flags": [],
+   "expert_questions": [
+    "[Q1 1393+1549] broader_narrower (1393 narrower than 1549) \u2014 folding a narrower event into a broader one is a policy decision for the curator"
    ],
-   "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "1393",
+      "1549"
+     ],
+     "versus": [],
+     "verdict": "broader_narrower",
+     "direction": "1393 narrower than 1549",
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 1393 measurement methods focus on hepatocyte-level cell death assays (LDH leakage, trypan blue, caspase activation, TUNEL, MTT) and serum markers of hepatocyte injury (ALT, AST)",
+       "evidence_type": "quote",
+       "event_id": "1393",
+       "field": "measurement_method",
+       "quote": "Lactate dehydrogenase (LDH) leakage. LDH leakage is a measure of necrotic cell death",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1549 measurement methods include ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP, imaging scans (ultrasound, CT, MRI), and biopsy \u2014 a substantially broader set covering multiple types of liver injury beyond hepatocyte death",
+       "evidence_type": "quote",
+       "event_id": "1549",
+       "field": "measurement_method",
+       "quote": "Indicators of liver injury include: Levels of: ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1549 measurement methods include imaging and biopsy not present in Event 1393",
+       "evidence_type": "quote",
+       "event_id": "1549",
+       "field": "measurement_method",
+       "quote": "Imaging scans\n\n\u00b7 Ultrasound\n\n\u00b7 CT\n\n\u00b7 MRI\n\n\u00b7 Biopsy",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1393 description restricts itself to mechanisms of hepatocyte cell death (apoptosis, necrosis, necroptosis) and focuses on the hepatocyte as the cellular unit",
+       "evidence_type": "quote",
+       "event_id": "1393",
+       "field": "description",
+       "quote": "Hepatotoxicity occurs through three main mechanisms: apoptosis, necrosis, and necroptosis.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1549 description explicitly covers four distinct types of liver injury (hepatocellular, cholestatic, infiltrative, autoimmune), encompassing injury to bile ducts and other hepatic compartments beyond hepatocytes",
+       "evidence_type": "quote",
+       "event_id": "1549",
+       "field": "description",
+       "quote": "4 types of liver injury are distinguished in patients",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1549 description includes cholestatic injury characterised by bile duct obstruction and elevated ALP/bilirubin, which is not addressed in Event 1393",
+       "evidence_type": "quote",
+       "event_id": "1549",
+       "field": "description",
+       "quote": "Choleostatic\n\n(= obstruction of the bile duct (bile cannot flow from liver to duodenum))",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1393 is annotated at cellular level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1549 is annotated at organ level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1393 cell-type annotation is specifically hepatocyte, while Event 1549 covers the whole liver organ",
+       "evidence_type": "cache_fact",
+       "fact_id": "F7",
+       "status": "valid"
+      },
+      {
+       "claim": "Hepatocytotoxicity (death of hepatocytes) is a subset of the observable states encompassed by Liver Injury, which includes cholestatic, infiltrative and autoimmune injury not mediated by hepatocyte death; both are states of the same kind of observable (liver/hepatic damage) rather than causally coupled upstream-downstream events at different pathway nodes",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "1291"
+     ],
+     "versus": [
+      "1393",
+      "1549"
+     ],
+     "verdict": "no_contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "fail",
+      "role_mismatch": "fail",
+      "applicability_disjoint": "pass",
+      "direction_mismatch": "pass",
+      "different_object_or_process": "pass"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 1291 is annotated at Cellular level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1393 is annotated at Cellular level, matching Event 1291",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1549 is annotated at Organ level, differing from Event 1291's Cellular level \u2014 but this difference alone does not prove distinct states; it triggers further checking",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "level_mismatch test: Event 1291 (Cellular) vs Event 1549 (Organ) differ in level; Event 1291 (Cellular) vs Event 1393 (Cellular) match \u2014 partial mismatch across the comparison pair, verdict recorded as fail to flag for human review",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1291 serves as an AdverseOutcome in AOP 209",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1393 serves as a KeyEvent (not AdverseOutcome) in AOP 220",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1549 serves as an AdverseOutcome in AOPs 273, 278, and 285",
+       "evidence_type": "cache_fact",
+       "fact_id": "F11",
+       "status": "valid"
+      },
+      {
+       "claim": "role_mismatch test: Event 1291 is AdverseOutcome; Event 1393 is KeyEvent; Event 1549 is AdverseOutcome \u2014 Event 1393's role differs from both 1291 and 1549, flagged as fail for human review",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "applicability_disjoint test: all three events concern the liver and are applicable to any organism with a liver; no disjoint taxonomy or organ context is stated \u2014 pass",
+       "evidence_type": "quote",
+       "event_id": "1393",
+       "field": "description",
+       "quote": "Hepatotoxicity can occur in any species that has a liver.",
+       "status": "valid"
+      },
+      {
+       "claim": "direction_mismatch test: titles 'Hepatotoxicity', 'Hepatocytotoxicity', 'Liver Injury' all indicate damage/injury to the liver with no opposing directionality \u2014 pass",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "different_object_or_process test: 'Hepatotoxicity', 'Hepatocytotoxicity', and 'Liver Injury' all name toxic or injurious states of the liver/hepatocytes; whether 'Hepatotoxicity' is synonymous with 'Hepatocytotoxicity' or 'Liver Injury' requires domain adjudication",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "No document content exists for Event 1291 that would affirmatively contradict alignment with either comparison event",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [],
+   "excluded": [
+    "1393",
+    "1549"
+   ],
+   "recommendation": "needs_expert_review",
+   "evidence_profile": {
+    "quote": 7,
+    "cache_fact": 13,
+    "domain_knowledge": 2,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -1609,7 +2368,154 @@
      ]
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "broader_narrower",
+      "direction": "1393 narrower than 1549",
+      "checklist": null,
+      "claims": [
+       {
+        "claim": "Event 1393 measurement methods focus on hepatocyte-level cell death assays (LDH leakage, trypan blue, caspase activation, TUNEL, MTT) and serum markers of hepatocyte injury (ALT, AST)",
+        "evidence_type": "quote",
+        "event_id": "1393",
+        "field": "measurement_method",
+        "quote": "Lactate dehydrogenase (LDH) leakage. LDH leakage is a measure of necrotic cell death"
+       },
+       {
+        "claim": "Event 1549 measurement methods include ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP, imaging scans (ultrasound, CT, MRI), and biopsy \u2014 a substantially broader set covering multiple types of liver injury beyond hepatocyte death",
+        "evidence_type": "quote",
+        "event_id": "1549",
+        "field": "measurement_method",
+        "quote": "Indicators of liver injury include: Levels of: ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP"
+       },
+       {
+        "claim": "Event 1549 measurement methods include imaging and biopsy not present in Event 1393",
+        "evidence_type": "quote",
+        "event_id": "1549",
+        "field": "measurement_method",
+        "quote": "Imaging scans\n\n\u00b7 Ultrasound\n\n\u00b7 CT\n\n\u00b7 MRI\n\n\u00b7 Biopsy"
+       },
+       {
+        "claim": "Event 1393 description restricts itself to mechanisms of hepatocyte cell death (apoptosis, necrosis, necroptosis) and focuses on the hepatocyte as the cellular unit",
+        "evidence_type": "quote",
+        "event_id": "1393",
+        "field": "description",
+        "quote": "Hepatotoxicity occurs through three main mechanisms: apoptosis, necrosis, and necroptosis."
+       },
+       {
+        "claim": "Event 1549 description explicitly covers four distinct types of liver injury (hepatocellular, cholestatic, infiltrative, autoimmune), encompassing injury to bile ducts and other hepatic compartments beyond hepatocytes",
+        "evidence_type": "quote",
+        "event_id": "1549",
+        "field": "description",
+        "quote": "4 types of liver injury are distinguished in patients"
+       },
+       {
+        "claim": "Event 1549 description includes cholestatic injury characterised by bile duct obstruction and elevated ALP/bilirubin, which is not addressed in Event 1393",
+        "evidence_type": "quote",
+        "event_id": "1549",
+        "field": "description",
+        "quote": "Choleostatic\n\n(= obstruction of the bile duct (bile cannot flow from liver to duodenum))"
+       },
+       {
+        "claim": "Event 1393 is annotated at cellular level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Event 1549 is annotated at organ level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "Event 1393 cell-type annotation is specifically hepatocyte, while Event 1549 covers the whole liver organ",
+        "evidence_type": "cache_fact",
+        "fact_id": "F7"
+       },
+       {
+        "claim": "Hepatocytotoxicity (death of hepatocytes) is a subset of the observable states encompassed by Liver Injury, which includes cholestatic, infiltrative and autoimmune injury not mediated by hepatocyte death; both are states of the same kind of observable (liver/hepatic damage) rather than causally coupled upstream-downstream events at different pathway nodes",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "no_contradiction",
+      "checklist": {
+       "level_mismatch": "fail",
+       "role_mismatch": "fail",
+       "applicability_disjoint": "pass",
+       "direction_mismatch": "pass",
+       "different_object_or_process": "pass"
+      },
+      "claims": [
+       {
+        "claim": "Event 1291 is annotated at Cellular level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 1393 is annotated at Cellular level, matching Event 1291",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Event 1549 is annotated at Organ level, differing from Event 1291's Cellular level \u2014 but this difference alone does not prove distinct states; it triggers further checking",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "level_mismatch test: Event 1291 (Cellular) vs Event 1549 (Organ) differ in level; Event 1291 (Cellular) vs Event 1393 (Cellular) match \u2014 partial mismatch across the comparison pair, verdict recorded as fail to flag for human review",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 1291 serves as an AdverseOutcome in AOP 209",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Event 1393 serves as a KeyEvent (not AdverseOutcome) in AOP 220",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Event 1549 serves as an AdverseOutcome in AOPs 273, 278, and 285",
+        "evidence_type": "cache_fact",
+        "fact_id": "F11"
+       },
+       {
+        "claim": "role_mismatch test: Event 1291 is AdverseOutcome; Event 1393 is KeyEvent; Event 1549 is AdverseOutcome \u2014 Event 1393's role differs from both 1291 and 1549, flagged as fail for human review",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "applicability_disjoint test: all three events concern the liver and are applicable to any organism with a liver; no disjoint taxonomy or organ context is stated \u2014 pass",
+        "evidence_type": "quote",
+        "event_id": "1393",
+        "field": "description",
+        "quote": "Hepatotoxicity can occur in any species that has a liver."
+       },
+       {
+        "claim": "direction_mismatch test: titles 'Hepatotoxicity', 'Hepatocytotoxicity', 'Liver Injury' all indicate damage/injury to the liver with no opposing directionality \u2014 pass",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "different_object_or_process test: 'Hepatotoxicity', 'Hepatocytotoxicity', and 'Liver Injury' all name toxic or injurious states of the liver/hepatocytes; whether 'Hepatotoxicity' is synonymous with 'Hepatocytotoxicity' or 'Liver Injury' requires domain adjudication",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "No document content exists for Event 1291 that would affirmatively contradict alignment with either comparison event",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       }
+      ]
+     }
+    ],
+    "proposed_title": null
+   }
   },
   {
    "family_id": "672+681+685",
