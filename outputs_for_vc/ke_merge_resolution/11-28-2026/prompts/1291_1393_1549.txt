@@ -1,0 +1,202 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 1291: Hepatotoxicity
+(no description or measurement method in the wiki)
+
+### Event 1393: Hepatocytotoxicity
+[description]
+<p><strong>Taxonomic Applicability:</strong> Hepatotoxicity can occur in any species that has a liver.</p>
+
+<p><strong>Sex applicability:&nbsp;</strong>It can occur in both sexes</p>
+
+<p><strong>How it works:&nbsp;</strong>Hepatotoxicity occurs through three main mechanisms: apoptosis, necrosis, and necroptosis. (1) During programmed cell death, apoptotic cells are &lsquo;disassembled&rsquo; and cellular components &lsquo;bleb&rsquo; off as large vacuoles, which can be eliminated by phagocytosis. Apoptosis is activated via the extrinsic pathway (mediated through a death receptor, Tumor Necrosis Factor Receptor; TNFR) or intrinsic pathway (mediated through the mitochondria), each of which activate the caspase cascade (Riedl and Shi 2004). (2) Necrosis is an unregulated, accidental form of cell death that occurs when severe damage to cellular components causes the cell to die abruptly and spill its contents into the extracellular space.&nbsp; Released cellular components include damage-associated molecular patterns (DAMPs) that trigger an inflammatory response. (3) The third type of cell death is necroptosis, or programmed necrosis, which uses the same death receptor that is upstream to the extrinsic pathway of apoptosis, but signaling results in a necrotic outcome. The decision for TNFR to signal for apoptosis or necroptosis is thought to depend on the receptor protein kinases 1 and 3 (RIP1, RIP3), which are part of the protein complex that forms on the intra-cellular portion of the TNFR. Activation of caspase-8 cleaves the RIP1-RIP3 complex and favours apoptosis, whereas inhibition of caspase-8 favours the RIP1-RIP3 complex (called the &lsquo;necrosome&rsquo;). As per standard necrosis, necroptosis results in DAMP release, which triggers inflammation. Necroptosis has been reviewed (Vandenabeele, et al. 2010). Cell death mechanisms in the liver and in liver disease have also been reviewed (Eguchi, et al. 2014, Luedde, et al. 2014).</p>
+
+<p>The mitochondrial permeability transition (MPT) is an important process that leads to necrosis or apoptosis. When the mitogen activated protein kinase (MAPK) cascade is triggered (ASK1MKK4JNK), Bcl-2-associated X protein (Bax)&nbsp; is recruited to the outer mitochondrial membrane (Youle and Strasser 2008). Bax triggers the opening of the mitochondrial permeability transition pore (MTP), through which cytochrome c is released, which triggers the caspase cascade and apoptosis. Alternatively, when the MTP opens across the inner and outer mitochondrial membranes, mitochondrial swelling and decoupling of oxidative phosphorylation (i.e., loss of ATP generation) leads to cell death by necrosis (Pessayre, et al. 2010, Rasola and Bernardi 2007).</p>
+[measurement_method]
+<p><strong><em>In vivo (liver)</em>:</strong></p>
+
+<ul>
+	<li>Hematoxylin and eosin (H&amp;E)-stained liver sections can be examined by a pathologist for the presence of cytotoxicity;</li>
+	<li>Serum levels of alanine aminotransferase (ALT) can be used as an indicator of hepatotoxicity. Serum levels of aspartate aminotransferase (AST) can also be used; however, AST is considered to be less &lsquo;liver specific&rsquo; than ALT. Therefore, an AST/ALT ratio is often used. ALT and AST are typically measured using a commercial kit (e.g., from Sigma Aldrich or Roche); protocol: www.bio-protocol.org/e931;</li>
+	<li>Additional serum biomarkers of liver cell death have been reviewed in: (Eguchi, et al. 2014), and include: miRNAs (including mir-122), soluble death receptors (sTNFR, sTRAIL, sFas), microparticles (small vesicles released from dying cells), and other soluble proteins (including High mobility group box 1, HMGB1, and cleaved keratin 18, K18);</li>
+</ul>
+
+<p><strong><em>In vivo </em>or <em>in vitro</em>:</strong></p>
+
+<ul>
+	<li>Lactate dehydrogenase (LDH) leakage. LDH leakage is a measure of necrotic cell death,&nbsp;which can be detected using a colorimetric absorbance assay based on MTT reduction (Chan, et al. 2013).</li>
+	<li>Trypan Blue Exclusion. Trypan blue is a commercially available dye that only stains dead cells;</li>
+	<li>Apoptosis can be assayed by measuring caspase activation. There are a number of commercially available caspase assay kits:
+	<ul>
+		<li>The TUNEL assay is commonly used to measure DNA fragmentation that results from apoptotic signaling cascades (Lozano, et al. 2009)
+		<ul>
+			<li>This assay measures the presence of nicks in the DNA that are identified by terminal deoxynucleotidyl transferase or TdT, an enzyme that catalyzes the addition of dUTPs that are secondarily labeled with a marker;</li>
+		</ul>
+		</li>
+	</ul>
+	</li>
+	<li>In the MTT assay in which viable cells (with active metabolism) convert MTT into a purple compound (formazan), whereas dead cells remain colourless (Riss, et al. 2004);</li>
+	<li>Trypan blue assay: non &ndash;viable cells take-up trypan blue, whereas viable cells remain colourless (Strober 2015).</li>
+</ul>
+
+### Event 1549: Liver Injury
+[description]
+<p>Hepatic Injury after apoptosis.(Landesmann, 2016)</p>
+
+<p>Liver injury is the altered state of the liver wherein the normal homeostasis of all process in the liver are perturbed.</p>
+
+<p><br />
+&nbsp;</p>
+
+<p>4 types of liver injury are distinguished in patients:</p>
+
+<p>&nbsp;</p>
+
+<p><strong>Hepatocellular</strong></p>
+
+<p>(= acute hepatitis)</p>
+
+<p>Characteristics = elevation of serum transaminases (ALT+AST)</p>
+
+<p>&nbsp;</p>
+
+<p><strong>Choleostatic</strong></p>
+
+<p>(= obstruction of the bile duct (bile cannot flow from liver to duodenum))</p>
+
+<p>Characteristics =</p>
+
+<p>a) elevation in serum alkaline phosphatase (ALP) with normal or mild elevations in serum transaminases (ALT+AST)</p>
+
+<p>b) elevated bilirubin levels</p>
+
+<p>&nbsp;</p>
+
+<p><strong>Infiltrative</strong></p>
+
+<p>(= sarcoidosis, tuberculosis, liver abscess, metastatic malignancy)</p>
+
+<p>Characteristics =</p>
+
+<p>a) elevation in serum alkaline phosphatase with normal or mild elevations (less than five times normal) in serum transaminases</p>
+
+<p>b) no effects at bilirubin levels</p>
+
+<p>&nbsp;</p>
+
+<p><strong>Autoimmune</strong></p>
+
+<p>(= autoimmune disease against liver components)</p>
+
+<p>Characteristics = can present itself as hepatocellular when hepatocytes are target (= autoimmune hepatitis) or cholestatic when biliary ducts is the target (primary biliary cirrhosis)</p>
+
+<p>Drug induced liver injury mostly manifest itself as hepatocellular injury, cholestasis or a mixture of both. In a mixture hepatitis the amount of hepatocellular and cholestatic features vary per case.</p>
+
+<p>Biopsy results with mixed hepatitis is a combination of:</p>
+
+<p>Hepatocellular = liver cell necrosis, inflammation</p>
+
+<p>Choleostatic = bile stasis, portal inflammation, injury of bile ducts</p>
+
+<p>Patient with any kind of mixed hepatitis demonstrates the following symptoms:</p>
+
+<p>First symptoms = Fatigue, anorexia and nausea</p>
+
+<p>Later symptoms = jaundice (=skin and eye white become yellows/greenish) dark urine and pruritus (= sensitization of itch)</p>
+[measurement_method]
+<p>Indicators of liver injury include: Levels of: ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP</p>
+
+<p>(Guicciardi et al. 2013)</p>
+
+<p>&nbsp;</p>
+
+<p>Test in patients or in vivo(Gowda et al. 2009) (Musana et al. 2004):</p>
+
+<p>&middot; Biochemistry assays</p>
+
+<p style="margin-left: 40px;">&middot; Levels of: ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP,</p>
+
+<p>&middot; Imaging scans</p>
+
+<p style="margin-left: 40px;">&middot; Ultrasound</p>
+
+<p style="margin-left: 40px;">&middot; CT</p>
+
+<p style="margin-left: 40px;">&middot; MRI</p>
+
+<p>&middot; Biopsy</p>
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 1291 title: "Hepatotoxicity"
+F2. Event 1291 level of biological organization: Cellular
+F3. Event 1291 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F4. Event 1291 is a AdverseOutcome in AOP 209 ("Perturbation of cholesterol and glutathione homeostasis leading to hepatotoxicity: Integrated multi-OMICS approach for building AOP ")
+F5. Event 1393 title: "Hepatocytotoxicity"
+F6. Event 1393 level of biological organization: Cellular
+F7. Event 1393 ontology annotations — cell term: hepatocyte; organ term: liver
+F8. Event 1393 is a KeyEvent in AOP 220 ("Cyp2E1 Activation Leading to Liver Cancer")
+F9. Event 1549 title: "Liver Injury"
+F10. Event 1549 level of biological organization: Organ
+F11. Event 1549 is a AdverseOutcome in AOP 273 ("Mitochondrial complex inhibition leading to liver injury")
+F12. Event 1549 is a AdverseOutcome in AOP 278 ("IKK complex inhibition leading to liver injury")
+F13. Event 1549 is a AdverseOutcome in AOP 285 ("Inhibition of N-linked glycosylation leads to liver injury")
+
+## Questions
+
+Q1 [content_compare] Subject: 1393+1549
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions. Verdict: same_state | broader_narrower (give "direction") | distinct_state | insufficient_content.
+
+Q2 [absorption] Subject: 1291 versus 1393+1549
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

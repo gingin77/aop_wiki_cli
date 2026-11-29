@@ -1,0 +1,143 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 531: Decreased, LH Surge
+[description]
+<p style="text-align:justify">Some sections of the KE description were adapted from AOPs 309.</p>
+
+<p>Luteinizing hormone (LH), together with follicle-stimulating hormone (FSH,) is one of the glycoprotein hormones, called gonadotropins, that control gonadal functions interacting trough specific receptors.&nbsp; LH and FSH are secreted from the anterior pituitary gland in response to GnRH and play a complementary role in follicle development and ovulation. In many species, LH receptor (LHR) is primarily expressed in reproductive organs and functions coordinately to control steroidogenesis and ovulation. LHR is expressed primarily in the theca and granulosa cells of preovulatory ovarian follicles. In ovarian theca cells, LH through interaction with LHR, stimulates the secretion of androgens that are transferred to granulosa cells to be converted to oestradiol (E2) by aromatase. In granulosa cells, FSH stimulates the development of ovarian follicles, while LH action is involved in follicle development and maturation. LH regulates the expression of a variety of genes essential for ovulation which convert from cholesterol to pregnenolone resulting the synthesis of progesterone.&nbsp; In fish, the nuclear progesterone receptor, which is a member of the nuclear receptor transcription factor superfamily, has been suggested as an essential factor for LH-dependent ovulation. In conclusion, A deficiency in LH and FSH production or action (e.g., receptor activation) compromises gametogenesis and gonadal steroid production thereby reducing female fertility.</p>
+[measurement_method]
+<p><strong>(see also KE129)</strong></p>
+
+<ul>
+	<li>Circulating concentrations of gonadotropins in humans and common mammalian models (e.g., rodents, many livestock species) can be directly measured using either commercial or custom immunoassays (e.g., enzyme-linked immunosorbent assays, radioimmunoassay, etc.).</li>
+	<li>Similar immunoassay-based methods have been developed for quantifying gonadotropins in fish (e.g., (Govoroun et al., 1998; Amano et al., 2000; Kah et al., 1989; Prat et al., 1996)). However, at present, antibodies specific for distinguishing LH and FSH are only available for a limited number of species, primarily salmonids (Levavi-Sivan et al., 2010).</li>
+	<li>Expression of mRNAs coding for luteinizing hormone beta subunit (LHb) and follicle-stimulating hormone beta subunit (FSHb) tend to fluctuate in parallel in repeat-spawning fish and plasma concentrations LH and FSH in tilapia were also shown to fluctuate in parallel (reviewed in (Levavi-Sivan et al., 2010)). Consequently, the two gonadotropins are treated non-specifically for the purposes of the current key event.</li>
+	<li>For small fish species limited plasma volumes relative to the sensitivity of the available immunoassay methods may impose limits on the ability to measure this key event directly and reliably.</li>
+</ul>
+
+<p><strong>Pulsatile LH secretion</strong></p>
+
+<ul>
+	<li>urine LH ➔ immunoassay</li>
+	<li>serum LH ➔a time-resolved immunofluorometric assay (TRIFMA) (Bang 2017)</li>
+	<li>intermittent jugular vein or tail tip bleeding</li>
+	<li>in vivo GCaMP imaging (McQuillan, et al., 2019) &nbsp;</li>
+	<li>LbT2 cells is the major homologous cell line available for the study of FSH and LH synthesis and secretion ➔ELISA is used.</li>
+</ul>
+
+### Event 970: Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs
+(no description or measurement method in the wiki)
+
+### Event 1072: Decreased, LH Surge from anterior pituitary
+(no description or measurement method in the wiki)
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 531 title: "Decreased, LH Surge"
+F2. Event 531 level of biological organization: Cellular
+F3. Event 531 ontology annotations — cell term: gonadtroph; organ term: pituitary gland
+F4. Event 531 is a KeyEvent in AOP 73 ("Xenobiotic Inhibition of Dopamine-beta-Hydroxylase and subsequent reduced fecundity") — this AOP has no KERs, so the association carries no pathway position
+F5. AOP 73 development state — completion 21.05%; authors: <p>Tammy Stoker, U.S. EPA</p>
+F6. Event 531 is a KeyEvent in AOP 126 ("Alpha-noradrenergic antagonism leads to reduced fecundity via delayed ovulation") — this AOP has no KERs, so the association carries no pathway position
+F7. AOP 126 development state — completion 15.79%
+F8. Event 531 is a KeyEvent in AOP 512 ("Reduced availability of GnRH leading to uterine adenocarcinoma via increased estrogen availability at target organ level ") — this AOP has no KERs, so the association carries no pathway position
+F9. AOP 512 development state — completion 14.29%
+F10. Event 531 is a KeyEvent in AOP 566 ("Decreased, GnRH pulsatility/release leading to estradiol availability, increased via impaired ovulation")
+F11. In AOP 566, event 531 follows 530 (Decreased, GnRH pulsatility/release)
+F12. In AOP 566, event 531 leads to 1695 (Impaired ovulation)
+F13. AOP 566 development state — completion 71.43%; authors: <div>
+<p>Anna Lanzoni</p>
+
+<p>Martina Panzarea</p>
+</div>
+F14. Event 970 title: "Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs"
+F15. Event 970 level of biological organization: Cellular
+F16. Event 970 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F17. Event 970 is a KeyEvent in AOP 153 ("Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats") — this AOP has no KERs, so the association carries no pathway position
+F18. AOP 153 development state — completion 21.05%
+F19. Event 1072 title: "Decreased, LH Surge from anterior pituitary"
+F20. Event 1072 level of biological organization: Cellular
+F21. Event 1072 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F22. Event 1072 is a KeyEvent in AOP 168 ("GnRH pulse disruption leading to mammary adenomas and carcinomas in the SD rat.")
+F23. In AOP 168, event 1072 follows 1071 (Decreased, GnRH pulsatility/release in hypothalamus)
+F24. In AOP 168, event 1072 leads to 1074 (interruption, Ovulation)
+F25. In AOP 168, event 1072 leads to 1075 (prolonged, estrus cycle)
+F26. AOP 168 development state — completion 57.89%; authors: <p>Cancer AOP Workgroup. National Health and Environmental Effects Research Laboratory, Office of Research and Development, Integrated Systems Toxicology Division, US Environmental Protection Agency, 
+F27. Event 1072 is a KeyEvent in AOP 169 ("GnRH pulse disruption leading to pituitary adenomas and carcinomas in the SD rat.")
+F28. In AOP 169, event 1072 follows 1071 (Decreased, GnRH pulsatility/release in hypothalamus)
+F29. In AOP 169, event 1072 leads to 1074 (interruption, Ovulation)
+F30. In AOP 169, event 1072 leads to 1075 (prolonged, estrus cycle)
+F31. AOP 169 development state — completion 57.89%; authors: <p>Cancer AOP Workgroup. National Health and Environmental Effects Research Laboratory, Office of Research and Development, Integrated Systems Toxicology Division, US Environmental Protection Agency, 
+
+## Questions
+
+Q1 [absorption] Subject: 970 versus 531
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+Q2 [absorption] Subject: 1072 versus 531
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+Q3 [aop_context] Subject: 531+970+1072
+Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

@@ -1,0 +1,674 @@
+{
+ "metadata": {
+  "generated": "11-28-2026",
+  "mode": "prompts-only",
+  "model": null
+ },
+ "families": [
+  {
+   "family_id": "1477+1545",
+   "flags": [],
+   "expert_questions": [],
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "1477",
+      "1545"
+     ],
+     "versus": [],
+     "verdict": "same_state",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Both events are at the cellular level of biological organization.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events are at the cellular level of biological organization.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1477 measures mitochondrial membrane potential using potentiometric dyes such as JC-1 and rhodamine 123.",
+       "evidence_type": "quote",
+       "event_id": "1477",
+       "field": "measurement_method",
+       "quote": "The MMP can be studied with mitochondrial dyes (e.g. JC-1, rhodamine 123)",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1545 also measures mitochondrial membrane potential using potentiometric fluorescent probes.",
+       "evidence_type": "quote",
+       "event_id": "1545",
+       "field": "measurement_method",
+       "quote": "Changes in mitochondrial membrane potential (\u0394\u03a8m), assessed using potentiometric fluorescent probes, provide additional functional insight",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1477 measures oxygen consumption rate as a readout of oxidative phosphorylation.",
+       "evidence_type": "quote",
+       "event_id": "1477",
+       "field": "measurement_method",
+       "quote": "O2 consumption can now be finely measured using the Seahorse device from Agilent",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1545 also measures oxygen consumption rate via respirometry as a primary readout.",
+       "evidence_type": "quote",
+       "event_id": "1545",
+       "field": "measurement_method",
+       "quote": "oxygen consumption rates are measured in intact or permeabilized cells, tissues, or isolated mitochondria under controlled substrate and inhibitor conditions",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1477 uses extracellular lactate as an indirect measure of compensatory glycolysis during OXPHOS impairment.",
+       "evidence_type": "quote",
+       "event_id": "1477",
+       "field": "measurement_method",
+       "quote": "extracellular lactate reflects an increase in glycolytic rate (colorimetric assay) which can compensate for the low ATP production in the mitochondria",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1545 uses luciferase-based ATP assays and 31P NMR spectroscopy to measure ATP synthesis rates.",
+       "evidence_type": "quote",
+       "event_id": "1545",
+       "field": "measurement_method",
+       "quote": "Luciferase-based assays enable sensitive measurement of ATP production in real time or at defined endpoints",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events measure the same core observable: the rate of mitochondrial ATP production via the electron transport chain and ATP synthase, in the cellular compartment.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 1477 describes decreased OXPHOS as resulting from interference with the proton gradient, ROS, or loss of mitochondrial membrane integrity.",
+       "evidence_type": "quote",
+       "event_id": "1477",
+       "field": "description",
+       "quote": "When this chain is interrupted (e.g. interference by ROS, dissipation of the proton gradient, loss of integrity of the mitochondrial membranes), oxidative phosphorylation is decreased and ATP production by this means is impaired.",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1545 describes decreased OXPHOS as resulting from inhibition of ETC components, uncoupling, limited electron donors, oxygen limitation, or structural membrane damage.",
+       "evidence_type": "quote",
+       "event_id": "1545",
+       "field": "description",
+       "quote": "The decrease of OXPHOS can be due to the inhibition or impairment of one or more components of the ETC or ATP synthase, loss of membrane integrity leading to uncoupling of electron transport from proton translocation, limited availability of electron donors (e.g., NADH, FADH\u2082)",
+       "status": "valid"
+      },
+      {
+       "claim": "Both descriptions converge on the same downstream consequence: impaired proton motive force and reduced mitochondrial ATP synthesis.",
+       "evidence_type": "quote",
+       "event_id": "1477",
+       "field": "description",
+       "quote": "dissipation of the proton gradient results in a loss of the highly negative mitochondrial membrane potential (MMP) and a depletion of ATP",
+       "status": "valid"
+      },
+      {
+       "claim": "Both descriptions converge on the same downstream consequence: impaired proton motive force and reduced mitochondrial ATP synthesis.",
+       "evidence_type": "quote",
+       "event_id": "1545",
+       "field": "description",
+       "quote": "the ability of mitochondria to maintain proton motive force and to synthesize ATP is reduced",
+       "status": "valid"
+      },
+      {
+       "claim": "The difference in upstream cause enumeration between the two descriptions reflects editorial completeness rather than a distinct biological state.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 1545's additional measurement methods (BN-PAGE, enzyme activity assays, 31P NMR) are more comprehensive but measure sub-components of the same biological observable as Event 1477.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Both events appear in AOPs involving photosynthetic organisms (aquatic plants / plastoquinone inhibition), indicating overlapping biological scope.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events appear in AOPs involving photosynthetic organisms (aquatic plants / plastoquinone inhibition), indicating overlapping biological scope.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [
+    "1477",
+    "1545"
+   ],
+   "excluded": [],
+   "recommendation": "merge",
+   "merge_strategy": "consolidate content",
+   "content_sources": {
+    "1477": {
+     "description_chars": 958,
+     "measurement_method_chars": 382
+    },
+    "1545": {
+     "description_chars": 785,
+     "measurement_method_chars": 3140
+    }
+   },
+   "keeper": "1477",
+   "proposed_title": "Mitochondrial oxidative phosphorylation, decreased",
+   "suggested_comment": "1477+1545 can be merged",
+   "evidence_profile": {
+    "quote": 10,
+    "cache_fact": 4,
+    "domain_knowledge": 3,
+    "voided": 0
+   },
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "1477",
+      "1545"
+     ],
+     "versus": []
+    }
+   ],
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "same_state",
+      "direction": null,
+      "checklist": null,
+      "claims": [
+       {
+        "claim": "Both events are at the cellular level of biological organization.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Both events are at the cellular level of biological organization.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Event 1477 measures mitochondrial membrane potential using potentiometric dyes such as JC-1 and rhodamine 123.",
+        "evidence_type": "quote",
+        "event_id": "1477",
+        "field": "measurement_method",
+        "quote": "The MMP can be studied with mitochondrial dyes (e.g. JC-1, rhodamine 123)"
+       },
+       {
+        "claim": "Event 1545 also measures mitochondrial membrane potential using potentiometric fluorescent probes.",
+        "evidence_type": "quote",
+        "event_id": "1545",
+        "field": "measurement_method",
+        "quote": "Changes in mitochondrial membrane potential (\u0394\u03a8m), assessed using potentiometric fluorescent probes, provide additional functional insight"
+       },
+       {
+        "claim": "Event 1477 measures oxygen consumption rate as a readout of oxidative phosphorylation.",
+        "evidence_type": "quote",
+        "event_id": "1477",
+        "field": "measurement_method",
+        "quote": "O2 consumption can now be finely measured using the Seahorse device from Agilent"
+       },
+       {
+        "claim": "Event 1545 also measures oxygen consumption rate via respirometry as a primary readout.",
+        "evidence_type": "quote",
+        "event_id": "1545",
+        "field": "measurement_method",
+        "quote": "oxygen consumption rates are measured in intact or permeabilized cells, tissues, or isolated mitochondria under controlled substrate and inhibitor conditions"
+       },
+       {
+        "claim": "Event 1477 uses extracellular lactate as an indirect measure of compensatory glycolysis during OXPHOS impairment.",
+        "evidence_type": "quote",
+        "event_id": "1477",
+        "field": "measurement_method",
+        "quote": "extracellular lactate reflects an increase in glycolytic rate (colorimetric assay) which can compensate for the low ATP production in the mitochondria"
+       },
+       {
+        "claim": "Event 1545 uses luciferase-based ATP assays and 31P NMR spectroscopy to measure ATP synthesis rates.",
+        "evidence_type": "quote",
+        "event_id": "1545",
+        "field": "measurement_method",
+        "quote": "Luciferase-based assays enable sensitive measurement of ATP production in real time or at defined endpoints"
+       },
+       {
+        "claim": "Both events measure the same core observable: the rate of mitochondrial ATP production via the electron transport chain and ATP synthase, in the cellular compartment.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 1477 describes decreased OXPHOS as resulting from interference with the proton gradient, ROS, or loss of mitochondrial membrane integrity.",
+        "evidence_type": "quote",
+        "event_id": "1477",
+        "field": "description",
+        "quote": "When this chain is interrupted (e.g. interference by ROS, dissipation of the proton gradient, loss of integrity of the mitochondrial membranes), oxidative phosphorylation is decreased and ATP production by this means is impaired."
+       },
+       {
+        "claim": "Event 1545 describes decreased OXPHOS as resulting from inhibition of ETC components, uncoupling, limited electron donors, oxygen limitation, or structural membrane damage.",
+        "evidence_type": "quote",
+        "event_id": "1545",
+        "field": "description",
+        "quote": "The decrease of OXPHOS can be due to the inhibition or impairment of one or more components of the ETC or ATP synthase, loss of membrane integrity leading to uncoupling of electron transport from proton translocation, limited availability of electron donors (e.g., NADH, FADH\u2082)"
+       },
+       {
+        "claim": "Both descriptions converge on the same downstream consequence: impaired proton motive force and reduced mitochondrial ATP synthesis.",
+        "evidence_type": "quote",
+        "event_id": "1477",
+        "field": "description",
+        "quote": "dissipation of the proton gradient results in a loss of the highly negative mitochondrial membrane potential (MMP) and a depletion of ATP"
+       },
+       {
+        "claim": "Both descriptions converge on the same downstream consequence: impaired proton motive force and reduced mitochondrial ATP synthesis.",
+        "evidence_type": "quote",
+        "event_id": "1545",
+        "field": "description",
+        "quote": "the ability of mitochondria to maintain proton motive force and to synthesize ATP is reduced"
+       },
+       {
+        "claim": "The difference in upstream cause enumeration between the two descriptions reflects editorial completeness rather than a distinct biological state.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 1545's additional measurement methods (BN-PAGE, enzyme activity assays, 31P NMR) are more comprehensive but measure sub-components of the same biological observable as Event 1477.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Both events appear in AOPs involving photosynthetic organisms (aquatic plants / plastoquinone inhibition), indicating overlapping biological scope.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "Both events appear in AOPs involving photosynthetic organisms (aquatic plants / plastoquinone inhibition), indicating overlapping biological scope.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       }
+      ]
+     }
+    ],
+    "proposed_title": "Mitochondrial oxidative phosphorylation, decreased"
+   }
+  },
+  {
+   "family_id": "491+774+1171",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "491",
+      "1171"
+     ],
+     "versus": []
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "774"
+     ],
+     "versus": [
+      "491",
+      "1171"
+     ]
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "1493+1496+2097+2132",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "1493"
+     ],
+     "versus": [
+      "2097",
+      "2132"
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "content_compare",
+     "subjects": [
+      "1496"
+     ],
+     "versus": [
+      "2097",
+      "2132"
+     ]
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "334+378+719",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "334"
+     ],
+     "versus": [
+      "378"
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "719"
+     ],
+     "versus": [
+      "378"
+     ]
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "347+856+1395",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "856",
+      "1395"
+     ],
+     "versus": []
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "347"
+     ],
+     "versus": [
+      "856",
+      "1395"
+     ]
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "442+679+997",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "aop_context",
+     "subjects": [
+      "442",
+      "679",
+      "997"
+     ],
+     "versus": []
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "1291+1393+1549",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "1393",
+      "1549"
+     ],
+     "versus": []
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "1291"
+     ],
+     "versus": [
+      "1393",
+      "1549"
+     ]
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "672+681+685",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "685"
+     ],
+     "versus": [
+      "672",
+      "681"
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "aop_context",
+     "subjects": [
+      "672",
+      "681",
+      "685"
+     ],
+     "versus": []
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "748+1065",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "748"
+     ],
+     "versus": [
+      "1065"
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "aop_context",
+     "subjects": [
+      "748",
+      "1065"
+     ],
+     "versus": []
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "1758+1798",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "1798"
+     ],
+     "versus": [
+      "1758"
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "aop_context",
+     "subjects": [
+      "1758",
+      "1798"
+     ],
+     "versus": []
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "1472+1771",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "1472",
+      "1771"
+     ],
+     "versus": []
+    },
+    {
+     "id": "Q2",
+     "kind": "aop_context",
+     "subjects": [
+      "1472",
+      "1771"
+     ],
+     "versus": []
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "531+970+1072",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "970"
+     ],
+     "versus": [
+      "531"
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "absorption",
+     "subjects": [
+      "1072"
+     ],
+     "versus": [
+      "531"
+     ]
+    },
+    {
+     "id": "Q3",
+     "kind": "aop_context",
+     "subjects": [
+      "531",
+      "970",
+      "1072"
+     ],
+     "versus": []
+    }
+   ],
+   "raw_response": null
+  },
+  {
+   "family_id": "2106+2116",
+   "flags": [
+    "no LLM response"
+   ],
+   "expert_questions": [],
+   "question_results": [],
+   "recommendation": "unresolved",
+   "questions": [
+    {
+     "id": "Q1",
+     "kind": "aop_context",
+     "subjects": [
+      "2106",
+      "2116"
+     ],
+     "versus": []
+    }
+   ],
+   "raw_response": null
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 334: Promotion, Hepatocelluar carcinoma
+(no description or measurement method in the wiki)
+
+### Event 378: Tumorigenesis, Hepatocellular carcinoma
+[description]
+<p>The AO final key event results from the processes that occur in the earlier series of key events, which for AFB1 is a mutagenic MOA—the AFB1 induction of mutations in critical cancer genes that alter the phenotype of the mutant cell and set the stage for that cell to progress to a pre-neoplastic lesion and ultimately an HCC.  The biological processes described in this AO, however, are not specific to a mutagenic MOA—nor necessarily demonstrated for AFB1 exposure, but occur in development of HCC from all MOAs for HCC. Thus the final key events (AHF and HCC) represent the final stages of the pathway that leads to HCC from a mutagenic MOA or other MOAs. 
+</p><p>Hepatocellular carcinoma (HCC) is a cancer of hepatocytes, and this disease is almost always lethal in the absence of extreme intervention measures (e.g., surgery, liver transplant). A number of factors are associated with HCC including AFB1 exposure, infection with hepatitis virus (HBV), and alcohol use. A common etiologic feature of HCC, whether produced by AFB1 intoxication, HBV, cirrhosis or something else, is the presence of oxidative damage in the liver. (Ravinayagam et al., 2012 Int J Hepatol; Kim et al., 2011 J Ginseng Res).
+</p><p>AFB1 produces specific pro-mutagenic adducts that are believed to lead to a mutation in the p53 gene, which affects its functioning. P53 is generally considered to be a tumor suppressor gene involved in cell cycle regulation and initiation of apoptosis. When applied in vitro to hepatocytes, AFB1 produced cellular swelling, bleb formation, and lysis. These effects may be due to lipid peroxidation affecting the cell membrane from the downstream dialdehyde metabolite of the AFB1 epoxide metabolites. (Mathijs et al., 2009, 2010) This damage is reflective of oxidative stress, a known contributor to HCC (Ravinayagam et al., 2012 Int J Hepatol; Kim et al., 2011 J Ginseng Res). As discussed elsewhere in this AOP, the Nrf2-Keap1 anti-oxidant response induced by a number of chemoprotective agents can be quite effective in preventing HCC [3-8], even in the presence of a significant burden of N7- AFB1-G adducts. 
+</p><p>The cellular damage produced by exposure to AFB1 likely leads to chronic inflammation, also a contributor to tumor progression. (Ellinger-Ziegelbauer et al., 2004) Heme oxygenase-1 (HO-1) breaks down heme to bilirubin and biliverdin that have anti-oxidant and anti-inflammatory activities (Keum et al., 2006; Caballero et al 2004) , thus countering the inflammatory response. The induction of HO-1 is part of the Nrf2-Keap1 anti-oxidant response.  
+</p><p>From a systems biology and biochemistry perspective, the presence of oxidative stress and inflammation, although not specific only to AFB1 exposure, are strong contributors to cancer progression.(Ohnishi et al., 2013; Zheng et al., 2013; Higgs et al., 2014).
+</p>
+[measurement_method]
+<p>Hepatocellular carcinoma is detected in humans by clinical examination confirmed by pathological examination, and in laboratory test species by pathological examination.
+</p>
+
+### Event 719: Increase, hepatocellular adenomas and carcinomas
+(no description or measurement method in the wiki)
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 334 title: "Promotion, Hepatocelluar carcinoma"
+F2. Event 334 level of biological organization: Individual
+F3. Event 334 ontology annotations — organ term: liver
+F4. Event 334 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F5. Event 334 is a AdverseOutcome in AOP 1 ("Uncharacterized liver damage leading to hepatocellular carcinoma")
+F6. Event 378 title: "Tumorigenesis, Hepatocellular carcinoma"
+F7. Event 378 level of biological organization: Individual
+F8. Event 378 is a AdverseOutcome in AOP 46 ("AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)")
+F9. Event 719 title: "Increase, hepatocellular adenomas and carcinomas"
+F10. Event 719 level of biological organization: Tissue
+F11. Event 719 ontology annotations — organ term: liver
+F12. Event 719 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F13. Event 719 is a AdverseOutcome in AOP 37 ("PPARα activation leading to hepatocellular adenomas and carcinomas in rodents")
+F14. Event 719 is a AdverseOutcome in AOP 107 ("Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat")
+F15. Event 719 is a AdverseOutcome in AOP 108 ("Inhibition of pyruvate dehydrogenase kinase leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
+F16. Event 719 is a AdverseOutcome in AOP 117 ("Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
+F17. Event 719 is a AdverseOutcome in AOP 118 ("Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
+
+## Questions
+
+Q1 [absorption] Subject: 334 versus 378
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+Q2 [absorption] Subject: 719 versus 378
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

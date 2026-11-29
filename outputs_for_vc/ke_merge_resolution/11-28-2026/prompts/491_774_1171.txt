@@ -1,0 +1,104 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 491: Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)
+[description]
+<p>The occurrence of altered hepatic foci (AHF) as precursors to liver tumors in AFB1-treated rats has been recognized for decades. Originally, these foci were observed as histologically different from the surrounding parenchyma.  [1-4]  In addition, enzyme alterations were used to identify AHF foci, most notably, the occurrence of a placental form of glutathione-S-transferase (GSTP+).  [5-8]    The growth and occurrence of foci are expressed as the number of AHF in a volume of liver, possibly the entire liver, and the volume fraction of the liver occupied by AHF.  [9] Both of these reflect focal growth because single cell foci are not detectable with the immunohistochemical staining technique. The assumption is that single transformed cells in which apoptosis is blocked by tumor-critical mutations will grow into AHF.  [10] A number of agents regarded as tumor promoters appear to enhance the growth of foci, acting to further inhibit apoptosis and also creating an overall proliferative stimulus.  [11,12]
+AFB1 appears to be a “complete” carcinogen in that the toxin acts as an initiator through the formation of pro-mutagenic DNA adducts (the MIE) and as a promoter through increasing oxidative stress and inflammation.  [13,14]
+</p>
+[measurement_method]
+<p>Quantitative stereology has been used to quantify the growth of AHF.  [6,15-17] Growth of foci appears to follow the Moolgavkar-Venzon-Knudson model of initiation and promotion.  [18,19]  Most recently, Johnson et al. (2014) have shown that a chemoprotective agent reduces the occurrence of AHF to background levels and completely protects against tumors  [20], although pro-mutagenic adducts are still present at easily quantifiable levels.
+</p>
+
+### Event 774: Increase, Preneoplastic foci (hepatocytes)
+(no description or measurement method in the wiki)
+
+### Event 1171: Increase, Clonal Expansion of Altered Hepatic Foci
+[description]
+<ul>
+	<li>
+	<p style="margin-left:-24px; text-align:start"><span style="font-size:medium"><span style="font-family:Cambria,serif"><span style="color:#000000"><span style="font-family:Arial,sans-serif">More than 40 years ago, cancer biologists pounced on the Darwinian principles of mutation, selection, and clonal expansion to explain cancer evolution. The occurrence of altered clones of cells in the livers of animals was revealed by enzyme histochemistry with a resulting plethora of different types of clones including those positive for <span style="color:#212121"><span style="background-color:white">gamma-glutamyltranspeptidase (GGT)</span></span>, placental glutathione transferase and negative for APTase and glucose-6-phos<span style="font-family:Arial,Helvetica,sans-serif">phase (Glauert et al. 1986; Pitot, 1990;</span></span><span style="font-family:Arial,Helvetica,sans-serif">&nbsp;Scherer, 1987)</span></span></span></span></p>
+
+	<p style="margin-left:-24px; text-align:start"><span style="font-size:medium"><span style="font-family:Cambria,serif"><span style="color:#000000"><span style="font-family:Arial,sans-serif"><span style="color:#212121">Mathematical models of clonal formation were developed soon after suffered from non-identifiability of parameters (Moolgavkar &amp; Lubeck 2003; Connolly &amp; Andersen 1991; Cox &amp; Huber 2007). More recently, an examination of a clonal expansion model of cancer suggested a widely accepted model of clonal expansion appeared biologically implausible when compared to a model based on the concept of dysregulated hyperplasia (Bogen 2014). </span></span></span></span></span></p>
+
+	<p style="margin-left:-24px; text-align:start"><span style="font-size:medium"><span style="font-family:Cambria,serif"><span style="color:#000000"><span style="font-family:Arial,sans-serif"><span style="color:#212121">Notwithstanding the vagaries of understanding and modeling early events in cancer pathogenesis, altered hepatic foci representing clones of presumably premalignant cells have been demonstrably observed as a precursor of rodent liver tumors. Oval cells are similar to fetal hepatoblasts and bipotential in that they can differentiate into either hepatocytes or cholantiocytes (Grompe&nbsp;2013)</span></span><span style="font-family:Arial,sans-serif">. primary oval cells from rats treated with PPAR</span><span style="font-family:Symbol">a</span><span style="font-family:Arial,sans-serif"> activators differentiated into basophilic cells, similar to those in pre-neoplastic basophilic clones observed in chronic studies of PPAR</span><span style="font-family:Symbol">a</span><span style="font-family:Arial,sans-serif"> activators (Kaplanski et al. 2000; Marsman &amp; Popp, 1994).&nbsp; Continued activation of PPAR&alpha; is necessary for focal enlargement and the formation of tumors (Grasl-Kraupp et al. 19931a, b, c; Isenberg et al. 1997; Corton et al. 2014). </span></span></span></span></p>
+	</li>
+</ul>
+[measurement_method]
+<p>Clonal expansion of altered hepatic foci is measure histologically as changes in the number of foci per volume of liver tissue or volume fraction of the liver (Marsman &amp; Popp 1994; Isenberg et al. 1997; Kuwata et al. 2016)</p>
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 491 title: "Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)"
+F2. Event 491 level of biological organization: Organ
+F3. Event 491 ontology annotations — organ term: liver
+F4. Event 491 is a KeyEvent in AOP 46 ("AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)")
+F5. Event 774 title: "Increase, Preneoplastic foci (hepatocytes)"
+F6. Event 774 level of biological organization: Cellular
+F7. Event 774 ontology annotations — cell term: hepatocyte
+F8. Event 774 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F9. Event 774 is a KeyEvent in AOP 107 ("Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat")
+F10. Event 774 is a KeyEvent in AOP 117 ("Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
+F11. Event 774 is a KeyEvent in AOP 118 ("Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
+F12. Event 1171 title: "Increase, Clonal Expansion of Altered Hepatic Foci"
+F13. Event 1171 level of biological organization: Cellular
+F14. Event 1171 ontology annotations — cell term: hepatocyte; organ term: liver
+F15. Event 1171 is a KeyEvent in AOP 37 ("PPARα activation leading to hepatocellular adenomas and carcinomas in rodents")
+
+## Questions
+
+Q1 [content_compare] Subject: 491+1171
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions. Verdict: same_state | broader_narrower (give "direction") | distinct_state | insufficient_content.
+
+Q2 [absorption] Subject: 774 versus 491+1171
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

@@ -1,0 +1,202 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 748: Increased, Estrogen receptor (ER) activity
+(no description or measurement method in the wiki)
+
+### Event 1065: Activation, estrogen receptor alpha
+[description]
+<p style="text-align:justify">Some sections of the KE description were derived and adapted from the External Scientific Report (Viviani et al., 2023).</p>
+
+<p><strong>Biological state</strong></p>
+
+<p>Estrogen Receptor Alpha (ER&alpha;) is a receptor covalently bound by estrogens, which following the dimerization can translocate to the nucleus (Bj&ouml;rnstr&ouml;m and Sj&ouml;berg, 2005), where it can bind to estrogen responsive elements and recruit co-activators or co-repressors, which can attract co-regulatory proteins, like histone acetyltransferase, ubiquitin ligases, and protein remodelers (Thomas and Gustafsson, 2011) (Fig.1). A non-genomic signalling of Er&alpha; is described (Fig. 7), not requiring the dimerization for the induction of kinases and calcium flux (Levin, 2002; Vasudevan and Pfaff, 2008). The non-genomic action of ER&alpha; is able to regulate more genes (Gu et al., 2014). Both signalling pathways are important for the human organism (Pedram et al., 2014; Pedram et al., 2016).</p>
+
+<p><img alt="" src="https://aopwiki.org/system/dragonfly/production/2024/08/14/6fttmbh7wt_figure_7_ke1065.png" /></p>
+
+<p><span style="font-size:11pt"><span style="font-family:&quot;Calibri&quot;,sans-serif"><span style="font-size:9.0pt"><span style="font-family:&quot;Tahoma&quot;,sans-serif">Figure 7. Genomic and non-genomic signalling pathways of </span></span><span style="font-size:9.0pt"><span style="font-family:&quot;Tahoma&quot;,sans-serif">ER&alpha;</span></span></span></span></p>
+
+<p style="text-align:justify">The ER structure is composed by different domains (A-F) which are responsible for the binding to the ligands, the dimerization, the binding to the DNA and for the activation of transcription (Nilsson et al., 2001) (Fig. 8). The A/B domain, or activation function 1 (AF1) is responsible for transactivation and protein-protein interaction, and it acts independently of ligand binding. Then, there is the C-domain, which is responsible for DNA binding and receptor dimerization. The D-domain instead is the phosphorylation site or ER and has nuclear localization sequences. The E-domain, or activation function 2 (AF2) is the ligand binding domain and the site for the binding with co-activators and co-repressors (Ellmann et al., 2009). Lastly, the F-domain that prevents improper ligand activation and dimerization (Yang et al., 2008).</p>
+
+<p style="text-align:justify"><img alt="" src="https://aopwiki.org/system/dragonfly/production/2024/08/14/4whefkoqkg_figure_8_ke1065.png" style="height:264px; width:1430px" /></p>
+
+<p style="text-align:justify">Therefore, ligand binding, dimerization and DNA binding processes are the first steps to inducing the transcription of target genes. But the ER activity largely depends also on the presence and recruitment of different co-activators and co-repressors. Once ER is bound to estrogen responsive elements, it can recruit different proteins that can favour or obstruct the action of the receptor (Thomas and Gustafsson, 2011). The main co-activators are the steroid receptor co-activators (SRC-1 and SRC-3), which are able to recruit co-regulatory proteins (Heldring et al., 2007). The main transcription factors that can be regulated by ER are activating protein 1 (AP1), specificity protein 1 (SP1), cAMP response element-binding protein (CREB), nuclear factor-&kappa;B (NF-&kappa;B) and p53 (Biswas et al., 2005; Bj&ouml;rnstr&ouml;m and Sj&ouml;berg, 2005; Fox et al., 2009).</p>
+
+<p>Instead in absence of ligands, ER can be activated by the phosphorylation from protein kinases which are stimulated by hyperactive growth factor receptors (Britton et al., 2006). ER is also able to rapidly activate other pathways, namely MAPK, PI3K, EGFR, and SRC (Kousteni et al., 2001; Song et al., 2002; Razandi et al., 2004; Shupnik, 2004).</p>
+
+<p><strong>Biological compartment</strong></p>
+
+<p>ER&alpha; is mainly expressed in uterus, prostate (stroma), ovary (theca cells), testes (Leydig cells), epididymis, bone, breast, various regions of the brain, liver, and white adipose tissue (Dahlaman-Wright et al., 2006).</p>
+
+<p>At the subcellular compartments, estrogen receptors (ERs), are localized in cytoplasm where they exist as monomers bound to heat shock proteins (HSPs). Estrogen binding alters receptor conformation and triggers release from the HSPs, thereby allowing receptor dimerization and translocation in the nucleus where these dimers bind to specific DNA sequences and recruit numerous co-factors to regulate gene transcription. Unliganded ER are also characterized as monomers in the nucleus and at the plasma membrane (Gourdy et al., 2018)</p>
+
+<p><strong>General role in biology</strong></p>
+
+<p>The main function of ER&alpha; is to mediate the action of estrogens, known to be involved in physiological pathological conditions (endometrial proliferation in menstrual cycle and endometrial carcinoma in postmenopausal women). This receptor is also involved in apoptotic and proliferative functions involving the MAPK/ERK pathway, mainly in breast cancer cells (Zheng et al., 2007; Lin et al., 2010; Zhang et al., 2012; Li et al., 2013). Another player involved in the increased proliferation induced by ER&alpha; is c-myc (Dubik and Shiu, 1992). The increased proliferation induced by ER has been linked to tumours (Thomas and Gustafsson, 2011). The interaction between estrogen and ER&alpha; and the increased proliferation has been proved in breast and uterine tissues (Ellmann et al., 2009).</p>
+[measurement_method]
+<p>Note: considering the AOPs under development the stressors interacting with the estrogen metabolism should be tested negative in all the in vitro assays reported below.&nbsp; Additional proof of concept supporting the chain of the events herein described is given by a negative result in the in vitro assays but positive outcome in the Uterotrophic Bioassays. Uterotrophic Bioassay is indeed indicative of a single endocrine mechanism i.e., estrogenicity that could be related to mechanism other than direct binding to ER alpha or ER beta receptor.</p>
+
+<p>In the regulatory area methods are available to measure ER receptor activity. &nbsp;OECD in the &ldquo;Revised Guidance document 150&rdquo; give insightful information, including limits on their use, on validated and/or widely accepted assays with estrogenic active substance specific endpoints.</p>
+
+<p><strong>OECD in vitro assays</strong></p>
+
+<ul>
+	<li>OECD TG 493 (July 2015): Performance-Based Test Guideline for Human Recombinant Estrogen Receptor (HRER) In Vitro Assays to Detect Chemicals with ER Binding Affinity</li>
+	<li>OECD TG 455 (June 2021): Performance-Based Test Guideline (PGBT) For Stably Transfected Transactivation In Vitro Assays to Detect Estrogen Receptor Agonists and Antagonists. It comprises several mechanistically and functionally similar test methods for the identification of estrogen receptor (i.e., ER&alpha;, and/or ER&beta;). The fully validated reference test methods that provide the basis for this PBTG are: 1) The Stably Transfected TA (STTA) assay using the (h) ER&alpha;-HeLa-9903 cell line; and 2) The VM7Luc ER TA assay (3) using the VM7Luc4E2 cell line1 which predominately expresses hER&alpha; with some contribution from hER&beta;.</li>
+	<li>OECD TG 457 (October 2012): BG1luc estrogen receptor transactivation test method for identifying estrogen receptor agonists and antagonists.</li>
+</ul>
+
+<p><strong>OECD in vitro screens assays (non-mammalian)</strong></p>
+
+<ul>
+	<li>OECD TG 250 (June 2021): EASZY assay - Detection of Endocrine Active Substances, acting through estrogen receptors, using transgenic tg (CYP19A1b:GFP) Zebrafish embryo</li>
+	<li>OECD TG 230 (September 2009): 21-Day Fish Assay a Short-Term Screening for Oestrogenic and Androgenic Activity, and Aromatase Inhibition</li>
+</ul>
+
+<p><strong>&nbsp;OECD in vivo mammalian screens and test</strong></p>
+
+<ul>
+	<li>OECD TG 440 (October 2007): Uterotrophic bioassay in rodents</li>
+</ul>
+
+<p><strong>Others non-OECD tests </strong></p>
+
+<ul>
+	<li>US EPA (2009) Estrogen Receptor Binding Assay Using Rat Uterine Cytosol: This assay identifies chemicals that have the potential to interact with the estrogen receptor (ER) in vitro.&nbsp; Principle of this particular assay is based on the competitive protein-binding methods. A radiolabelled ligand and an unlabelled ligand are presented together to a specific receptor. The radioactivity measurement provides the quantitative estimation of the bound and unbound fraction of the ligand with the receptor. All cytosolic estrogen receptor subtypes that are expressed in the specific tissue, including ER&alpha; and ER&beta; are used for the determination of estrogen receptor binding. This assay is simple and rapid to perform when optimal conditions for binding are determined. Assay determines if a ligand/chemical can interact and displace the endogenous hormone 17&beta;-oestradiol (Freyberger et al., 2010, from KE ID 1046, AOP Wiki)</li>
+	<li>Yeast estrogen screen (YES) (ISO 19040-1 and 19040-2)</li>
+	<li>T47D-Kbluc assay (Wilson et al., 2004);</li>
+	<li>ToxCast Estrogen Receptor Agonist Pathway Model: The ToxCast estrogen receptor (ER) pathway model is a mathematical model that combines the results from 18 high-throughput screening (HTS) assays from the ToxCast and Tox21 research programs. The HTS assays measure ER binding, dimerization, chromatin binding, transcriptional activation and ER-dependent cell proliferation. The model uses activity patterns across the in vitro assays to predict whether a chemical is an ER agonist or antagonist or is otherwise influencing the assays through a manner dependent on the physics and chemistry of the technology platform (&ldquo;assay interference&rdquo;). The output of the model provides an area under the curve (AUC) value for the potential of a chemical to cause ER agonism, normalized with respect to the positive control chemical, oestradiol.</li>
+	<li>QSAR models for ER interaction are available at the website of Danish (<a href="https://qsar.food.dtu.dk/">https://qsar.food.dtu.dk/</a>) and US (<a href="https://www.epa.gov/tsca-screening-tools/epi-suitetm-estimation-program-interface">https://www.epa.gov/tsca-screening-tools/epi-suitetm-estimation-program-interface</a>) EPA and OECD (<a href="https://www.oecd.org/chemicalsafety/risk-assessment/oecdquantitativestructure-activityrelationshipsprojectqsars.htm">https://www.oecd.org/chemicalsafety/risk-assessment/oecdquantitativestructure-activityrelationshipsprojectqsars.htm</a>).</li>
+</ul>
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 748 title: "Increased, Estrogen receptor (ER) activity"
+F2. Event 748 level of biological organization: Molecular
+F3. Event 748 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F4. Event 748 is a KeyEvent in AOP 465 ("Alcohol dehydrogenase leading to reproductive dysfunction")
+F5. In AOP 465, event 748 follows 2045 (Increase, Alcohol dehydrogenase)
+F6. In AOP 465, event 748 leads to 2046 (Increase, Vitellogenin mRNA)
+F7. AOP 465 development state — completion 42.86%; authors: <p>Ihn-Sil Kwak<sup>1,2</sup>, Donggon Yoo<sup>3,4</sup>&nbsp;, Tae-Yong&nbsp;Jeong<sup>5</sup>, Woo-Keun Kim<sup>3,4</sup>*</p>
+
+<p>&nbsp;</p>
+
+<p>1.&nbsp;Fisheries Science Institute, Chonnam Nationa
+F8. Event 1065 title: "Activation, estrogen receptor alpha"
+F9. Event 1065 level of biological organization: Molecular
+F10. Event 1065 is a MolecularInitiatingEvent in AOP 445 ("Estrogen Receptor Alpha Agonism leads to Impaired Reproduction")
+F11. In AOP 445, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F12. In AOP 445, event 1065 leads to 1986 (Decreased, Gonadotropins)
+F13. In AOP 445, event 1065 leads to 1991 (Impaired, Reproduction)
+F14. AOP 445 development state — completion 36.84%; authors: <p>John Hoang, ORISE participant at US Environmental Protection Agency</p>
+
+<p>Michael Ellman,&nbsp;ORISE participant at US Environmental Protection Agency</p>
+
+<p>Jacob Collins,&nbsp;ORISE participan
+F15. Event 1065 is a MolecularInitiatingEvent in AOP 503 ("Activation of uterine estrogen receptor-alfa leading to endometrial adenocarcinoma, via epigenetic modulation")
+F16. In AOP 503, event 1065 leads to 2152 (Epigenetic modification process)
+F17. AOP 503 development state — completion 66.67%; Under Review; authors: <p>Barbara Viviani,&nbsp;Università degli Studi di Milano,&nbsp;Milan, Italy</p>
+
+<p>Elena Bernardini,&nbsp;Università degli Studi di Milano,&nbsp;Milan, Italy</p>
+
+<p>Valentina Galbiati,&nbsp;Unive
+F18. Event 1065 is a AdverseOutcome in AOP 504 ("SULT1E1 inhibition leading to uterine adenocarcinoma via increased estrogen availability at target organ level")
+F19. In AOP 504, event 1065 follows 2251 (Estradiol availability, increased)
+F20. AOP 504 development state — completion 85.71%; authors: <p>Anna Lanzoni</p>
+
+<p>Martina Panzarea</p>
+
+<p>&nbsp;</p>
+F21. Event 1065 is a AdverseOutcome in AOP 561 ("Aromatase induction leading to estrogen receptor alpha activation via increased estradiol")
+F22. In AOP 561, event 1065 follows 2251 (Estradiol availability, increased)
+F23. AOP 561 development state — completion 52.38%; authors: <div>
+<p>Anna Lanzoni</p>
+
+<p>Martina Panzarea</p>
+</div>
+F24. Event 1065 is a KeyEvent in AOP 565 ("17β-Hydroxysteroid dehydrogenase 2, inhibition leading to activation, estrogen receptor alpha")
+F25. In AOP 565, event 1065 follows 2251 (Estradiol availability, increased)
+F26. AOP 565 development state — completion 38.1%; authors: <div>
+<p>Anna Lanzoni</p>
+
+<p>Martina Panzarea</p>
+</div>
+F27. Event 1065 is a MolecularInitiatingEvent in AOP 609 ("Activation, estrogen receptor alpha leads to prolonged estrus cycle via decreased kisspeptin release")
+F28. In AOP 609, event 1065 leads to 968 (Decreased, release of kisspeptin from anteroventral periventricular nucleus (AVPV) neurons )
+F29. AOP 609 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Great Lakes Toxicol
+F30. Event 1065 is a MolecularInitiatingEvent in AOP 623 ("Activation, estrogen receptor alpha leads to persistent vaginal cornification via increased kisspeptin release")
+F31. In AOP 623, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F32. AOP 623 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F33. Event 1065 is a MolecularInitiatingEvent in AOP 637 ("Activation, estrogen receptor alpha leads to increased uterine weight via earlier proliferation of cells of the uterine lining")
+F34. In AOP 637, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F35. AOP 637 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F36. Event 1065 is a MolecularInitiatingEvent in AOP 639 ("Activation, estrogen receptor alpha leads to precocious puberty via increased kisspeptin release")
+F37. In AOP 639, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F38. AOP 639 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F39. Event 1065 is a MolecularInitiatingEvent in AOP 640 ("Activation, estrogen receptor alpha leads to decreased fertility via prolonged estrus cycle")
+F40. In AOP 640, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F41. AOP 640 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F42. Event 1065 is a MolecularInitiatingEvent in AOP 641 ("Activation, estrogen receptor alpha leads to increased, phenotypic female-biased sex ratio via increased, differentiation to ovaries")
+F43. In AOP 641, event 1065 leads to 2417 (Increased, differentiation to ovaries)
+F44. AOP 641 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F45. Event 1065 is a MolecularInitiatingEvent in AOP 658 ("Activation, estrogen receptor alpha leads to early vaginal opening via increased kisspeptin release")
+F46. In AOP 658, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F47. AOP 658 development state — completion 90.48%; authors: <p style="text-align:justify"><span style="font-size:12pt"><span style="font-family:Aptos,sans-serif">Of the content populated in the AOP-Wiki: Anna Itkonen, Henrieta Hlisn&iacute;kov&aacute;, Anna Be
+
+## Questions
+
+Q1 [absorption] Subject: 748 versus 1065
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+Q2 [aop_context] Subject: 748+1065
+Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

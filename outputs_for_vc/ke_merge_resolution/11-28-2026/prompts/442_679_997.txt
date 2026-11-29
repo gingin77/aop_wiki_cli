@@ -1,0 +1,83 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 442: Decreased, Population trajectory
+(no description or measurement method in the wiki)
+
+### Event 679: Decline, Population trajectory
+(no description or measurement method in the wiki)
+
+### Event 997: Decreased, Population size
+(no description or measurement method in the wiki)
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 442 title: "Decreased, Population trajectory"
+F2. Event 442 level of biological organization: Population
+F3. Event 442 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F4. Event 442 is a AdverseOutcome in AOP 435 ("Deposition of ionising energy leads to population decline via pollen abnormal")
+F5. In AOP 435, event 442 follows 1863 (Decrease, Reproduction)
+F6. AOP 435 development state — completion 26.32%
+F7. Event 442 is a AdverseOutcome in AOP 496 ("Androgen receptor agonism leading to reproduction dysfunction （in zebrafish）")
+F8. In AOP 496, event 442 follows 78 (Reduction, Cumulative fecundity and spawning)
+F9. AOP 496 development state — completion 57.14%; authors: <p><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Ms Xuan Liu, State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanj
+F10. Event 442 is a AdverseOutcome in AOP 549 ("Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish")
+F11. In AOP 549, event 442 follows 78 (Reduction, Cumulative fecundity and spawning)
+F12. AOP 549 development state — completion 33.33%; authors: <p>Wenying Yao, Xuan Liu, Hongling Liu</p>
+F13. Event 679 title: "Decline, Population trajectory"
+F14. Event 679 level of biological organization: Population
+F15. Event 679 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F16. Event 679 is a AdverseOutcome in AOP 309 ("Luteinizing hormone receptor antagonism leading to reproductive dysfunction")
+F17. In AOP 309, event 679 follows 1696 (Decrease of egg production and cummulative fecundity)
+F18. AOP 309 development state — completion 68.42%
+F19. Event 997 title: "Decreased, Population size"
+F20. Event 997 level of biological organization: Population
+F21. Event 997 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F22. Event 997 is a AdverseOutcome in AOP 396 ("Deposition of ionizing energy leads to population decline via impaired meiosis")
+F23. In AOP 396, event 997 follows 1550 (Deposition of Ionizing Energy)
+F24. In AOP 396, event 997 follows 1696 (Decrease of egg production and cummulative fecundity)
+F25. AOP 396 development state — completion 63.16%; authors: <p>Erica Maremonti <sup>1</sup>, Deborah H. Oughton&nbsp;<sup>1</sup>, Elizabeth Dufourcq-Sekatcheff&nbsp;<sup>2</sup>, Sandrine Frelon&nbsp;<sup>2</sup>, R&eacute;mi Gu&eacute;don <sup>2</sup>, Cathe
+
+## Questions
+
+Q1 [aop_context] Subject: 442+679+997
+Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

@@ -66,7 +66,7 @@ from aop_wiki_cli.annotation_scripts.store import (
 
 DEFAULT_CURATIONS = Path(
     "inputs/manual_curations/ke_merge_group_curations_11-28-26.json")
-OUTPUT_ROOT = Path("outputs/ke_merge_resolution")
+OUTPUT_ROOT = Path("outputs_for_vc/ke_merge_resolution")
 MAX_TOKENS = 4000
 
 RESOLUTION_CSV_COLUMNS = [
@@ -613,12 +613,36 @@ def resolve_family(family: dict, events: dict, aops: dict, kers: dict | None,
 
 def write_outputs(records: list[dict], prompts: dict[str, str],
                   out_dir: Path, live: bool) -> tuple[Path, Path]:
+    """Write/refresh the resolution JSON and review CSV.
+
+    The outputs ACCUMULATE across runs: a --family run replaces only the
+    records for the families it resolved, keeping every other family's
+    record (and row order) intact, so the review CSV always shows the whole
+    worklist."""
     out_dir.mkdir(parents=True, exist_ok=True)
     prompt_dir = out_dir / "prompts"
     prompt_dir.mkdir(exist_ok=True)
     for fid, prompt in prompts.items():
         (prompt_dir / f"{fid.replace('+', '_')}.txt").write_text(prompt)
+
     json_path = out_dir / "resolution.json"
+    if json_path.exists():
+        with open(json_path) as f:
+            existing = {r["family_id"]: r for r in json.load(f).get("families", [])}
+        fresh = {r["family_id"]: r for r in records}
+
+        def merged(fid: str, old: dict) -> dict:
+            new = fresh.pop(fid, None)
+            if new is None:
+                return old
+            # A prompts-only skeleton never clobbers a resolved record.
+            if (new.get("recommendation") == "unresolved"
+                    and old.get("recommendation") not in (None, "unresolved")):
+                return old
+            return new
+
+        records = [merged(fid, rec) for fid, rec in existing.items()]
+        records.extend(fresh.values())
     with open(json_path, "w") as f:
         json.dump({"metadata": {"generated": date.today().strftime("%m-%d-%Y"),
                                 "mode": "live" if live else "prompts-only",

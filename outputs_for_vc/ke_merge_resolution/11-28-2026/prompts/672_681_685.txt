@@ -1,0 +1,96 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 672: Reduced, Prostaglandin F2alpha synthesis, ovary  
+(no description or measurement method in the wiki)
+
+### Event 681: Decreased, Prostaglandin F2alpha synthesis, ovary  
+(no description or measurement method in the wiki)
+
+### Event 685: Reduced, Prostaglandins, ovary
+(no description or measurement method in the wiki)
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 672 title: "Reduced, Prostaglandin F2alpha synthesis, ovary  "
+F2. Event 672 level of biological organization: Organ
+F3. Event 672 ontology annotations — organ term: female gonad
+F4. Event 672 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F5. Event 672 is a KeyEvent in AOP 100 ("Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of female spawning behavior")
+F6. In AOP 100, event 672 follows 79 (Inhibition, Cyclooxygenase activity)
+F7. In AOP 100, event 672 leads to 671 (Reduced, Prostaglandin F2alpha concentration, plasma )
+F8. AOP 100 development state — completion 47.37%; authors: <p>Dalma Martinovic-Weigelt</p>
+F9. Event 681 title: "Decreased, Prostaglandin F2alpha synthesis, ovary  "
+F10. Event 681 level of biological organization: Organ
+F11. Event 681 ontology annotations — organ term: female gonad
+F12. Event 681 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F13. Event 681 is a KeyEvent in AOP 101 ("Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of pheromone release")
+F14. In AOP 101, event 681 follows 79 (Inhibition, Cyclooxygenase activity)
+F15. In AOP 101, event 681 leads to 671 (Reduced, Prostaglandin F2alpha concentration, plasma )
+F16. AOP 101 development state — completion 47.37%; authors: <p>Dalma Martinovic-Weigelt</p>
+F17. Event 685 title: "Reduced, Prostaglandins, ovary"
+F18. Event 685 level of biological organization: Organ
+F19. Event 685 ontology annotations — organ term: female gonad
+F20. Event 685 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F21. Event 685 is a KeyEvent in AOP 63 ("Cyclooxygenase inhibition leading to reproductive dysfunction")
+F22. In AOP 63, event 685 follows 79 (Inhibition, Cyclooxygenase activity)
+F23. In AOP 63, event 685 leads to 488 (Decrease, Ovulation)
+F24. AOP 63 development state — completion 47.37%; authors: <p>Dalma Martinovic-Weigelt, University of St. Thomas, MN; dalma@stthomas.edu</p>
+
+## Questions
+
+Q1 [absorption] Subject: 685 versus 672+681
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+Q2 [aop_context] Subject: 672+681+685
+Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

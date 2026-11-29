@@ -1,0 +1,77 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 2106: Impaired, oligodendrocyte maturation
+(no description or measurement method in the wiki)
+
+### Event 2116: Decreased, oligodendrocyte differentiation
+(no description or measurement method in the wiki)
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 2106 title: "Impaired, oligodendrocyte maturation"
+F2. Event 2106 level of biological organization: Cellular
+F3. Event 2106 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F4. Event 2106 is a KeyEvent in AOP 485 ("Thyroid hormone antagonism leading to impaired oligodendrocyte maturation during development and subsequent decreased cognition") — this AOP has no KERs, so the association carries no pathway position
+F5. AOP 485 development state — completion 57.14%; authors: <p>Eliska Kuchovska, J&ouml;rdis Klose, Ellen Fritsche</p>
+F6. Event 2106 is a KeyEvent in AOP 605 ("Thyroid Peroxidase Inhibition Leading to Reduced, Swimming Performance via Hypomyelination") — this AOP has no KERs, so the association carries no pathway position
+F7. AOP 605 development state — completion 42.86%; authors: <p style="text-align:justify"><span style="font-family:Arial,Helvetica,sans-serif"><sub><span style="font-size:10pt">Ki-Tae Kim, Cong Minh Tran, Jiyun Kang, Yoonseo Choi</span></sub></span></p>
+
+<p st
+F8. Event 2106 is a KeyEvent in AOP 608 ("Thyroid Hormone Excess Leading to Reduced, Swimming Performance via Hypomyelination") — this AOP has no KERs, so the association carries no pathway position
+F9. AOP 608 development state — completion 38.1%; authors: <p><sub>Ki-Tae Kim, Cong Minh Tran, Jiyun Kang, Yoonseo Choi</sub></p>
+
+<p><sub>Affiliation: Seoul National University of Science and Technology, Seoul, South Korea</sub></p>
+F10. Event 2116 title: "Decreased, oligodendrocyte differentiation"
+F11. Event 2116 level of biological organization: Cellular
+F12. Event 2116 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F13. Event 2116 is a KeyEvent in AOP 487 ("Unknown MIE altering cholesterol metabolism leading to decreased cognition") — this AOP has no KERs, so the association carries no pathway position
+F14. AOP 487 development state — completion 47.62%; authors: <p>Eliska Kuchovska, J&ouml;rdis Klose, Ellen Fritsche</p>
+F15. Event 2116 is a KeyEvent in AOP 488 ("Increased reactive oxygen species production leading to decreased cognitive function") — this AOP has no KERs, so the association carries no pathway position
+F16. AOP 488 development state — completion 47.62%; authors: <p>Eliska Kuchovska, J&ouml;rdis Klose, Ellen Fritsche</p>
+F17. Event 2116 is a KeyEvent in AOP 489 ("Inhibition of voltage-gated sodium channels leading to decreased cognition") — this AOP has no KERs, so the association carries no pathway position
+F18. AOP 489 development state — completion 47.62%; authors: <p>Eliska Kuchovska, J&ouml;rdis Klose, Lidwina Gerner, Lihini Nilma, Ellen Fritsche</p>
+
+## Questions
+
+Q1 [aop_context] Subject: 2106+2116
+Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

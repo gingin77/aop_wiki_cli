@@ -1,0 +1,608 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 1493: Increased Pro-inflammatory mediators
+[description]
+<p>Inflammatory mediators are soluble, diffusible molecules that act locally at the site of tissue damage and infection, and at more distant sites. They can be divided into exogenous and endogenous mediators.&nbsp;</p>
+
+<p>Exogenous mediators of inflammation are bacterial products or toxins like endotoxin or lipopolysaccharides (LPS). Endogenous mediators of inflammation are produced from within the (innate and adaptive) immune system itself, as well as other systems. They can be derived from molecules that are normally present in the plasma in an inactive form, such as peptide fragments of some components of complement, coagulation, and kinin systems. Or they can be released at the site of injury by a number of cell types that either contain them as preformed molecules within storage granules, e.g. histamine, or which can rapidly switch on the machinery required to synthesize the mediators.&nbsp;</p>
+
+<p>This event occurs equally in various tissues and does not require tissue-specific descriptions. Nevertheless, there are some specificities such as the release of glutamate by brain reactive glial cells (Brown &amp; Bal-Price, 2003; Vesce et al., 2007). The differences may rather reside in the type of insult favouring the increased expression and/or release of a specific class of inflammatory mediators, as well the time after the insult reflecting different stages of the inflammatory process. For these reasons, the analyses of the changes of a battery of inflammatory mediators rather than of a single one is a more adequate measurement of this KE</p>
+
+<p>Table1: A non-exhaustive list of examples for pro-inflammatory mediators.</p>
+
+<table border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td style="width:253px">
+			<p><strong>Classes of inflammatory mediators</strong></p>
+			</td>
+			<td style="width:361px">
+			<p><strong>Examples</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:253px">
+			<p>Pro-inflammatory cytokines</p>
+			</td>
+			<td style="width:361px">
+			<p>TNF-a, Interleukins (IL-1, IL-6, IL-8), Interferons&nbsp; (IFN-g), chemokines (CXCL, CCL, GRO-&alpha;, MCP-1), GM-CSF</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:253px">
+			<p>Prostaglandins</p>
+			</td>
+			<td style="width:361px">
+			<p>PGE2</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:253px">
+			<p>Bradykinin</p>
+			</td>
+			<td style="width:361px">
+			<p>&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:253px">
+			<p>Vasoactive amines</p>
+			</td>
+			<td style="width:361px">
+			<p>histamine, serotonin</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:253px">
+			<p>Reactive oxygen species (ROS)</p>
+			</td>
+			<td style="width:361px">
+			<p>O<sup>2-</sup>, H<sub>2</sub>O<sub>2</sub></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:253px">
+			<p>Reactive nitrogen species (RNS)</p>
+			</td>
+			<td style="width:361px">
+			<p>NO, iNOS</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>The increased production of pro-inflammatory mediators can have negative consequences on the parenchymal cells leading even to cell death, as described for TNF-a or peroxynitrite on neurons (Chao et al, 1995; Brown and Bal-Price, 2003).&nbsp;Along with TNF-&alpha;, IL-1&beta; and IL-6 have been shown to exhibit negative consequences on neurogenesis and neuronal precursor cell proliferation when overexpressed. IFN-&gamma;&nbsp;is also associated with neuronal damage, although it is not as extensively studied compared to TNF-&alpha;, IL-1&beta; and IL-6.&nbsp; In addition, via a feedback loop, they can act on the reactive resident cells thus maintaining or exacerbating their reactive state; and by modifying elements of their signalling pathways, they can favour the M1 phenotypic polarization and the chronicity of the inflammatory process (Taetzsch et al., 2015).</p>
+
+<p>Basically, this event occurs equally in various tissues and does not require tissue-specific descriptions. Nevertheless, there are some specificities such as the release of glutamate by brain reactive glial cells (Brown and Bal-Price, 2003; Vesce et al., 2007). The differences may rather reside in the type of insult favouring the increased expression and/or release of a specific class of inflammatory mediators, as well the time after the insult reflecting different stages of the inflammatory process. For these reasons, the analyses of the changes of a battery of inflammatory mediators rather than of a single one is a more adequate measurement of this KE.</p>
+
+<p style="margin-right:13px; text-align:justify"><span style="font-family:Arial,Helvetica,sans-serif"><strong><span style="font-size:7pt"><span style="font-size:11.0pt">Regulatory examples using the KE</span></span></strong></span></p>
+
+<p><span style="font-family:Arial,Helvetica,sans-serif"><span style="font-size:7pt"><span style="font-size:11.0pt">CD54 and CD 86 as well as IL-8 expression is used to assess skin sensitization potential (OECD TG 442E). IL-2 expression is used to assess immunotoxicity (and will become an OECD test guideline); for the latter see also doi: 10.1007/s00204-018-2199-7. </span></span></span></p>
+
+<p>&nbsp;</p>
+
+<p><span style="font-size:14px"><strong>LIVER:</strong></span></p>
+
+<p>When activated, resident macrophages (Kupffer cells) release inflammatory mediators including cytokines, chemokines, lysosomal, and proteolytic enzymes and are a main source of TGF-&beta;1 - the most potent pro-fibrogenic cytokine. Following the role of TGF-&beta; is described in more detail.</p>
+
+<p>Transforming growth factor &beta; (TGF-&beta;) is a pleiotropic cytokine with potent regulatory and inflammatory activity [Sanjabi et al., 2009; Li and Flavell, 2008a;2008b]. The multi-faceted effects of TGF-&beta; on numerous immune functions are cellular and environmental context dependent [Li et al., 2006]. TGF-&beta; binds to TGF-&beta; receptor II (TGF-&beta;RII) triggering the kinase activity of the cytoplasmic domain that in turn activates TGF-&beta;RI. The activated receptor complex leads to nuclear translocation of Smad molecules, and transcription of target genes [Li et al., 2006a]. The role of TGF-&beta; as an immune modulator of T cell activity is best exemplified by the similarities between TGF-&beta;1 knockout and T cell specific TGF-&beta; receptor II knockout mice [Li et al., 2006b; Marie et al., 2006;Shull et al., 1992]. The animals in both of these models develop severe multi-organ autoimmunity and succumb to death within a few weeks after birth [Li et al., 2006b; Marie et al., 2006; Shull et al., 1992]. In addition, in mice where TGF-&beta; signaling is blocked specifically in T cells, the development of natural killer T (NKT) cells, natural regulatory T (nTreg) cells, and CD8+ T cells was shown to be dependent on TGF-&beta; signaling in the thymus [Li et al., 2006b; Marie et al., 2006].</p>
+
+<p>TGF-&beta; plays a major role under inflammatory conditions. TGF-&beta; in the presence of IL-6 drives the differentiation of T helper 17 (Th17) cells, which can promote further inflammation and augment autoimmune conditions [Korn et al., 2009]. TGF-&beta; orchestrates the differentiation of both Treg and Th17 cells in a concentration-dependent manner [Korn et al., 2008]. In addition, TGF-&beta; in combination with IL-4, promotes the differentiation of IL-9- and IL-10-producing T cells, which lack suppressive function and also promote tissue inflammation [Dardalhon&nbsp; et al., 2008; Veldhoen et al., 2008]. The biological effects of TGF-&beta; under inflammatory conditions on effector and memory CD8+ T cells are much less understood. In a recent study, it was shown that TGF-&beta; has a drastically opposing role on na&iuml;ve compared to antigen-experienced/memory CD8+ T cells [Filippi et al., 2008]. When cultured <em>in vitro</em>, TGF-&beta; suppressed na&iuml;ve CD8+ T cell activation and IFN-&gamma; production, whereas TGF-&beta; enhanced survival of memory CD8+ T cells and increased the production of IL-17 and IFN-&gamma; [Filippi et al., 2008]. TGF-&beta; also plays an important role in suppressing the cells of the innate immune system.</p>
+
+<p>The transforming growth factor beta (TGF-&beta;) family of cytokines are ubiquitous, multifunctional, and essential to survival. They play important roles in growth and development, inflammation and repair, and host immunity. The mammalian TGF-&beta; isoforms (TGF-&beta;1, &beta;2 and &beta;3) are secreted as latent precursors and have multiple cell surface receptors of which at least two mediate signal transduction. Autocrine and paracrine effects of TGF-&beta;s can be modified by extracellular matrix, neighbouring cells and other cytokines. The vital role of the TGF-&beta; family is illustrated by the fact that approximately 50% of TGF-1 gene knockout mice die in utero and the remainder succumb to uncontrolled inflammation after birth. The role of TGF-&beta; in homeostatic and pathogenic processes suggests numerous applications in the diagnosis and treatment of various diseases characterised by inflammation and fibrosis. [Clark and Coker, 1998; Santiba&ntilde;ez et al., 2011; Pohlers et al., 2009] Abnormal TGF-&beta; regulation and function are implicated in a growing number of fibrotic and inflammatory pathologies, including pulmonary fibrosis, liver cirrhosis, glomerulonephritis and diabetic nephropathy, congestive heart failure, rheumatoid arthritis, Marfan syndrome, hypertrophic scars, systemic sclerosis, myocarditis, and Crohn&rsquo;s disease. [Gordon and Globe,2008] TGF-&beta;1 is a polypeptide member of the TGF-&beta; superfamily of cytokines. TGF-&beta; is synthesized as a non-active pro-form, forms a complex with two latent associated proteins latency-associated protein (LAP) and latent TGF- &beta; binding protein (LTBP) and undergoes protolithic cleavage by the endopeptidase furin to generate the mature TGF-&beta; dimer. Among the TGF-&beta;s, six distinct isoforms have been discovered although only the TGF-&beta;1, TGF-&beta;2 and TGF-&beta;3 isoforms are expressed in mammals, and their human genes are located on chromosomes 19q13, 1q41 and 14q24, respectively. Out of the three TGF-&beta; isoforms (&beta;1, &beta;2 and &beta;3) only TGF-&beta;1 was linked to fibrogenesis and is the most potent fibrogenic factor for hepatic stellate cells. [Roberts, 1998; Govinden and Bhoola, 2003]. During fibrogenesis, tissue and blood levels of active TGF-&beta; are elevated and overexpression of TGF-&beta;1 in transgenic mice can induce fibrosis. Additionally, experimental fibrosis can be inhibited by anti-TGF-&beta; treatments with neutralizing antibodies or soluble TGF-&beta; receptors [Qi et al.; 1999; Shek and Benyon , 2004; De Gouville et al., 2005; Chen et al., 2009]. TGF-&beta;1 induces its own mRNA to sustain high levels in local sites of injury. The effects of TGF-&beta;1 are classically mediated by intracellular signalling via Smad proteins. Smads 2 and 3 are stimulatory whereas Smad 7 is inhibitory. [Parsons et al., 2013; Friedman, 2008; Kubiczkova et al., 2012] Smad1/5/8, MAP kinase (mitogen-activated protein) and PI3 kinase are further signalling pathways in different cell types for TGF-&beta;1 effects.</p>
+
+<p>TGF-&beta; is found in all tissues, but is particularly abundant in bone, lung, kidney and placental tissue. TGF-&beta; is produced by many, but not all parenchymal cell types, and is also produced or released by infiltrating cells such as lymphocytes, monocytes/macrophages, and platelets. Following wounding or inflammation, all these cells are potential sources of TGF-&beta;. In general, the release and activation of TGF-&beta; stimulates the production of various extracellular matrix proteins and inhibits the degradation of these matrix proteins&nbsp;[Branton and Kopp, 1999]. TGF-&beta; 1 is produced by every leukocyte lineage, including lymphocytes, macrophages, and dendritic cells, and its expression serves in both autocrine and paracrine modes to control the differentiation, proliferation, and state of activation of these immune cells. [Letterio and Roberts; 1998]</p>
+
+<p>In the liver TGF-&beta;1 is released by activated Kupffer cells, liver sinusoidal endothelial cells, and platelets; in the further course of events also activated hepatic stellate cells express TGF-&beta;1. Hepatocytes do not produce TGF-&beta;1 but are implicated in intracellular activation of latent TGF-&beta;1. [Roth et al., 1998; Kisseleva and Brenner, 2007; Kisseleva and Brenner, 2008; Poli, 2000; Liu et al., 2006]</p>
+
+<p>TGF-&beta;1 is the most established mediator and regulator of epithelial-mesenchymal-transition (EMT) which further contributes to the production of extracellular matrix. It has been shown that TGF-&beta;1 mediates EMT by inducing snail-1 transcription factor and tyrosine phosphorylation of Smad2/3 with subsequent recruitment of Smad4. [Kolios et al., 2006; Bataller and Brenner, 2005; Guo and Friedman,2007; Brenner,2009; Kaimori et al., 2007; Gressner et al., 2002; Kershenobich Stalnikowitz and Weisssbrod, 2003; Li et al., 2008; Matsuoka and Tsukamoto, 1990; Kisseleva and Brenner, 2008; Poli, 200; Parsons et al., 2007; Friedman 2008; Liu et al., 2006]</p>
+
+<p>TGF-&beta;1 induces apoptosis and angiogenesis in vitro and in vivo through the activation of vascular endothelial growth factor (VEGF) High levels of VEGF and TGF-&beta;1 are present in many tumors. Crosstalk between the signalling pathways activated by these growth factors controls endothelial cell apoptosis and angiogenesis. [Clark and Coker; 1998]</p>
+
+<p>&nbsp;</p>
+[measurement_method]
+<p>Listed below are common methods for detecting the KE, however there may be other comparable methods that are not listed.&nbsp;</p>
+
+<table border="1">
+	<tbody>
+		<tr>
+			<td>
+			<p>Assay&nbsp;</p>
+			</td>
+			<td>
+			<p>Reference&nbsp;</p>
+			</td>
+			<td>
+			<p>Description&nbsp;</p>
+			</td>
+			<td>
+			<p>OECD Approved Assay&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<ul>
+				<li>
+				<p>RT-qPCR&nbsp;</p>
+				</li>
+			</ul>
+
+			<ul>
+				<li>
+				<p>Q-PCR&nbsp;</p>
+				</li>
+			</ul>
+			</td>
+			<td>
+			<p>(Veremeyko et al., 2012; Alwine et al, 1977; Forlenza et al., 2012)&nbsp;</p>
+			</td>
+			<td>
+			<p>Measures mRNA expression of cytokines, chemokines and inflammatory markers&nbsp;&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Immunoblotting (western blotting)&nbsp;</p>
+			</td>
+			<td>
+			<p>(Lee et al., 2008)&nbsp;</p>
+			</td>
+			<td>
+			<p>Uses antibodies specific to proteins of interest, can used to detect presence of pro-inflammatory mediators in samples of cell or tissue lysate&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Whole blood stimulation assay&nbsp;</p>
+			</td>
+			<td>
+			<p>(Thurm &amp; Halsey, 2005)&nbsp;</p>
+			</td>
+			<td>
+			<p>&nbsp;Detects inflammatory cytokines in blood&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Imaging tests&nbsp;</p>
+			</td>
+			<td>
+			<p>(Rollins &amp; Miskolci, 2014)&nbsp;</p>
+			</td>
+			<td>
+			<p>A qualitative technique using a cytokine specific antibodies and fluorophores can be used to visualize expression patterns, subcellular location of the target and protein-protein interactions.&nbsp;&nbsp;</p>
+
+			<p>Common examples include double immunofluorescence confocal microscopy or other molecular imaging modalities.&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Flow-cytometry&nbsp;</p>
+			</td>
+			<td>
+			<p>(Karanikas et al., 2000)&nbsp;</p>
+			</td>
+			<td>
+			<p>Detects the intracellular cytokines with stimulation.&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Immunoassays (ex. enzyme-linked immunosorbent assay (ELISA), enzyme-linked immunospot (ELISpot), radioimmunoassay)&nbsp;</p>
+			</td>
+			<td>
+			<p>(Amsen et al., 2009; Engvall &amp; Perlmann, 1972; Ji &amp; Forsthuber, 2016; Goldsmith, 1975)&nbsp;</p>
+			</td>
+			<td>
+			<p>Plate based assay technique using antibodies to detect presence of a protein in a liquid sample.&nbsp;&nbsp;</p>
+
+			<p>Can be used to identify presence of an inflammatory cytokine of interest especially when in low concentrations.&nbsp;&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Inflammatory cytokine arrays&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td>
+			<p>(Amsen et al., 2009)&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td>
+			<p>Similar to the ELISA, except using a membrane-based rather than plate-based approach. Can be used to measure multiple cytokine targets concurrently.&nbsp;&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Immunohistochemistry (IHC)&nbsp;</p>
+			</td>
+			<td>
+			<p>(Amsen et al., 2009; Coons et al., 1942)&nbsp;</p>
+			</td>
+			<td>
+			<p>Immobilized tissue or cell cultures are stained using antibodies for specificity of ligands of interest. Versions of the assays can be used to visualize localization of inflammatory cytokines.&nbsp;&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Olink&nbsp;</p>
+			</td>
+			<td>
+			<p>(Wang et al., 2022);&nbsp;</p>
+			</td>
+			<td>
+			<p>Highly specific and sensitive proximity extension assay technology which uses an inflammation panel to categorize pro-inflammatory markers.&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+### Event 1496: Increased, secretion of proinflammatory mediators
+[description]
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Pro-inflammatory mediators are the chemical and biological molecules that initiate and regulate inflammatory reactions. Pro-inflammatory mediators are secreted following exposure to an inflammogen in a gender/sex or developmental stage independent manner. They are secreted during inflammation in all species.&nbsp;Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). Cell-derived pro-inflammatory mediators include cytokines, chemokines, and growth factors. Blood derived pro-inflammatory mediators include vasoactive amines, complement activation products and others. These modulators can be grouped based on the cell type that secrete them, their cellular localisation and also based on the type of immune response they trigger. For example, members of the interleukin (IL) family including <a href="https://bioregistry.io/genecards:IL2">IL-2</a>, <a href="https://bioregistry.io/genecards:IL4">IL-4</a>, <a href="https://bioregistry.io/genecards:IL7">IL-7</a>, <a href="https://bioregistry.io/genecards:IL9">IL-9</a>, <a href="https://bioregistry.io/genecards:IL15">IL-15</a>, <a href="https://bioregistry.io/genecards:IL21">IL-21</a>, <a href="https://bioregistry.io/genecards:IL3">IL-3</a>, <a href="https://bioregistry.io/genecards:IL5">IL-5</a> and Granulocyte-macrophage colony stimulating factor (<a href="https://bioregistry.io/genecards:CSF2">GM-CSF</a>) are involved in the adaptive immune responses. The pro-inflammatory cytokines include IL-1 family (<a href="https://bioregistry.io/genecards:IL1a">IL-1</a></span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&alpha;</span></span><u><span style="font-size:11.0pt"><span style="font-family:&quot;Calibri&quot;,sans-serif">&nbsp;</span></span></u><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, <a href="https://bioregistry.io/genecards:IL1b">IL-1</a></span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&beta;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, <a href="https://bioregistry.io/genecards:IL1ra">IL-1</a>R</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&alpha;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, <a href="https://bioregistry.io/genecards:IL18">IL-18</a>, <a href="https://bioregistry.io/genecards:IL36a">IL-36</a></span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&alpha;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, <a href="https://bioregistry.io/genecards:IL36b">IL-36</a></span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&beta;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, <a href="https://bioregistry.io/genecards:IL36g">IL-36</a></span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&gamma;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, <a href="https://bioregistry.io/genecards:IL36Ra">IL-36R</a></span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&alpha;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, <a href="https://bioregistry.io/genecards:IL37">IL-37</a>), <a href="https://bioregistry.io/genecards:IL6">IL-6 </a>family, Tumor necrosis factor (<a href="https://bioregistry.io/genecards:TNF">TNF</a>) family, <a href="https://bioregistry.io/genecards:IL17">IL-17</a>, and Interferon gamma (<a href="https://bioregistry.io/genecards:IFNg">IFN</a>-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&gamma;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">) (Turner et al., 2014). While <a href="https://bioregistry.io/genecards:IL4">IL-4</a> and <a href="https://bioregistry.io/genecards:IL5">IL-5</a> are considered T helper (Th) cell type 2 response, <a href="https://bioregistry.io/genecards:IFNg">IFN</a>-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&gamma;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">&nbsp;is suggested to be Th1 type response.</span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Different types of pro-inflammatory mediators are secreted during innate or adaptive immune responses across various species (Mestas and Hughes, 2004). However, <a href="https://bioregistry.io/genecards:IL1">IL-1</a> family cytokines, <a href="https://bioregistry.io/genecards:IL4">IL-4</a>, <a href="https://bioregistry.io/genecards:IL5">IL-5</a>, <a href="https://bioregistry.io/genecards:IL6">IL-6</a>, <a href="https://bioregistry.io/genecards:TNFa">TNF</a>-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&alpha;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, IFN-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&gamma;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">&nbsp;are the commonly measured mediators in experimental animals and in humans. Similar gene expression patterns involving inflammation and matrix remodelling are observed in human patients of pulmonary fibrosis and mouse lungs exposed to bleomycin (Kaminski, 2002). </span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif"><strong><em>Literature evidence for its perturbation:</em></strong></span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Several studies show increased proinflammatory mediators in rodent lungs and bronchoalveolar lavage fluid, and in cell culture supernatants following exposure to a variety of carbon nanotube (CNT) types and other materials. Poland et al., 2008 showed that long and thin CNTs (&gt;5 &micro;m) can elicit asbestos-like pathogenicity through the continual release of pro-inflammatory cytokines and reactive oxygen species. Exposure to crystalline silica induces release of inflammatory cytokines (TNF-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&alpha;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, IL-1, IL-6), transcription factors (Nuclear factor kappa B [NF-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&kappa;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">B], Activator protein-1 [AP-1]) and kinase signalling pathways in mice that contain NF-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&kappa;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">B luciferase reporter (Hubbard et al., 2002). Boyles et al., 2015 found that lung responses to long multi-walled carbon nanotubes (MWCNTs) included high expression levels of pro-inflammatory mediators Monocyte chemoattractant protein 1 (MCP-1), Transforming growth factor beta 1 (TGF-&beta;1), and TNF-&alpha; (Boyles et al., 2015). Bleomycin administration in rodents induces lung inflammation and increased expression of pro-inflammatory mediators (Park et al., 2019). Inflammation induced by bleomycin, paraquat and CNTs is characterised by the altered expression of pro-inflammatory mediators. A large number of nanomaterials induce expression of cytokines and chemokines in lungs of rodents exposed via inhalation or pulmonary deposition (Halappanavar et al., 2011; Husain et al., 2015a; Voss et al., 2025; Bendtsen et al., 2020; McCarrick et al., 2025; Jackson et al., 2012; Rahman et al., 2017; Solorio-rodriguez et al., 2023; Saarimaki et al., 2025). Similarities are observed in gene programs involving pro-inflammatory event is observed in both humans and experimental mice (Zuo et al., 2002).</span></span></p>
+[measurement_method]
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">A prescribed or validated test method is not available&nbsp;in TSAR - Tracking System for Alternative methods towards Regulatory acceptance at <a href="https://tsar.jrc.ec.europa.eu/type-regulationstandard/oecd" style="color:#0563c1; text-decoration:underline">https://tsar.jrc.ec.europa.eu/type-regulationstandard/oecd</a> </span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">The selection of pro-inflammatory mediators for investigation varies based on the expertise of the lab, cell types studied and the availability of the specific antibodies. Depending on the specific AO of interest,&nbsp;pro-inflammatory cytokines, for which&nbsp;human reference values are avaiable can be priortised for measuerment in experiments (Rodel et al., 2023).</span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">Some routinely used methods from the literature include:</span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif"><u>Real-time reverse transcription-polymerase chain reaction (qRT-PCR)</u> &ndash; will measure the abundance of cytokine mRNA in a given sample. The method involves three steps: conversion of RNA into cDNA by reverse transcription method, amplification of cDNA using the PCR, and the real-time detection and quantification of amplified products (amplicons) (Nolan&nbsp;et al., 2006). Amplicons are detected using fluorescence, increase in which is directly proportional to the amplified PCR product. The number of cycles required per sample to reach a certain threshold of fluorescence (set by the user &ndash; usually set in the linear phase of the amplification, and the observed difference in samples to cross the set threshold reflects the initial amount available for amplification) is used to quantify the relative amount in the samples. The amplified products are detected by the DNA intercalating minor groove-binding fluorophore SYBR green, which produces a signal when incorporated into double-stranded amplicons. Since the cDNA is single stranded, the dye does not bind enhancing the specificity of the results. There are other methods such as nested fluorescent probes for detection, but SYBR green is widely used. RT-PCR primers specific to several pro-inflammatory mediators in several species including mouse, rat and humans, are readily available commercially.</span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif"><u>Enzyme-linked immunosorbent assays (ELISA)</u>&nbsp;&ndash; permit quantitative measurement of antigens in biological samples. The method is the same as described for the MIE in AOP173. Both ELISA and qRT-PCR assays are used <em>in vivo</em> and are readily applicable to <em>in vitro</em> cell culture models, where cell culture supernatants or whole cell homogenates are used for ELISA or mRNA assays. Both assays are straight forward, quantitative and require relatively a small amount of input sample. </span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">In addition to&nbsp;assaying single protein or gene at a time, cytokine bead arrays or cytokine PCR arrays can also be used to detect a whole panel of inflammatory mediators in a multiplex method (Husain et al., 2015b). This method is quantitative and especially advantageous when the sample amount available for testing is scarce. Lastly, immunohistochemistry can be used to detect specific immune cell types producing the pro-inflammatory mediators and its downstream effectors in any given tissue (Costa et al., 2017). Immunohistochemistry results can be used as weight of evidence; however, the technique is not quantitative and depending on the specific antibodies used, the assay sensitivity may also become an issue (Amsen and De Visser, 2009).</span></span></p>
+
+<p><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif"><u>Cell models</u> - of varying complexity have been used to assess the expression of pro-inflammatory mediators. Two dimensional submerged monocultures of the main fibrotic effector cells &ndash; lung epithelial cells, macrophages, and fibroblasts &ndash; have routinely been used <em>in vitro</em> due to the&nbsp;large literature base, and ease of use, but do not adequately mimic the <em>in vivo</em> condition (Sharma <em>et al.,</em> 2016; Sundarakrishnan <em>et al.,</em> 2018). Recently, the EpiAlveolar <em>in vitro</em> lung model (containing epithelial cells, endothelial cells, and fibroblasts) was used to predict the fibrotic potential of MWCNTs, and researchers noted increases in the pro-inflammatory molecules TNF-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&alpha;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, IL-1</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&beta;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">, and the pro-fibrotic TGF-</span></span><span style="font-size:11.0pt"><span style="font-family:&quot;Arial&quot;,sans-serif">&beta;</span></span><span style="font-size:16px"><span style="font-family:Arial,Helvetica,sans-serif">&nbsp;using ELISA (Barasova <em>et al.,</em> 2020). A similar, but less complicated co-culture model of immortalized human alveolar epithelial cells and idiopathic pulmonary fibrosis&nbsp;patient derived fibroblasts was used to assess pro-fibrotic signalling, and noted enhanced secretion of Platelet derived growth factor (PDGF) and Basic fibroblast growth factor (bFGF), as well as evidence for epithelial to mesenchymal transition of epithelial cells in this system (Prasad et al., 2014). Models such as these better capitulate the <em>in vivo</em> pulmonary alveolar capillary, but have lower reproducibility as compared to traditional submerged mono-culture experiments. </span></span></p>
+
+### Event 2097: Increase, Pro-Inflammatory Mediators
+[description]
+<p>(Adapted from <a href="https://aopwiki.org/events/1493" rel="noreferrer noopener" target="_blank">KE 1493 -</a> in <span style="color:#3498db">blue</span>)</p>
+
+<p><span style="color:#3498db">Inflammatory mediators are soluble, diffusible molecules that act locally at the site of tissue damage and infection, and at more distant sites. They can be divided into exogenous and endogenous mediators.&nbsp;</span></p>
+
+<p><span style="color:#3498db">Exogenous mediators of inflammation are bacterial products or toxins like endotoxin or lipopolysaccharides (LPS). Endogenous mediators of inflammation are produced from within the (innate and adaptive) immune system itself, as well as other systems. They can be derived from molecules that are normally present in the plasma in an inactive form, such as peptide fragments of some components of complement, coagulation, and kinin systems. Or they can be released at the site of injury by a number of cell types that either contain them as preformed molecules within storage granules, e.g. histamine, or which can rapidly switch on the machinery required to synthesize the mediators.&nbsp;</span></p>
+
+<p><span style="color:#3498db">Pro-inflammatory mediators can have dual properties of anti-inflammatory and pro-inflammatory effects, dysregulation of the balance can lead to chronic inflammation which is implicated in many diseases such as cardiovascular diseases, neurodegenerative diseases or cancer</span></p>
+
+<p><span style="color:#e74c3c">Examples of pro-inflammatory mediators are provided below in Table 1.&nbsp;</span></p>
+
+<p><span style="color:#3498db">Table 1: a non-exhaustive list of examples for pro-inflammatory mediators&nbsp;</span></p>
+
+<table border="1">
+	<tbody>
+		<tr>
+			<td>
+			<p><span style="color:#3498db">Classes of inflammatory mediators&nbsp;</span></p>
+			</td>
+			<td>
+			<p><span style="color:#3498db">Examples&nbsp;</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><span style="color:#3498db">Pro-inflammatory cytokines&nbsp;</span></p>
+			</td>
+			<td>
+			<p><span style="color:#3498db">TNF- &alpha;, Interleukins (IL-1, IL-6, IL-8), Interferons (IFN-&gamma;), chemokines (CXCL, CCL, GRO-&alpha;, MCP-1), GM-CSF&nbsp;</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><span style="color:#3498db">Prostaglandins&nbsp;</span></p>
+			</td>
+			<td>
+			<p><span style="color:#3498db">PGE2&nbsp;</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><span style="color:#3498db">Bioactive peptides&nbsp;</span></p>
+			</td>
+			<td>
+			<p><span style="color:#3498db">Bradykinin&nbsp;</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><span style="color:#3498db">Vasoactive amines&nbsp;</span></p>
+			</td>
+			<td>
+			<p><span style="color:#3498db">histamine, serotonin&nbsp;</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><span style="color:#3498db">Reactive oxygen species (ROS)&nbsp;</span></p>
+			</td>
+			<td>
+			<p><span style="color:#3498db">O2-, H2O2&nbsp;</span></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p><span style="color:#3498db">Reactive nitrogen species (RNS)&nbsp;</span></p>
+			</td>
+			<td>
+			<p><span style="color:#3498db">NO, iNOS&nbsp;</span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p><span style="color:#3498db">The increased production of pro-inflammatory mediators can have negative consequences on the parenchymal cells leading even to cell death, as described for TNF-a or peroxynitrite on neurons (Brown and Bal-Price, 2003).&nbsp;Along with TNF-&alpha;, IL-1&beta; and IL-6 have been shown to exhibit negative consequences on neurogenesis and neuronal precursor cell proliferation when overexpressed. IFN-&gamma;&nbsp; is also associated with neuronal damage, although it is not as extensively studied compared to TNF-&alpha;, IL-1&beta; and IL-6.&nbsp;These cytokines are normally involved in brain homeostasis and maintaining tissue repair following an injury, although it can have negative consequences (Fan &amp; Pang, 2017). In addition, via a feedback loop, they can act on the reactive resident cells thus maintaining or exacerbating their reactive state; and by modifying elements of their signalling pathways, they can favour the M1 phenotypic polarization and the chronicity of the inflammatory process (Taetzsch et al., 2015). &nbsp;</span></p>
+
+<p><span style="color:#3498db">Studies show that the dysregulation of pro-inflammatory mediators can influence both cancer and non-cancer outcomes. Excessive/persistent pro-inflammatory signaling due to injury or exposure to chronic exposures can create an environment conducive to cellular transformation, proliferation. In autoimmune diseases, aberrant immune responses driven by pro-inflammatory cytokines like IL-6 and TNF-&alpha; lead to chronic inflammation, tissue damage, and organ dysfunction. Neurodegenerative disorders, such as Alzheimer&#39;s disease, involve dysregulated pro-inflammatory mediators like IL-1&beta; and TNF-&alpha;, contributing to neuronal degeneration. Basically, this event occurs equally in various tissues and does not require tissue-specific descriptions. Nevertheless, there are some specificities such as the release of glutamate by brain reactive glial cells (Brown and Bal-Price, 2003; Vesce et al., 2007). The differences may rather reside in the type of insult favouring the increased expression and/or release of a specific class of inflammatory mediators, as well the time after the insult reflecting different stages of the inflammatory process. For these reasons, the analyses of the changes of a battery of inflammatory mediators rather than of a single one is a more adequate measurement of this KE.</span>&nbsp;</p>
+
+<p>&nbsp;</p>
+[measurement_method]
+<p>Listed below are common methods for detecting the KE, however there may be other comparable methods that are not listed.&nbsp;</p>
+
+<table border="1">
+	<tbody>
+		<tr>
+			<td>
+			<p><strong>Assay&nbsp;</strong></p>
+			</td>
+			<td>
+			<p><strong>Reference&nbsp;</strong></p>
+			</td>
+			<td>
+			<p><strong>Description&nbsp;</strong></p>
+			</td>
+			<td>
+			<p><strong>OECD Approved Assay&nbsp;</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<ul>
+				<li>
+				<p>RT-qPCR&nbsp;</p>
+				</li>
+				<li>
+				<p>Q-PCR&nbsp;</p>
+				</li>
+			</ul>
+			</td>
+			<td>
+			<p>(Veremeyko et al., 2012; Alwine et al, 1977; Forlenza et al., 2012)&nbsp;</p>
+			</td>
+			<td>
+			<p>Measures mRNA expression of cytokines, chemokines and inflammatory markers&nbsp;&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Immunoblotting (western blotting)&nbsp;</p>
+			</td>
+			<td>
+			<p>(Lee et al., 2008)&nbsp;</p>
+			</td>
+			<td>
+			<p>Uses antibodies specific to proteins of interest, can used to detect presence of pro-inflammatory mediators in samples of cell or tissue lysate&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Whole blood stimulation assay&nbsp;</p>
+			</td>
+			<td>
+			<p>(Thurm &amp; Halsey, 2005)&nbsp;</p>
+			</td>
+			<td>
+			<p>&nbsp;Detects inflammatory cytokines in blood&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Imaging tests&nbsp;</p>
+			</td>
+			<td>
+			<p>(Rollins &amp; Miskolci, 2014)&nbsp;</p>
+			</td>
+			<td>
+			<p>A qualitative technique using a cytokine specific antibodies and fluorophores can be used to visualize expression patterns, subcellular location of the target and protein-protein interactions.&nbsp;&nbsp;</p>
+
+			<p>Common examples include double immunofluorescence confocal microscopy or other molecular imaging modalities.&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Flow-cytometry&nbsp;</p>
+			</td>
+			<td>
+			<p>(Karanikas et al., 2000)&nbsp;</p>
+			</td>
+			<td>
+			<p>Detects the intracellular cytokines with stimulation.&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Immunoassays (ex. enzyme-linked immunosorbent assay (ELISA), enzyme-linked immunospot (ELISpot), radioimmunoassay)&nbsp;</p>
+			</td>
+			<td>
+			<p>(Amsen et al., 2009; Engvall &amp; Perlmann, 1972; Ji &amp; Forsthuber, 2016; Goldsmith, 1975)&nbsp;</p>
+			</td>
+			<td>
+			<p>Plate based assay technique using antibodies to detect presence of a protein in a liquid sample.&nbsp;&nbsp;</p>
+
+			<p>Can be used to identify presence of an inflammatory cytokine of interest especially when in low concentrations.&nbsp;&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Inflammatory cytokine arrays&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td>
+			<p>(Amsen et al., 2009)&nbsp;</p>
+
+			<p>&nbsp;</p>
+			</td>
+			<td>
+			<p>Similar to the ELISA, except using a membrane-based rather than plate-based approach. Can be used to measure multiple cytokine targets concurrently.&nbsp;&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+		<tr>
+			<td>
+			<p>Immunohistochemistry (IHC)&nbsp;</p>
+			</td>
+			<td>
+			<p>(Amsen et al., 2009; Coons et al., 1942)&nbsp;</p>
+			</td>
+			<td>
+			<p>Immobilized tissue or cell cultures are stained using antibodies for specificity of ligands of interest. Versions of the assays can be used to visualize localization of inflammatory cytokines.&nbsp;&nbsp;</p>
+			</td>
+			<td>
+			<p>No&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p>&nbsp;</p>
+
+### Event 2132: Increased pro-inflammatory cytokine expression
+(no description or measurement method in the wiki)
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 1493 title: "Increased Pro-inflammatory mediators"
+F2. Event 1493 level of biological organization: Tissue
+F3. Event 1493 is a KeyEvent in AOP 17 ("Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress during brain development leads to impairment of learning and memory")
+F4. Event 1493 is a KeyEvent in AOP 38 ("Protein Alkylation leading to Liver Fibrosis")
+F5. Event 1493 is a KeyEvent in AOP 144 ("Endocytic lysosomal uptake leading to liver fibrosis")
+F6. Event 1493 is a KeyEvent in AOP 293 ("Increased DNA damage leading to increased risk of breast cancer")
+F7. Event 1493 is a KeyEvent in AOP 294 ("Increased reactive oxygen and nitrogen species (RONS) leading to increased risk of breast cancer")
+F8. Event 1493 is a KeyEvent in AOP 377 ("Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)")
+F9. Event 1493 is a KeyEvent in AOP 432 ("Deposition of Energy by Ionizing Radiation leading to Acute Myeloid Leukemia") — this AOP has no KERs, so the association carries no pathway position
+F10. Event 1493 is a KeyEvent in AOP 470 ("Deposition of energy leads to abnormal vascular remodeling")
+F11. Event 1496 title: "Increased, secretion of proinflammatory mediators"
+F12. Event 1496 level of biological organization: Cellular
+F13. Event 1496 ontology annotations — cell term: eukaryotic cell
+F14. Event 1496 is a KeyEvent in AOP 39 ("Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response")
+F15. Event 1496 is a KeyEvent in AOP 173 ("Substance interaction with the pulmonary resident cell membrane components leading to pulmonary fibrosis")
+F16. Event 1496 is a KeyEvent in AOP 237 ("Substance interaction with lung resident cell membrane components leading to atherosclerosis via acute phase response")
+F17. Event 1496 is a KeyEvent in AOP 319 ("Binding to ACE2 leading to lung fibrosis")
+F18. Event 1496 is a KeyEvent in AOP 320 ("Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality")
+F19. Event 1496 is a KeyEvent in AOP 377 ("Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)")
+F20. Event 1496 is a KeyEvent in AOP 382 ("Angiotensin II type 1 receptor (AT1R) agonism leading to lung fibrosis")
+F21. Event 1496 is a KeyEvent in AOP 392 ("Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation")
+F22. Event 1496 is a KeyEvent in AOP 409 ("Frustrated phagocytosis leads to malignant mesothelioma")
+F23. Event 1496 is a KeyEvent in AOP 451 ("Interaction with lung resident cell membrane components leads to lung cancer")
+F24. Event 1496 is a KeyEvent in AOP 468 ("Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)")
+F25. Event 2097 title: "Increase, Pro-Inflammatory Mediators"
+F26. Event 2097 level of biological organization: Tissue
+F27. Event 2097 is a KeyEvent in AOP 483 ("Deposition of Energy Leading to Learning and Memory Impairment")
+F28. Event 2132 title: "Increased pro-inflammatory cytokine expression"
+F29. Event 2132 level of biological organization: Cellular
+F30. Event 2132 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F31. Event 2132 is a KeyEvent in AOP 493 ("ERa inactivation alters AT expansion and functions and leads to insulin resistance and metabolically unhealthy obesity")
+F32. Events 1493 and 1496 co-occur in AOP 377: they are distinct nodes of one pathway and CANNOT be merged with each other
+
+## Questions
+
+Q1 [content_compare] Subject: 1493 versus 2097+2132
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions. Verdict: same_state | broader_narrower (give "direction") | distinct_state | insufficient_content.
+
+Q2 [content_compare] Subject: 1496 versus 2097+2132
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions. Verdict: same_state | broader_narrower (give "direction") | distinct_state | insufficient_content.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

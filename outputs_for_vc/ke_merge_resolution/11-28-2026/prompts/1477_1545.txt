@@ -1,0 +1,79 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 1477: Oxidative phosphorylation, decreased
+[description]
+<p>Oxidative phosphorylation is the process in which reducing equivalents (NADH, FADH2) produced from catabolism of carbohydrates or fatty acid are further metabolised in the mitochondrial electron transport chain (ETC) to produce ATP. This is done by a set of enzymes that responsible for building a proton gradient across the inner mitochondrial membrane that allows ATP production by the ATP synthase. When this chain is interrupted (e.g. interference by ROS, dissipation of the proton gradient, loss of integrity of the mitochondrial membranes), oxidative phosphorylation is decreased and ATP production by this means is impaired.</p>
+
+<p>The dissipation of the proton gradient results in a loss of the highly negative mitochondrial membrane potential (MMP) and a depletion of ATP. When the ETC is blocked, a decrease in O2 consumption rate can also be observed, as O2 is consumed to pump the protons into the intermembrane space of the mitochondria.</p>
+[measurement_method]
+<p>The MMP can be studied with mitochondrial dyes (e.g. JC-1, rhodamine 123) (Sakamuru et al. 2012), extracellular lactate reflects an increase in glycolytic rate (colorimetric assay) which can compensate for the low ATP production in the mitochondria (Limonciel et al. 2011) and O2 consumption can now be finely measured using the Seahorse device from Agilent (Abe et al. 2010)</p>
+
+### Event 1545: Decreased, mitochondrial oxidative phosphorylation
+[description]
+<p>Mitochondrial oxidative phosphorylation (OXPHOS) is a fundamental cellular process to generate most of ATP to supplies energy for essential cellular functions.&nbsp;&nbsp;The decrease of OXPHOS can be due to the&nbsp;inhibition or impairment of one or more components of the ETC or ATP synthase, loss of membrane integrity leading to uncoupling of electron transport from proton translocation, limited availability of electron donors (e.g., NADH, FADH₂), reduced metabolic substrate supply due to diminished photosynthetic carbon fixation and associated energy imbalance in photosynthetic cells, or oxygen limitation, or structural damage to mitochondrial membranes. As a consequence, the ability of mitochondria to maintain proton motive force and to synthesize ATP is reduced.</p>
+[measurement_method]
+<p>A decrease in mitochondrial oxidative phosphorylation (OXPHOS) can be measured using a combination of functional, biochemical, and structural approaches that collectively assess mitochondrial respiratory capacity, ATP production, and integrity of the electron transport system. Functional impairment of OXPHOS is most commonly evaluated by respirometry, where oxygen consumption rates are measured in intact or permeabilized cells, tissues, or isolated mitochondria under controlled substrate and inhibitor conditions. High-resolution respirometry allows quantification of basal respiration, ADP-stimulated (ATP-linked) respiration, maximal electron transport system capacity, and coupling efficiency. A reduction in ADP-stimulated respiration or maximal respiratory capacity provides direct evidence for decreased mitochondrial oxidative phosphorylation (Djafarzadeh and Jakob, 2017; Coulson, Duffy and Staples, 2024).</p>
+
+<p>Complementary evidence for reduced OXPHOS can be obtained by quantifying ATP synthesis rates. Luciferase-based assays enable sensitive measurement of ATP production in real time or at defined endpoints and are widely used to assess mitochondrial ATP output. Reduced ATP synthesis, particularly when observed alongside diminished oxygen consumption, indicates impaired coupling between electron transport and phosphorylation (Lundin, Rickardsson and Thore, 1976; Coulson, Duffy and Staples, 2024). In addition, in vivo &sup3;&sup1;P nuclear magnetic resonance (NMR) spectroscopy provides a non-invasive assessment of high-energy phosphate metabolites, allowing evaluation of cellular energetic status and supporting identification of reduced mitochondrial ATP generation (Hitchins, Cieslar and Dobson, 2001).</p>
+
+<p>Biochemical characterization of OXPHOS impairment can be further refined through enzyme activity assays of individual respiratory chain complexes (I&ndash;IV). These assays measure the catalytic activity of specific complexes using defined substrates and inhibitors and can identify whether reduced oxidative phosphorylation is associated with inhibition or dysfunction of discrete components of the electron transport chain (Coulson, Duffy and Staples, 2024). Changes in mitochondrial membrane potential (&Delta;&Psi;m), assessed using potentiometric fluorescent probes, provide additional functional insight, as loss or reduction of &Delta;&Psi;m reflects impaired proton motive force and compromised capacity for ATP synthesis (Xie et al., 2019).</p>
+
+<p>Finally, blue-native polyacrylamide gel electrophoresis (BN-PAGE) is used to examine the structural organization, abundance, and stability of intact OXPHOS complexes and supercomplexes within the inner mitochondrial membrane. Alterations in complex assembly or loss of specific respiratory complexes detected by BN-PAGE support a mechanistic interpretation of reduced oxidative phosphorylation at the protein organization level (Yan and Forster, 2009). Together, these measurement approaches provide robust and complementary lines of evidence for identifying and characterizing decreases in mitochondrial oxidative phosphorylation.</p>
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 1477 title: "Oxidative phosphorylation, decreased"
+F2. Event 1477 level of biological organization: Cellular
+F3. Event 1477 is a KeyEvent in AOP 245 ("Reduction in photophosphorylation leading to growth inhibition in aquatic plants")
+F4. Event 1477 is a KeyEvent in AOP 276 ("Inhibition of complex I of the electron transport chain leading to chemical induced Fanconi syndrome")
+F5. Event 1477 is a KeyEvent in AOP 328 ("Excessive reactive oxygen species production leading to mortality (2)")
+F6. Event 1477 is a KeyEvent in AOP 387 ("Deposition of ionising energy leading to population decline via mitochondrial dysfunction")
+F7. Event 1545 title: "Decreased, mitochondrial oxidative phosphorylation"
+F8. Event 1545 level of biological organization: Cellular
+F9. Event 1545 is a KeyEvent in AOP 273 ("Mitochondrial complex inhibition leading to liver injury")
+F10. Event 1545 is a KeyEvent in AOP 567 ("Binding to plastoquinone B site leading to decreased population growth rate via photosystem II inhibition")
+
+## Questions
+
+Q1 [content_compare] Subject: 1477+1545
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions. Verdict: same_state | broader_narrower (give "direction") | distinct_state | insufficient_content.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

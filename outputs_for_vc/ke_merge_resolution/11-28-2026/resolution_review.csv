@@ -1,0 +1,14 @@
+family,recommendation,recommended_set,excluded,merge_strategy,keeper,content_sources,proposed_title,suggested_comment,expert_questions,flags,evidence_profile,question_verdicts
+1477+1545,merge,1477+1545,,consolidate content,1477,"1477: desc 958ch, method 382ch | 1545: desc 785ch, method 3140ch","Mitochondrial oxidative phosphorylation, decreased",1477+1545 can be merged,,,quote=10; cache_fact=4; domain_knowledge=3; voided=0,Q1[content_compare 1477+1545]: same_state
+491+774+1171,unresolved,,,,,,,,,no LLM response,,
+1493+1496+2097+2132,unresolved,,,,,,,,,no LLM response,,
+334+378+719,unresolved,,,,,,,,,no LLM response,,
+347+856+1395,unresolved,,,,,,,,,no LLM response,,
+442+679+997,unresolved,,,,,,,,,no LLM response,,
+1291+1393+1549,unresolved,,,,,,,,,no LLM response,,
+672+681+685,unresolved,,,,,,,,,no LLM response,,
+748+1065,unresolved,,,,,,,,,no LLM response,,
+1758+1798,unresolved,,,,,,,,,no LLM response,,
+1472+1771,unresolved,,,,,,,,,no LLM response,,
+531+970+1072,unresolved,,,,,,,,,no LLM response,,
+2106+2116,unresolved,,,,,,,,,no LLM response,,

@@ -1,0 +1,249 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 1472: Decrease, ATP production
+[description]
+<p>Decrease in ATP production refers to a reduced ability of cells to generate adenosine triphosphate (ATP), the main energy source for cellular processes. ATP is mainly produced in mitochondria, and its reduction typically reflects impaired energy metabolism. Lower ATP levels limit energy-dependent functions such as active transport, biosynthesis, and cell maintenance. If ATP production remains reduced, normal cellular function cannot be sustained, leading to cellular dysfunction or failure.</p>
+[measurement_method]
+<p>A decrease in ATP production is commonly measured by quantifying cellular ATP levels or by assessing the activity of ATP-producing pathways. Luciferase-based ATP assays are widely used to directly measure ATP concentrations, relying on the light emitted during the luciferase&ndash;luciferin reaction, which is proportional to ATP content (Lundin et al., 1976). Enzymatic assays targeting ATP synthase activity provide complementary information on the functional capacity of the mitochondrial phosphorylation machinery and have been applied to link electron transport efficiency with ATP synthesis rates (Allakhverdiev et al., 2005; Coulson et al., 2024).</p>
+
+<p>ATP and other high-energy phosphates can also be quantified using ^31P nuclear magnetic resonance (NMR) spectroscopy, which allows non-destructive measurement of intracellular phosphorus metabolites and energy status (Hitchins et al., 2001). In addition, high-performance liquid chromatography (HPLC) methods enable sensitive and accurate separation and quantification of adenosine phosphates (ATP, ADP, AMP) in cell extracts, providing detailed information on cellular energy balance (Juarez-Facio et al., 2021)</p>
+
+### Event 1771: Decrease, Adenosine triphosphate pool
+[description]
+<p style="text-align:justify">Decreased adenosine triphosphate (ATP) pool describes the loss of balance between ATP synthesis and ATP consumption, leading to reduced total ATP. As a primary form of biological energy, ATP is used by many biological processes <!--[if supportFields]><span style='font-size:12.0pt;
+font-family:"Calibri",sans-serif;mso-fareast-font-family:等线;mso-fareast-theme-font:
+minor-fareast;mso-ansi-language:EN-US;mso-fareast-language:ZH-CN;mso-bidi-language:
+AR-SA'><span style='mso-element:field-begin'></span><span
+style='mso-spacerun:yes'> </span>ADDIN EN.CITE
+&lt;EndNote&gt;&lt;Cite&gt;&lt;Author&gt;Bonora&lt;/Author&gt;&lt;Year&gt;2012&lt;/Year&gt;&lt;RecNum&gt;4190&lt;/RecNum&gt;&lt;DisplayText&gt;(Bonora
+2012)&lt;/DisplayText&gt;&lt;record&gt;&lt;rec-number&gt;4190&lt;/rec-number&gt;&lt;foreign-keys&gt;&lt;key
+app=&quot;EN&quot; db-id=&quot;5e2w9wptc29tdlevdxip9vx55d22fvzrfere&quot;
+timestamp=&quot;1606514843&quot;&gt;4190&lt;/key&gt;&lt;/foreign-keys&gt;&lt;ref-type
+name=&quot;Journal
+Article&quot;&gt;17&lt;/ref-type&gt;&lt;contributors&gt;&lt;authors&gt;&lt;author&gt;Bonora,
+Massimo&lt;/author&gt;&lt;author&gt;Patergnani,
+Simone&lt;/author&gt;&lt;author&gt;Rimessi,
+Alessandro&lt;/author&gt;&lt;author&gt;De Marchi,
+Elena&lt;/author&gt;&lt;author&gt;Suski, Jan
+M.&lt;/author&gt;&lt;author&gt;Bononi,
+Angela&lt;/author&gt;&lt;author&gt;Giorgi, Carlotta&lt;/author&gt;&lt;author&gt;Marchi,
+Saverio&lt;/author&gt;&lt;author&gt;Missiroli, Sonia&lt;/author&gt;&lt;author&gt;Poletti,
+Federica&lt;/author&gt;&lt;author&gt;Wieckowski, Mariusz
+R.&lt;/author&gt;&lt;author&gt;Pinton,
+Paolo&lt;/author&gt;&lt;/authors&gt;&lt;/contributors&gt;&lt;titles&gt;&lt;title&gt;ATP
+synthesis and storage&lt;/title&gt;&lt;secondary-title&gt;Purinergic
+Signalling&lt;/secondary-title&gt;&lt;/titles&gt;&lt;periodical&gt;&lt;full-title&gt;Purinergic
+Signalling&lt;/full-title&gt;&lt;/periodical&gt;&lt;pages&gt;343-357&lt;/pages&gt;&lt;volume&gt;8&lt;/volume&gt;&lt;number&gt;3&lt;/number&gt;&lt;dates&gt;&lt;year&gt;2012&lt;/year&gt;&lt;pub-dates&gt;&lt;date&gt;2012/09/01&lt;/date&gt;&lt;/pub-dates&gt;&lt;/dates&gt;&lt;isbn&gt;1573-9546&lt;/isbn&gt;&lt;urls&gt;&lt;related-urls&gt;&lt;url&gt;https://doi.org/10.1007/s11302-012-9305-8&lt;/url&gt;&lt;/related-urls&gt;&lt;/urls&gt;&lt;electronic-resource-num&gt;10.1007/s11302-012-9305-8&lt;/electronic-resource-num&gt;&lt;/record&gt;&lt;/Cite&gt;&lt;/EndNote&gt;<span
+style='mso-element:field-separator'></span></span><![endif]-->(Bonora 2012)<!--[if supportFields]><span
+style='font-size:12.0pt;font-family:"Calibri",sans-serif;mso-fareast-font-family:
+等线;mso-fareast-theme-font:minor-fareast;mso-ansi-language:EN-US;mso-fareast-language:
+ZH-CN;mso-bidi-language:AR-SA'><span style='mso-element:field-end'></span></span><![endif]-->. Decrease in ATP level normally attributes to metabolic disorders in major ATP synthetic pathways, such as mitochondrial oxidative phosphorylation, fatty acid &beta;-oxidation, glycolysis and plant photophosphorylation.</p>
+[measurement_method]
+<p style="text-align:justify">-The ATP pool&nbsp;in cells or tissue can be quantified using a well-established ATP bioluminescent assay&nbsp;(Lemasters 1978; Wibom 1990). Assay principles: ATP can react with luciferase and luciferin from firefly and the luminescence emitted from the reaction is proportional to the ATP concentration: <!--![endif]----></p>
+
+<p style="text-align:justify"><!--[endif]----></p>
+
+<p style="text-align:justify">ATP + D-Luciferin + O<sub>2</sub> &egrave; Oxyluciferin + AMP + PPi + CO<sub>2</sub> + Light</p>
+
+<p style="text-align:justify">-ToxCast high-throughput screening bioassays, such as &ldquo;NCCT_HEK293T_CellTiterGLO&rdquo; and &ldquo;NIS_HEK293T_CTG_Cytotoxicity&rdquo; can be used to measure this KE.</p>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p><!--![endif]----></p>
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 1472 title: "Decrease, ATP production"
+F2. Event 1472 level of biological organization: Cellular
+F3. Event 1472 ontology annotations — cell term: cell
+F4. Event 1472 is a KeyEvent in AOP 245 ("Reduction in photophosphorylation leading to growth inhibition in aquatic plants")
+F5. In AOP 245, event 1472 follows 1471 (Increase, Uncoupling of photophosphorylation)
+F6. In AOP 245, event 1472 leads to 1473 (Decrease, Chlorophyll synthesis)
+F7. AOP 245 development state — completion 57.89%; authors: <p>You Song, Li Xie,&nbsp;Knut Erik Tollefsen</p>
+
+<p>Norwegian Institute for Water Research (NIVA)</p>
+
+<p>Gaustadall&eacute;en 21,&nbsp;NO-0349&nbsp;Oslo, Norway</p>
+
+<p>&nbsp;</p>
+
+<p>Contact: ket@
+F8. Event 1472 is a KeyEvent in AOP 386 ("Deposition of ionizing energy leading to population decline via inhibition of photosynthesis")
+F9. In AOP 386, event 1472 follows 1475 (Decrease, Photosynthesis)
+F10. In AOP 386, event 1472 leads to 1863 (Decrease, Reproduction)
+F11. AOP 386 development state — completion 85.71%; authors: <h3 style="text-align:justify"><span style="font-size:11pt"><span style="background-color:white"><span style="font-family:&quot;等线 Light&quot;"><span style="color:#4472c4"><span style="font-size:12.0p
+F12. Event 1472 is a KeyEvent in AOP 387 ("Deposition of ionising energy leading to population decline via mitochondrial dysfunction") — the AOP has KERs but none touch this event (orphan association, no pathway position)
+F13. AOP 387 development state — completion 89.47%; authors: <h3 style="text-align:justify"><span style="font-size:11pt"><span style="background-color:white"><span style="font-family:&quot;等线 Light&quot;"><span style="color:#4472c4"><span style="font-size:12.0p
+F14. Event 1472 is a KeyEvent in AOP 389 (" Oxygen-evolving complex damage leading to population decline via inhibition of photosynthesis")
+F15. In AOP 389, event 1472 follows 1475 (Decrease, Photosynthesis)
+F16. In AOP 389, event 1472 leads to 1479 (Decrease, Leaf development)
+F17. AOP 389 development state — completion 89.47%; authors: <p style="text-align:justify"><span style="font-size:11pt"><span style="font-family:Calibri,sans-serif"><strong><span style="font-size:10.0pt"><span style="font-family:&quot;Times New Roman&quot;,seri
+F18. Event 1472 is a KeyEvent in AOP 567 ("Binding to plastoquinone B site leading to decreased population growth rate via photosystem II inhibition")
+F19. In AOP 567, event 1472 follows 1545 (Decreased, mitochondrial oxidative phosphorylation)
+F20. In AOP 567, event 1472 leads to 1521 (Decrease, Growth)
+F21. AOP 567 development state — completion 100.0%; authors: <p><span style="font-size:12pt"><span style="font-family:Aptos,sans-serif"><strong><span style="font-family:&quot;Times New Roman&quot;,serif">Li Xie<sup>a</sup>, Knut Erik Tollefsen<sup>a</sup></span
+F22. Event 1771 title: "Decrease, Adenosine triphosphate pool"
+F23. Event 1771 level of biological organization: Cellular
+F24. Event 1771 ontology annotations — cell term: cell
+F25. Event 1771 is a KeyEvent in AOP 263 ("Uncoupling of oxidative phosphorylation leading to  growth inhibition via decreased cell proliferation")
+F26. In AOP 263, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F27. In AOP 263, event 1771 leads to 1821 (Decrease, Cell proliferation)
+F28. AOP 263 development state — completion 100.0%; WPHA/WNT Endorsed; authors: <p><strong>You Song</strong><sup>a</sup> and <strong>Daniel L. Villeneuve</strong><sup>b</sup></p>
+
+<p><sup>a</sup> Norwegian Institute for Water Research (NIVA), &Oslash;kernveien 94, NO-0579 Oslo, N
+F29. Event 1771 is a KeyEvent in AOP 264 ("Uncoupling of oxidative phosphorylation leading to growth inhibition via ATP depletion associated cell death")
+F30. In AOP 264, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F31. In AOP 264, event 1771 leads to 55 (Increase, Cell injury/death)
+F32. AOP 264 development state — completion 57.89%; Under Development; authors: <p>You Song</p>
+
+<p>Norwegian Institute for Water Research (NIVA),&nbsp;&Oslash;kernveien 94,&nbsp;NO-0579&nbsp;Oslo, Norway</p>
+
+<p>&nbsp;</p>
+
+<p><strong><em>Acknowledgement</em></strong></p>
+
+<p>Th
+F33. Event 1771 is a KeyEvent in AOP 266 ("Uncoupling of oxidative phosphorylation leading to growth inhibition via decreased Na-K ATPase activity")
+F34. In AOP 266, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F35. In AOP 266, event 1771 leads to 1562 (Decreased Na/K ATPase activity)
+F36. AOP 266 development state — completion 42.11%; Under Development; authors: <p>You Song</p>
+
+<p>Norwegian Institute for Water Research (NIVA),&nbsp;&Oslash;kernveien 94,&nbsp;NO-0579&nbsp;Oslo, Norway</p>
+
+<p>&nbsp;</p>
+
+<p><strong><em>Acknowledgement</em></strong></p>
+
+<p>Th
+F37. Event 1771 is a KeyEvent in AOP 286 ("Mitochondrial complex III antagonism leading to growth inhibition (1)")
+F38. In AOP 286, event 1771 follows 1542 (Inhibition, Mitochondrial complex III)
+F39. In AOP 286, event 1771 leads to 1821 (Decrease, Cell proliferation)
+F40. AOP 286 development state — completion 47.37%; authors: <p>You Song</p>
+
+<p>Norwegian Institute for Water Research (NIVA), Oslo, Norway</p>
+F41. Event 1771 is a KeyEvent in AOP 287 ("Mitochondrial complex III antagonism leading to growth inhibition (2)") — this AOP has no KERs, so the association carries no pathway position
+F42. AOP 287 development state — completion 42.11%; authors: <p>You Song</p>
+
+<p>Norwegian Institute for Water Research (NIVA)</p>
+F43. Event 1771 is a KeyEvent in AOP 290 ("Mitochondrial ATP synthase antagonism leading to growth inhibition (1)")
+F44. In AOP 290, event 1771 follows 1785 (Increase, Mitochondrial ATP synthase antagonism)
+F45. In AOP 290, event 1771 leads to 1821 (Decrease, Cell proliferation)
+F46. AOP 290 development state — completion 52.63%; authors: <p>You Song</p>
+
+<p>Norwegian&nbsp;Institute for Water Research (NIVA),&nbsp;Gaustadall&eacute;en 21,&nbsp;NO-0349&nbsp;Oslo, Norway.</p>
+F47. Event 1771 is a KeyEvent in AOP 291 ("Mitochondrial ATP synthase antagonism leading to growth inhibition (2)")
+F48. In AOP 291, event 1771 follows 1785 (Increase, Mitochondrial ATP synthase antagonism)
+F49. In AOP 291, event 1771 leads to 1825 (Increase, Cell death)
+F50. AOP 291 development state — completion 52.63%; authors: <p>You Song</p>
+
+<p>Norwegian Institute for Water Research (NIVA),&nbsp;Gaustadall&eacute;en 21,&nbsp;NO-0349&nbsp;Oslo, Norway</p>
+F51. Event 1771 is a KeyEvent in AOP 326 ("Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and decreased cell proliferation")
+F52. In AOP 326, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F53. In AOP 326, event 1771 leads to 1821 (Decrease, Cell proliferation)
+F54. AOP 326 development state — completion 100.0%; Under Review; authors: <p>You Song, Li Xie, Knut Erik Tollefsen</p>
+
+<p>Norwegian Institute for Water Research (NIVA), Sognsveien 72,&nbsp;0855,&nbsp;Oslo, Norway</p>
+
+<p>&nbsp;</p>
+F55. Event 1771 is a KeyEvent in AOP 328 ("Excessive reactive oxygen species production leading to mortality (2)")
+F56. In AOP 328, event 1771 follows 1477 (Oxidative phosphorylation, decreased)
+F57. In AOP 328, event 1771 leads to 350 (Increase, Mortality)
+F58. AOP 328 development state — completion 52.63%; authors: <p><strong>You Song</strong><sup>a, b, *</sup>, <strong>Li Xie</strong><sup>a, b, c</sup>, <strong>YeonKyeong Le</strong>e<sup>b,d</sup>, <strong>Knut Erik Tollefsen</strong><sup>a, b, c</sup></p>
+
+<p
+F59. Event 1771 is a KeyEvent in AOP 329 ("Excessive reactive oxygen species production leading to mortality (3)")
+F60. In AOP 329, event 1771 follows 1772 (Decrease, Triglyceride)
+F61. In AOP 329, event 1771 leads to 350 (Increase, Mortality)
+F62. AOP 329 development state — completion 52.63%; authors: <p><strong>You Song</strong><sup>a, b, *</sup>, <strong>Li Xie</strong><sup>a, b, c</sup>, <strong>YeonKyeong Le</strong>e<sup>b,d</sup>, <strong>Knut Erik Tollefsen</strong><sup>a, b, c</sup></p>
+
+<p
+F63. Event 1771 is a KeyEvent in AOP 331 ("Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and cell death")
+F64. In AOP 331, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F65. In AOP 331, event 1771 leads to 55 (Increase, Cell injury/death)
+F66. AOP 331 development state — completion 100.0%; Under Review; authors: <p>You Song, Li Xie, Knut Erik Tollefsen</p>
+
+<p>Norwegian Institute for Water Research (NIVA), Sognsveien 72,&nbsp;0855,&nbsp;Oslo, Norway</p>
+F67. Event 1771 is a KeyEvent in AOP 332 ("Increase in reactive oxygen species leading to growth inhibition via protein oxidation and decreased cell proliferation")
+F68. In AOP 332, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F69. In AOP 332, event 1771 leads to 1821 (Decrease, Cell proliferation)
+F70. AOP 332 development state — completion 100.0%; Under Review; authors: <p>You Song, Li Xie, Knut Erik Tollefsen</p>
+
+<p>Norwegian Institute for Water Research (NIVA), Sognsveien 72,&nbsp;0855,&nbsp;Oslo, Norway</p>
+F71. Event 1771 is a KeyEvent in AOP 333 ("Increase in reactive oxygen species leading to growth inhibition via protein oxidation and cell death")
+F72. In AOP 333, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F73. In AOP 333, event 1771 leads to 55 (Increase, Cell injury/death)
+F74. AOP 333 development state — completion 100.0%; Under Review; authors: <p>You Song, Li Xie, Knut Erik Tollefsen</p>
+
+<p>Norwegian Institute for Water Research (NIVA), Sognsveien 72,&nbsp;0855,&nbsp;Oslo, Norway</p>
+F75. Event 1771 is a KeyEvent in AOP 596 ("Excessive reactive oxygen species leading to growth inhibition via protein oxidation and cell injury/death")
+F76. In AOP 596, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F77. In AOP 596, event 1771 leads to 55 (Increase, Cell injury/death)
+F78. AOP 596 development state — completion 28.57%
+F79. Event 1771 is a KeyEvent in AOP 598 ("Excessive reactive oxygen species leading to growth inhibition via protein oxidation and reduced cell proliferation") — this AOP has no KERs, so the association carries no pathway position
+F80. AOP 598 development state — completion 23.81%
+F81. Event 1771 is a KeyEvent in AOP 599 ("Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and cell injury/death")
+F82. In AOP 599, event 1771 follows 179 (Decrease, Fatty acid beta-oxidation)
+F83. In AOP 599, event 1771 leads to 55 (Increase, Cell injury/death)
+F84. AOP 599 development state — completion 28.57%
+F85. Event 1771 is a KeyEvent in AOP 600 ("Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell growth")
+F86. In AOP 600, event 1771 follows 179 (Decrease, Fatty acid beta-oxidation)
+F87. In AOP 600, event 1771 leads to 2327 (Decrease, Cell growth)
+F88. AOP 600 development state — completion 28.57%
+F89. Event 1771 is a KeyEvent in AOP 601 ("Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell proliferation")
+F90. In AOP 601, event 1771 follows 179 (Decrease, Fatty acid beta-oxidation)
+F91. In AOP 601, event 1771 leads to 1821 (Decrease, Cell proliferation)
+F92. AOP 601 development state — completion 28.57%
+F93. Event 1771 is a KeyEvent in AOP 612 ("Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced adenosine triphosphate")
+F94. In AOP 612, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
+F95. In AOP 612, event 1771 leads to 2384 (Decrease, Vascular integrity)
+F96. AOP 612 development state — completion 90.48%; authors: <p>You Song</p>
+
+<p>Norwegian Institute for Water Research (NIVA), Oslo, Norway</p>
+
+## Questions
+
+Q1 [content_compare] Subject: 1472+1771
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions. Verdict: same_state | broader_narrower (give "direction") | distinct_state | insufficient_content.
+
+Q2 [aop_context] Subject: 1472+1771
+Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.

@@ -245,6 +245,31 @@ def test_voided_claim_beside_grounded_support_still_counts():
     assert any("voided" in f for f in rec["flags"])
 
 
+def test_write_outputs_accumulates_across_partial_runs(tmp_path):
+    import csv as csvmod
+    import json
+    from aop_wiki_cli.annotation_scripts.resolve_unsure_families import write_outputs
+
+    def _rec(fid, recommendation):
+        return {"family_id": fid, "recommendation": recommendation,
+                "flags": [], "expert_questions": [], "question_results": []}
+
+    # Full prompts-only run: two skeleton records.
+    write_outputs([_rec("1+2", "unresolved"), _rec("3+4", "unresolved")],
+                  {}, tmp_path, live=False)
+    # Live run on ONE family replaces only that record.
+    write_outputs([_rec("1+2", "merge")], {}, tmp_path, live=True)
+    rows = list(csvmod.DictReader(open(tmp_path / "resolution_review.csv")))
+    assert [(r["family"], r["recommendation"]) for r in rows] == [
+        ("1+2", "merge"), ("3+4", "unresolved")]
+    # A later prompts-only refresh must not clobber the resolved record.
+    write_outputs([_rec("1+2", "unresolved"), _rec("3+4", "unresolved"),
+                   _rec("5+6", "unresolved")], {}, tmp_path, live=False)
+    data = json.load(open(tmp_path / "resolution.json"))
+    assert [(r["family_id"], r["recommendation"]) for r in data["families"]] == [
+        ("1+2", "merge"), ("3+4", "unresolved"), ("5+6", "unresolved")]
+
+
 def test_suggest_comment_phrasings():
     assert suggest_comment(["505", "520", "543"], []) == \
         "505+520+543 can be merged"

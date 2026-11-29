@@ -1,0 +1,96 @@
+You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the same biological state and should be merged. You answer ONLY the questions asked, from the evidence given, with every claim typed by its source.
+
+## Event documents
+
+### Event 347: Formation, Liver tumor
+(no description or measurement method in the wiki)
+
+### Event 856: Formation, Hepatocellular and Bile duct tumors
+[description]
+<p>If AHR activation is sustained for a period of more than 30 weeks or 30% of a rat's lifespan, hepatocellular adenomas/carcinomas and cholangiocarcinomas develop.. These two tumors are also part of the organ-level response and are the adverse outcome. Adenomas may arise from altered hepatic foci that are derived from hepato- cytes or hepatoblasts whereas hepatocellular carcinomas and cholangiocarcinomas likely arise from initiated stem cells. How- ever, the actual cellular origin of the various liver tumor types is not known with certainty and involvement of both liver stem cells and hepatocyte-like cells have been observed in hepatocellular adenomas (Libbrecht et al., 2001; Libbrecht, 2006).
+</p>
+[measurement_method]
+<p>Histopathological examination is a necessary part of lifetime cancer bioassays. This type of examination is used to detect tumors.
+</p>
+
+### Event 1395: Liver Cancer
+[description]
+<p>Liver cancer is among the most common forms of cancer and the second leading cause of cancer death. It is more prevalent in males than females; however, prevalence has been increasing in both genders over the last two decades (Ellison, L.F., Wilkins, K. 2012). Hepatocellular carcinoma (HCC) is a primary cancer of the hepatocytes that is typically a progression from the benign hepatocellular adenoma (HCA). The most common risk factor for developing hepatocellular carcinoma is chronic liver injury and inflammation (caused by persistent infection, fatty liver disease, or chemical exposure). This disease is almost always lethal in the absence of extreme intervention measures (e.g., surgery, liver transplant).</p>
+[measurement_method]
+<ul>
+	<li>In animal models, the presence of HCA and HCC are measured histologically following the standard two-year rodent bioassay, which is conducted according to OECD Test Guideline 451 (OECD 2009).</li>
+	<li>In humans, liver cancer is detected by abdominal CT scan followed by biopsy and pathological examination. Symptoms of liver cancer include: jaundice, abdominal pain, nausea, and liver dysfunction. Liver cancer is more common in patients with risk factors that include: viral hepatitis, non-viral hepatitis, chronic alcoholism, obesity leading to steatohepatitis, cirrhosis, and liver fluke infection (Bonder and Afdhal 2012, Paradis 2013, Venkatesh, et al. 2014).</li>
+</ul>
+
+## FACTS (cite by id as cache_fact evidence)
+
+F1. Event 347 title: "Formation, Liver tumor"
+F2. Event 347 level of biological organization: Individual
+F3. Event 347 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F4. Event 347 is a KeyEvent in AOP 32 ("Inhibition of iNOS, hepatotoxicity, and regenerative proliferation leading to liver tumors")
+F5. Event 856 title: "Formation, Hepatocellular and Bile duct tumors"
+F6. Event 856 level of biological organization: Organ
+F7. Event 856 ontology annotations — organ term: hepatobiliary system
+F8. Event 856 is a AdverseOutcome in AOP 41 ("Sustained AhR Activation leading to Rodent Liver Tumours")
+F9. Event 1395 title: "Liver Cancer"
+F10. Event 1395 level of biological organization: Organ
+F11. Event 1395 ontology annotations — organ term: liver
+F12. Event 1395 is a AdverseOutcome in AOP 220 ("Cyp2E1 Activation Leading to Liver Cancer")
+F13. Event 1395 is a AdverseOutcome in AOP 638 ("Co-exposure to microplastics and cadmium leading to progression from NAFLD to liver tumorigenesis")
+
+## Questions
+
+Q1 [content_compare] Subject: 856+1395
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions. Verdict: same_state | broader_narrower (give "direction") | distinct_state | insufficient_content.
+
+Q2 [absorption] Subject: 347 versus 856+1395
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+Answer each test pass / fail / unknown, each with its evidence:
+  level_mismatch       — different level of biological organization? (facts)
+  role_mismatch        — consistently different AOP roles (e.g. always an
+                         AdverseOutcome vs always a KeyEvent)? (facts)
+  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+  direction_mismatch   — opposite directionality in the titles? (quote the titles)
+  different_object_or_process — does the title name a different biological
+                         object or process than the comparison events? If two
+                         differently-named entities are in fact the same
+                         thing, that equivalence is domain_knowledge and must
+                         be typed as such.
+
+## Response format
+
+Respond with ONLY a JSON object:
+{
+  "answers": [
+    {
+      "question_id": "Q1",
+      "verdict": "<one of the verdicts that question defines>",
+      "direction": "<only for broader_narrower: e.g. '1171 narrower than 491'>",
+      "checklist": {"<test>": "pass|fail|unknown", ...},   // absorption only
+      "claims": [
+        {"claim": "<one specific proposition>",
+         "evidence_type": "quote",
+         "event_id": "<id>", "field": "description|measurement_method|title",
+         "quote": "<verbatim substring of that field>"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "cache_fact", "fact_id": "F3"},
+        {"claim": "<one specific proposition>",
+         "evidence_type": "domain_knowledge"}
+      ]
+    }
+  ],
+  "proposed_title": "<a merged-event title naming measurable biology, not
+                      chemical toxicity — only if any verdict supports merging>"
+}
+
+Evidence rules (claims violating them are discarded by a validator):
+- Every verdict needs at least one claim. Each claim is ONE proposition.
+- "quote" must be a verbatim substring of the named event's named field.
+- "cache_fact" must cite a fact id from the FACTS table.
+- Anything resting on your own knowledge of biology — synonymy of terms,
+  known equivalence of entities, typical usage — is "domain_knowledge".
+  Type it honestly: untyped expertise is the failure mode this format
+  exists to prevent. Domain knowledge may inform but cannot decide; a
+  verdict supported only by domain_knowledge claims will not be executed,
+  it will be routed to the human expert, so state such claims as precise,
+  checkable propositions.
