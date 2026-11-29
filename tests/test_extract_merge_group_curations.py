@@ -220,6 +220,18 @@ def test_default_stem_carries_the_workbook_date():
     assert _default_stem(Path("undated.xlsx")) == "ke_merge_group_curations"
 
 
+def test_default_output_dir_is_the_curation_round_folder():
+    from pathlib import Path
+    from aop_wiki_cli.annotation_scripts.extract_merge_group_curations import (
+        OUTPUT_ROOT,
+        default_output_dir,
+    )
+    assert default_output_dir(
+        Path("LLM-based_Event_Groups_with_curations_11-28-26_v2.xlsx")) == \
+        OUTPUT_ROOT / "11-28-2026"
+    assert default_output_dir(Path("x_11-28-2026.xlsx")) == OUTPUT_ROOT / "11-28-2026"
+
+
 if __name__ == "__main__":
     import pathlib
     import tempfile

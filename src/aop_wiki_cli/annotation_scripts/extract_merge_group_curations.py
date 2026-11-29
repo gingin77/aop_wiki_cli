@@ -4,7 +4,10 @@
 define_stable_ke_groups.py produces the review workbook; the curator adds
 verdict/comment columns in Excel. This script reads the curated copy back and
 writes the curation work in machine-readable form: one JSON (keyed records
-with provenance metadata) and one flat CSV, beside the workbook.
+with provenance metadata) and one flat CSV, into the curation round's
+folder, outputs_for_vc/ke_merge_resolution/<workbook date>/, where the
+resolution stage then writes beside them. inputs/manual_curations holds
+only the hand-edited workbook.
 
 Scope: the merge tabs only for now (merge_stable_groups has an approval
 column; merge_unstable_groups has a recommendation and a comment column).
@@ -434,6 +437,20 @@ def write_outputs(result: dict, out_dir: Path, stem: str) -> tuple[Path, Path]:
     return json_path, csv_path
 
 
+OUTPUT_ROOT = Path("outputs_for_vc/ke_merge_resolution")
+
+
+def default_output_dir(workbook_path: Path) -> Path:
+    """One folder per curation round, named for the workbook's date
+    (MM-DD-YY in the workbook name -> MM-DD-YYYY)."""
+    m = re.search(r"(\d{2})-(\d{2})-(\d{2}|\d{4})(?!\d)", workbook_path.stem)
+    if not m:
+        sys.exit(f"Error: no date in workbook name {workbook_path.name}; "
+                 "pass --output-dir")
+    year = m.group(3) if len(m.group(3)) == 4 else f"20{m.group(3)}"
+    return OUTPUT_ROOT / f"{m.group(1)}-{m.group(2)}-{year}"
+
+
 def _default_stem(workbook_path: Path) -> str:
     """Output stem from the workbook's date and version suffix, so two
     versions of one day's workbook never overwrite each other's outputs."""
@@ -451,7 +468,8 @@ def main() -> None:
     parser.add_argument("--workbook", default=str(DEFAULT_WORKBOOK),
                         help=f"Curated stable-groups workbook (default: {DEFAULT_WORKBOOK})")
     parser.add_argument("--output-dir", default=None,
-                        help="Where to write the JSON and CSV (default: beside the workbook)")
+                        help="Where to write the JSON and CSVs (default: "
+                             f"{OUTPUT_ROOT}/<workbook date>)")
     args = parser.parse_args()
 
     workbook_path = Path(args.workbook)
@@ -460,7 +478,8 @@ def main() -> None:
 
     result = extract(workbook_path)
     has_analysis = add_unsure_analysis(result, DEFAULT_RUN_FILES)
-    out_dir = Path(args.output_dir) if args.output_dir else workbook_path.parent
+    out_dir = (Path(args.output_dir) if args.output_dir
+               else default_output_dir(workbook_path))
     stem = _default_stem(workbook_path)
     json_path, csv_path = write_outputs(result, out_dir, stem)
 

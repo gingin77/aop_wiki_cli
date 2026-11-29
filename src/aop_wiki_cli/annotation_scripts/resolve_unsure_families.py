@@ -65,7 +65,8 @@ from aop_wiki_cli.annotation_scripts.store import (
 )
 
 DEFAULT_CURATIONS = Path(
-    "inputs/manual_curations/ke_merge_group_curations_11-28-26_v2.json")
+    "outputs_for_vc/ke_merge_resolution/11-28-2026/"
+    "ke_merge_group_curations_11-28-26_v2.json")
 OUTPUT_ROOT = Path("outputs_for_vc/ke_merge_resolution")
 MAX_TOKENS = 4000
 
