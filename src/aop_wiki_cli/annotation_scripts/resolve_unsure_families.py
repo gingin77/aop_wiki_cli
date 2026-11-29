@@ -442,7 +442,9 @@ def _normalize_ws(text: str) -> str:
 
 
 # A quote must carry enough text to identify a passage: a word or two
-# matches almost any document and proves nothing.
+# matches almost any document and proves nothing. A quote of the WHOLE
+# field is exempt — quoting a short title verbatim (the checklist asks for
+# title quotes) identifies exactly what it cites.
 MIN_QUOTE_CHARS = 20
 _QUOTE_FIELDS = ("description", "measurement_method", "title")
 
@@ -453,9 +455,12 @@ def _quote_is_valid(c: dict, profiles: dict[str, dict]) -> bool:
     if p is None or field not in _QUOTE_FIELDS or not isinstance(quote, str):
         return False  # unknown event or field, or a non-string quote
     needle = _normalize_ws(quote)
+    source = _normalize_ws(p.get(field) or "")
+    if needle and needle == source:
+        return True
     if len(needle) < MIN_QUOTE_CHARS:
         return False
-    return needle in _normalize_ws(p.get(field) or "")
+    return needle in source
 
 
 def validate_claims(answer: dict, profiles: dict[str, dict],
@@ -495,6 +500,21 @@ _NEGATIVE = {"distinct_state", "contradiction", "distinct_usage"}
 # The model's own "I cannot answer this" verdicts: never a recommendation.
 _UNDECIDED = {"insufficient_content", "insufficient_context"}
 _KNOWN_VERDICTS = _AFFIRMATIVE | _NEGATIVE | _UNDECIDED | {"broader_narrower"}
+
+
+def checklist_inconsistency(q: dict, verdict: str | None, checklist) -> str | None:
+    """An absorption verdict must agree with its own checklist: answering
+    no_contradiction while a test fails, or contradiction with no failed
+    test, means the answer argued past its own evidence. Returns the
+    disagreement as text, or None when the answer is self-consistent."""
+    if q["kind"] != "absorption" or not isinstance(checklist, dict):
+        return None
+    failed = [t for t, v in checklist.items() if v == "fail"]
+    if verdict == "no_contradiction" and failed:
+        return f"no_contradiction despite failed test(s): {', '.join(failed)}"
+    if verdict == "contradiction" and not failed:
+        return "contradiction with no failed test"
+    return None
 
 
 def synthesize(family: dict, questions: list[dict], response: dict | None,
@@ -575,16 +595,29 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
                 record["expert_questions"].append(
                     f"[{q['id']} {'+'.join(q['subjects'])}] verdict "
                     f"'{verdict}' retained no valid evidence")
+        inconsistency = checklist_inconsistency(q, verdict, a.get("checklist"))
         record["question_results"].append(
             {"id": q["id"], "kind": q["kind"], "subjects": q["subjects"],
              "versus": q["versus"], "verdict": verdict,
              "direction": a.get("direction"), "checklist": a.get("checklist"),
-             "domain_load_bearing": load_bearing, "claims": claims})
+             "domain_load_bearing": load_bearing,
+             "checklist_inconsistency": inconsistency, "claims": claims})
         if load_bearing:
             # No grounded support: the subjects were never affirmed, so no
             # other question may admit them either.
             unaffirmed.update(q["subjects"])
             keep_out(q["subjects"], f"{q['id']} {verdict}: no grounded evidence")
+            continue
+        if inconsistency:
+            # The verdict and its own checklist disagree: undecided either
+            # way, so the subjects are neither admitted nor excluded on it.
+            unaffirmed.update(q["subjects"])
+            needs_expert = True
+            keep_out(q["subjects"], f"{q['id']} {inconsistency}: undecided")
+            record["flags"].append(f"{q['id']}: verdict contradicts its checklist")
+            record["expert_questions"].append(
+                f"[{q['id']} {'+'.join(q['subjects'])}] {inconsistency} — "
+                "the answer and its own checklist disagree")
             continue
         if verdict in _AFFIRMATIVE:
             merged.update(q["subjects"])

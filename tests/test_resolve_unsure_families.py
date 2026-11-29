@@ -606,6 +606,70 @@ def test_default_output_dir_is_keyed_to_the_curations_file():
         OUTPUT_ROOT / "11-28-2026"
     assert default_output_dir(Path("x_11-28-26.json")) == OUTPUT_ROOT / "11-28-2026"
 
+
+def test_whole_field_quote_of_a_short_title_is_valid():
+    profiles = {"1": _profile("1", description="Measured by qPCR in liver tissue.")}
+    profiles["1"]["title"] = "Increase, ROS"
+    answer = {"claims": [
+        {"evidence_type": "quote", "event_id": "1", "field": "title",
+         "quote": "Increase, ROS"},
+        # a short PART of a field is still too little to identify a passage
+        {"evidence_type": "quote", "event_id": "1", "field": "title",
+         "quote": "ROS"},
+    ]}
+    assert [c["status"] for c in validate_claims(answer, profiles, set())] == \
+        ["valid", "voided"]
+
+
+def _absorption_case():
+    profiles = {"1": _profile("1", "d"), "2": _profile("2", "d"),
+                "3": _profile("3")}
+    fam = _family("1+2+3")
+    qs = frame_questions(fam, profiles)
+    ids = {q["kind"]: q["id"] for q in qs}
+    return profiles, fam, qs, ids
+
+
+def _with_checklist(response, qid, checklist):
+    for a in response["answers"]:
+        if a["question_id"] == qid:
+            a["checklist"] = checklist
+    return response
+
+
+def test_affirmative_absorption_with_a_failed_test_is_undecided():
+    profiles, fam, qs, ids = _absorption_case()
+    response = _with_checklist(
+        _response({ids["content_compare"]: "same_state",
+                   ids["absorption"]: "no_contradiction"}),
+        ids["absorption"], {"level_mismatch": "fail", "role_mismatch": "pass"})
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+    assert "3" not in rec["recommended_set"]
+    assert any("level_mismatch" in q for q in rec["expert_questions"])
+    assert any("contradicts its checklist" in f for f in rec["flags"])
+
+
+def test_contradiction_with_no_failed_test_is_undecided():
+    profiles, fam, qs, ids = _absorption_case()
+    response = _with_checklist(
+        _response({ids["content_compare"]: "same_state",
+                   ids["absorption"]: "contradiction"}),
+        ids["absorption"], {"level_mismatch": "pass", "role_mismatch": "unknown"})
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "needs_expert_review"
+
+
+def test_consistent_absorption_answers_still_decide():
+    profiles, fam, qs, ids = _absorption_case()
+    response = _with_checklist(
+        _response({ids["content_compare"]: "same_state",
+                   ids["absorption"]: "contradiction"}),
+        ids["absorption"], {"level_mismatch": "fail"})
+    rec = synthesize(fam, qs, response, profiles, {"F1"}, [])
+    assert rec["recommendation"] == "partial_merge"
+    assert rec["recommended_set"] == ["1", "2"]
+
 if __name__ == "__main__":
     for name, fn in sorted(globals().items()):
         if name.startswith("test_") and callable(fn):

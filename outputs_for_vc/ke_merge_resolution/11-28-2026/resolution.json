@@ -21,6 +21,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Both events measure oxygen consumption rate as a primary functional readout of OXPHOS activity.",
@@ -288,9 +289,12 @@
   {
    "family_id": "491+774+1171",
    "flags": [
-    "no deterministic keeper: 491+774+1171 tie on integration score 6"
+    "Q2: verdict contradicts its checklist",
+    "no deterministic keeper: 491+1171 tie on integration score 6"
    ],
-   "expert_questions": [],
+   "expert_questions": [
+    "[Q2 774] no_contradiction despite failed test(s): level_mismatch \u2014 the answer and its own checklist disagree"
+   ],
    "question_results": [
     {
      "id": "Q1",
@@ -304,6 +308,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 491 measurement method quantifies AHF as 'number of AHF in a volume of liver' and 'volume fraction of the liver occupied by AHF' using quantitative stereology.",
@@ -397,6 +402,7 @@
       "different_object_or_process": "unknown"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": "no_contradiction despite failed test(s): level_mismatch",
      "claims": [
       {
        "claim": "Event 774 is annotated at Cellular level; Events 491 and 1171 are annotated at Organ and Cellular levels respectively \u2014 774 vs 491 differs in level.",
@@ -473,21 +479,22 @@
    "position": "Events 491, 774, and 1171 all describe the same biological state \u2014 the clonal expansion and accumulation of altered (preneoplastic) hepatic foci in rodent liver, quantified by foci number per unit volume and volume fraction \u2014 and should be merged, with the level-of-organization annotation harmonized to Cellular/Organ and the title unified to reflect both terminological conventions ('altered hepatic foci' and 'preneoplastic foci').",
    "recommended_set": [
     "491",
-    "774",
     "1171"
    ],
-   "excluded": [],
-   "exclusion_causes": {},
-   "recommendation": "merge",
+   "excluded": [
+    "774"
+   ],
+   "exclusion_causes": {
+    "774": [
+     "Q2 no_contradiction despite failed test(s): level_mismatch: undecided"
+    ]
+   },
+   "recommendation": "needs_expert_review",
    "merge_strategy": "consolidate content",
    "content_sources": {
     "491": {
      "description_chars": 1247,
      "measurement_method_chars": 449
-    },
-    "774": {
-     "description_chars": 0,
-     "measurement_method_chars": 0
     },
     "1171": {
      "description_chars": 2975,
@@ -496,7 +503,7 @@
    },
    "keeper": null,
    "proposed_title": "Increase, Clonal Expansion of Altered Hepatic Foci (Preneoplastic Foci) in Liver",
-   "suggested_comment": "491+774+1171 can be merged",
+   "suggested_comment": "491+1171 can be merged, but not 774",
    "evidence_profile": {
     "quote": 6,
     "cache_fact": 11,
@@ -692,6 +699,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 1493 and Event 2097 share an identical measurement method table (RT-qPCR, western blotting, whole blood stimulation assay, imaging tests, flow cytometry, immunoassays, cytokine arrays, IHC), quantifying the same biological observables (cytokine/chemokine mRNA and protein levels) in the same compartments (cell lysate, tissue, blood).",
@@ -789,6 +797,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 1496 is at the Cellular level of biological organization, while events 2097 and 2132 are at the Tissue and Cellular levels respectively; the cellular-level framing of 1496 focuses on the act of secretion by individual cells, not the tissue-level accumulation of mediators.",
@@ -1099,6 +1108,7 @@
       "different_object_or_process": "unknown"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 334 has level of biological organization: Individual",
@@ -1199,6 +1209,7 @@
       "different_object_or_process": "fail"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 719 has level of biological organization: Tissue",
@@ -1531,9 +1542,12 @@
   },
   {
    "family_id": "347+856+1395",
-   "flags": [],
+   "flags": [
+    "Q2: verdict contradicts its checklist"
+   ],
    "expert_questions": [
-    "[Q1 856+1395] broader_narrower (1395 narrower than 856) \u2014 folding a narrower event into a broader one is a policy decision for the curator"
+    "[Q1 856+1395] broader_narrower (1395 narrower than 856) \u2014 folding a narrower event into a broader one is a policy decision for the curator",
+    "[Q2 347] no_contradiction despite failed test(s): level_mismatch, role_mismatch \u2014 the answer and its own checklist disagree"
    ],
    "question_results": [
     {
@@ -1548,6 +1562,7 @@
      "direction": "1395 narrower than 856",
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Both events use histopathological examination of rodent bioassay tissue as the measurement method for liver tumors.",
@@ -1634,6 +1649,7 @@
       "different_object_or_process": "pass"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": "no_contradiction despite failed test(s): level_mismatch, role_mismatch",
      "claims": [
       {
        "claim": "Event 347 is at the Individual level of biological organization, while Events 856 and 1395 are at the Organ level \u2014 a potential mismatch.",
@@ -1716,10 +1732,14 @@
    "position": "Events 347, 856, and 1395 all describe the same adverse biological endpoint \u2014 the formation of malignant and/or benign neoplasms in the liver \u2014 with 856 being the broadest (hepatocellular + bile duct tumors), 1395 narrower (hepatocellular only), and 347 undocumented but titled consistently; merging all three under a single hepatobiliary tumor formation event is biologically justified, with the scope set by 856, subject to expert review of the Individual vs Organ level annotation discrepancy in 347.",
    "recommended_set": [],
    "excluded": [
+    "347",
     "856",
     "1395"
    ],
    "exclusion_causes": {
+    "347": [
+     "Q2 no_contradiction despite failed test(s): level_mismatch, role_mismatch: undecided"
+    ],
     "856": [
      "Q1 broader_narrower (1395 narrower than 856): curator policy decision"
     ],
@@ -1923,6 +1943,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 442 has no description and no measurement method in the wiki, providing no internal content to distinguish it from 679 or 997.",
@@ -2173,6 +2194,7 @@
      "direction": "1393 narrower than 1549",
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 1393 measurement methods focus on hepatocyte-specific cell death assays (LDH leakage, caspase activation, TUNEL, MTT, trypan blue) measuring cytotoxicity at the cellular level.",
@@ -2259,6 +2281,7 @@
       "different_object_or_process": "unknown"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 1291 is annotated at the Cellular level of biological organization.",
@@ -2526,6 +2549,7 @@
       "different_object_or_process": "fail"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 685 and events 672/681 all have level of biological organization: Organ",
@@ -2618,6 +2642,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Events 672 and 681 both follow event 79 (Inhibition, Cyclooxygenase activity) as the upstream neighbor",
@@ -2882,8 +2907,12 @@
   },
   {
    "family_id": "748+1065",
-   "flags": [],
-   "expert_questions": [],
+   "flags": [
+    "Q1: verdict contradicts its checklist"
+   ],
+   "expert_questions": [
+    "[Q1 748] no_contradiction despite failed test(s): direction_mismatch, different_object_or_process \u2014 the answer and its own checklist disagree"
+   ],
    "question_results": [
     {
      "id": "Q1",
@@ -2904,6 +2933,7 @@
       "different_object_or_process": "fail"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": "no_contradiction despite failed test(s): direction_mismatch, different_object_or_process",
      "claims": [
       {
        "claim": "Both events are at the same level of biological organization: Molecular.",
@@ -2991,6 +3021,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 748 is wired in AOP 465 downstream of Increase in Alcohol dehydrogenase (KE 2045) and upstream of Increase in Vitellogenin mRNA (KE 2046), placing it in a fish reproductive toxicology pathway triggered by ethanol metabolism.",
@@ -3062,13 +3093,14 @@
    ],
    "exclusion_causes": {
     "748": [
+     "Q1 no_contradiction despite failed test(s): direction_mismatch, different_object_or_process: undecided",
      "Q2 distinct_usage"
     ],
     "1065": [
      "Q2 distinct_usage"
     ]
    },
-   "recommendation": "no_merge",
+   "recommendation": "needs_expert_review",
    "evidence_profile": {
     "quote": 1,
     "cache_fact": 18,
@@ -3258,6 +3290,7 @@
       "different_object_or_process": "pass"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 1758 is at the Organ level of biological organization",
@@ -3351,6 +3384,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "In AOP 348, event 1758 follows event 1756 (Decreased plasma 11-ketotestosterone) and leads to event 406 (decreased Fertility)",
@@ -3608,6 +3642,7 @@
       "descriptions_congruent": "fail"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 1472 methods measure ATP production rate/capacity (ATP synthase activity, pathway activity assays) in addition to steady-state ATP levels",
@@ -3688,6 +3723,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 1472 is wired in AOP 245 downstream of uncoupling of photophosphorylation and upstream of decreased chlorophyll synthesis \u2014 a plant photosynthesis context",
@@ -3939,8 +3975,11 @@
   },
   {
    "family_id": "531+970+1072",
-   "flags": [],
+   "flags": [
+    "Q1: verdict contradicts its checklist"
+   ],
    "expert_questions": [
+    "[Q1 970] no_contradiction despite failed test(s): different_object_or_process \u2014 the answer and its own checklist disagree",
     "[Q3 531+970+1072] insufficient_context \u2014 the evidence available could not answer this question"
    ],
    "question_results": [
@@ -3963,6 +4002,7 @@
       "different_object_or_process": "fail"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": "no_contradiction despite failed test(s): different_object_or_process",
      "claims": [
       {
        "claim": "Event 531 is at Cellular level of biological organization",
@@ -4048,6 +4088,7 @@
       "different_object_or_process": "pass"
      },
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 531 is at Cellular level of biological organization",
@@ -4141,6 +4182,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Event 531's wired AOP position (AOP 566): follows Decreased GnRH pulsatility/release (530), leads to Impaired ovulation (1695)",
@@ -4234,6 +4276,7 @@
      "Q3 insufficient_context: undecided"
     ],
     "970": [
+     "Q1 no_contradiction despite failed test(s): different_object_or_process: undecided",
      "Q3 insufficient_context: undecided"
     ],
     "1072": [
@@ -4520,6 +4563,7 @@
      "direction": null,
      "checklist": null,
      "domain_load_bearing": false,
+     "checklist_inconsistency": null,
      "claims": [
       {
        "claim": "Every AOP that uses Event 2106 has zero KERs, meaning 2106 carries no wired pathway position.",
