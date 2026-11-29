@@ -31,48 +31,53 @@ AFB1 appears to be a “complete” carcinogen in that the toxin acts as an init
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 491 title: "Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)"
-F2. Event 491 level of biological organization: Organ
-F3. Event 491 ontology annotations — organ term: liver
+F2. Event 491 level of biological organization (structured annotation): Organ
+F3. Event 491 structured annotations — organ term: liver; event components: increased hepatocyte proliferation / hepatocyte
 F4. Event 491 is a KeyEvent in AOP 46 ("AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)")
 F5. Event 774 title: "Increase, Preneoplastic foci (hepatocytes)"
-F6. Event 774 level of biological organization: Cellular
-F7. Event 774 ontology annotations — cell term: hepatocyte
+F6. Event 774 level of biological organization (structured annotation): Cellular
+F7. Event 774 structured annotations — cell term: hepatocyte; event components: increased preneoplasia / abnormal cell mass
 F8. Event 774 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
 F9. Event 774 is a KeyEvent in AOP 107 ("Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat")
 F10. Event 774 is a KeyEvent in AOP 117 ("Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
 F11. Event 774 is a KeyEvent in AOP 118 ("Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
 F12. Event 1171 title: "Increase, Clonal Expansion of Altered Hepatic Foci"
-F13. Event 1171 level of biological organization: Cellular
-F14. Event 1171 ontology annotations — cell term: hepatocyte; organ term: liver
+F13. Event 1171 level of biological organization (structured annotation): Cellular
+F14. Event 1171 structured annotations — cell term: hepatocyte; organ term: liver
 F15. Event 1171 is a KeyEvent in AOP 37 ("PPARα activation leading to hepatocellular adenomas and carcinomas in rodents")
 
 ## Questions
 
 Q1 [content_compare] Subject: 491+1171
-Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, as the documents state it? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
 Verdicts:
   same_state — the documents describe one biological state.
   broader_narrower — SCOPE NESTING ONLY: one event's state is a subset of the other's state of the SAME kind of observable (e.g. its mediator set, tissue range or applicability is contained in the other's). Give "direction" and ground it in a quote or fact; if you cannot, use distinct_state instead. NEVER use this verdict for causally linked events.
-  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. A difference in level of biological organization is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
+  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. When the DOCUMENTS describe the events at different levels of organization, that is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
   insufficient_content — the documents cannot support any of the above.
 
 Q2 [absorption] Subject: 774 versus 491+1171
-The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events.
+Verdicts:
+  contradiction — a test fails on grounded evidence.
+  no_contradiction — no test fails.
+  broader_narrower — SCOPE NESTING ONLY: the subject's title names the same kind of observable as the comparison events, but a wider or narrower scope (e.g. benign and malignant tumours versus malignant only; a subset of the mediators). Give "direction" and ground it in the titles; if you cannot, answer by the checklist instead. Never for causally linked events — an upstream process and its downstream result fail different_object_or_process.
 Answer each test pass / fail / unknown, each with its evidence:
-  level_mismatch       — different level of biological organization? (facts)
   role_mismatch        — consistently different AOP roles (e.g. always an
-                         AdverseOutcome vs always a KeyEvent)? (facts)
-  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+                         AdverseOutcome vs always a KeyEvent)? Role records
+                         where the event sits in its AOPs. (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
                          upstream process versus its downstream net result
                          (e.g. cellular secretion versus the tissue-level
                          increase it produces) ARE different events: that is
-                         a fail, not a nesting. If two differently-named
-                         entities are in fact the same thing, that
-                         equivalence is domain_knowledge and must be typed
-                         as such.
+                         a fail, not a nesting. A title naming the same kind
+                         of observable with a wider or narrower scope is
+                         NOT a fail here: answer broader_narrower instead.
+                         If two differently-named entities are in fact the
+                         same thing, that equivalence is domain_knowledge
+                         and must be typed as such.
 
 ## Response format
 
@@ -103,6 +108,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

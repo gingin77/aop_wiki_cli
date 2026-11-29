@@ -529,54 +529,56 @@ You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 1493 title: "Increased Pro-inflammatory mediators"
-F2. Event 1493 level of biological organization: Tissue
-F3. Event 1493 is a KeyEvent in AOP 17 ("Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress during brain development leads to impairment of learning and memory")
-F4. Event 1493 is a KeyEvent in AOP 38 ("Protein Alkylation leading to Liver Fibrosis")
-F5. Event 1493 is a KeyEvent in AOP 144 ("Endocytic lysosomal uptake leading to liver fibrosis")
-F6. Event 1493 is a KeyEvent in AOP 293 ("Increased DNA damage leading to increased risk of breast cancer")
-F7. Event 1493 is a KeyEvent in AOP 294 ("Increased reactive oxygen and nitrogen species (RONS) leading to increased risk of breast cancer")
-F8. Event 1493 is a KeyEvent in AOP 377 ("Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)")
-F9. Event 1493 is a KeyEvent in AOP 432 ("Deposition of Energy by Ionizing Radiation leading to Acute Myeloid Leukemia") — this AOP has no KERs, so the association carries no pathway position
-F10. Event 1493 is a KeyEvent in AOP 470 ("Deposition of energy leads to abnormal vascular remodeling")
-F11. Event 1496 title: "Increased, secretion of proinflammatory mediators"
-F12. Event 1496 level of biological organization: Cellular
-F13. Event 1496 ontology annotations — cell term: eukaryotic cell
-F14. Event 1496 is a KeyEvent in AOP 39 ("Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response")
-F15. Event 1496 is a KeyEvent in AOP 173 ("Substance interaction with the pulmonary resident cell membrane components leading to pulmonary fibrosis")
-F16. Event 1496 is a KeyEvent in AOP 237 ("Substance interaction with lung resident cell membrane components leading to atherosclerosis via acute phase response")
-F17. Event 1496 is a KeyEvent in AOP 319 ("Binding to ACE2 leading to lung fibrosis")
-F18. Event 1496 is a KeyEvent in AOP 320 ("Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality")
-F19. Event 1496 is a KeyEvent in AOP 377 ("Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)")
-F20. Event 1496 is a KeyEvent in AOP 382 ("Angiotensin II type 1 receptor (AT1R) agonism leading to lung fibrosis")
-F21. Event 1496 is a KeyEvent in AOP 392 ("Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation")
-F22. Event 1496 is a KeyEvent in AOP 409 ("Frustrated phagocytosis leads to malignant mesothelioma")
-F23. Event 1496 is a KeyEvent in AOP 451 ("Interaction with lung resident cell membrane components leads to lung cancer")
-F24. Event 1496 is a KeyEvent in AOP 468 ("Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)")
-F25. Event 2097 title: "Increase, Pro-Inflammatory Mediators"
-F26. Event 2097 level of biological organization: Tissue
-F27. Event 2097 is a KeyEvent in AOP 483 ("Deposition of Energy Leading to Learning and Memory Impairment")
-F28. Event 2132 title: "Increased pro-inflammatory cytokine expression"
-F29. Event 2132 level of biological organization: Cellular
-F30. Event 2132 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
-F31. Event 2132 is a KeyEvent in AOP 493 ("ERa inactivation alters AT expansion and functions and leads to insulin resistance and metabolically unhealthy obesity")
-F32. Events 1493 and 1496 co-occur in AOP 377: they are distinct nodes of one pathway and CANNOT be merged with each other
+F2. Event 1493 level of biological organization (structured annotation): Tissue
+F3. Event 1493 structured annotations — event components: increased acute inflammatory response
+F4. Event 1493 is a KeyEvent in AOP 17 ("Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress during brain development leads to impairment of learning and memory")
+F5. Event 1493 is a KeyEvent in AOP 38 ("Protein Alkylation leading to Liver Fibrosis")
+F6. Event 1493 is a KeyEvent in AOP 144 ("Endocytic lysosomal uptake leading to liver fibrosis")
+F7. Event 1493 is a KeyEvent in AOP 293 ("Increased DNA damage leading to increased risk of breast cancer")
+F8. Event 1493 is a KeyEvent in AOP 294 ("Increased reactive oxygen and nitrogen species (RONS) leading to increased risk of breast cancer")
+F9. Event 1493 is a KeyEvent in AOP 377 ("Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)")
+F10. Event 1493 is a KeyEvent in AOP 432 ("Deposition of Energy by Ionizing Radiation leading to Acute Myeloid Leukemia") — this AOP has no KERs, so the association carries no pathway position
+F11. Event 1493 is a KeyEvent in AOP 470 ("Deposition of energy leads to abnormal vascular remodeling")
+F12. Event 1496 title: "Increased, secretion of proinflammatory mediators"
+F13. Event 1496 level of biological organization (structured annotation): Cellular
+F14. Event 1496 structured annotations — cell term: eukaryotic cell; event components: increased / Interleukin; increased chemokine secretion / Chemokine; increased complement activation; increased cytokine production involved in inflammatory response / Cytokine
+F15. Event 1496 is a KeyEvent in AOP 39 ("Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response")
+F16. Event 1496 is a KeyEvent in AOP 173 ("Substance interaction with the pulmonary resident cell membrane components leading to pulmonary fibrosis")
+F17. Event 1496 is a KeyEvent in AOP 237 ("Substance interaction with lung resident cell membrane components leading to atherosclerosis via acute phase response")
+F18. Event 1496 is a KeyEvent in AOP 319 ("Binding to ACE2 leading to lung fibrosis")
+F19. Event 1496 is a KeyEvent in AOP 320 ("Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality")
+F20. Event 1496 is a KeyEvent in AOP 377 ("Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)")
+F21. Event 1496 is a KeyEvent in AOP 382 ("Angiotensin II type 1 receptor (AT1R) agonism leading to lung fibrosis")
+F22. Event 1496 is a KeyEvent in AOP 392 ("Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation")
+F23. Event 1496 is a KeyEvent in AOP 409 ("Frustrated phagocytosis leads to malignant mesothelioma")
+F24. Event 1496 is a KeyEvent in AOP 451 ("Interaction with lung resident cell membrane components leads to lung cancer")
+F25. Event 1496 is a KeyEvent in AOP 468 ("Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)")
+F26. Event 2097 title: "Increase, Pro-Inflammatory Mediators"
+F27. Event 2097 level of biological organization (structured annotation): Tissue
+F28. Event 2097 structured annotations — event components: increased inflammatory response
+F29. Event 2097 is a KeyEvent in AOP 483 ("Deposition of Energy Leading to Learning and Memory Impairment")
+F30. Event 2132 title: "Increased pro-inflammatory cytokine expression"
+F31. Event 2132 level of biological organization (structured annotation): Cellular
+F32. Event 2132 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F33. Event 2132 is a KeyEvent in AOP 493 ("ERa inactivation alters AT expansion and functions and leads to insulin resistance and metabolically unhealthy obesity")
+F34. Events 1493 and 1496 co-occur in AOP 377: they are distinct nodes of one pathway and CANNOT be merged with each other
 
 ## Questions
 
 Q1 [content_compare] Subject: 1493 versus 2097+2132
-Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, as the documents state it? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
 Verdicts:
   same_state — the documents describe one biological state.
   broader_narrower — SCOPE NESTING ONLY: one event's state is a subset of the other's state of the SAME kind of observable (e.g. its mediator set, tissue range or applicability is contained in the other's). Give "direction" and ground it in a quote or fact; if you cannot, use distinct_state instead. NEVER use this verdict for causally linked events.
-  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. A difference in level of biological organization is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
+  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. When the DOCUMENTS describe the events at different levels of organization, that is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
   insufficient_content — the documents cannot support any of the above.
 
 Q2 [content_compare] Subject: 1496 versus 2097+2132
-Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, as the documents state it? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
 Verdicts:
   same_state — the documents describe one biological state.
   broader_narrower — SCOPE NESTING ONLY: one event's state is a subset of the other's state of the SAME kind of observable (e.g. its mediator set, tissue range or applicability is contained in the other's). Give "direction" and ground it in a quote or fact; if you cannot, use distinct_state instead. NEVER use this verdict for causally linked events.
-  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. A difference in level of biological organization is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
+  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. When the DOCUMENTS describe the events at different levels of organization, that is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
   insufficient_content — the documents cannot support any of the above.
 
 ## Response format
@@ -608,6 +610,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

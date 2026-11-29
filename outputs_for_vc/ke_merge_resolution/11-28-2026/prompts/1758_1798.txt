@@ -14,8 +14,8 @@ You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 1758 title: "Impaired, Spermatogenesis"
-F2. Event 1758 level of biological organization: Organ
-F3. Event 1758 ontology annotations — organ term: testis
+F2. Event 1758 level of biological organization (structured annotation): Organ
+F3. Event 1758 structured annotations — organ term: testis; event components: abnormal Abnormal spermatogenesis / Mature sperm cell
 F4. Event 1758 is a KeyEvent in AOP 323 ("PPARalpha Agonism Leading to Decreased Viable Offspring via Decreased 11-Ketotestosterone")
 F5. In AOP 323, event 1758 follows 1756 (Decreased,  plasma 11-ketotestosterone level)
 F6. In AOP 323, event 1758 leads to 2147 (Decreased, Viable Offspring)
@@ -51,7 +51,7 @@ F24. Event 1758 is a AdverseOutcome in AOP 651 ("Suppression, Estrogen receptor 
 F25. In AOP 651, event 1758 follows 2152 (Epigenetic modification process)
 F26. AOP 651 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
 F27. Event 1798 title: "Decreased spermatogenesis "
-F28. Event 1798 level of biological organization: Organ
+F28. Event 1798 level of biological organization (structured annotation): Organ
 F29. Event 1798 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
 F30. Event 1798 is a KeyEvent in AOP 349 ("Inhibition of 11β-hydroxylase leading to decresed population trajectory ")
 F31. In AOP 349, event 1798 follows 1756 (Decreased,  plasma 11-ketotestosterone level)
@@ -74,22 +74,27 @@ F46. AOP 444 development state — completion 26.32%
 ## Questions
 
 Q1 [absorption] Subject: 1798 versus 1758
-The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events.
+Verdicts:
+  contradiction — a test fails on grounded evidence.
+  no_contradiction — no test fails.
+  broader_narrower — SCOPE NESTING ONLY: the subject's title names the same kind of observable as the comparison events, but a wider or narrower scope (e.g. benign and malignant tumours versus malignant only; a subset of the mediators). Give "direction" and ground it in the titles; if you cannot, answer by the checklist instead. Never for causally linked events — an upstream process and its downstream result fail different_object_or_process.
 Answer each test pass / fail / unknown, each with its evidence:
-  level_mismatch       — different level of biological organization? (facts)
   role_mismatch        — consistently different AOP roles (e.g. always an
-                         AdverseOutcome vs always a KeyEvent)? (facts)
-  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+                         AdverseOutcome vs always a KeyEvent)? Role records
+                         where the event sits in its AOPs. (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
                          upstream process versus its downstream net result
                          (e.g. cellular secretion versus the tissue-level
                          increase it produces) ARE different events: that is
-                         a fail, not a nesting. If two differently-named
-                         entities are in fact the same thing, that
-                         equivalence is domain_knowledge and must be typed
-                         as such.
+                         a fail, not a nesting. A title naming the same kind
+                         of observable with a wider or narrower scope is
+                         NOT a fail here: answer broader_narrower instead.
+                         If two differently-named entities are in fact the
+                         same thing, that equivalence is domain_knowledge
+                         and must be typed as such.
 
 Q2 [aop_context] Subject: 1758+1798
 Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
@@ -123,6 +128,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

@@ -131,15 +131,15 @@ You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 1291 title: "Hepatotoxicity"
-F2. Event 1291 level of biological organization: Cellular
+F2. Event 1291 level of biological organization (structured annotation): Cellular
 F3. Event 1291 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
 F4. Event 1291 is a AdverseOutcome in AOP 209 ("Perturbation of cholesterol and glutathione homeostasis leading to hepatotoxicity: Integrated multi-OMICS approach for building AOP ")
 F5. Event 1393 title: "Hepatocytotoxicity"
-F6. Event 1393 level of biological organization: Cellular
-F7. Event 1393 ontology annotations — cell term: hepatocyte; organ term: liver
+F6. Event 1393 level of biological organization (structured annotation): Cellular
+F7. Event 1393 structured annotations — cell term: hepatocyte; organ term: liver
 F8. Event 1393 is a KeyEvent in AOP 220 ("Cyp2E1 Activation Leading to Liver Cancer")
 F9. Event 1549 title: "Liver Injury"
-F10. Event 1549 level of biological organization: Organ
+F10. Event 1549 level of biological organization (structured annotation): Organ
 F11. Event 1549 is a AdverseOutcome in AOP 273 ("Mitochondrial complex inhibition leading to liver injury")
 F12. Event 1549 is a AdverseOutcome in AOP 278 ("IKK complex inhibition leading to liver injury")
 F13. Event 1549 is a AdverseOutcome in AOP 285 ("Inhibition of N-linked glycosylation leads to liver injury")
@@ -147,30 +147,35 @@ F13. Event 1549 is a AdverseOutcome in AOP 285 ("Inhibition of N-linked glycosyl
 ## Questions
 
 Q1 [content_compare] Subject: 1393+1549
-Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, as the documents state it? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
 Verdicts:
   same_state — the documents describe one biological state.
   broader_narrower — SCOPE NESTING ONLY: one event's state is a subset of the other's state of the SAME kind of observable (e.g. its mediator set, tissue range or applicability is contained in the other's). Give "direction" and ground it in a quote or fact; if you cannot, use distinct_state instead. NEVER use this verdict for causally linked events.
-  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. A difference in level of biological organization is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
+  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. When the DOCUMENTS describe the events at different levels of organization, that is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
   insufficient_content — the documents cannot support any of the above.
 
 Q2 [absorption] Subject: 1291 versus 1393+1549
-The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events.
+Verdicts:
+  contradiction — a test fails on grounded evidence.
+  no_contradiction — no test fails.
+  broader_narrower — SCOPE NESTING ONLY: the subject's title names the same kind of observable as the comparison events, but a wider or narrower scope (e.g. benign and malignant tumours versus malignant only; a subset of the mediators). Give "direction" and ground it in the titles; if you cannot, answer by the checklist instead. Never for causally linked events — an upstream process and its downstream result fail different_object_or_process.
 Answer each test pass / fail / unknown, each with its evidence:
-  level_mismatch       — different level of biological organization? (facts)
   role_mismatch        — consistently different AOP roles (e.g. always an
-                         AdverseOutcome vs always a KeyEvent)? (facts)
-  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+                         AdverseOutcome vs always a KeyEvent)? Role records
+                         where the event sits in its AOPs. (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
                          upstream process versus its downstream net result
                          (e.g. cellular secretion versus the tissue-level
                          increase it produces) ARE different events: that is
-                         a fail, not a nesting. If two differently-named
-                         entities are in fact the same thing, that
-                         equivalence is domain_knowledge and must be typed
-                         as such.
+                         a fail, not a nesting. A title naming the same kind
+                         of observable with a wider or narrower scope is
+                         NOT a fail here: answer broader_narrower instead.
+                         If two differently-named entities are in fact the
+                         same thing, that equivalence is domain_knowledge
+                         and must be typed as such.
 
 ## Response format
 
@@ -201,6 +206,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

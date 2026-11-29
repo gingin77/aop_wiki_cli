@@ -56,8 +56,8 @@ ZH-CN;mso-bidi-language:AR-SA'><span style='mso-element:field-end'></span></span
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 1472 title: "Decrease, ATP production"
-F2. Event 1472 level of biological organization: Cellular
-F3. Event 1472 ontology annotations — cell term: cell
+F2. Event 1472 level of biological organization (structured annotation): Cellular
+F3. Event 1472 structured annotations — cell term: cell; event components: decreased ATP biosynthetic process / ATP
 F4. Event 1472 is a KeyEvent in AOP 245 ("Reduction in photophosphorylation leading to growth inhibition in aquatic plants")
 F5. In AOP 245, event 1472 follows 1471 (Increase, Uncoupling of photophosphorylation)
 F6. In AOP 245, event 1472 leads to 1473 (Decrease, Chlorophyll synthesis)
@@ -85,8 +85,8 @@ F19. In AOP 567, event 1472 follows 1545 (Decreased, mitochondrial oxidative pho
 F20. In AOP 567, event 1472 leads to 1521 (Decrease, Growth)
 F21. AOP 567 development state — completion 100.0%; authors: <p><span style="font-size:12pt"><span style="font-family:Aptos,sans-serif"><strong><span style="font-family:&quot;Times New Roman&quot;,serif">Li Xie<sup>a</sup>, Knut Erik Tollefsen<sup>a</sup></span
 F22. Event 1771 title: "Decrease, Adenosine triphosphate pool"
-F23. Event 1771 level of biological organization: Cellular
-F24. Event 1771 ontology annotations — cell term: cell
+F23. Event 1771 level of biological organization (structured annotation): Cellular
+F24. Event 1771 structured annotations — cell term: cell; event components: decreased ATP biosynthetic process / ATP
 F25. Event 1771 is a KeyEvent in AOP 263 ("Uncoupling of oxidative phosphorylation leading to  growth inhibition via decreased cell proliferation")
 F26. In AOP 263, event 1771 follows 1446 (Decrease, Coupling of oxidative phosphorylation)
 F27. In AOP 263, event 1771 leads to 1821 (Decrease, Cell proliferation)
@@ -205,11 +205,11 @@ F96. AOP 612 development state — completion 90.48%; authors: <p>You Song</p>
 ## Questions
 
 Q1 [content_compare] Subject: 1472+1771
-Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, at the same level? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
+Compare the subject events' documents, MEASUREMENT METHOD FIRST: do the methods quantify the same biological observable, in the same compartment, as the documents state it? Methods that align while the descriptions merely differ in wording lean same_state; descriptions that read alike while the methods measure different observables lean distinct_state. Then compare the descriptions.
 Verdicts:
   same_state — the documents describe one biological state.
   broader_narrower — SCOPE NESTING ONLY: one event's state is a subset of the other's state of the SAME kind of observable (e.g. its mediator set, tissue range or applicability is contained in the other's). Give "direction" and ground it in a quote or fact; if you cannot, use distinct_state instead. NEVER use this verdict for causally linked events.
-  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. A difference in level of biological organization is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
+  distinct_state — different biological states, INCLUDING an upstream process and its downstream net result (e.g. secretion at the producing cell versus the tissue-level increase that secretion, diffusion and accumulation produce). Causally coupled events are distinct pathway nodes, not nested scopes. When the DOCUMENTS describe the events at different levels of organization, that is a cue to check for this process-vs-net-result structure — never, by itself, evidence of nesting.
   insufficient_content — the documents cannot support any of the above.
 
 Q2 [aop_context] Subject: 1472+1771
@@ -244,6 +244,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

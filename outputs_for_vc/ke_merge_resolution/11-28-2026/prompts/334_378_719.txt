@@ -23,60 +23,71 @@ You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 334 title: "Promotion, Hepatocelluar carcinoma"
-F2. Event 334 level of biological organization: Individual
-F3. Event 334 ontology annotations — organ term: liver
+F2. Event 334 level of biological organization (structured annotation): Individual
+F3. Event 334 structured annotations — organ term: liver; event components: increased hepatocellular carcinoma
 F4. Event 334 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
 F5. Event 334 is a AdverseOutcome in AOP 1 ("Uncharacterized liver damage leading to hepatocellular carcinoma")
 F6. Event 378 title: "Tumorigenesis, Hepatocellular carcinoma"
-F7. Event 378 level of biological organization: Individual
-F8. Event 378 is a AdverseOutcome in AOP 46 ("AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)")
-F9. Event 719 title: "Increase, hepatocellular adenomas and carcinomas"
-F10. Event 719 level of biological organization: Tissue
-F11. Event 719 ontology annotations — organ term: liver
-F12. Event 719 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
-F13. Event 719 is a AdverseOutcome in AOP 37 ("PPARα activation leading to hepatocellular adenomas and carcinomas in rodents")
-F14. Event 719 is a AdverseOutcome in AOP 107 ("Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat")
-F15. Event 719 is a AdverseOutcome in AOP 108 ("Inhibition of pyruvate dehydrogenase kinase leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
-F16. Event 719 is a AdverseOutcome in AOP 117 ("Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
-F17. Event 719 is a AdverseOutcome in AOP 118 ("Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
+F7. Event 378 level of biological organization (structured annotation): Individual
+F8. Event 378 structured annotations — event components: increased / hepatocellular carcinoma
+F9. Event 378 is a AdverseOutcome in AOP 46 ("AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)")
+F10. Event 719 title: "Increase, hepatocellular adenomas and carcinomas"
+F11. Event 719 level of biological organization (structured annotation): Tissue
+F12. Event 719 structured annotations — organ term: liver; event components: increased / Adenoma; increased / Carcinoma; increased hepatocellular carcinoma / Adenoma
+F13. Event 719 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F14. Event 719 is a AdverseOutcome in AOP 37 ("PPARα activation leading to hepatocellular adenomas and carcinomas in rodents")
+F15. Event 719 is a AdverseOutcome in AOP 107 ("Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat")
+F16. Event 719 is a AdverseOutcome in AOP 108 ("Inhibition of pyruvate dehydrogenase kinase leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
+F17. Event 719 is a AdverseOutcome in AOP 117 ("Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
+F18. Event 719 is a AdverseOutcome in AOP 118 ("Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)")
 
 ## Questions
 
 Q1 [absorption] Subject: 334 versus 378
-The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events.
+Verdicts:
+  contradiction — a test fails on grounded evidence.
+  no_contradiction — no test fails.
+  broader_narrower — SCOPE NESTING ONLY: the subject's title names the same kind of observable as the comparison events, but a wider or narrower scope (e.g. benign and malignant tumours versus malignant only; a subset of the mediators). Give "direction" and ground it in the titles; if you cannot, answer by the checklist instead. Never for causally linked events — an upstream process and its downstream result fail different_object_or_process.
 Answer each test pass / fail / unknown, each with its evidence:
-  level_mismatch       — different level of biological organization? (facts)
   role_mismatch        — consistently different AOP roles (e.g. always an
-                         AdverseOutcome vs always a KeyEvent)? (facts)
-  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+                         AdverseOutcome vs always a KeyEvent)? Role records
+                         where the event sits in its AOPs. (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
                          upstream process versus its downstream net result
                          (e.g. cellular secretion versus the tissue-level
                          increase it produces) ARE different events: that is
-                         a fail, not a nesting. If two differently-named
-                         entities are in fact the same thing, that
-                         equivalence is domain_knowledge and must be typed
-                         as such.
+                         a fail, not a nesting. A title naming the same kind
+                         of observable with a wider or narrower scope is
+                         NOT a fail here: answer broader_narrower instead.
+                         If two differently-named entities are in fact the
+                         same thing, that equivalence is domain_knowledge
+                         and must be typed as such.
 
 Q2 [absorption] Subject: 719 versus 378
-The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events.
+Verdicts:
+  contradiction — a test fails on grounded evidence.
+  no_contradiction — no test fails.
+  broader_narrower — SCOPE NESTING ONLY: the subject's title names the same kind of observable as the comparison events, but a wider or narrower scope (e.g. benign and malignant tumours versus malignant only; a subset of the mediators). Give "direction" and ground it in the titles; if you cannot, answer by the checklist instead. Never for causally linked events — an upstream process and its downstream result fail different_object_or_process.
 Answer each test pass / fail / unknown, each with its evidence:
-  level_mismatch       — different level of biological organization? (facts)
   role_mismatch        — consistently different AOP roles (e.g. always an
-                         AdverseOutcome vs always a KeyEvent)? (facts)
-  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+                         AdverseOutcome vs always a KeyEvent)? Role records
+                         where the event sits in its AOPs. (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
                          upstream process versus its downstream net result
                          (e.g. cellular secretion versus the tissue-level
                          increase it produces) ARE different events: that is
-                         a fail, not a nesting. If two differently-named
-                         entities are in fact the same thing, that
-                         equivalence is domain_knowledge and must be typed
-                         as such.
+                         a fail, not a nesting. A title naming the same kind
+                         of observable with a wider or narrower scope is
+                         NOT a fail here: answer broader_narrower instead.
+                         If two differently-named entities are in fact the
+                         same thing, that equivalence is domain_knowledge
+                         and must be typed as such.
 
 ## Response format
 
@@ -107,6 +118,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

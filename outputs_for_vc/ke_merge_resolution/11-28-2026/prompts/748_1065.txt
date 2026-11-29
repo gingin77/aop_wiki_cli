@@ -73,96 +73,103 @@ You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 748 title: "Increased, Estrogen receptor (ER) activity"
-F2. Event 748 level of biological organization: Molecular
-F3. Event 748 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
-F4. Event 748 is a KeyEvent in AOP 465 ("Alcohol dehydrogenase leading to reproductive dysfunction")
-F5. In AOP 465, event 748 follows 2045 (Increase, Alcohol dehydrogenase)
-F6. In AOP 465, event 748 leads to 2046 (Increase, Vitellogenin mRNA)
-F7. AOP 465 development state — completion 42.86%; authors: <p>Ihn-Sil Kwak<sup>1,2</sup>, Donggon Yoo<sup>3,4</sup>&nbsp;, Tae-Yong&nbsp;Jeong<sup>5</sup>, Woo-Keun Kim<sup>3,4</sup>*</p>
+F2. Event 748 level of biological organization (structured annotation): Molecular
+F3. Event 748 structured annotations — event components: increased estrogen receptor activity / estrogen receptor
+F4. Event 748 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F5. Event 748 is a KeyEvent in AOP 465 ("Alcohol dehydrogenase leading to reproductive dysfunction")
+F6. In AOP 465, event 748 follows 2045 (Increase, Alcohol dehydrogenase)
+F7. In AOP 465, event 748 leads to 2046 (Increase, Vitellogenin mRNA)
+F8. AOP 465 development state — completion 42.86%; authors: <p>Ihn-Sil Kwak<sup>1,2</sup>, Donggon Yoo<sup>3,4</sup>&nbsp;, Tae-Yong&nbsp;Jeong<sup>5</sup>, Woo-Keun Kim<sup>3,4</sup>*</p>
 
 <p>&nbsp;</p>
 
 <p>1.&nbsp;Fisheries Science Institute, Chonnam Nationa
-F8. Event 1065 title: "Activation, estrogen receptor alpha"
-F9. Event 1065 level of biological organization: Molecular
-F10. Event 1065 is a MolecularInitiatingEvent in AOP 445 ("Estrogen Receptor Alpha Agonism leads to Impaired Reproduction")
-F11. In AOP 445, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
-F12. In AOP 445, event 1065 leads to 1986 (Decreased, Gonadotropins)
-F13. In AOP 445, event 1065 leads to 1991 (Impaired, Reproduction)
-F14. AOP 445 development state — completion 36.84%; authors: <p>John Hoang, ORISE participant at US Environmental Protection Agency</p>
+F9. Event 1065 title: "Activation, estrogen receptor alpha"
+F10. Event 1065 level of biological organization (structured annotation): Molecular
+F11. Event 1065 structured annotations — event components: increased estrogen receptor activity / estrogen receptor alpha complex; increased intracellular estrogen receptor signaling pathway / estrogen receptor alpha complex
+F12. Event 1065 is a MolecularInitiatingEvent in AOP 445 ("Estrogen Receptor Alpha Agonism leads to Impaired Reproduction")
+F13. In AOP 445, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F14. In AOP 445, event 1065 leads to 1986 (Decreased, Gonadotropins)
+F15. In AOP 445, event 1065 leads to 1991 (Impaired, Reproduction)
+F16. AOP 445 development state — completion 36.84%; authors: <p>John Hoang, ORISE participant at US Environmental Protection Agency</p>
 
 <p>Michael Ellman,&nbsp;ORISE participant at US Environmental Protection Agency</p>
 
 <p>Jacob Collins,&nbsp;ORISE participan
-F15. Event 1065 is a MolecularInitiatingEvent in AOP 503 ("Activation of uterine estrogen receptor-alfa leading to endometrial adenocarcinoma, via epigenetic modulation")
-F16. In AOP 503, event 1065 leads to 2152 (Epigenetic modification process)
-F17. AOP 503 development state — completion 66.67%; Under Review; authors: <p>Barbara Viviani,&nbsp;Università degli Studi di Milano,&nbsp;Milan, Italy</p>
+F17. Event 1065 is a MolecularInitiatingEvent in AOP 503 ("Activation of uterine estrogen receptor-alfa leading to endometrial adenocarcinoma, via epigenetic modulation")
+F18. In AOP 503, event 1065 leads to 2152 (Epigenetic modification process)
+F19. AOP 503 development state — completion 66.67%; Under Review; authors: <p>Barbara Viviani,&nbsp;Università degli Studi di Milano,&nbsp;Milan, Italy</p>
 
 <p>Elena Bernardini,&nbsp;Università degli Studi di Milano,&nbsp;Milan, Italy</p>
 
 <p>Valentina Galbiati,&nbsp;Unive
-F18. Event 1065 is a AdverseOutcome in AOP 504 ("SULT1E1 inhibition leading to uterine adenocarcinoma via increased estrogen availability at target organ level")
-F19. In AOP 504, event 1065 follows 2251 (Estradiol availability, increased)
-F20. AOP 504 development state — completion 85.71%; authors: <p>Anna Lanzoni</p>
+F20. Event 1065 is a AdverseOutcome in AOP 504 ("SULT1E1 inhibition leading to uterine adenocarcinoma via increased estrogen availability at target organ level")
+F21. In AOP 504, event 1065 follows 2251 (Estradiol availability, increased)
+F22. AOP 504 development state — completion 85.71%; authors: <p>Anna Lanzoni</p>
 
 <p>Martina Panzarea</p>
 
 <p>&nbsp;</p>
-F21. Event 1065 is a AdverseOutcome in AOP 561 ("Aromatase induction leading to estrogen receptor alpha activation via increased estradiol")
-F22. In AOP 561, event 1065 follows 2251 (Estradiol availability, increased)
-F23. AOP 561 development state — completion 52.38%; authors: <div>
+F23. Event 1065 is a AdverseOutcome in AOP 561 ("Aromatase induction leading to estrogen receptor alpha activation via increased estradiol")
+F24. In AOP 561, event 1065 follows 2251 (Estradiol availability, increased)
+F25. AOP 561 development state — completion 52.38%; authors: <div>
 <p>Anna Lanzoni</p>
 
 <p>Martina Panzarea</p>
 </div>
-F24. Event 1065 is a KeyEvent in AOP 565 ("17β-Hydroxysteroid dehydrogenase 2, inhibition leading to activation, estrogen receptor alpha")
-F25. In AOP 565, event 1065 follows 2251 (Estradiol availability, increased)
-F26. AOP 565 development state — completion 38.1%; authors: <div>
+F26. Event 1065 is a KeyEvent in AOP 565 ("17β-Hydroxysteroid dehydrogenase 2, inhibition leading to activation, estrogen receptor alpha")
+F27. In AOP 565, event 1065 follows 2251 (Estradiol availability, increased)
+F28. AOP 565 development state — completion 38.1%; authors: <div>
 <p>Anna Lanzoni</p>
 
 <p>Martina Panzarea</p>
 </div>
-F27. Event 1065 is a MolecularInitiatingEvent in AOP 609 ("Activation, estrogen receptor alpha leads to prolonged estrus cycle via decreased kisspeptin release")
-F28. In AOP 609, event 1065 leads to 968 (Decreased, release of kisspeptin from anteroventral periventricular nucleus (AVPV) neurons )
-F29. AOP 609 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Great Lakes Toxicol
-F30. Event 1065 is a MolecularInitiatingEvent in AOP 623 ("Activation, estrogen receptor alpha leads to persistent vaginal cornification via increased kisspeptin release")
-F31. In AOP 623, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
-F32. AOP 623 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
-F33. Event 1065 is a MolecularInitiatingEvent in AOP 637 ("Activation, estrogen receptor alpha leads to increased uterine weight via earlier proliferation of cells of the uterine lining")
-F34. In AOP 637, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
-F35. AOP 637 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
-F36. Event 1065 is a MolecularInitiatingEvent in AOP 639 ("Activation, estrogen receptor alpha leads to precocious puberty via increased kisspeptin release")
-F37. In AOP 639, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
-F38. AOP 639 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
-F39. Event 1065 is a MolecularInitiatingEvent in AOP 640 ("Activation, estrogen receptor alpha leads to decreased fertility via prolonged estrus cycle")
-F40. In AOP 640, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
-F41. AOP 640 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
-F42. Event 1065 is a MolecularInitiatingEvent in AOP 641 ("Activation, estrogen receptor alpha leads to increased, phenotypic female-biased sex ratio via increased, differentiation to ovaries")
-F43. In AOP 641, event 1065 leads to 2417 (Increased, differentiation to ovaries)
-F44. AOP 641 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
-F45. Event 1065 is a MolecularInitiatingEvent in AOP 658 ("Activation, estrogen receptor alpha leads to early vaginal opening via increased kisspeptin release")
-F46. In AOP 658, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
-F47. AOP 658 development state — completion 90.48%; authors: <p style="text-align:justify"><span style="font-size:12pt"><span style="font-family:Aptos,sans-serif">Of the content populated in the AOP-Wiki: Anna Itkonen, Henrieta Hlisn&iacute;kov&aacute;, Anna Be
+F29. Event 1065 is a MolecularInitiatingEvent in AOP 609 ("Activation, estrogen receptor alpha leads to prolonged estrus cycle via decreased kisspeptin release")
+F30. In AOP 609, event 1065 leads to 968 (Decreased, release of kisspeptin from anteroventral periventricular nucleus (AVPV) neurons )
+F31. AOP 609 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Great Lakes Toxicol
+F32. Event 1065 is a MolecularInitiatingEvent in AOP 623 ("Activation, estrogen receptor alpha leads to persistent vaginal cornification via increased kisspeptin release")
+F33. In AOP 623, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F34. AOP 623 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F35. Event 1065 is a MolecularInitiatingEvent in AOP 637 ("Activation, estrogen receptor alpha leads to increased uterine weight via earlier proliferation of cells of the uterine lining")
+F36. In AOP 637, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F37. AOP 637 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F38. Event 1065 is a MolecularInitiatingEvent in AOP 639 ("Activation, estrogen receptor alpha leads to precocious puberty via increased kisspeptin release")
+F39. In AOP 639, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F40. AOP 639 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F41. Event 1065 is a MolecularInitiatingEvent in AOP 640 ("Activation, estrogen receptor alpha leads to decreased fertility via prolonged estrus cycle")
+F42. In AOP 640, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F43. AOP 640 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F44. Event 1065 is a MolecularInitiatingEvent in AOP 641 ("Activation, estrogen receptor alpha leads to increased, phenotypic female-biased sex ratio via increased, differentiation to ovaries")
+F45. In AOP 641, event 1065 leads to 2417 (Increased, differentiation to ovaries)
+F46. AOP 641 development state — completion 85.71%; authors: <p>Of the content populated in the AOP-Wiki: John R. Frisch and Travis Karschnik, General Dynamics Information Technology; Daniel L. Villeneuve, US Environmental Protection Agency, Risk Assessment Sup
+F47. Event 1065 is a MolecularInitiatingEvent in AOP 658 ("Activation, estrogen receptor alpha leads to early vaginal opening via increased kisspeptin release")
+F48. In AOP 658, event 1065 leads to 1985 (Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV))
+F49. AOP 658 development state — completion 90.48%; authors: <p style="text-align:justify"><span style="font-size:12pt"><span style="font-family:Aptos,sans-serif">Of the content populated in the AOP-Wiki: Anna Itkonen, Henrieta Hlisn&iacute;kov&aacute;, Anna Be
 
 ## Questions
 
 Q1 [absorption] Subject: 748 versus 1065
-The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events; the verdict is contradiction if any test fails on grounded evidence, otherwise no_contradiction.
+The subject event has no document. Absence of content is NEVER evidence against merging. Work the checklist below against the comparison events.
+Verdicts:
+  contradiction — a test fails on grounded evidence.
+  no_contradiction — no test fails.
+  broader_narrower — SCOPE NESTING ONLY: the subject's title names the same kind of observable as the comparison events, but a wider or narrower scope (e.g. benign and malignant tumours versus malignant only; a subset of the mediators). Give "direction" and ground it in the titles; if you cannot, answer by the checklist instead. Never for causally linked events — an upstream process and its downstream result fail different_object_or_process.
 Answer each test pass / fail / unknown, each with its evidence:
-  level_mismatch       — different level of biological organization? (facts)
   role_mismatch        — consistently different AOP roles (e.g. always an
-                         AdverseOutcome vs always a KeyEvent)? (facts)
-  applicability_disjoint — disjoint taxonomy / cell / organ context? (facts)
+                         AdverseOutcome vs always a KeyEvent)? Role records
+                         where the event sits in its AOPs. (facts)
   direction_mismatch   — opposite directionality in the titles? (quote the titles)
   different_object_or_process — does the title name a different biological
                          object or process than the comparison events? An
                          upstream process versus its downstream net result
                          (e.g. cellular secretion versus the tissue-level
                          increase it produces) ARE different events: that is
-                         a fail, not a nesting. If two differently-named
-                         entities are in fact the same thing, that
-                         equivalence is domain_knowledge and must be typed
-                         as such.
+                         a fail, not a nesting. A title naming the same kind
+                         of observable with a wider or narrower scope is
+                         NOT a fail here: answer broader_narrower instead.
+                         If two differently-named entities are in fact the
+                         same thing, that equivalence is domain_knowledge
+                         and must be typed as such.
 
 Q2 [aop_context] Subject: 748+1065
 Compare how the AOPs use these events, considering ONLY wired associations (facts flag orphan and zero-KER associations, which carry no pathway position). Are the events interchangeable nodes — same kind of role, same kind of pathway, equivalent neighbors — or do the AOPs deliberately distinguish them as different stages or processes? An event whose only homes carry no pathway position is structurally weak precedent. Verdict: interchangeable | distinct_usage | insufficient_context.
@@ -196,6 +203,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

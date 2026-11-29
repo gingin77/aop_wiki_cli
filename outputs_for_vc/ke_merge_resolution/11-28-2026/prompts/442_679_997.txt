@@ -14,30 +14,32 @@ You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 442 title: "Decreased, Population trajectory"
-F2. Event 442 level of biological organization: Population
-F3. Event 442 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
-F4. Event 442 is a AdverseOutcome in AOP 435 ("Deposition of ionising energy leads to population decline via pollen abnormal")
-F5. In AOP 435, event 442 follows 1863 (Decrease, Reproduction)
-F6. AOP 435 development state — completion 26.32%
-F7. Event 442 is a AdverseOutcome in AOP 496 ("Androgen receptor agonism leading to reproduction dysfunction （in zebrafish）")
-F8. In AOP 496, event 442 follows 78 (Reduction, Cumulative fecundity and spawning)
-F9. AOP 496 development state — completion 57.14%; authors: <p><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Ms Xuan Liu, State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanj
-F10. Event 442 is a AdverseOutcome in AOP 549 ("Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish")
-F11. In AOP 549, event 442 follows 78 (Reduction, Cumulative fecundity and spawning)
-F12. AOP 549 development state — completion 33.33%; authors: <p>Wenying Yao, Xuan Liu, Hongling Liu</p>
-F13. Event 679 title: "Decline, Population trajectory"
-F14. Event 679 level of biological organization: Population
-F15. Event 679 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
-F16. Event 679 is a AdverseOutcome in AOP 309 ("Luteinizing hormone receptor antagonism leading to reproductive dysfunction")
-F17. In AOP 309, event 679 follows 1696 (Decrease of egg production and cummulative fecundity)
-F18. AOP 309 development state — completion 68.42%
-F19. Event 997 title: "Decreased, Population size"
-F20. Event 997 level of biological organization: Population
-F21. Event 997 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
-F22. Event 997 is a AdverseOutcome in AOP 396 ("Deposition of ionizing energy leads to population decline via impaired meiosis")
-F23. In AOP 396, event 997 follows 1550 (Deposition of Ionizing Energy)
-F24. In AOP 396, event 997 follows 1696 (Decrease of egg production and cummulative fecundity)
-F25. AOP 396 development state — completion 63.16%; authors: <p>Erica Maremonti <sup>1</sup>, Deborah H. Oughton&nbsp;<sup>1</sup>, Elizabeth Dufourcq-Sekatcheff&nbsp;<sup>2</sup>, Sandrine Frelon&nbsp;<sup>2</sup>, R&eacute;mi Gu&eacute;don <sup>2</sup>, Cathe
+F2. Event 442 level of biological organization (structured annotation): Population
+F3. Event 442 structured annotations — event components: decreased population growth rate
+F4. Event 442 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F5. Event 442 is a AdverseOutcome in AOP 435 ("Deposition of ionising energy leads to population decline via pollen abnormal")
+F6. In AOP 435, event 442 follows 1863 (Decrease, Reproduction)
+F7. AOP 435 development state — completion 26.32%
+F8. Event 442 is a AdverseOutcome in AOP 496 ("Androgen receptor agonism leading to reproduction dysfunction （in zebrafish）")
+F9. In AOP 496, event 442 follows 78 (Reduction, Cumulative fecundity and spawning)
+F10. AOP 496 development state — completion 57.14%; authors: <p><span style="font-size:12.0pt"><span style="font-family:&quot;Times New Roman&quot;,serif">Ms Xuan Liu, State Key Laboratory of Pollution Control and Resource Reuse, School of the Environment, Nanj
+F11. Event 442 is a AdverseOutcome in AOP 549 ("Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish")
+F12. In AOP 549, event 442 follows 78 (Reduction, Cumulative fecundity and spawning)
+F13. AOP 549 development state — completion 33.33%; authors: <p>Wenying Yao, Xuan Liu, Hongling Liu</p>
+F14. Event 679 title: "Decline, Population trajectory"
+F15. Event 679 level of biological organization (structured annotation): Population
+F16. Event 679 structured annotations — event components: decreased population growth rate
+F17. Event 679 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F18. Event 679 is a AdverseOutcome in AOP 309 ("Luteinizing hormone receptor antagonism leading to reproductive dysfunction")
+F19. In AOP 309, event 679 follows 1696 (Decrease of egg production and cummulative fecundity)
+F20. AOP 309 development state — completion 68.42%
+F21. Event 997 title: "Decreased, Population size"
+F22. Event 997 level of biological organization (structured annotation): Population
+F23. Event 997 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
+F24. Event 997 is a AdverseOutcome in AOP 396 ("Deposition of ionizing energy leads to population decline via impaired meiosis")
+F25. In AOP 396, event 997 follows 1550 (Deposition of Ionizing Energy)
+F26. In AOP 396, event 997 follows 1696 (Decrease of egg production and cummulative fecundity)
+F27. AOP 396 development state — completion 63.16%; authors: <p>Erica Maremonti <sup>1</sup>, Deborah H. Oughton&nbsp;<sup>1</sup>, Elizabeth Dufourcq-Sekatcheff&nbsp;<sup>2</sup>, Sandrine Frelon&nbsp;<sup>2</sup>, R&eacute;mi Gu&eacute;don <sup>2</sup>, Cathe
 
 ## Questions
 
@@ -73,6 +75,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.

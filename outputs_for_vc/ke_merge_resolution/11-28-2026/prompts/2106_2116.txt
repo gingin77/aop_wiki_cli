@@ -11,7 +11,7 @@ You are assisting a biocurator deciding whether AOP-Wiki Key Events describe the
 ## FACTS (cite by id as cache_fact evidence)
 
 F1. Event 2106 title: "Impaired, oligodendrocyte maturation"
-F2. Event 2106 level of biological organization: Cellular
+F2. Event 2106 level of biological organization (structured annotation): Cellular
 F3. Event 2106 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
 F4. Event 2106 is a KeyEvent in AOP 485 ("Thyroid hormone antagonism leading to impaired oligodendrocyte maturation during development and subsequent decreased cognition") — this AOP has no KERs, so the association carries no pathway position
 F5. AOP 485 development state — completion 57.14%; authors: <p>Eliska Kuchovska, J&ouml;rdis Klose, Ellen Fritsche</p>
@@ -24,7 +24,7 @@ F9. AOP 608 development state — completion 38.1%; authors: <p><sub>Ki-Tae Kim,
 
 <p><sub>Affiliation: Seoul National University of Science and Technology, Seoul, South Korea</sub></p>
 F10. Event 2116 title: "Decreased, oligodendrocyte differentiation"
-F11. Event 2116 level of biological organization: Cellular
+F11. Event 2116 level of biological organization (structured annotation): Cellular
 F12. Event 2116 has no description and no measurement method in the wiki (absence of content, not evidence of difference)
 F13. Event 2116 is a KeyEvent in AOP 487 ("Unknown MIE altering cholesterol metabolism leading to decreased cognition") — this AOP has no KERs, so the association carries no pathway position
 F14. AOP 487 development state — completion 47.62%; authors: <p>Eliska Kuchovska, J&ouml;rdis Klose, Ellen Fritsche</p>
@@ -67,6 +67,19 @@ Respond with ONLY a JSON object:
                would actually do and why the evidence argues for or against
                it. Shown to the reviewer AS your position, not as evidence.>"
 }
+
+Weighing the evidence: start from the events' titles, descriptions and
+measurement methods. The event's structured annotations in the FACTS table
+— level of biological organization, event components, cell / organ /
+taxonomy terms — are useful supporting evidence, and you may cite them.
+When the content indicates the events describe the same biological state,
+an annotation difference by itself is not a reason to keep them apart:
+state the difference as a claim, and the pipeline reports it to the
+curator alongside the recommendation.
+AOP role (MolecularInitiatingEvent / KeyEvent / AdverseOutcome) is a
+different kind of evidence: it does not define the event, it records where
+the event sits in each AOP. Weigh it as pathway-position evidence, in the
+role test and the AOP-context question.
 
 Evidence rules (claims violating them are discarded by a validator):
 - Every verdict needs at least one claim. Each claim is ONE proposition.
