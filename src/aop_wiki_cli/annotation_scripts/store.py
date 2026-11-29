@@ -26,6 +26,11 @@ def aops_cache_file(date_str: str) -> str:
     return os.path.join(CACHE_DIR_ROOT, date_str, f"all_aops_{date_str}.json")
 
 
+def kers_cache_file(date_str: str) -> str:
+    """Path of the all-KERs cache for a MM-DD-YYYY date (may not exist)."""
+    return os.path.join(CACHE_DIR_ROOT, date_str, f"all_kers_{date_str}.json")
+
+
 def latest_cache_file() -> str | None:
     """Path of the most recent dated all-events cache, or None if none exists."""
     cache_root = Path(CACHE_DIR_ROOT)

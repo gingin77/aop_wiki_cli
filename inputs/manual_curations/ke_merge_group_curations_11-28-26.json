@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_workbook": "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26_v2.xlsx",
-    "extracted_at_utc": "2026-11-29T01:22:15+00:00",
+    "extracted_at_utc": "2026-11-29T02:18:35+00:00",
     "sheets": [
       "merge_stable_groups",
       "merge_unstable_groups"
@@ -1184,6 +1184,7 @@
           "491+774+1171": "This is the same as a pair already reviewed, with the exception that 774 has been added"
         },
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1234,6 +1235,16 @@
             ]
           }
         ],
+        "topology_gaps": {
+          "1493": {
+            "zero_ker_aops": [
+              "432"
+            ],
+            "orphan_aops": [],
+            "n_aops": 8,
+            "fully_unanchored": false
+          }
+        },
         "inherited_verdicts": [
           {
             "set_id": "2097+2132",
@@ -1275,6 +1286,7 @@
         },
         "comments": {},
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1311,6 +1323,7 @@
         },
         "comments": {},
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1349,6 +1362,7 @@
           "442+679+997": "Evaluate content in these Events to see how population trajectory is defined seperate from population size; Defined as a SEDC unstable group in 11-27-2026_sonnet_5-5_thinking_on_run_a as 442+679+997+360"
         },
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1387,6 +1401,7 @@
           "1291+1393+1549": "1291, cellular lobo - minimal content, no method of measurement, can be combined with 1393\n1393 - cellular lobo, well filled out, includes a method of measurement\n1549 - Contents should be compared to 1393 - with a focus on how the methods of measurement align and/or differ\nAlso, the event name should reflect measurable biology, not the toxic effects of a chemical, so resolving these events should focus on biological states described, methods of measurement used and a name that appropriately describes the biological event."
         },
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1419,6 +1434,7 @@
         },
         "comments": {},
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1432,45 +1448,6 @@
           ]
         },
         "needs": [
-          "content_compare"
-        ],
-        "status": "open"
-      },
-      {
-        "family_id": "531+970+1072",
-        "sets": [
-          "531+970+1072"
-        ],
-        "n_candidate_sets": 1,
-        "core": [
-          "531",
-          "970",
-          "1072"
-        ],
-        "marginal_events": [],
-        "event_titles": {
-          "531": "Decreased, LH Surge",
-          "970": "Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs",
-          "1072": "Decreased, LH Surge from anterior pituitary"
-        },
-        "comments": {
-          "531+970+1072": "970 is only in one AOP that is poorly developed and the the AOP author is now listed as \"undefined\" (AOP #153: Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats); 1072 is used in 2 AOPs from the same person, Charles Wood."
-        },
-        "co_occurring_pairs": [],
-        "inherited_verdicts": [],
-        "cross_run_groupings": {
-          "11-25-2026_sonnet_5-5_thinking_on": [
-            "merge[531+970+1072]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
-            "similar_event_different_biological_context[531+690+970+1072]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
-            "similar_event_different_biological_context[531+970+1072]"
-          ]
-        },
-        "needs": [
-          "aop_context",
           "content_compare"
         ],
         "status": "open"
@@ -1496,6 +1473,7 @@
           "672+681+685": "All 3 of these events are associated with 3 AOPs created by the same person"
         },
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [
           {
             "set_id": "672+681",
@@ -1540,6 +1518,7 @@
           "748+1065": "They sound very similar, but Event 748 is in a single AOP 465: Alcohol dehydrogenase leading to reproductive dysfunction, so if merged 1065 would be the one to keep"
         },
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1551,40 +1530,6 @@
           "11-27-2026_sonnet_5-5_thinking_on_run_b": [
             "same_object_different_process[748+1065+2141]"
           ]
-        },
-        "needs": [
-          "aop_context"
-        ],
-        "status": "open"
-      },
-      {
-        "family_id": "1472+1771",
-        "sets": [
-          "1472+1771"
-        ],
-        "n_candidate_sets": 1,
-        "core": [
-          "1472",
-          "1771"
-        ],
-        "marginal_events": [],
-        "event_titles": {
-          "1472": "Decrease, ATP production",
-          "1771": "Decrease, Adenosine triphosphate pool"
-        },
-        "comments": {
-          "1472+1771": "Both are involved in multiple AOPs"
-        },
-        "co_occurring_pairs": [],
-        "inherited_verdicts": [],
-        "cross_run_groupings": {
-          "11-25-2026_sonnet_5-5_thinking_on": [
-            "merge[1472+1771]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
-            "similar_event_different_biological_context[40+1472+1771]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_b": []
         },
         "needs": [
           "aop_context"
@@ -1610,6 +1555,7 @@
           "1758+1798": "AOP context compare is needed"
         },
         "co_occurring_pairs": [],
+        "topology_gaps": {},
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1622,6 +1568,118 @@
         },
         "needs": [
           "aop_context"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1472+1771",
+        "sets": [
+          "1472+1771"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1472",
+          "1771"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1472": "Decrease, ATP production",
+          "1771": "Decrease, Adenosine triphosphate pool"
+        },
+        "comments": {
+          "1472+1771": "Both are involved in multiple AOPs"
+        },
+        "co_occurring_pairs": [],
+        "topology_gaps": {
+          "1472": {
+            "zero_ker_aops": [],
+            "orphan_aops": [
+              "387"
+            ],
+            "n_aops": 5,
+            "fully_unanchored": false
+          },
+          "1771": {
+            "zero_ker_aops": [
+              "287",
+              "598"
+            ],
+            "orphan_aops": [],
+            "n_aops": 19,
+            "fully_unanchored": false
+          }
+        },
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[1472+1771]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[40+1472+1771]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": []
+        },
+        "needs": [
+          "aop_context"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "531+970+1072",
+        "sets": [
+          "531+970+1072"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "531",
+          "970",
+          "1072"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "531": "Decreased, LH Surge",
+          "970": "Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs",
+          "1072": "Decreased, LH Surge from anterior pituitary"
+        },
+        "comments": {
+          "531+970+1072": "970 is only in one AOP that is poorly developed and the the AOP author is now listed as \"undefined\" (AOP #153: Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats); 1072 is used in 2 AOPs from the same person, Charles Wood."
+        },
+        "co_occurring_pairs": [],
+        "topology_gaps": {
+          "531": {
+            "zero_ker_aops": [
+              "73",
+              "126",
+              "512"
+            ],
+            "orphan_aops": [],
+            "n_aops": 4,
+            "fully_unanchored": false
+          },
+          "970": {
+            "zero_ker_aops": [
+              "153"
+            ],
+            "orphan_aops": [],
+            "n_aops": 1,
+            "fully_unanchored": true
+          }
+        },
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[531+970+1072]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "similar_event_different_biological_context[531+690+970+1072]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "similar_event_different_biological_context[531+970+1072]"
+          ]
+        },
+        "needs": [
+          "aop_context",
+          "content_compare"
         ],
         "status": "open"
       },
@@ -1644,6 +1702,28 @@
           "2106+2116": "More AOP context is needed. In some cases maturation and differentiation are naming distinct processes that are marked and measured in different ways."
         },
         "co_occurring_pairs": [],
+        "topology_gaps": {
+          "2106": {
+            "zero_ker_aops": [
+              "485",
+              "605",
+              "608"
+            ],
+            "orphan_aops": [],
+            "n_aops": 3,
+            "fully_unanchored": true
+          },
+          "2116": {
+            "zero_ker_aops": [
+              "487",
+              "488",
+              "489"
+            ],
+            "orphan_aops": [],
+            "n_aops": 3,
+            "fully_unanchored": true
+          }
+        },
         "inherited_verdicts": [],
         "cross_run_groupings": {
           "11-25-2026_sonnet_5-5_thinking_on": [
@@ -1666,11 +1746,13 @@
       "families": 13,
       "recommend_no": 0,
       "with_co_occurrence_constraints": 1,
+      "with_topology_gaps": 4,
       "needing_aop_context": 6
     },
     "inputs": {
       "events_cache": "outputs/cache/11-27-2026/all_events_11-27-2026.json",
       "aops_cache": "outputs/cache/11-27-2026/all_aops_11-27-2026.json",
+      "kers_cache": "outputs/cache/11-27-2026/all_kers_11-27-2026.json",
       "run_snapshots": [
         "11-25-2026_sonnet_5-5_thinking_on",
         "11-27-2026_sonnet_5-5_thinking_on_run_a",

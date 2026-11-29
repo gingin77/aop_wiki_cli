@@ -14,6 +14,7 @@ from aop_wiki_cli.annotation_scripts.analyze_unsure_merge_sets import (
     co_occurring_pairs,
     core_and_marginals,
     family_needs,
+    topology_gaps,
 )
 
 
@@ -45,6 +46,36 @@ def test_co_occurring_pairs_ignore_ofa_only_overlap():
     assert pairs == [{"pair": ["1", "2"], "non_ofa_aop_ids": ["20"]}]
 
 
+def test_topology_gaps_flag_zero_ker_homes():
+    eaop = {"1": {"10", "20"}, "2": {"30"}, "3": {"40"}}
+    gaps = topology_gaps(["1", "2", "3"], eaop, zero_ker_aop_ids={"20", "30"})
+    # Event 1 has one structureless home of two; event 2 has no pathway
+    # structure anywhere; event 3's home has KERs, so it is not flagged.
+    assert gaps == {
+        "1": {"zero_ker_aops": ["20"], "orphan_aops": [], "n_aops": 2,
+              "fully_unanchored": False},
+        "2": {"zero_ker_aops": ["30"], "orphan_aops": [], "n_aops": 1,
+              "fully_unanchored": True},
+    }
+    assert topology_gaps(["3"], eaop, zero_ker_aop_ids={"20"}) == {}
+
+
+def test_topology_gaps_flag_orphan_associations():
+    # AOP 40 has KERs, but none touch event 3: an orphan association.
+    # AOP 10 wires event 1, so event 1 stays clean.
+    eaop = {"1": {"10"}, "3": {"40"}}
+    wired = {"10": {"1", "9"}, "40": {"7", "8"}}
+    gaps = topology_gaps(["1", "3"], eaop, zero_ker_aop_ids=set(),
+                         wired_events_by_aop=wired)
+    assert gaps == {
+        "3": {"zero_ker_aops": [], "orphan_aops": ["40"], "n_aops": 1,
+              "fully_unanchored": True},
+    }
+    # Without the KER cache (wired map None), orphans are undetectable
+    # and the zero-KER-only behavior is preserved.
+    assert topology_gaps(["3"], eaop, zero_ker_aop_ids=set()) == {}
+
+
 def test_family_needs_from_comment_cues():
     assert family_needs([_rec("1+2", comment="evaluate content of these")]) == ["content_compare"]
     assert family_needs([_rec("1+2", comment="both are in multiple AOPs")]) == ["aop_context"]
@@ -65,6 +96,7 @@ def test_whole_set_co_occurrence_recommends_no():
     # for families sharing its events (none here).
     assert result["summary"] == {"families": 2, "recommend_no": 1,
                                  "with_co_occurrence_constraints": 1,
+                                 "with_topology_gaps": 0,
                                  "needing_aop_context": 0}
 
 

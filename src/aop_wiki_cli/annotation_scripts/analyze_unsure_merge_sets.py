@@ -13,6 +13,10 @@ signal available before any LLM work:
                           AOP: distinct nodes of one pathway, so that pair
                           must not merge (the curator's own rule in several
                           'no' verdicts)
+  topology gaps         — member AOP associations with zero KERs: no
+                          pathway structure, so positional AOP-context
+                          comparison is impossible there and the event's
+                          precedent is structurally weak
   inherited verdicts    — non-unsure curations touching the family's events
   cross-run group types — how each replicate run grouped these events (a
                           family typed SEDC in one run is not a clean merge)
@@ -77,6 +81,30 @@ def co_occurring_pairs(event_ids: list[str], event_aop_ids: dict[str, set],
     return pairs
 
 
+def topology_gaps(event_ids: list[str], event_aop_ids: dict[str, set],
+                  zero_ker_aop_ids: set[str],
+                  wired_events_by_aop: dict[str, set] | None = None) -> dict[str, dict]:
+    """Per event, its AOP associations that carry no pathway structure for it:
+    AOPs with zero KERs, and (when the KER cache is available) AOPs whose KERs
+    exist but never touch the event — an ORPHAN association, the event just
+    hangs off the AOP. An event with no wired association anywhere has no
+    positional context — AOP-context comparison for it can only be
+    membership-level, and its precedent is structurally weak."""
+    gaps = {}
+    for eid in _sorted_ids(event_ids):
+        homes = set(event_aop_ids.get(eid, ()))
+        zero = _sorted_ids(homes & zero_ker_aop_ids)
+        orphan = []
+        if wired_events_by_aop is not None:
+            orphan = _sorted_ids(a for a in homes - set(zero)
+                                 if eid not in wired_events_by_aop.get(a, ()))
+        if zero or orphan:
+            gaps[eid] = {"zero_ker_aops": zero, "orphan_aops": orphan,
+                         "n_aops": len(homes),
+                         "fully_unanchored": len(zero) + len(orphan) == len(homes)}
+    return gaps
+
+
 def inherited_verdicts(family_events: list[str], curations: list[dict]) -> list[dict]:
     """Non-unsure curations sharing any event with the family."""
     pool = set(family_events)
@@ -118,7 +146,9 @@ def family_needs(family: list[dict]) -> list[str]:
 
 
 def analyze_unsure_sets(curations: list[dict], event_aop_ids: dict[str, set],
-                        ofa_aop_ids: set[str], run_snapshots: dict[str, dict]) -> dict:
+                        ofa_aop_ids: set[str], run_snapshots: dict[str, dict],
+                        zero_ker_aop_ids: set[str] = frozenset(),
+                        wired_events_by_aop: dict[str, set] | None = None) -> dict:
     """Produce the per-family worklist for every unsure curation record."""
     unsure = [r for r in curations if r["verdict"] == "unsure"]
     families = []
@@ -148,6 +178,8 @@ def analyze_unsure_sets(curations: list[dict], event_aop_ids: dict[str, set],
             "event_titles": {i: titles.get(i, "") for i in pool},
             "comments": {r["set_id"]: r["comment"] for r in family if r["comment"]},
             "co_occurring_pairs": pairs,
+            "topology_gaps": topology_gaps(pool, event_aop_ids, set(zero_ker_aop_ids),
+                                           wired_events_by_aop),
             "inherited_verdicts": inherited_verdicts(pool, curations),
             "cross_run_groupings": cross_run_groupings(pool, run_snapshots),
             "needs": (["none — recommend no (members co-occur in the same AOP)"]
@@ -160,12 +192,24 @@ def analyze_unsure_sets(curations: list[dict], event_aop_ids: dict[str, set],
     #      without (the deterministic evidence rows lead);
     #   3. open before recommend_no (settled rows read last);
     #   4. families needing aop_context after the content-only ones;
-    #   5. ascending lowest event id as the tie-break.
+    #   5. topology-gap severity: fully wired families (0) before families
+    #      with gaps whose members all keep a wired AOP (1) before families
+    #      with a fully unanchored member (2) — the structurally blind rows,
+    #      where positional comparison cannot run, sink to the tail;
+    #   6. ascending lowest event id as the tie-break.
+    def _topology_rank(f: dict) -> int:
+        if not f["topology_gaps"]:
+            return 0
+        if any(g["fully_unanchored"] for g in f["topology_gaps"].values()):
+            return 2
+        return 1
+
     families.sort(key=lambda f: (
         0 if f["n_candidate_sets"] > 1 else 1,
         0 if f["co_occurring_pairs"] else 1,
         1 if f["status"] == "recommend_no" else 0,
         1 if any("aop_context" in n for n in f["needs"]) else 0,
+        _topology_rank(f),
         int(f["family_id"].split("+")[0]),
     ))
     return {
@@ -175,6 +219,7 @@ def analyze_unsure_sets(curations: list[dict], event_aop_ids: dict[str, set],
             "families": len(families),
             "recommend_no": sum(f["status"] == "recommend_no" for f in families),
             "with_co_occurrence_constraints": sum(bool(f["co_occurring_pairs"]) for f in families),
+            "with_topology_gaps": sum(bool(f["topology_gaps"]) for f in families),
             "needing_aop_context": sum("aop_context" in " ".join(f["needs"]) for f in families),
         },
     }

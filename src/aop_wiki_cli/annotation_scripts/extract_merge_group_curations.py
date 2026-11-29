@@ -39,7 +39,11 @@ from openpyxl import load_workbook
 
 from aop_wiki_cli.annotation_scripts.analyze_unsure_merge_sets import analyze_unsure_sets
 from aop_wiki_cli.annotation_scripts.define_stable_ke_groups import DEFAULT_FILES as DEFAULT_RUN_FILES
-from aop_wiki_cli.annotation_scripts.store import aops_cache_file, find_cache_file
+from aop_wiki_cli.annotation_scripts.store import (
+    aops_cache_file,
+    find_cache_file,
+    kers_cache_file,
+)
 
 DEFAULT_WORKBOOK = Path(
     "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26_v2.xlsx")
@@ -295,6 +299,23 @@ def add_unsure_analysis(result: dict, run_files: list[str]) -> bool:
         aops = json.load(f)
     event_aop_ids = {k: {str(a) for a in v.get("aop_ids", [])} for k, v in events.items()}
     ofa = {a for a, rec in aops.items() if rec.get("wiki_license") == "Open for adoption"}
+    zero_ker = {a for a, rec in aops.items() if not rec.get("num_kers")}
+
+    # KER endpoints, when that cache exists, upgrade the topology signal from
+    # zero-KER-only to the full wired/orphan classification per association.
+    kers_cache = kers_cache_file(m.group(1)) if m else None
+    wired: dict[str, set] | None = None
+    if kers_cache and Path(kers_cache).exists():
+        with open(kers_cache) as f:
+            kers = json.load(f)
+        wired = {}
+        for ker in kers.values():
+            ends = {str(ker["upstream_ke"]["id"]), str(ker["downstream_ke"]["id"])}
+            for a in ker.get("aop_ids", []):
+                wired.setdefault(str(a), set()).update(ends)
+    else:
+        print("  ! no KER cache beside the event cache — topology gaps are "
+              "zero-KER only (orphan associations not detected)")
 
     run_snapshots: dict[str, dict] = {}
     for path in run_files:
@@ -305,8 +326,10 @@ def add_unsure_analysis(result: dict, run_files: list[str]) -> bool:
         else:
             print(f"  ! run snapshot missing, excluded from cross-run flags: {path}")
 
-    analysis = analyze_unsure_sets(result["curations"], event_aop_ids, ofa, run_snapshots)
+    analysis = analyze_unsure_sets(result["curations"], event_aop_ids, ofa, run_snapshots,
+                                   zero_ker_aop_ids=zero_ker, wired_events_by_aop=wired)
     analysis["inputs"] = {"events_cache": events_cache, "aops_cache": aops_cache,
+                          "kers_cache": kers_cache if wired is not None else None,
                           "run_snapshots": sorted(run_snapshots)}
     result["unsure_analysis"] = analysis
     return True
@@ -316,8 +339,21 @@ def add_unsure_analysis(result: dict, run_files: list[str]) -> bool:
 # lead; the machine-derived signals follow; run bookkeeping comes last.
 UNSURE_CSV_COLUMNS = ["family", "combined", "event_titles", "comments",
                       "status", "needs", "core", "marginal_events",
-                      "co_occurring_pairs", "inherited_verdicts", "sets",
-                      "cross_run_groupings"]
+                      "co_occurring_pairs", "topology_gaps", "inherited_verdicts",
+                      "sets", "cross_run_groupings"]
+
+
+def _topology_gap_cell(eid: str, gap: dict) -> str:
+    """Render one event's structureless AOP associations for the worklist."""
+    parts = []
+    if gap["zero_ker_aops"]:
+        parts.append(f"zero-KER AOPs {','.join(gap['zero_ker_aops'])}")
+    if gap.get("orphan_aops"):
+        parts.append(f"orphan in AOPs {','.join(gap['orphan_aops'])}")
+    n_gaps = len(gap["zero_ker_aops"]) + len(gap.get("orphan_aops", []))
+    extent = ("NO wired AOP" if gap["fully_unanchored"]
+              else f"{n_gaps}/{gap['n_aops']} AOPs unwired")
+    return f"{eid}: {extent} ({'; '.join(parts)})"
 
 
 def write_unsure_worklist_csv(result: dict, out_dir: Path, stem: str) -> Path:
@@ -339,6 +375,9 @@ def write_unsure_worklist_csv(result: dict, out_dir: Path, stem: str) -> Path:
                 "co_occurring_pairs": " | ".join(
                     f"{'+'.join(p['pair'])} in AOP {','.join(p['non_ofa_aop_ids'])}"
                     for p in fam["co_occurring_pairs"]),
+                "topology_gaps": " | ".join(
+                    _topology_gap_cell(eid, g)
+                    for eid, g in fam["topology_gaps"].items()),
                 "inherited_verdicts": " | ".join(
                     f"{v['verdict']}:{v['set_id']}" for v in fam["inherited_verdicts"]),
                 "cross_run_groupings": " | ".join(
