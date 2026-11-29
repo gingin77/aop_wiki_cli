@@ -70,7 +70,7 @@ OUTPUT_ROOT = Path("outputs_for_vc/ke_merge_resolution")
 MAX_TOKENS = 4000
 
 RESOLUTION_CSV_COLUMNS = [
-    "family", "recommendation", "recommended_set", "excluded",
+    "family", "recommendation", "position", "recommended_set", "excluded",
     "exclusion_reasons", "merge_strategy", "keeper", "content_sources",
     "proposed_title", "suggested_comment", "expert_questions", "flags",
     "evidence_profile", "question_verdicts",
@@ -369,7 +369,11 @@ Respond with ONLY a JSON object:
     }
   ],
   "proposed_title": "<a merged-event title naming measurable biology, not
-                      chemical toxicity — only if any verdict supports merging>"
+                      chemical toxicity — only if any verdict supports merging>",
+  "position": "<ONE plain-language sentence stating your overall position on
+               this family, synthesizing your answers — e.g. what merging
+               would actually do and why the evidence argues for or against
+               it. Shown to the reviewer AS your position, not as evidence.>"
 }
 
 Evidence rules (claims violating them are discarded by a validator):
@@ -566,6 +570,7 @@ def synthesize(family: dict, questions: list[dict], response: dict | None,
             f"the merge: {', '.join(sorted(a + '/' + b for a, b in constraints))}?")
         merged = set(yes_core or [])
 
+    record["position"] = _text(response.get("position")) or None
     record["recommended_set"] = _sorted_ids(merged) if len(merged) >= 2 else []
     record["excluded"] = _sorted_ids(set(pool) - merged)
     if needs_expert:
@@ -730,6 +735,7 @@ def write_outputs(records: list[dict], prompts: dict[str, str],
                 "recommendation": r.get("recommendation", ""),
                 "recommended_set": "+".join(r.get("recommended_set", [])),
                 "excluded": "+".join(r.get("excluded", [])),
+                "position": _text(r.get("position")),
                 "exclusion_reasons": exclusion_reasons(r),
                 "merge_strategy": r.get("merge_strategy", ""),
                 "keeper": r.get("keeper") or "",

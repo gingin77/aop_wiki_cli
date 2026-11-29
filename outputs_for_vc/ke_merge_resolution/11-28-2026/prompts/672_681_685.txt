@@ -84,7 +84,11 @@ Respond with ONLY a JSON object:
     }
   ],
   "proposed_title": "<a merged-event title naming measurable biology, not
-                      chemical toxicity — only if any verdict supports merging>"
+                      chemical toxicity — only if any verdict supports merging>",
+  "position": "<ONE plain-language sentence stating your overall position on
+               this family, synthesizing your answers — e.g. what merging
+               would actually do and why the evidence argues for or against
+               it. Shown to the reviewer AS your position, not as evidence.>"
 }
 
 Evidence rules (claims violating them are discarded by a validator):

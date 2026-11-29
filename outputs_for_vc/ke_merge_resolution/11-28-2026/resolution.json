@@ -2146,7 +2146,9 @@
   },
   {
    "family_id": "1291+1393+1549",
-   "flags": [],
+   "flags": [
+    "Q1: 1 claim(s) voided by the validator"
+   ],
    "expert_questions": [
     "[Q1 1393+1549] broader_narrower (1393 narrower than 1549) \u2014 folding a narrower event into a broader one is a policy decision for the curator"
    ],
@@ -2165,31 +2167,47 @@
      "domain_load_bearing": false,
      "claims": [
       {
-       "claim": "Event 1393 measurement methods focus on hepatocyte-level cell death assays (LDH leakage, trypan blue, caspase activation, TUNEL, MTT) and serum markers of hepatocyte injury (ALT, AST)",
+       "claim": "Event 1393 measurement methods focus on hepatocyte-level cell death assays (LDH leakage, trypan blue, caspase activation, TUNEL, MTT) applicable in vitro or in vivo, detecting cytotoxic events at the cellular level.",
        "evidence_type": "quote",
        "event_id": "1393",
        "field": "measurement_method",
-       "quote": "Lactate dehydrogenase (LDH) leakage. LDH leakage is a measure of necrotic cell death",
+       "quote": "In vivo or in vitro: Lactate dehydrogenase (LDH) leakage. LDH leakage is a measure of necrotic cell death",
        "status": "valid"
       },
       {
-       "claim": "Event 1549 measurement methods include ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP, imaging scans (ultrasound, CT, MRI), and biopsy \u2014 a substantially broader set covering multiple types of liver injury beyond hepatocyte death",
+       "claim": "Event 1549 measurement methods include organ-level imaging (ultrasound, CT, MRI) and biopsy in addition to serum biochemistry, covering observables beyond hepatocyte death.",
        "evidence_type": "quote",
        "event_id": "1549",
        "field": "measurement_method",
-       "quote": "Indicators of liver injury include: Levels of: ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP",
+       "quote": "Imaging scans \u00b7 Ultrasound \u00b7 CT \u00b7 MRI \u00b7 Biopsy",
        "status": "valid"
       },
       {
-       "claim": "Event 1549 measurement methods include imaging and biopsy not present in Event 1393",
+       "claim": "Event 1549 measurement methods include serum biomarkers (ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP) that cover cholestatic and infiltrative injury types not captured by cellular cytotoxicity assays.",
        "evidence_type": "quote",
        "event_id": "1549",
        "field": "measurement_method",
-       "quote": "Imaging scans\n\n\u00b7 Ultrasound\n\n\u00b7 CT\n\n\u00b7 MRI\n\n\u00b7 Biopsy",
+       "quote": "Levels of: ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP",
        "status": "valid"
       },
       {
-       "claim": "Event 1393 description restricts itself to mechanisms of hepatocyte cell death (apoptosis, necrosis, necroptosis) and focuses on the hepatocyte as the cellular unit",
+       "claim": "Event 1393 measurement methods also include serum ALT/AST, overlapping with a subset of Event 1549's biochemical indicators.",
+       "evidence_type": "quote",
+       "event_id": "1393",
+       "field": "measurement_method",
+       "quote": "Serum levels of alanine aminotransferase (ALT) can be used as an indicator of hepatotoxicity. Serum levels of aspartate aminotransferase (AST) can also be used",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1549 description explicitly distinguishes four types of liver injury (hepatocellular, cholestatic, infiltrative, autoimmune), making its scope broader than hepatocyte cytotoxicity alone.",
+       "evidence_type": "quote",
+       "event_id": "1549",
+       "field": "description",
+       "quote": "4 types of liver injury are distinguished in patients: Hepatocellular ... Choleostatic ... Infiltrative ... Autoimmune",
+       "status": "voided"
+      },
+      {
+       "claim": "Event 1393 description restricts itself to mechanisms of hepatocyte cell death (apoptosis, necrosis, necroptosis), which corresponds to the hepatocellular subtype of liver injury.",
        "evidence_type": "quote",
        "event_id": "1393",
        "field": "description",
@@ -2197,41 +2215,25 @@
        "status": "valid"
       },
       {
-       "claim": "Event 1549 description explicitly covers four distinct types of liver injury (hepatocellular, cholestatic, infiltrative, autoimmune), encompassing injury to bile ducts and other hepatic compartments beyond hepatocytes",
-       "evidence_type": "quote",
-       "event_id": "1549",
-       "field": "description",
-       "quote": "4 types of liver injury are distinguished in patients",
-       "status": "valid"
-      },
-      {
-       "claim": "Event 1549 description includes cholestatic injury characterised by bile duct obstruction and elevated ALP/bilirubin, which is not addressed in Event 1393",
-       "evidence_type": "quote",
-       "event_id": "1549",
-       "field": "description",
-       "quote": "Choleostatic\n\n(= obstruction of the bile duct (bile cannot flow from liver to duodenum))",
-       "status": "valid"
-      },
-      {
-       "claim": "Event 1393 is annotated at cellular level of biological organization",
+       "claim": "Event 1393 is annotated at the Cellular level of biological organization.",
        "evidence_type": "cache_fact",
        "fact_id": "F6",
        "status": "valid"
       },
       {
-       "claim": "Event 1549 is annotated at organ level of biological organization",
+       "claim": "Event 1549 is annotated at the Organ level of biological organization.",
        "evidence_type": "cache_fact",
        "fact_id": "F10",
        "status": "valid"
       },
       {
-       "claim": "Event 1393 cell-type annotation is specifically hepatocyte, while Event 1549 covers the whole liver organ",
+       "claim": "Event 1393 specifically names hepatocytes as the cell context.",
        "evidence_type": "cache_fact",
        "fact_id": "F7",
        "status": "valid"
       },
       {
-       "claim": "Hepatocytotoxicity (death of hepatocytes) is a subset of the observable states encompassed by Liver Injury, which includes cholestatic, infiltrative and autoimmune injury not mediated by hepatocyte death; both are states of the same kind of observable (liver/hepatic damage) rather than causally coupled upstream-downstream events at different pathway nodes",
+       "claim": "Hepatocyte cytotoxicity (cell-level, apoptosis/necrosis) is a component biological state that is contained within the broader organ-level category of liver injury, which additionally encompasses cholestatic, infiltrative and autoimmune patterns; this is a scope-nesting relationship, not a causal upstream\u2013downstream relationship between distinct pathway nodes.",
        "evidence_type": "domain_knowledge",
        "status": "unverified"
       }
@@ -2251,85 +2253,96 @@
      "direction": null,
      "checklist": {
       "level_mismatch": "fail",
-      "role_mismatch": "fail",
+      "role_mismatch": "unknown",
       "applicability_disjoint": "pass",
       "direction_mismatch": "pass",
-      "different_object_or_process": "pass"
+      "different_object_or_process": "unknown"
      },
      "domain_load_bearing": false,
      "claims": [
       {
-       "claim": "Event 1291 is annotated at Cellular level of biological organization",
+       "claim": "Event 1291 is annotated at the Cellular level of biological organization.",
        "evidence_type": "cache_fact",
        "fact_id": "F2",
        "status": "valid"
       },
       {
-       "claim": "Event 1393 is annotated at Cellular level, matching Event 1291",
-       "evidence_type": "cache_fact",
-       "fact_id": "F6",
-       "status": "valid"
-      },
-      {
-       "claim": "Event 1549 is annotated at Organ level, differing from Event 1291's Cellular level \u2014 but this difference alone does not prove distinct states; it triggers further checking",
+       "claim": "Event 1549 is annotated at the Organ level of biological organization.",
        "evidence_type": "cache_fact",
        "fact_id": "F10",
        "status": "valid"
       },
       {
-       "claim": "level_mismatch test: Event 1291 (Cellular) vs Event 1549 (Organ) differ in level; Event 1291 (Cellular) vs Event 1393 (Cellular) match \u2014 partial mismatch across the comparison pair, verdict recorded as fail to flag for human review",
+       "claim": "level_mismatch FAIL: Event 1291 (Cellular) and Event 1549 (Organ) differ in level of biological organization; however, Event 1393 is also Cellular (same as 1291), so a level mismatch exists with 1549 but not with 1393.",
        "evidence_type": "cache_fact",
-       "fact_id": "F2",
+       "fact_id": "F6",
        "status": "valid"
       },
       {
-       "claim": "Event 1291 serves as an AdverseOutcome in AOP 209",
+       "claim": "role_mismatch UNKNOWN: Event 1291 is an AdverseOutcome in AOP 209; Event 1393 is a KeyEvent (not AdverseOutcome) in AOP 220; Event 1549 is an AdverseOutcome in AOPs 273, 278, 285. The roles differ between 1393 and the other two, but 1291 and 1549 share the AdverseOutcome role. Because 1291 has no document, it is unknown whether its role across all AOPs would consistently contradict merger with 1393.",
        "evidence_type": "cache_fact",
        "fact_id": "F4",
        "status": "valid"
       },
       {
-       "claim": "Event 1393 serves as a KeyEvent (not AdverseOutcome) in AOP 220",
+       "claim": "Event 1393 is a KeyEvent (not AdverseOutcome) in AOP 220.",
        "evidence_type": "cache_fact",
        "fact_id": "F8",
        "status": "valid"
       },
       {
-       "claim": "Event 1549 serves as an AdverseOutcome in AOPs 273, 278, and 285",
+       "claim": "Event 1549 is an AdverseOutcome in AOP 273.",
        "evidence_type": "cache_fact",
        "fact_id": "F11",
        "status": "valid"
       },
       {
-       "claim": "role_mismatch test: Event 1291 is AdverseOutcome; Event 1393 is KeyEvent; Event 1549 is AdverseOutcome \u2014 Event 1393's role differs from both 1291 and 1549, flagged as fail for human review",
-       "evidence_type": "cache_fact",
-       "fact_id": "F8",
-       "status": "valid"
-      },
-      {
-       "claim": "applicability_disjoint test: all three events concern the liver and are applicable to any organism with a liver; no disjoint taxonomy or organ context is stated \u2014 pass",
+       "claim": "applicability_disjoint PASS: Event 1393 description states hepatotoxicity can occur in any species with a liver and in both sexes, overlapping with the general liver context of both 1291 and 1549.",
        "evidence_type": "quote",
        "event_id": "1393",
        "field": "description",
-       "quote": "Hepatotoxicity can occur in any species that has a liver.",
+       "quote": "Hepatotoxicity can occur in any species that has a liver. Sex applicability: It can occur in both sexes",
        "status": "valid"
       },
       {
-       "claim": "direction_mismatch test: titles 'Hepatotoxicity', 'Hepatocytotoxicity', 'Liver Injury' all indicate damage/injury to the liver with no opposing directionality \u2014 pass",
+       "claim": "direction_mismatch PASS: Titles 'Hepatotoxicity' (1291), 'Hepatocytotoxicity' (1393), and 'Liver Injury' (1549) all name injurious/toxic states of the liver; none indicates an opposite directionality.",
        "evidence_type": "cache_fact",
        "fact_id": "F1",
        "status": "valid"
       },
       {
-       "claim": "different_object_or_process test: 'Hepatotoxicity', 'Hepatocytotoxicity', and 'Liver Injury' all name toxic or injurious states of the liver/hepatocytes; whether 'Hepatotoxicity' is synonymous with 'Hepatocytotoxicity' or 'Liver Injury' requires domain adjudication",
+       "claim": "direction_mismatch PASS corroborated by Event 1393 title.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F5",
+       "status": "valid"
+      },
+      {
+       "claim": "direction_mismatch PASS corroborated by Event 1549 title.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F9",
+       "status": "valid"
+      },
+      {
+       "claim": "different_object_or_process UNKNOWN: Whether 'Hepatotoxicity' (1291) names the same state as 'Hepatocytotoxicity' (1393) or 'Liver Injury' (1549) cannot be determined from the available evidence because Event 1291 has no description or measurement method.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "The terms 'Hepatotoxicity' and 'Hepatocytotoxicity' are closely related and often used interchangeably in the literature to denote toxic damage to liver cells, but whether they are strictly synonymous or one is narrower requires expert verification.",
        "evidence_type": "domain_knowledge",
        "status": "unverified"
       },
       {
-       "claim": "No document content exists for Event 1291 that would affirmatively contradict alignment with either comparison event",
+       "claim": "Absence of a document for Event 1291 means no content contradicts merger with either 1393 or 1549.",
        "evidence_type": "cache_fact",
        "fact_id": "F3",
        "status": "valid"
+      },
+      {
+       "claim": "The level mismatch between 1291 (Cellular) and 1549 (Organ) is noted but, per Q1, 1393 and 1549 are in a broader_narrower (scope-nesting) relationship rather than a causal distinct_state relationship, so the level difference alone is not a contradiction for merger purposes between 1291 and 1549 without further evidence.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
       }
      ]
     }
@@ -2341,10 +2354,10 @@
    ],
    "recommendation": "needs_expert_review",
    "evidence_profile": {
-    "quote": 7,
-    "cache_fact": 13,
-    "domain_knowledge": 2,
-    "voided": 0
+    "quote": 6,
+    "cache_fact": 14,
+    "domain_knowledge": 3,
+    "voided": 1
    },
    "questions": [
     {
@@ -2377,64 +2390,64 @@
       "checklist": null,
       "claims": [
        {
-        "claim": "Event 1393 measurement methods focus on hepatocyte-level cell death assays (LDH leakage, trypan blue, caspase activation, TUNEL, MTT) and serum markers of hepatocyte injury (ALT, AST)",
+        "claim": "Event 1393 measurement methods focus on hepatocyte-level cell death assays (LDH leakage, trypan blue, caspase activation, TUNEL, MTT) applicable in vitro or in vivo, detecting cytotoxic events at the cellular level.",
         "evidence_type": "quote",
         "event_id": "1393",
         "field": "measurement_method",
-        "quote": "Lactate dehydrogenase (LDH) leakage. LDH leakage is a measure of necrotic cell death"
+        "quote": "In vivo or in vitro: Lactate dehydrogenase (LDH) leakage. LDH leakage is a measure of necrotic cell death"
        },
        {
-        "claim": "Event 1549 measurement methods include ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP, imaging scans (ultrasound, CT, MRI), and biopsy \u2014 a substantially broader set covering multiple types of liver injury beyond hepatocyte death",
+        "claim": "Event 1549 measurement methods include organ-level imaging (ultrasound, CT, MRI) and biopsy in addition to serum biochemistry, covering observables beyond hepatocyte death.",
         "evidence_type": "quote",
         "event_id": "1549",
         "field": "measurement_method",
-        "quote": "Indicators of liver injury include: Levels of: ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP"
+        "quote": "Imaging scans \u00b7 Ultrasound \u00b7 CT \u00b7 MRI \u00b7 Biopsy"
        },
        {
-        "claim": "Event 1549 measurement methods include imaging and biopsy not present in Event 1393",
+        "claim": "Event 1549 measurement methods include serum biomarkers (ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP) that cover cholestatic and infiltrative injury types not captured by cellular cytotoxicity assays.",
         "evidence_type": "quote",
         "event_id": "1549",
         "field": "measurement_method",
-        "quote": "Imaging scans\n\n\u00b7 Ultrasound\n\n\u00b7 CT\n\n\u00b7 MRI\n\n\u00b7 Biopsy"
+        "quote": "Levels of: ALT, AST, ALP, bilirubin, GGT, NTP, Ceruloplasmin, AFP"
        },
        {
-        "claim": "Event 1393 description restricts itself to mechanisms of hepatocyte cell death (apoptosis, necrosis, necroptosis) and focuses on the hepatocyte as the cellular unit",
+        "claim": "Event 1393 measurement methods also include serum ALT/AST, overlapping with a subset of Event 1549's biochemical indicators.",
+        "evidence_type": "quote",
+        "event_id": "1393",
+        "field": "measurement_method",
+        "quote": "Serum levels of alanine aminotransferase (ALT) can be used as an indicator of hepatotoxicity. Serum levels of aspartate aminotransferase (AST) can also be used"
+       },
+       {
+        "claim": "Event 1549 description explicitly distinguishes four types of liver injury (hepatocellular, cholestatic, infiltrative, autoimmune), making its scope broader than hepatocyte cytotoxicity alone.",
+        "evidence_type": "quote",
+        "event_id": "1549",
+        "field": "description",
+        "quote": "4 types of liver injury are distinguished in patients: Hepatocellular ... Choleostatic ... Infiltrative ... Autoimmune"
+       },
+       {
+        "claim": "Event 1393 description restricts itself to mechanisms of hepatocyte cell death (apoptosis, necrosis, necroptosis), which corresponds to the hepatocellular subtype of liver injury.",
         "evidence_type": "quote",
         "event_id": "1393",
         "field": "description",
         "quote": "Hepatotoxicity occurs through three main mechanisms: apoptosis, necrosis, and necroptosis."
        },
        {
-        "claim": "Event 1549 description explicitly covers four distinct types of liver injury (hepatocellular, cholestatic, infiltrative, autoimmune), encompassing injury to bile ducts and other hepatic compartments beyond hepatocytes",
-        "evidence_type": "quote",
-        "event_id": "1549",
-        "field": "description",
-        "quote": "4 types of liver injury are distinguished in patients"
-       },
-       {
-        "claim": "Event 1549 description includes cholestatic injury characterised by bile duct obstruction and elevated ALP/bilirubin, which is not addressed in Event 1393",
-        "evidence_type": "quote",
-        "event_id": "1549",
-        "field": "description",
-        "quote": "Choleostatic\n\n(= obstruction of the bile duct (bile cannot flow from liver to duodenum))"
-       },
-       {
-        "claim": "Event 1393 is annotated at cellular level of biological organization",
+        "claim": "Event 1393 is annotated at the Cellular level of biological organization.",
         "evidence_type": "cache_fact",
         "fact_id": "F6"
        },
        {
-        "claim": "Event 1549 is annotated at organ level of biological organization",
+        "claim": "Event 1549 is annotated at the Organ level of biological organization.",
         "evidence_type": "cache_fact",
         "fact_id": "F10"
        },
        {
-        "claim": "Event 1393 cell-type annotation is specifically hepatocyte, while Event 1549 covers the whole liver organ",
+        "claim": "Event 1393 specifically names hepatocytes as the cell context.",
         "evidence_type": "cache_fact",
         "fact_id": "F7"
        },
        {
-        "claim": "Hepatocytotoxicity (death of hepatocytes) is a subset of the observable states encompassed by Liver Injury, which includes cholestatic, infiltrative and autoimmune injury not mediated by hepatocyte death; both are states of the same kind of observable (liver/hepatic damage) rather than causally coupled upstream-downstream events at different pathway nodes",
+        "claim": "Hepatocyte cytotoxicity (cell-level, apoptosis/necrosis) is a component biological state that is contained within the broader organ-level category of liver injury, which additionally encompasses cholestatic, infiltrative and autoimmune patterns; this is a scope-nesting relationship, not a causal upstream\u2013downstream relationship between distinct pathway nodes.",
         "evidence_type": "domain_knowledge"
        }
       ]
@@ -2444,72 +2457,81 @@
       "verdict": "no_contradiction",
       "checklist": {
        "level_mismatch": "fail",
-       "role_mismatch": "fail",
+       "role_mismatch": "unknown",
        "applicability_disjoint": "pass",
        "direction_mismatch": "pass",
-       "different_object_or_process": "pass"
+       "different_object_or_process": "unknown"
       },
       "claims": [
        {
-        "claim": "Event 1291 is annotated at Cellular level of biological organization",
+        "claim": "Event 1291 is annotated at the Cellular level of biological organization.",
         "evidence_type": "cache_fact",
         "fact_id": "F2"
        },
        {
-        "claim": "Event 1393 is annotated at Cellular level, matching Event 1291",
-        "evidence_type": "cache_fact",
-        "fact_id": "F6"
-       },
-       {
-        "claim": "Event 1549 is annotated at Organ level, differing from Event 1291's Cellular level \u2014 but this difference alone does not prove distinct states; it triggers further checking",
+        "claim": "Event 1549 is annotated at the Organ level of biological organization.",
         "evidence_type": "cache_fact",
         "fact_id": "F10"
        },
        {
-        "claim": "level_mismatch test: Event 1291 (Cellular) vs Event 1549 (Organ) differ in level; Event 1291 (Cellular) vs Event 1393 (Cellular) match \u2014 partial mismatch across the comparison pair, verdict recorded as fail to flag for human review",
+        "claim": "level_mismatch FAIL: Event 1291 (Cellular) and Event 1549 (Organ) differ in level of biological organization; however, Event 1393 is also Cellular (same as 1291), so a level mismatch exists with 1549 but not with 1393.",
         "evidence_type": "cache_fact",
-        "fact_id": "F2"
+        "fact_id": "F6"
        },
        {
-        "claim": "Event 1291 serves as an AdverseOutcome in AOP 209",
+        "claim": "role_mismatch UNKNOWN: Event 1291 is an AdverseOutcome in AOP 209; Event 1393 is a KeyEvent (not AdverseOutcome) in AOP 220; Event 1549 is an AdverseOutcome in AOPs 273, 278, 285. The roles differ between 1393 and the other two, but 1291 and 1549 share the AdverseOutcome role. Because 1291 has no document, it is unknown whether its role across all AOPs would consistently contradict merger with 1393.",
         "evidence_type": "cache_fact",
         "fact_id": "F4"
        },
        {
-        "claim": "Event 1393 serves as a KeyEvent (not AdverseOutcome) in AOP 220",
+        "claim": "Event 1393 is a KeyEvent (not AdverseOutcome) in AOP 220.",
         "evidence_type": "cache_fact",
         "fact_id": "F8"
        },
        {
-        "claim": "Event 1549 serves as an AdverseOutcome in AOPs 273, 278, and 285",
+        "claim": "Event 1549 is an AdverseOutcome in AOP 273.",
         "evidence_type": "cache_fact",
         "fact_id": "F11"
        },
        {
-        "claim": "role_mismatch test: Event 1291 is AdverseOutcome; Event 1393 is KeyEvent; Event 1549 is AdverseOutcome \u2014 Event 1393's role differs from both 1291 and 1549, flagged as fail for human review",
-        "evidence_type": "cache_fact",
-        "fact_id": "F8"
-       },
-       {
-        "claim": "applicability_disjoint test: all three events concern the liver and are applicable to any organism with a liver; no disjoint taxonomy or organ context is stated \u2014 pass",
+        "claim": "applicability_disjoint PASS: Event 1393 description states hepatotoxicity can occur in any species with a liver and in both sexes, overlapping with the general liver context of both 1291 and 1549.",
         "evidence_type": "quote",
         "event_id": "1393",
         "field": "description",
-        "quote": "Hepatotoxicity can occur in any species that has a liver."
+        "quote": "Hepatotoxicity can occur in any species that has a liver. Sex applicability: It can occur in both sexes"
        },
        {
-        "claim": "direction_mismatch test: titles 'Hepatotoxicity', 'Hepatocytotoxicity', 'Liver Injury' all indicate damage/injury to the liver with no opposing directionality \u2014 pass",
+        "claim": "direction_mismatch PASS: Titles 'Hepatotoxicity' (1291), 'Hepatocytotoxicity' (1393), and 'Liver Injury' (1549) all name injurious/toxic states of the liver; none indicates an opposite directionality.",
         "evidence_type": "cache_fact",
         "fact_id": "F1"
        },
        {
-        "claim": "different_object_or_process test: 'Hepatotoxicity', 'Hepatocytotoxicity', and 'Liver Injury' all name toxic or injurious states of the liver/hepatocytes; whether 'Hepatotoxicity' is synonymous with 'Hepatocytotoxicity' or 'Liver Injury' requires domain adjudication",
+        "claim": "direction_mismatch PASS corroborated by Event 1393 title.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F5"
+       },
+       {
+        "claim": "direction_mismatch PASS corroborated by Event 1549 title.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F9"
+       },
+       {
+        "claim": "different_object_or_process UNKNOWN: Whether 'Hepatotoxicity' (1291) names the same state as 'Hepatocytotoxicity' (1393) or 'Liver Injury' (1549) cannot be determined from the available evidence because Event 1291 has no description or measurement method.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "The terms 'Hepatotoxicity' and 'Hepatocytotoxicity' are closely related and often used interchangeably in the literature to denote toxic damage to liver cells, but whether they are strictly synonymous or one is narrower requires expert verification.",
         "evidence_type": "domain_knowledge"
        },
        {
-        "claim": "No document content exists for Event 1291 that would affirmatively contradict alignment with either comparison event",
+        "claim": "Absence of a document for Event 1291 means no content contradicts merger with either 1393 or 1549.",
         "evidence_type": "cache_fact",
         "fact_id": "F3"
+       },
+       {
+        "claim": "The level mismatch between 1291 (Cellular) and 1549 (Organ) is noted but, per Q1, 1393 and 1549 are in a broader_narrower (scope-nesting) relationship rather than a causal distinct_state relationship, so the level difference alone is not a contradiction for merger purposes between 1291 and 1549 without further evidence.",
+        "evidence_type": "domain_knowledge"
        }
       ]
      }
@@ -2520,11 +2542,209 @@
   {
    "family_id": "672+681+685",
    "flags": [
-    "no LLM response"
+    "no deterministic keeper: 672+681 tie on integration score 2"
    ],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "685"
+     ],
+     "versus": [
+      "672",
+      "681"
+     ],
+     "verdict": "contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "pass",
+      "role_mismatch": "pass",
+      "applicability_disjoint": "pass",
+      "direction_mismatch": "pass",
+      "different_object_or_process": "fail"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 685 and events 672/681 share the same level of biological organization (Organ).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 685 and events 672/681 share the same level of biological organization (Organ).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 685 is at the Organ level.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F18",
+       "status": "valid"
+      },
+      {
+       "claim": "All three events are KeyEvents, not AdverseOutcomes.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F5",
+       "status": "valid"
+      },
+      {
+       "claim": "All three events are KeyEvents, not AdverseOutcomes.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F13",
+       "status": "valid"
+      },
+      {
+       "claim": "All three events are KeyEvents, not AdverseOutcomes.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F21",
+       "status": "valid"
+      },
+      {
+       "claim": "All three events share the organ ontology term 'female gonad'.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "All three events share the organ ontology term 'female gonad'.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F11",
+       "status": "valid"
+      },
+      {
+       "claim": "All three events share the organ ontology term 'female gonad'.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F19",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 685 title names 'Prostaglandins' (plural, unspecified) whereas events 672 and 681 title names 'Prostaglandin F2alpha' (a specific prostaglandin species).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F17",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 672 title names 'Prostaglandin F2alpha synthesis'.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 681 title names 'Prostaglandin F2alpha synthesis'.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F9",
+       "status": "valid"
+      },
+      {
+       "claim": "Prostaglandins as a class and Prostaglandin F2alpha are distinct biological objects: PGF2alpha is one member of the prostaglandin family and not synonymous with prostaglandins in general.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Direction is consistent (all three events are reductions/decreases), so direction_mismatch does not apply.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F17",
+       "status": "valid"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "aop_context",
+     "subjects": [
+      "672",
+      "681",
+      "685"
+     ],
+     "versus": [],
+     "verdict": "distinct_usage",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Events 672 and 681 both follow KE 79 (Inhibition, Cyclooxygenase activity) and both lead to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), placing them at an identical pathway position in their respective AOPs.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 672 and 681 both follow KE 79 (Inhibition, Cyclooxygenase activity) and both lead to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), placing them at an identical pathway position in their respective AOPs.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F7",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 672 and 681 both follow KE 79 (Inhibition, Cyclooxygenase activity) and both lead to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), placing them at an identical pathway position in their respective AOPs.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F14",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 672 and 681 both follow KE 79 (Inhibition, Cyclooxygenase activity) and both lead to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), placing them at an identical pathway position in their respective AOPs.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F15",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 685 also follows KE 79 (Inhibition, Cyclooxygenase activity), sharing the same upstream neighbor as 672 and 681.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F22",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 685 leads downstream to KE 488 (Decrease, Ovulation), not to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), which is the downstream neighbor of 672 and 681.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F23",
+       "status": "valid"
+      },
+      {
+       "claim": "The different downstream neighbors (KE 671 for 672/681 versus KE 488 for 685) indicate the AOPs deliberately place these events at different positions in the causal chain: 672/681 resolve to a specific plasma analyte (PGF2alpha), while 685 connects more directly to an ovulation outcome.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F7",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 672 and 681 are interchangeable with each other (same upstream KE, same downstream KE, same organ, same molecule), but 685 is distinct from both by virtue of a broader analyte scope and a different downstream wiring.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F23",
+       "status": "valid"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [
+    "672",
+    "681"
+   ],
+   "excluded": [
+    "685"
+   ],
+   "recommendation": "partial_merge",
+   "merge_strategy": "titles only (no documents to merge)",
+   "content_sources": {
+    "672": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
+    },
+    "681": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
+    }
+   },
+   "keeper": null,
+   "proposed_title": "Reduced, Prostaglandin F2alpha synthesis, ovary",
+   "suggested_comment": "672+681 can be merged, but not 685",
+   "evidence_profile": {
+    "quote": 0,
+    "cache_fact": 21,
+    "domain_knowledge": 1,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -2548,16 +2768,315 @@
      "versus": []
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "contradiction",
+      "checklist": {
+       "level_mismatch": "pass",
+       "role_mismatch": "pass",
+       "applicability_disjoint": "pass",
+       "direction_mismatch": "pass",
+       "different_object_or_process": "fail"
+      },
+      "claims": [
+       {
+        "claim": "Event 685 and events 672/681 share the same level of biological organization (Organ).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 685 and events 672/681 share the same level of biological organization (Organ).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "Event 685 is at the Organ level.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F18"
+       },
+       {
+        "claim": "All three events are KeyEvents, not AdverseOutcomes.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F5"
+       },
+       {
+        "claim": "All three events are KeyEvents, not AdverseOutcomes.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F13"
+       },
+       {
+        "claim": "All three events are KeyEvents, not AdverseOutcomes.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F21"
+       },
+       {
+        "claim": "All three events share the organ ontology term 'female gonad'.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "All three events share the organ ontology term 'female gonad'.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F11"
+       },
+       {
+        "claim": "All three events share the organ ontology term 'female gonad'.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F19"
+       },
+       {
+        "claim": "Event 685 title names 'Prostaglandins' (plural, unspecified) whereas events 672 and 681 title names 'Prostaglandin F2alpha' (a specific prostaglandin species).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F17"
+       },
+       {
+        "claim": "Event 672 title names 'Prostaglandin F2alpha synthesis'.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 681 title names 'Prostaglandin F2alpha synthesis'.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F9"
+       },
+       {
+        "claim": "Prostaglandins as a class and Prostaglandin F2alpha are distinct biological objects: PGF2alpha is one member of the prostaglandin family and not synonymous with prostaglandins in general.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Direction is consistent (all three events are reductions/decreases), so direction_mismatch does not apply.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F17"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "distinct_usage",
+      "claims": [
+       {
+        "claim": "Events 672 and 681 both follow KE 79 (Inhibition, Cyclooxygenase activity) and both lead to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), placing them at an identical pathway position in their respective AOPs.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Events 672 and 681 both follow KE 79 (Inhibition, Cyclooxygenase activity) and both lead to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), placing them at an identical pathway position in their respective AOPs.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F7"
+       },
+       {
+        "claim": "Events 672 and 681 both follow KE 79 (Inhibition, Cyclooxygenase activity) and both lead to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), placing them at an identical pathway position in their respective AOPs.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F14"
+       },
+       {
+        "claim": "Events 672 and 681 both follow KE 79 (Inhibition, Cyclooxygenase activity) and both lead to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), placing them at an identical pathway position in their respective AOPs.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F15"
+       },
+       {
+        "claim": "Event 685 also follows KE 79 (Inhibition, Cyclooxygenase activity), sharing the same upstream neighbor as 672 and 681.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F22"
+       },
+       {
+        "claim": "Event 685 leads downstream to KE 488 (Decrease, Ovulation), not to KE 671 (Reduced, Prostaglandin F2alpha concentration, plasma), which is the downstream neighbor of 672 and 681.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F23"
+       },
+       {
+        "claim": "The different downstream neighbors (KE 671 for 672/681 versus KE 488 for 685) indicate the AOPs deliberately place these events at different positions in the causal chain: 672/681 resolve to a specific plasma analyte (PGF2alpha), while 685 connects more directly to an ovulation outcome.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F7"
+       },
+       {
+        "claim": "Events 672 and 681 are interchangeable with each other (same upstream KE, same downstream KE, same organ, same molecule), but 685 is distinct from both by virtue of a broader analyte scope and a different downstream wiring.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F23"
+       }
+      ]
+     }
+    ],
+    "proposed_title": "Reduced, Prostaglandin F2alpha synthesis, ovary"
+   }
   },
   {
    "family_id": "748+1065",
-   "flags": [
-    "no LLM response"
-   ],
+   "flags": [],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "748"
+     ],
+     "versus": [
+      "1065"
+     ],
+     "verdict": "contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "pass",
+      "role_mismatch": "pass",
+      "applicability_disjoint": "unknown",
+      "direction_mismatch": "fail",
+      "different_object_or_process": "fail"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Both events are at the molecular level of biological organization.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1065 is at the molecular level of biological organization.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F9",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 748 serves as a KeyEvent in AOP 465, not exclusively an AdverseOutcome or MolecularInitiatingEvent.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1065 serves as a MolecularInitiatingEvent in multiple AOPs (445, 503, 609, 623, 637, 639, 640, 641, 658) and as an AdverseOutcome in AOPs 504 and 561, and as a KeyEvent in AOP 565 \u2014 a diverse set of roles not restricted to one role type.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 748 title is 'Increased, Estrogen receptor (ER) activity', indicating a direction of increase.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1065 title is 'Activation, estrogen receptor alpha', indicating activation (a directionally consistent concept with increase, but naming a specific receptor subtype ER\u03b1 rather than ER generically).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F8",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 748 refers to 'Estrogen receptor (ER)' generically, encompassing both ER\u03b1 and ER\u03b2, whereas Event 1065 specifically names 'estrogen receptor alpha' (ER\u03b1 only).",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "ER\u03b1 and ER\u03b2 are distinct receptor subtypes with different tissue distributions, ligand affinities, and downstream signalling consequences; a generic 'ER activity' event is not equivalent to an ER\u03b1-specific activation event.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 1065 description explicitly scopes the biological object to ER\u03b1: 'Estrogen Receptor Alpha (ER\u03b1) is a receptor covalently bound by estrogens'.",
+       "evidence_type": "quote",
+       "event_id": "1065",
+       "field": "description",
+       "quote": "Estrogen Receptor Alpha (ER\u03b1) is a receptor covalently bound by estrogens",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1065 measurement methods include assays that target ER\u03b1 specifically, such as the hER\u03b1-HeLa-9903 cell line assay under OECD TG 455.",
+       "evidence_type": "quote",
+       "event_id": "1065",
+       "field": "measurement_method",
+       "quote": "The fully validated reference test methods that provide the basis for this PBTG are: 1) The Stably Transfected TA (STTA) assay using the (h) ER\u03b1-HeLa-9903 cell line",
+       "status": "valid"
+      },
+      {
+       "claim": "The broader scope of Event 748 ('ER activity' covering all ER subtypes) versus the narrower, specific scope of Event 1065 ('ER\u03b1 activation' only) means they do not name the same biological object.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Event 748 has no description or measurement method, so no content exists to narrow its scope to ER\u03b1 specifically.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "aop_context",
+     "subjects": [
+      "748",
+      "1065"
+     ],
+     "versus": [],
+     "verdict": "distinct_usage",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 748 appears in AOP 465 as a KeyEvent downstream of alcohol dehydrogenase increase and upstream of vitellogenin mRNA increase, placing it in a fish reproductive toxicity pathway triggered by an enzymatic stressor.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "In AOP 465, Event 748 follows Event 2045 (Increase, Alcohol dehydrogenase).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F5",
+       "status": "valid"
+      },
+      {
+       "claim": "In AOP 465, Event 748 leads to Event 2046 (Increase, Vitellogenin mRNA).",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1065 is wired as a MolecularInitiatingEvent in multiple mammalian reproductive AOPs (445, 609, 623, 637, 639, 640, 641, 658) where it drives kisspeptin, gonadotropin, puberty, and sex ratio endpoints.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F10",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1065 is also wired as an AdverseOutcome downstream of increased estradiol availability (Event 2251) in AOPs 504 and 561, and as a KeyEvent in AOP 565, indicating it can occupy multiple positions in ER\u03b1-centric mammalian pathways.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F18",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1065 is wired as an AdverseOutcome in AOP 561 following increased estradiol availability.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F21",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1065 serves as the MolecularInitiatingEvent in AOP 503 leading to epigenetic modification in uterine cancer contexts.",
+       "evidence_type": "cache_fact",
+       "fact_id": "F15",
+       "status": "valid"
+      },
+      {
+       "claim": "The AOPs containing Event 748 (fish vitellogenin pathway) and those containing Event 1065 (mammalian ER\u03b1-driven reproductive/neoplastic pathways) represent distinct biological contexts with different neighbors, taxon scope, and pathway types, indicating the two events are used as distinct nodes rather than interchangeable ones.",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [],
+   "excluded": [
+    "748",
+    "1065"
+   ],
+   "recommendation": "no_merge",
+   "evidence_profile": {
+    "quote": 2,
+    "cache_fact": 14,
+    "domain_knowledge": 4,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -2579,16 +3098,333 @@
      "versus": []
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "contradiction",
+      "checklist": {
+       "level_mismatch": "pass",
+       "role_mismatch": "pass",
+       "applicability_disjoint": "unknown",
+       "direction_mismatch": "fail",
+       "different_object_or_process": "fail"
+      },
+      "claims": [
+       {
+        "claim": "Both events are at the molecular level of biological organization.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 1065 is at the molecular level of biological organization.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F9"
+       },
+       {
+        "claim": "Event 748 serves as a KeyEvent in AOP 465, not exclusively an AdverseOutcome or MolecularInitiatingEvent.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Event 1065 serves as a MolecularInitiatingEvent in multiple AOPs (445, 503, 609, 623, 637, 639, 640, 641, 658) and as an AdverseOutcome in AOPs 504 and 561, and as a KeyEvent in AOP 565 \u2014 a diverse set of roles not restricted to one role type.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "Event 748 title is 'Increased, Estrogen receptor (ER) activity', indicating a direction of increase.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 1065 title is 'Activation, estrogen receptor alpha', indicating activation (a directionally consistent concept with increase, but naming a specific receptor subtype ER\u03b1 rather than ER generically).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F8"
+       },
+       {
+        "claim": "Event 748 refers to 'Estrogen receptor (ER)' generically, encompassing both ER\u03b1 and ER\u03b2, whereas Event 1065 specifically names 'estrogen receptor alpha' (ER\u03b1 only).",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "ER\u03b1 and ER\u03b2 are distinct receptor subtypes with different tissue distributions, ligand affinities, and downstream signalling consequences; a generic 'ER activity' event is not equivalent to an ER\u03b1-specific activation event.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 1065 description explicitly scopes the biological object to ER\u03b1: 'Estrogen Receptor Alpha (ER\u03b1) is a receptor covalently bound by estrogens'.",
+        "evidence_type": "quote",
+        "event_id": "1065",
+        "field": "description",
+        "quote": "Estrogen Receptor Alpha (ER\u03b1) is a receptor covalently bound by estrogens"
+       },
+       {
+        "claim": "Event 1065 measurement methods include assays that target ER\u03b1 specifically, such as the hER\u03b1-HeLa-9903 cell line assay under OECD TG 455.",
+        "evidence_type": "quote",
+        "event_id": "1065",
+        "field": "measurement_method",
+        "quote": "The fully validated reference test methods that provide the basis for this PBTG are: 1) The Stably Transfected TA (STTA) assay using the (h) ER\u03b1-HeLa-9903 cell line"
+       },
+       {
+        "claim": "The broader scope of Event 748 ('ER activity' covering all ER subtypes) versus the narrower, specific scope of Event 1065 ('ER\u03b1 activation' only) means they do not name the same biological object.",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Event 748 has no description or measurement method, so no content exists to narrow its scope to ER\u03b1 specifically.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "distinct_usage",
+      "claims": [
+       {
+        "claim": "Event 748 appears in AOP 465 as a KeyEvent downstream of alcohol dehydrogenase increase and upstream of vitellogenin mRNA increase, placing it in a fish reproductive toxicity pathway triggered by an enzymatic stressor.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "In AOP 465, Event 748 follows Event 2045 (Increase, Alcohol dehydrogenase).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F5"
+       },
+       {
+        "claim": "In AOP 465, Event 748 leads to Event 2046 (Increase, Vitellogenin mRNA).",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Event 1065 is wired as a MolecularInitiatingEvent in multiple mammalian reproductive AOPs (445, 609, 623, 637, 639, 640, 641, 658) where it drives kisspeptin, gonadotropin, puberty, and sex ratio endpoints.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F10"
+       },
+       {
+        "claim": "Event 1065 is also wired as an AdverseOutcome downstream of increased estradiol availability (Event 2251) in AOPs 504 and 561, and as a KeyEvent in AOP 565, indicating it can occupy multiple positions in ER\u03b1-centric mammalian pathways.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F18"
+       },
+       {
+        "claim": "Event 1065 is wired as an AdverseOutcome in AOP 561 following increased estradiol availability.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F21"
+       },
+       {
+        "claim": "Event 1065 serves as the MolecularInitiatingEvent in AOP 503 leading to epigenetic modification in uterine cancer contexts.",
+        "evidence_type": "cache_fact",
+        "fact_id": "F15"
+       },
+       {
+        "claim": "The AOPs containing Event 748 (fish vitellogenin pathway) and those containing Event 1065 (mammalian ER\u03b1-driven reproductive/neoplastic pathways) represent distinct biological contexts with different neighbors, taxon scope, and pathway types, indicating the two events are used as distinct nodes rather than interchangeable ones.",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     }
+    ]
+   },
+   "position": "Merging would fold a generically-titled, contentless fish-pathway KE into a tightly ER\u03b1-scoped mammalian MIE, and both the naming scope and the wiring argue they are different nodes.",
+   "position_provenance": "session review summary (Claude Fable 5), not from the resolution model's response"
   },
   {
    "family_id": "1758+1798",
-   "flags": [
-    "no LLM response"
-   ],
+   "flags": [],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "absorption",
+     "subjects": [
+      "1798"
+     ],
+     "versus": [
+      "1758"
+     ],
+     "verdict": "no_contradiction",
+     "direction": null,
+     "checklist": {
+      "level_mismatch": "pass",
+      "role_mismatch": "pass",
+      "applicability_disjoint": "unknown",
+      "direction_mismatch": "pass",
+      "different_object_or_process": "pass"
+     },
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 1758 is at the Organ level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1798 is at the Organ level of biological organization",
+       "evidence_type": "cache_fact",
+       "fact_id": "F28",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events share the same level of biological organization (Organ), so no level mismatch",
+       "evidence_type": "cache_fact",
+       "fact_id": "F2",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1758 serves as a KeyEvent in AOPs 323, 348, 521, 595 and as an AdverseOutcome in AOPs 526 and 651",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1798 serves as a KeyEvent in AOPs 349, 396, and 444",
+       "evidence_type": "cache_fact",
+       "fact_id": "F30",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events appear as KeyEvents in their respective AOPs; neither is exclusively an AdverseOutcome, so no consistent role mismatch",
+       "evidence_type": "cache_fact",
+       "fact_id": "F16",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1758 has an organ annotation of testis",
+       "evidence_type": "cache_fact",
+       "fact_id": "F3",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1798 has no organ annotation recorded in the facts, so disjoint applicability cannot be established from evidence alone",
+       "evidence_type": "cache_fact",
+       "fact_id": "F29",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1758 title is 'Impaired, Spermatogenesis' and Event 1798 title is 'Decreased spermatogenesis'; both express a reduction/impairment in spermatogenesis, not opposite directions",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1798 title is 'Decreased spermatogenesis'",
+       "evidence_type": "cache_fact",
+       "fact_id": "F27",
+       "status": "valid"
+      },
+      {
+       "claim": "'Impaired' and 'Decreased' as applied to spermatogenesis refer to the same directional biological state (a deficit in spermatogenesis), not opposite directions",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Both events name spermatogenesis as the biological process; no different object or process is identified",
+       "evidence_type": "cache_fact",
+       "fact_id": "F1",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1758 description confirms spermatogenesis as the biological process: 'Spermatogenesis is a multiphase process of cellular transformation that produces mature male gametes'",
+       "evidence_type": "quote",
+       "event_id": "1758",
+       "field": "description",
+       "quote": "Spermatogenesis is a multiphase process of cellular transformation that produces mature male gametes",
+       "status": "valid"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "aop_context",
+     "subjects": [
+      "1758",
+      "1798"
+     ],
+     "versus": [],
+     "verdict": "interchangeable",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "In AOP 348, event 1758 follows event 1756 (Decreased plasma 11-ketotestosterone) and leads to event 406 (decreased Fertility)",
+       "evidence_type": "cache_fact",
+       "fact_id": "F9",
+       "status": "valid"
+      },
+      {
+       "claim": "In AOP 349, event 1798 follows event 1756 (Decreased plasma 11-ketotestosterone) and leads to event 406 (decreased Fertility)",
+       "evidence_type": "cache_fact",
+       "fact_id": "F31",
+       "status": "valid"
+      },
+      {
+       "claim": "Events 1758 and 1798 share identical upstream neighbor (1756) and identical downstream neighbor (406) in AOPs 348 and 349 respectively, suggesting they occupy equivalent pathway positions",
+       "evidence_type": "cache_fact",
+       "fact_id": "F32",
+       "status": "valid"
+      },
+      {
+       "claim": "AOP 348 and AOP 349 are parallel AOPs on inhibition of 11\u03b2-HSD and 11\u03b2-hydroxylase respectively, authored by the same lead author (Young Jun Kim), and they wire 1758 and 1798 in structurally identical positions",
+       "evidence_type": "cache_fact",
+       "fact_id": "F11",
+       "status": "valid"
+      },
+      {
+       "claim": "AOP 349 development state is Under Development and was authored by Young Jun Kim, paralleling AOP 348",
+       "evidence_type": "cache_fact",
+       "fact_id": "F33",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1758 also leads to event 2147 (Decreased Viable Offspring) in AOP 323 and AOP 521, extending its downstream connections beyond those of 1798, but this reflects AOP coverage not biological distinction",
+       "evidence_type": "cache_fact",
+       "fact_id": "F6",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1798 in AOP 444 follows DNA damage and apoptosis and leads to decreased reproduction/fecundity/population growth; event 1758 in AOP 521 follows histomorphological alteration of testis and leads to decreased viable offspring \u2014 both represent the same process (impaired spermatogenesis) placed downstream of testicular damage and upstream of reproductive outcome",
+       "evidence_type": "cache_fact",
+       "fact_id": "F13",
+       "status": "valid"
+      },
+      {
+       "claim": "No AOP explicitly wires both 1758 and 1798 as distinct sequential steps, which would be the clearest evidence of deliberate distinction",
+       "evidence_type": "cache_fact",
+       "fact_id": "F4",
+       "status": "valid"
+      },
+      {
+       "claim": "The biological equivalence of 'impaired spermatogenesis' and 'decreased spermatogenesis' as the same biological state is supported by standard reproductive toxicology usage",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [
+    "1758",
+    "1798"
+   ],
+   "excluded": [],
+   "recommendation": "merge",
+   "merge_strategy": "absorb into 1758",
+   "content_sources": {
+    "1758": {
+     "description_chars": 725,
+     "measurement_method_chars": 765
+    },
+    "1798": {
+     "description_chars": 0,
+     "measurement_method_chars": 0
+    }
+   },
+   "keeper": "1758",
+   "proposed_title": "Decreased/Impaired Spermatogenesis",
+   "suggested_comment": "1758+1798 can be merged",
+   "evidence_profile": {
+    "quote": 1,
+    "cache_fact": 19,
+    "domain_knowledge": 2,
+    "voided": 0
+   },
    "questions": [
     {
      "id": "Q1",
@@ -2610,16 +3446,331 @@
      "versus": []
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "no_contradiction",
+      "checklist": {
+       "level_mismatch": "pass",
+       "role_mismatch": "pass",
+       "applicability_disjoint": "unknown",
+       "direction_mismatch": "pass",
+       "different_object_or_process": "pass"
+      },
+      "claims": [
+       {
+        "claim": "Event 1758 is at the Organ level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 1798 is at the Organ level of biological organization",
+        "evidence_type": "cache_fact",
+        "fact_id": "F28"
+       },
+       {
+        "claim": "Both events share the same level of biological organization (Organ), so no level mismatch",
+        "evidence_type": "cache_fact",
+        "fact_id": "F2"
+       },
+       {
+        "claim": "Event 1758 serves as a KeyEvent in AOPs 323, 348, 521, 595 and as an AdverseOutcome in AOPs 526 and 651",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "Event 1798 serves as a KeyEvent in AOPs 349, 396, and 444",
+        "evidence_type": "cache_fact",
+        "fact_id": "F30"
+       },
+       {
+        "claim": "Both events appear as KeyEvents in their respective AOPs; neither is exclusively an AdverseOutcome, so no consistent role mismatch",
+        "evidence_type": "cache_fact",
+        "fact_id": "F16"
+       },
+       {
+        "claim": "Event 1758 has an organ annotation of testis",
+        "evidence_type": "cache_fact",
+        "fact_id": "F3"
+       },
+       {
+        "claim": "Event 1798 has no organ annotation recorded in the facts, so disjoint applicability cannot be established from evidence alone",
+        "evidence_type": "cache_fact",
+        "fact_id": "F29"
+       },
+       {
+        "claim": "Event 1758 title is 'Impaired, Spermatogenesis' and Event 1798 title is 'Decreased spermatogenesis'; both express a reduction/impairment in spermatogenesis, not opposite directions",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 1798 title is 'Decreased spermatogenesis'",
+        "evidence_type": "cache_fact",
+        "fact_id": "F27"
+       },
+       {
+        "claim": "'Impaired' and 'Decreased' as applied to spermatogenesis refer to the same directional biological state (a deficit in spermatogenesis), not opposite directions",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Both events name spermatogenesis as the biological process; no different object or process is identified",
+        "evidence_type": "cache_fact",
+        "fact_id": "F1"
+       },
+       {
+        "claim": "Event 1758 description confirms spermatogenesis as the biological process: 'Spermatogenesis is a multiphase process of cellular transformation that produces mature male gametes'",
+        "evidence_type": "quote",
+        "event_id": "1758",
+        "field": "description",
+        "quote": "Spermatogenesis is a multiphase process of cellular transformation that produces mature male gametes"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "interchangeable",
+      "claims": [
+       {
+        "claim": "In AOP 348, event 1758 follows event 1756 (Decreased plasma 11-ketotestosterone) and leads to event 406 (decreased Fertility)",
+        "evidence_type": "cache_fact",
+        "fact_id": "F9"
+       },
+       {
+        "claim": "In AOP 349, event 1798 follows event 1756 (Decreased plasma 11-ketotestosterone) and leads to event 406 (decreased Fertility)",
+        "evidence_type": "cache_fact",
+        "fact_id": "F31"
+       },
+       {
+        "claim": "Events 1758 and 1798 share identical upstream neighbor (1756) and identical downstream neighbor (406) in AOPs 348 and 349 respectively, suggesting they occupy equivalent pathway positions",
+        "evidence_type": "cache_fact",
+        "fact_id": "F32"
+       },
+       {
+        "claim": "AOP 348 and AOP 349 are parallel AOPs on inhibition of 11\u03b2-HSD and 11\u03b2-hydroxylase respectively, authored by the same lead author (Young Jun Kim), and they wire 1758 and 1798 in structurally identical positions",
+        "evidence_type": "cache_fact",
+        "fact_id": "F11"
+       },
+       {
+        "claim": "AOP 349 development state is Under Development and was authored by Young Jun Kim, paralleling AOP 348",
+        "evidence_type": "cache_fact",
+        "fact_id": "F33"
+       },
+       {
+        "claim": "Event 1758 also leads to event 2147 (Decreased Viable Offspring) in AOP 323 and AOP 521, extending its downstream connections beyond those of 1798, but this reflects AOP coverage not biological distinction",
+        "evidence_type": "cache_fact",
+        "fact_id": "F6"
+       },
+       {
+        "claim": "Event 1798 in AOP 444 follows DNA damage and apoptosis and leads to decreased reproduction/fecundity/population growth; event 1758 in AOP 521 follows histomorphological alteration of testis and leads to decreased viable offspring \u2014 both represent the same process (impaired spermatogenesis) placed downstream of testicular damage and upstream of reproductive outcome",
+        "evidence_type": "cache_fact",
+        "fact_id": "F13"
+       },
+       {
+        "claim": "No AOP explicitly wires both 1758 and 1798 as distinct sequential steps, which would be the clearest evidence of deliberate distinction",
+        "evidence_type": "cache_fact",
+        "fact_id": "F4"
+       },
+       {
+        "claim": "The biological equivalence of 'impaired spermatogenesis' and 'decreased spermatogenesis' as the same biological state is supported by standard reproductive toxicology usage",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     }
+    ],
+    "proposed_title": "Decreased/Impaired Spermatogenesis"
+   }
   },
   {
    "family_id": "1472+1771",
    "flags": [
-    "no LLM response"
+    "Q1: 1 claim(s) voided by the validator"
    ],
    "expert_questions": [],
-   "question_results": [],
-   "recommendation": "unresolved",
+   "question_results": [
+    {
+     "id": "Q1",
+     "kind": "content_compare",
+     "subjects": [
+      "1472",
+      "1771"
+     ],
+     "versus": [],
+     "verdict": "distinct_state",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 1472 measurement methods include luciferase-based ATP assays, ATP synthase activity assays, 31P NMR spectroscopy, and HPLC \u2014 all quantifying ATP levels or ATP-producing pathway activity",
+       "evidence_type": "quote",
+       "event_id": "1472",
+       "field": "measurement_method",
+       "quote": "Luciferase-based ATP assays are widely used to directly measure ATP concentrations... Enzymatic assays targeting ATP synthase activity provide complementary information on the functional capacity of the mitochondrial phosphorylation machinery",
+       "status": "voided"
+      },
+      {
+       "claim": "Event 1771 measurement methods include ATP bioluminescent assay and ToxCast high-throughput screening bioassays \u2014 quantifying total ATP pool in cells or tissue",
+       "evidence_type": "quote",
+       "event_id": "1771",
+       "field": "measurement_method",
+       "quote": "The ATP pool in cells or tissue can be quantified using a well-established ATP bioluminescent assay",
+       "status": "valid"
+      },
+      {
+       "claim": "Both events use luciferase/luciferin bioluminescence as a primary measurement method targeting the same observable (cellular ATP concentration)",
+       "evidence_type": "quote",
+       "event_id": "1472",
+       "field": "measurement_method",
+       "quote": "relying on the light emitted during the luciferase\u2013luciferin reaction, which is proportional to ATP content",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1771 also uses the same luciferase reaction principle",
+       "evidence_type": "quote",
+       "event_id": "1771",
+       "field": "measurement_method",
+       "quote": "ATP can react with luciferase and luciferin from firefly and the luminescence emitted from the reaction is proportional to the ATP concentration",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1472 description frames the KE as a reduced ability to generate ATP \u2014 an impairment of the production process",
+       "evidence_type": "quote",
+       "event_id": "1472",
+       "field": "description",
+       "quote": "Decrease in ATP production refers to a reduced ability of cells to generate adenosine triphosphate (ATP)",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1771 description frames the KE as loss of balance between ATP synthesis AND consumption, leading to reduced total ATP \u2014 a net-pool result",
+       "evidence_type": "quote",
+       "event_id": "1771",
+       "field": "description",
+       "quote": "Decreased adenosine triphosphate (ATP) pool describes the loss of balance between ATP synthesis and ATP consumption, leading to reduced total ATP",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1472's description explicitly excludes consumption as a cause, focusing on impaired energy metabolism in mitochondria, whereas Event 1771 explicitly includes both synthesis and consumption imbalance",
+       "evidence_type": "quote",
+       "event_id": "1472",
+       "field": "description",
+       "quote": "ATP is mainly produced in mitochondria, and its reduction typically reflects impaired energy metabolism",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1771 description includes fatty acid \u03b2-oxidation, glycolysis, and plant photophosphorylation as contributing pathways, broader than Event 1472's mitochondria-centric framing",
+       "evidence_type": "quote",
+       "event_id": "1771",
+       "field": "description",
+       "quote": "Decrease in ATP level normally attributes to metabolic disorders in major ATP synthetic pathways, such as mitochondrial oxidative phosphorylation, fatty acid \u03b2-oxidation, glycolysis and plant photophosphorylation",
+       "status": "valid"
+      },
+      {
+       "claim": "Despite overlapping measurement methods, the two events describe conceptually distinct biological states: 1472 is the upstream process (rate of production impaired) and 1771 is the downstream net result (pool depleted by any imbalance of synthesis and consumption)",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      },
+      {
+       "claim": "Causally coupled states that differ as process vs. net result are distinct pathway nodes even when measured by the same assay",
+       "evidence_type": "domain_knowledge",
+       "status": "unverified"
+      }
+     ]
+    },
+    {
+     "id": "Q2",
+     "kind": "aop_context",
+     "subjects": [
+      "1472",
+      "1771"
+     ],
+     "versus": [],
+     "verdict": "distinct_usage",
+     "direction": null,
+     "checklist": null,
+     "domain_load_bearing": false,
+     "claims": [
+      {
+       "claim": "Event 1472 is wired in AOP 245 downstream of 'Increase, Uncoupling of photophosphorylation' and upstream of 'Decrease, Chlorophyll synthesis', placing it in a plant photosynthesis pathway",
+       "evidence_type": "cache_fact",
+       "fact_id": "F5",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1472 is wired in AOP 567 downstream of 'Decreased, mitochondrial oxidative phosphorylation' and upstream of 'Decrease, Growth'",
+       "evidence_type": "cache_fact",
+       "fact_id": "F19",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1472 is wired in AOPs 386 and 389 downstream of 'Decrease, Photosynthesis', situating it as a consequence of photosynthetic inhibition",
+       "evidence_type": "cache_fact",
+       "fact_id": "F9",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1771 is wired in AOP 263 downstream of 'Decrease, Coupling of oxidative phosphorylation' and upstream of 'Decrease, Cell proliferation', placing it in an oxidative phosphorylation uncoupling pathway",
+       "evidence_type": "cache_fact",
+       "fact_id": "F26",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1771 is wired in AOP 290 downstream of 'Increase, Mitochondrial ATP synthase antagonism' and upstream of 'Decrease, Cell proliferation'",
+       "evidence_type": "cache_fact",
+       "fact_id": "F44",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1771 is wired in AOP 599 downstream of 'Decrease, Fatty acid beta-oxidation', a distinct upstream driver not seen for Event 1472",
+       "evidence_type": "cache_fact",
+       "fact_id": "F82",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1771 appears as a node in numerous fully or nearly complete AOPs (263 at 100%, 326 at 100%, 331 at 100%, 332 at 100%, 333 at 100%, 612 at 90.48%) with consistent wired positions, indicating strong structural precedent",
+       "evidence_type": "cache_fact",
+       "fact_id": "F28",
+       "status": "valid"
+      },
+      {
+       "claim": "Event 1472's wired positions consistently place it as a consequence of photosynthesis-related impairment (photophosphorylation uncoupling, photosynthesis decrease, mitochondrial oxidative phosphorylation decrease), whereas Event 1771 is never placed downstream of photosynthetic events in its wired AOPs",
+       "evidence_type": "cache_fact",
+       "fact_id": "F15",
+       "status": "valid"
+      },
+      {
+       "claim": "The AOPs treat the two events as occupying different causal slots: 1472 is used as a proximal consequence of energy-capture process inhibition (photosynthetic or mitochondrial), while 1771 is used as the depleted-pool state that then drives cell proliferation, cell death, or vascular integrity downstream",
+       "evidence_type": "cache_fact",
+       "fact_id": "F27",
+       "status": "valid"
+      },
+      {
+       "claim": "AOP 387 associates Event 1472 but has no KERs touching it, making that association structurally weak",
+       "evidence_type": "cache_fact",
+       "fact_id": "F12",
+       "status": "valid"
+      },
+      {
+       "claim": "AOP 287 and AOP 598 associate Event 1771 but have no KERs, making those associations structurally weak",
+       "evidence_type": "cache_fact",
+       "fact_id": "F41",
+       "status": "valid"
+      }
+     ]
+    }
+   ],
+   "recommended_set": [],
+   "excluded": [
+    "1472",
+    "1771"
+   ],
+   "recommendation": "no_merge",
+   "evidence_profile": {
+    "quote": 7,
+    "cache_fact": 11,
+    "domain_knowledge": 2,
+    "voided": 1
+   },
    "questions": [
     {
      "id": "Q1",
@@ -2640,7 +3791,141 @@
      "versus": []
     }
    ],
-   "raw_response": null
+   "raw_response": {
+    "answers": [
+     {
+      "question_id": "Q1",
+      "verdict": "distinct_state",
+      "claims": [
+       {
+        "claim": "Event 1472 measurement methods include luciferase-based ATP assays, ATP synthase activity assays, 31P NMR spectroscopy, and HPLC \u2014 all quantifying ATP levels or ATP-producing pathway activity",
+        "evidence_type": "quote",
+        "event_id": "1472",
+        "field": "measurement_method",
+        "quote": "Luciferase-based ATP assays are widely used to directly measure ATP concentrations... Enzymatic assays targeting ATP synthase activity provide complementary information on the functional capacity of the mitochondrial phosphorylation machinery"
+       },
+       {
+        "claim": "Event 1771 measurement methods include ATP bioluminescent assay and ToxCast high-throughput screening bioassays \u2014 quantifying total ATP pool in cells or tissue",
+        "evidence_type": "quote",
+        "event_id": "1771",
+        "field": "measurement_method",
+        "quote": "The ATP pool in cells or tissue can be quantified using a well-established ATP bioluminescent assay"
+       },
+       {
+        "claim": "Both events use luciferase/luciferin bioluminescence as a primary measurement method targeting the same observable (cellular ATP concentration)",
+        "evidence_type": "quote",
+        "event_id": "1472",
+        "field": "measurement_method",
+        "quote": "relying on the light emitted during the luciferase\u2013luciferin reaction, which is proportional to ATP content"
+       },
+       {
+        "claim": "Event 1771 also uses the same luciferase reaction principle",
+        "evidence_type": "quote",
+        "event_id": "1771",
+        "field": "measurement_method",
+        "quote": "ATP can react with luciferase and luciferin from firefly and the luminescence emitted from the reaction is proportional to the ATP concentration"
+       },
+       {
+        "claim": "Event 1472 description frames the KE as a reduced ability to generate ATP \u2014 an impairment of the production process",
+        "evidence_type": "quote",
+        "event_id": "1472",
+        "field": "description",
+        "quote": "Decrease in ATP production refers to a reduced ability of cells to generate adenosine triphosphate (ATP)"
+       },
+       {
+        "claim": "Event 1771 description frames the KE as loss of balance between ATP synthesis AND consumption, leading to reduced total ATP \u2014 a net-pool result",
+        "evidence_type": "quote",
+        "event_id": "1771",
+        "field": "description",
+        "quote": "Decreased adenosine triphosphate (ATP) pool describes the loss of balance between ATP synthesis and ATP consumption, leading to reduced total ATP"
+       },
+       {
+        "claim": "Event 1472's description explicitly excludes consumption as a cause, focusing on impaired energy metabolism in mitochondria, whereas Event 1771 explicitly includes both synthesis and consumption imbalance",
+        "evidence_type": "quote",
+        "event_id": "1472",
+        "field": "description",
+        "quote": "ATP is mainly produced in mitochondria, and its reduction typically reflects impaired energy metabolism"
+       },
+       {
+        "claim": "Event 1771 description includes fatty acid \u03b2-oxidation, glycolysis, and plant photophosphorylation as contributing pathways, broader than Event 1472's mitochondria-centric framing",
+        "evidence_type": "quote",
+        "event_id": "1771",
+        "field": "description",
+        "quote": "Decrease in ATP level normally attributes to metabolic disorders in major ATP synthetic pathways, such as mitochondrial oxidative phosphorylation, fatty acid \u03b2-oxidation, glycolysis and plant photophosphorylation"
+       },
+       {
+        "claim": "Despite overlapping measurement methods, the two events describe conceptually distinct biological states: 1472 is the upstream process (rate of production impaired) and 1771 is the downstream net result (pool depleted by any imbalance of synthesis and consumption)",
+        "evidence_type": "domain_knowledge"
+       },
+       {
+        "claim": "Causally coupled states that differ as process vs. net result are distinct pathway nodes even when measured by the same assay",
+        "evidence_type": "domain_knowledge"
+       }
+      ]
+     },
+     {
+      "question_id": "Q2",
+      "verdict": "distinct_usage",
+      "claims": [
+       {
+        "claim": "Event 1472 is wired in AOP 245 downstream of 'Increase, Uncoupling of photophosphorylation' and upstream of 'Decrease, Chlorophyll synthesis', placing it in a plant photosynthesis pathway",
+        "evidence_type": "cache_fact",
+        "fact_id": "F5"
+       },
+       {
+        "claim": "Event 1472 is wired in AOP 567 downstream of 'Decreased, mitochondrial oxidative phosphorylation' and upstream of 'Decrease, Growth'",
+        "evidence_type": "cache_fact",
+        "fact_id": "F19"
+       },
+       {
+        "claim": "Event 1472 is wired in AOPs 386 and 389 downstream of 'Decrease, Photosynthesis', situating it as a consequence of photosynthetic inhibition",
+        "evidence_type": "cache_fact",
+        "fact_id": "F9"
+       },
+       {
+        "claim": "Event 1771 is wired in AOP 263 downstream of 'Decrease, Coupling of oxidative phosphorylation' and upstream of 'Decrease, Cell proliferation', placing it in an oxidative phosphorylation uncoupling pathway",
+        "evidence_type": "cache_fact",
+        "fact_id": "F26"
+       },
+       {
+        "claim": "Event 1771 is wired in AOP 290 downstream of 'Increase, Mitochondrial ATP synthase antagonism' and upstream of 'Decrease, Cell proliferation'",
+        "evidence_type": "cache_fact",
+        "fact_id": "F44"
+       },
+       {
+        "claim": "Event 1771 is wired in AOP 599 downstream of 'Decrease, Fatty acid beta-oxidation', a distinct upstream driver not seen for Event 1472",
+        "evidence_type": "cache_fact",
+        "fact_id": "F82"
+       },
+       {
+        "claim": "Event 1771 appears as a node in numerous fully or nearly complete AOPs (263 at 100%, 326 at 100%, 331 at 100%, 332 at 100%, 333 at 100%, 612 at 90.48%) with consistent wired positions, indicating strong structural precedent",
+        "evidence_type": "cache_fact",
+        "fact_id": "F28"
+       },
+       {
+        "claim": "Event 1472's wired positions consistently place it as a consequence of photosynthesis-related impairment (photophosphorylation uncoupling, photosynthesis decrease, mitochondrial oxidative phosphorylation decrease), whereas Event 1771 is never placed downstream of photosynthetic events in its wired AOPs",
+        "evidence_type": "cache_fact",
+        "fact_id": "F15"
+       },
+       {
+        "claim": "The AOPs treat the two events as occupying different causal slots: 1472 is used as a proximal consequence of energy-capture process inhibition (photosynthetic or mitochondrial), while 1771 is used as the depleted-pool state that then drives cell proliferation, cell death, or vascular integrity downstream",
+        "evidence_type": "cache_fact",
+        "fact_id": "F27"
+       },
+       {
+        "claim": "AOP 387 associates Event 1472 but has no KERs touching it, making that association structurally weak",
+        "evidence_type": "cache_fact",
+        "fact_id": "F12"
+       },
+       {
+        "claim": "AOP 287 and AOP 598 associate Event 1771 but have no KERs, making those associations structurally weak",
+        "evidence_type": "cache_fact",
+        "fact_id": "F41"
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "family_id": "531+970+1072",
