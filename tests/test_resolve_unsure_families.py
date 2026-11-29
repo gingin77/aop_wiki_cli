@@ -13,11 +13,43 @@ from aop_wiki_cli.annotation_scripts.extract_merge_group_curations import (
 )
 from aop_wiki_cli.annotation_scripts.resolve_unsure_families import (
     build_fact_table,
+    build_prompt,
     frame_questions,
+    ker_neighbors,
+    member_profile,
+    resolve_family,
     suggest_comment,
     synthesize,
     validate_claims,
 )
+
+_EVENTS = {
+    "1": {"title": "T1", "description": "desc one",
+          "measurement_method": "meth one", "aop_ids": ["10", "20", "30"],
+          "role_in_aop": {"10": "MolecularInitiatingEvent", "20": "KeyEvent",
+                          "30": "KeyEvent"},
+          "level_of_biological_organization": "Cellular",
+          "cell_term": {"term": "hepatocyte"}, "organ_term": {},
+          "taxonomy_terms": [{"term": "rat"}],
+          "integration_score": 7, "percent_i_score_sans_aop_count": 71.4},
+    "2": {"title": "T2", "description": "", "measurement_method": "",
+          "aop_ids": ["10"], "role_in_aop": {"10": "KeyEvent"},
+          "integration_score": 2, "percent_i_score_sans_aop_count": 14.3},
+}
+_AOPS = {
+    "10": {"num_kers": 2, "title": "A ten",
+           "completion_score": {"percent": 50.0},
+           "oecd_status": "EAGMST approved", "authors": "Author X"},
+    "20": {"num_kers": 0, "title": "A twenty", "completion_score": {}},
+    "30": {"num_kers": 3, "title": "A thirty", "completion_score": {}},
+}
+_WIRED = {"10": {"1", "2", "9"}, "30": {"7"}}
+_KERS = {
+    "k1": {"aop_ids": ["10"], "upstream_ke": {"id": "1", "title": "T1"},
+           "downstream_ke": {"id": "9", "title": "T9"}},
+    "k2": {"aop_ids": ["99"], "upstream_ke": {"id": "1", "title": "T1"},
+           "downstream_ke": {"id": "8", "title": "T8"}},
+}
 
 
 def _profile(eid, description="", method="", integration=5, bounded=50.0):
@@ -37,6 +69,62 @@ def _family(fid, co_occurring=(), inherited=(), needs=("content_compare",)):
             "inherited_verdicts": [{"set_id": s, "verdict": "yes"}
                                    for s in inherited],
             "needs": list(needs)}
+
+
+def test_member_profile_classifies_each_association():
+    p = member_profile("1", _EVENTS, _AOPS, _WIRED)
+    assert p["documented"] and p["cell_term"] == "hepatocyte"
+    assert p["taxonomy_terms"] == ["rat"]
+    by_aop = {a["aop_id"]: a["classification"] for a in p["associations"]}
+    # Wired in 10; AOP 20 has no KERs; AOP 30 has KERs that never touch 1.
+    assert by_aop == {"10": "wired", "20": "zero_ker", "30": "orphan"}
+    assert {a["aop_id"]: a["role"] for a in p["associations"]}["10"] == \
+        "MolecularInitiatingEvent"
+    # Without a KER cache, classification cannot go past zero-KER.
+    p2 = member_profile("1", _EVENTS, _AOPS, wired=None)
+    assert {a["aop_id"]: a["classification"] for a in p2["associations"]} == \
+        {"10": "unknown", "20": "zero_ker", "30": "unknown"}
+
+
+def test_ker_neighbors_phrase_adjacency_per_aop():
+    # Only KERs of the named AOP count; direction is phrased for a reader.
+    assert ker_neighbors("1", "10", _KERS) == ["leads to 9 (T9)"]
+    assert ker_neighbors("9", "10", _KERS) == ["follows 1 (T1)"]
+    assert ker_neighbors("1", "30", _KERS) == []
+
+
+def test_fact_table_aop_context_adds_neighbors_and_development_state():
+    profiles = [member_profile(e, _EVENTS, _AOPS, _WIRED) for e in ("1", "2")]
+    fam = _family("1+2")
+    texts = [f["text"] for f in build_fact_table(profiles, fam, _KERS, True)]
+    assert any("leads to 9 (T9)" in t for t in texts)
+    assert any("completion 50.0%" in t and "Author X" in t for t in texts)
+    # Without AOP context, neither neighbors nor development state appear.
+    lean = [f["text"] for f in build_fact_table(profiles, fam, _KERS, False)]
+    assert not any("leads to" in t or "completion" in t for t in lean)
+
+
+def test_build_prompt_carries_documents_facts_and_questions():
+    profiles = {e: member_profile(e, _EVENTS, _AOPS, _WIRED) for e in ("1", "2")}
+    fam = _family("1+2")
+    questions = frame_questions(fam, profiles)
+    facts = build_fact_table(list(profiles.values()), fam, None, False)
+    prompt = build_prompt(fam, profiles, facts, questions)
+    assert "### Event 1: T1" in prompt and "desc one" in prompt
+    assert "(no description or measurement method in the wiki)" in prompt
+    assert "F1." in prompt and "Q1 [absorption]" in prompt
+    assert '"position"' in prompt  # response schema included
+
+
+def test_resolve_family_without_client_assembles_but_does_not_resolve():
+    fam = _family("1+2")
+    record, prompt = resolve_family(fam, _EVENTS, _AOPS, _KERS, _WIRED,
+                                    client=None)
+    assert record["recommendation"] == "unresolved"
+    assert record["flags"] == ["no LLM response"]
+    assert [q["id"] for q in record["questions"]] == ["Q1"]
+    assert record["raw_response"] is None
+    assert "## Questions" in prompt
 
 
 def test_framing_open_family_routes_by_documentation():

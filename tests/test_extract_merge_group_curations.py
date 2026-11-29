@@ -10,10 +10,13 @@ from __future__ import annotations
 from openpyxl import Workbook
 
 from aop_wiki_cli.annotation_scripts.extract_merge_group_curations import (
+    _default_stem,
     extract,
     normalize_verdict,
     parse_events_cell,
     recommend_partial_subset,
+    write_outputs,
+    write_unsure_worklist_csv,
 )
 
 
@@ -127,6 +130,75 @@ def test_extract_round_trip(tmp_path):
                    if r["verdict"] == "yes" and r["set_id"] == "7+8")
     assert "duplicate_of" not in yes_row
     assert result["metadata"]["duplicates_flagged"] == 1
+
+
+def test_write_outputs_flattens_to_one_physical_line_per_record(tmp_path):
+    import csv
+    import json
+    result = {
+        "metadata": {"verdict_counts": {"yes": 1, "partial": 1}},
+        "curations": [
+            {"sheet": "merge_unstable_groups", "set_id": "7+8", "size": 2,
+             "verdict": "yes", "verdict_raw": "yes", "comment": None,
+             "events": {"7": "g", "8": "h"}, "group_keys_by_run": {}},
+            {"sheet": "merge_unstable_groups", "set_id": "7+8",
+             "original_set_id": "7+8+9", "size": 2, "verdict": "partial",
+             "verdict_raw": "Partial",
+             "comment": "line one\r\nline two",
+             "events": {"7": "g", "8": "h"},
+             "group_keys_by_run": {"runA": "k1", "runB": "k1"},
+             "duplicate_of": {"set_id": "7+8", "verdict": "yes"}},
+        ],
+    }
+    json_path, csv_path = write_outputs(result, tmp_path, "stem_01-02-26")
+    assert json.load(open(json_path))["curations"][1]["comment"] == \
+        "line one\r\nline two"  # JSON keeps the comment verbatim
+    text = open(csv_path).read()
+    rows = list(csv.DictReader(open(csv_path)))
+    # One physical line per record: header + 2 records.
+    assert len(text.strip().splitlines()) == 3
+    assert rows[1]["comment"] == "line one / line two"
+    assert rows[1]["duplicate"] == "duplicate of yes row 7+8"
+    assert rows[1]["events"] == "7: g | 8: h"
+    assert rows[1]["group_keys"] == "k1"  # deduped across runs
+
+
+def test_write_unsure_worklist_csv_renders_every_signal(tmp_path):
+    import csv
+    result = {"unsure_analysis": {"families": [{
+        "family_id": "1+2+3", "n_candidate_sets": 2, "status": "open",
+        "needs": ["aop_context", "content_compare"],
+        "sets": ["1+2", "1+2+3"], "core": ["1", "2"], "marginal_events": ["3"],
+        "co_occurring_pairs": [{"pair": ["1", "2"], "non_ofa_aop_ids": ["9"]}],
+        "topology_gaps": {
+            "1": {"zero_ker_aops": ["9"], "orphan_aops": ["11"],
+                  "n_aops": 3, "fully_unanchored": False},
+            "3": {"zero_ker_aops": ["12"], "orphan_aops": [],
+                  "n_aops": 1, "fully_unanchored": True}},
+        "inherited_verdicts": [{"set_id": "1+2", "verdict": "yes"}],
+        "cross_run_groupings": {"runA": ["merge[1+2]"], "runB": []},
+        "comments": {"1+2": "first line\nsecond line"},
+        "event_titles": {"1": "a", "2": "b", "3": "c"},
+    }]}}
+    csv_path = write_unsure_worklist_csv(result, tmp_path, "stem")
+    row = next(iter(csv.DictReader(open(csv_path))))
+    assert row["combined"] == "2 sets"
+    assert row["co_occurring_pairs"] == "1+2 in AOP 9"
+    assert row["topology_gaps"] == (
+        "1: 2/3 AOPs unwired (zero-KER AOPs 9; orphan in AOPs 11) | "
+        "3: NO wired AOP (zero-KER AOPs 12)")
+    assert row["inherited_verdicts"] == "yes:1+2"
+    assert row["cross_run_groupings"] == "runA: merge[1+2] | runB: -"
+    assert row["comments"] == "[1+2] first line / second line"
+    # One physical line per family row.
+    assert len(open(csv_path).read().strip().splitlines()) == 2
+
+
+def test_default_stem_carries_the_workbook_date():
+    from pathlib import Path
+    assert _default_stem(Path("Events_with_curations_11-28-26_v2.xlsx")) == \
+        "ke_merge_group_curations_11-28-26"
+    assert _default_stem(Path("undated.xlsx")) == "ke_merge_group_curations"
 
 
 if __name__ == "__main__":
