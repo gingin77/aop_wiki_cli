@@ -1,7 +1,7 @@
 {
   "metadata": {
     "source_workbook": "inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26.xlsx",
-    "extracted_at_utc": "2026-11-28T23:43:16+00:00",
+    "extracted_at_utc": "2026-11-29T00:00:27+00:00",
     "sheets": [
       "merge_stable_groups",
       "merge_unstable_groups"
@@ -1166,6 +1166,58 @@
     "unsure_sets": 23,
     "families": [
       {
+        "family_id": "1493+1496+2097+2132",
+        "sets": [
+          "1493+1496+2097+2132",
+          "2097+2132"
+        ],
+        "n_candidate_sets": 2,
+        "core": [
+          "2097",
+          "2132"
+        ],
+        "marginal_events": [
+          "1493",
+          "1496"
+        ],
+        "event_titles": {
+          "1493": "Increased Pro-inflammatory mediators",
+          "1496": "Increased, secretion of proinflammatory mediators",
+          "2097": "Increase, Pro-Inflammatory Mediators",
+          "2132": "Increased pro-inflammatory cytokine expression"
+        },
+        "comments": {
+          "1493+1496+2097+2132": "Group 2097+2132 is a subgroup of 1493+1496+2097+2132; evaluate content of these",
+          "2097+2132": "Group 2097+2132 is a subgroup of 1493+1496+2097+2132; evaluate content of these"
+        },
+        "co_occurring_pairs": [
+          {
+            "pair": [
+              "1493",
+              "1496"
+            ],
+            "non_ofa_aop_ids": [
+              "377"
+            ]
+          }
+        ],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[1493+1496+2097+2132]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[2097+2132]",
+            "similar_event_different_biological_context[87+1493+1496+1579]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
         "family_id": "491+774+1171",
         "sets": [
           "491+1171",
@@ -1248,58 +1300,6 @@
         "status": "open"
       },
       {
-        "family_id": "1493+1496+2097+2132",
-        "sets": [
-          "1493+1496+2097+2132",
-          "2097+2132"
-        ],
-        "n_candidate_sets": 2,
-        "core": [
-          "2097",
-          "2132"
-        ],
-        "marginal_events": [
-          "1493",
-          "1496"
-        ],
-        "event_titles": {
-          "1493": "Increased Pro-inflammatory mediators",
-          "1496": "Increased, secretion of proinflammatory mediators",
-          "2097": "Increase, Pro-Inflammatory Mediators",
-          "2132": "Increased pro-inflammatory cytokine expression"
-        },
-        "comments": {
-          "1493+1496+2097+2132": "Group 2097+2132 is a subgroup of 1493+1496+2097+2132; evaluate content of these",
-          "2097+2132": "Group 2097+2132 is a subgroup of 1493+1496+2097+2132; evaluate content of these"
-        },
-        "co_occurring_pairs": [
-          {
-            "pair": [
-              "1493",
-              "1496"
-            ],
-            "non_ofa_aop_ids": [
-              "377"
-            ]
-          }
-        ],
-        "inherited_verdicts": [],
-        "cross_run_groupings": {
-          "11-25-2026_sonnet_5-5_thinking_on": [],
-          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
-            "merge[1493+1496+2097+2132]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
-            "merge[2097+2132]",
-            "similar_event_different_biological_context[87+1493+1496+1579]"
-          ]
-        },
-        "needs": [
-          "content_compare"
-        ],
-        "status": "open"
-      },
-      {
         "family_id": "1741+1743+1752",
         "sets": [
           "1741+1743+1752",
@@ -1336,6 +1336,154 @@
           "content_compare"
         ],
         "status": "open"
+      },
+      {
+        "family_id": "406+505+520+543",
+        "sets": [
+          "406+505+520+543"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "406",
+          "505",
+          "520",
+          "543"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "406": "decreased, Fertility",
+          "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+          "520": "Decreased sperm quantity or quality in the adult, Decreased fertility",
+          "543": "Decreased fertility in the adult, Decreased sperm quantity and/or quality in the adult testis"
+        },
+        "comments": {
+          "406+505+520+543": "Similar to above, 505 & 520 look the same and have a narrower meanng than 406 - 543 has more detail in title but that might not be covered by the content in the Event document"
+        },
+        "co_occurring_pairs": [
+          {
+            "pair": [
+              "406",
+              "520"
+            ],
+            "non_ofa_aop_ids": [
+              "64"
+            ]
+          }
+        ],
+        "inherited_verdicts": [
+          {
+            "set_id": "505+520",
+            "verdict": "yes",
+            "original_set_id": null
+          },
+          {
+            "set_id": "505+520",
+            "verdict": "partial",
+            "original_set_id": "406+505+520"
+          }
+        ],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "merge[406+505+520]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "merge[406+505+520+543]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[505+520]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1862+2456+2457",
+        "sets": [
+          "1862+2456+2457"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1862",
+          "2456",
+          "2457"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1862": "Decrease, Photosystem II efficiency",
+          "2456": "Photosystem II inhibition",
+          "2457": "Decreased, electron transport in photosystem II"
+        },
+        "comments": {},
+        "co_occurring_pairs": [
+          {
+            "pair": [
+              "2456",
+              "2457"
+            ],
+            "non_ofa_aop_ids": [
+              "657"
+            ]
+          }
+        ],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [
+            "same_object_different_process[1862+2307+2456+2457]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
+            "same_object_different_process[1862+2307+2456+2457]"
+          ],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1862+2456+2457]"
+          ]
+        },
+        "needs": [
+          "content_compare"
+        ],
+        "status": "open"
+      },
+      {
+        "family_id": "1615+1616",
+        "sets": [
+          "1615+1616"
+        ],
+        "n_candidate_sets": 1,
+        "core": [
+          "1615",
+          "1616"
+        ],
+        "marginal_events": [],
+        "event_titles": {
+          "1615": "Impaired inguinoscrotal testicular descent phase",
+          "1616": "Malformation, cryptorchidism - maldescended testis"
+        },
+        "comments": {},
+        "co_occurring_pairs": [
+          {
+            "pair": [
+              "1615",
+              "1616"
+            ],
+            "non_ofa_aop_ids": [
+              "288",
+              "528"
+            ]
+          }
+        ],
+        "inherited_verdicts": [],
+        "cross_run_groupings": {
+          "11-25-2026_sonnet_5-5_thinking_on": [],
+          "11-27-2026_sonnet_5-5_thinking_on_run_a": [],
+          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
+            "merge[1615+1616]"
+          ]
+        },
+        "needs": [
+          "none \u2014 recommend no (members co-occur in the same AOP)"
+        ],
+        "status": "recommend_no"
       },
       {
         "family_id": "334+378+719",
@@ -1402,67 +1550,6 @@
           ],
           "11-27-2026_sonnet_5-5_thinking_on_run_b": [
             "merge[347+856+1395]"
-          ]
-        },
-        "needs": [
-          "content_compare"
-        ],
-        "status": "open"
-      },
-      {
-        "family_id": "406+505+520+543",
-        "sets": [
-          "406+505+520+543"
-        ],
-        "n_candidate_sets": 1,
-        "core": [
-          "406",
-          "505",
-          "520",
-          "543"
-        ],
-        "marginal_events": [],
-        "event_titles": {
-          "406": "decreased, Fertility",
-          "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
-          "520": "Decreased sperm quantity or quality in the adult, Decreased fertility",
-          "543": "Decreased fertility in the adult, Decreased sperm quantity and/or quality in the adult testis"
-        },
-        "comments": {
-          "406+505+520+543": "Similar to above, 505 & 520 look the same and have a narrower meanng than 406 - 543 has more detail in title but that might not be covered by the content in the Event document"
-        },
-        "co_occurring_pairs": [
-          {
-            "pair": [
-              "406",
-              "520"
-            ],
-            "non_ofa_aop_ids": [
-              "64"
-            ]
-          }
-        ],
-        "inherited_verdicts": [
-          {
-            "set_id": "505+520",
-            "verdict": "yes",
-            "original_set_id": null
-          },
-          {
-            "set_id": "505+520",
-            "verdict": "partial",
-            "original_set_id": "406+505+520"
-          }
-        ],
-        "cross_run_groupings": {
-          "11-25-2026_sonnet_5-5_thinking_on": [
-            "merge[406+505+520]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
-            "merge[406+505+520+543]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
-            "merge[505+520]"
           ]
         },
         "needs": [
@@ -1646,52 +1733,6 @@
             "merge[1758+1798]"
           ],
           "11-27-2026_sonnet_5-5_thinking_on_run_b": []
-        },
-        "needs": [
-          "content_compare"
-        ],
-        "status": "open"
-      },
-      {
-        "family_id": "1862+2456+2457",
-        "sets": [
-          "1862+2456+2457"
-        ],
-        "n_candidate_sets": 1,
-        "core": [
-          "1862",
-          "2456",
-          "2457"
-        ],
-        "marginal_events": [],
-        "event_titles": {
-          "1862": "Decrease, Photosystem II efficiency",
-          "2456": "Photosystem II inhibition",
-          "2457": "Decreased, electron transport in photosystem II"
-        },
-        "comments": {},
-        "co_occurring_pairs": [
-          {
-            "pair": [
-              "2456",
-              "2457"
-            ],
-            "non_ofa_aop_ids": [
-              "657"
-            ]
-          }
-        ],
-        "inherited_verdicts": [],
-        "cross_run_groupings": {
-          "11-25-2026_sonnet_5-5_thinking_on": [
-            "same_object_different_process[1862+2307+2456+2457]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_a": [
-            "same_object_different_process[1862+2307+2456+2457]"
-          ],
-          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
-            "merge[1862+2456+2457]"
-          ]
         },
         "needs": [
           "content_compare"
@@ -1888,47 +1929,6 @@
           "aop_context"
         ],
         "status": "open"
-      },
-      {
-        "family_id": "1615+1616",
-        "sets": [
-          "1615+1616"
-        ],
-        "n_candidate_sets": 1,
-        "core": [
-          "1615",
-          "1616"
-        ],
-        "marginal_events": [],
-        "event_titles": {
-          "1615": "Impaired inguinoscrotal testicular descent phase",
-          "1616": "Malformation, cryptorchidism - maldescended testis"
-        },
-        "comments": {},
-        "co_occurring_pairs": [
-          {
-            "pair": [
-              "1615",
-              "1616"
-            ],
-            "non_ofa_aop_ids": [
-              "288",
-              "528"
-            ]
-          }
-        ],
-        "inherited_verdicts": [],
-        "cross_run_groupings": {
-          "11-25-2026_sonnet_5-5_thinking_on": [],
-          "11-27-2026_sonnet_5-5_thinking_on_run_a": [],
-          "11-27-2026_sonnet_5-5_thinking_on_run_b": [
-            "merge[1615+1616]"
-          ]
-        },
-        "needs": [
-          "none \u2014 recommend no (members co-occur in the same AOP)"
-        ],
-        "status": "recommend_no"
       }
     ],
     "summary": {

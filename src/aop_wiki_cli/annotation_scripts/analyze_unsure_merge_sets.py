@@ -156,12 +156,14 @@ def analyze_unsure_sets(curations: list[dict], event_aop_ids: dict[str, set],
         })
     # Family order (JSON and the worklist CSV alike), review-first:
     #   1. combined families before one-to-one ones;
-    #   2. open before recommend_no (settled rows read last);
-    #   3. families needing aop_context after the content-only ones
-    #      (the cheaper work comes first);
-    #   4. ascending lowest event id as the tie-break.
+    #   2. families carrying co-occurring-pair constraints before those
+    #      without (the deterministic evidence rows lead);
+    #   3. open before recommend_no (settled rows read last);
+    #   4. families needing aop_context after the content-only ones;
+    #   5. ascending lowest event id as the tie-break.
     families.sort(key=lambda f: (
         0 if f["n_candidate_sets"] > 1 else 1,
+        0 if f["co_occurring_pairs"] else 1,
         1 if f["status"] == "recommend_no" else 0,
         1 if any("aop_context" in n for n in f["needs"]) else 0,
         int(f["family_id"].split("+")[0]),
