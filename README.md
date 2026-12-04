@@ -16,7 +16,8 @@ XML data export. The CLI functions extract Adverse Outcome Pathways (AOPs), Key 
 - **Completion Scoring**: Automated calculation of data completeness metrics
 - **Event Ranking**: Scoring system for prioritizing Key Events based on multiple criteria
 - **Evidence Harmonization**: Tools for standardizing tabulated evidence across KERs
-- **Text Search**: Search AOP-Wiki entities for terms and patterns — an ad-hoc term across AOPs, Events and KERs, or a saved config for a repeatable screen
+- **Text Search**: Search AOP-Wiki entities for terms and patterns — an ad-hoc term across AOPs,
+  Events and KERs, or a saved config for a repeatable screen
 - **Reference Analysis**: Search and analyze citations in AOP-Wiki content
 - **CLI Interface**: Command-line tools for common analysis workflows
 - **Tests**: Current test suite is limited to specific needs
