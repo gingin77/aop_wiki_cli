@@ -223,16 +223,18 @@ exclusion terms and priority fields. `--entity-type`, `--fields` and
 that way writes to its own filename so it cannot overwrite the config's
 results. `--substring` applies to the config's terms and co-occurrence pairs;
 exclusion terms stay whole-word, so a short exclusion term can't knock out
-unrelated entities. Unknown `--fields` names are refused. Redirecting a config at an entity type that has none of its fields is
-refused rather than silently returning nothing. Configs using the
-`entities_and_fields` or `event_to_aop` modes define their own entities and
-fields, so they reject those overrides outright.
+unrelated entities. Unknown `--fields` names are refused. Redirecting a config
+at an entity type that has none of its fields is refused rather than silently
+returning nothing. Configs using the `entities_and_fields` or `event_to_aop`
+modes define their own entities and fields, so they reject those overrides
+outright.
 
 **Output.** An ad-hoc term writes to `<data-dir>/outputs/full_text_search/`:
 one CSV/JSON pair per entity type with matches, plus a combined pair when more
 than one type was searched. `--format` and `--co-occurrence-only` each belong
-to one mode (term and config respectively) and are refused in the other. A CSV row is one entity + field, with the snippets from
-that field joined by ` | `; per-entity CSVs add that type's own metadata columns
+to one mode (term and config respectively) and are refused in the other. A CSV
+row is one entity + field, with the snippets from that field joined by ` | `;
+per-entity CSVs add that type's own metadata columns
 (event `integration_score`, KER `has_any_tables`, and so on). The JSON keeps the
 full per-entity results, grouped by field, alongside the flattened rows. A
 config search writes to the directory its `OUTPUT_CONFIG` names.
