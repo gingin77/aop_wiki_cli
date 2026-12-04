@@ -214,7 +214,7 @@ def _perform_entity_search(entity_dict, fields_to_search, search_terms, co_occur
             
             # Check for co-occurrence pairs in this field
             for pair in co_occurrence_pairs:
-                if check_term_co_occurrence(field_text, pair):
+                if check_term_co_occurrence(field_text, pair, substring):
                     pair_key = str(pair)
                     summary["co_occurrence_matches"][pair_key]["total_instances"] += 1
                     entities_with_co_occurrences[pair_key].add(entity_id)
@@ -279,13 +279,14 @@ def is_overlapping_snippet(new_snippet, existing_snippets):
     return False
 
 
-def check_term_co_occurrence(field_text, term_pair):
+def check_term_co_occurrence(field_text, term_pair, substring=False):
     """
     Check if a pair of terms both occur in the same field text.
     
     Args:
         field_text: Text content to search in
         term_pair: List/tuple of two terms [term1, term2]
+        substring: Match inside words, as the term search itself does.
         
     Returns:
         Boolean indicating if both terms are present
@@ -297,9 +298,10 @@ def check_term_co_occurrence(field_text, term_pair):
     clean_text = parse_and_clean_text(field_text)
     clean_text_lower = clean_text.lower()
     
-    # Check if both terms exist using word boundaries
-    term1_pattern = build_term_pattern(term_pair[0])
-    term2_pattern = build_term_pattern(term_pair[1])
+    # Match the same way the individual term search does, so a pair can't be
+    # counted as co-occurring under rules its own terms weren't found by
+    term1_pattern = build_term_pattern(term_pair[0], substring)
+    term2_pattern = build_term_pattern(term_pair[1], substring)
     
     term1_found = re.search(term1_pattern, clean_text_lower) is not None
     term2_found = re.search(term2_pattern, clean_text_lower) is not None

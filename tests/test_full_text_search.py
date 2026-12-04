@@ -8,6 +8,7 @@ Tests cover:
 - Multi-entity orchestration and summary counts
 - Output filename construction
 - Narrowing a saved config with CLI overrides
+- Options that belong to only one of the term / config modes
 
 Examples:
     Run all tests::
@@ -364,6 +365,144 @@ def test_entity_override_allowed_when_fields_are_named_too():
     result = _apply_config_overrides(_regulatory_style_params(), 'ker', 'description', False)
     assert result["entity"] == ["kers"]
     assert result["fields_to_search"] == ['description']
+
+
+# ============================================================================
+# Review fixes: empty field lists, co-occurrence, exports, option conflicts
+# ============================================================================
+
+def _patched_collect(entities_by_type):
+    """Stand-in for collect_entity_with_cache that serves fixture entities."""
+    def _collect(entity_type, *_args, **_kwargs):
+        return entities_by_type[entity_type]
+    return _collect
+
+
+def test_empty_field_list_searches_nothing_rather_than_everything():
+    """fields=[] must not fall back to the full curated list."""
+    from unittest.mock import patch
+    from aop_wiki_cli.search import full_text_search
+    entities = {"1": {"title": "Apoptosis", "description": "apoptosis here."}}
+    with patch.object(full_text_search, 'collect_entity_with_cache',
+                      _patched_collect({'aops': entities})):
+        bundle = full_text_search.search_entity_type('aops', 'apoptosis', [], None, None)
+    assert bundle['results'] == {}
+    assert bundle['summary']['fields_searched'] == []
+
+
+def test_run_full_text_search_summary_counts():
+    """Per-type and total counts add up across entity types."""
+    from unittest.mock import patch
+    from aop_wiki_cli.search import full_text_search
+    entities = {
+        'aops': {"1": {"title": "Apoptosis pathway", "abstract": "Apoptosis occurs."},
+                 "2": {"title": "Other", "abstract": "Nothing relevant."}},
+        'events': {"5": {"title": "Cell death", "description": "Apoptosis rises."}},
+    }
+    with patch.object(full_text_search, 'collect_entity_with_cache', _patched_collect(entities)):
+        output = full_text_search.run_full_text_search(
+            'apoptosis', ['aops', 'events'],
+            {'aops': ['title', 'abstract'], 'events': ['description']}, None, None,
+        )
+    summary = output['summary']
+    assert summary['matches_by_entity_type']['aop'] == {
+        'entities_with_matches': 1, 'field_matches': 2, 'entities_searched': 2,
+    }
+    assert summary['matches_by_entity_type']['event']['entities_with_matches'] == 1
+    assert summary['total_entities_with_matches'] == 2
+    assert summary['total_field_matches'] == 3
+
+
+def test_export_skips_entity_types_without_matches():
+    """No per-entity CSV or JSON for a type that matched nothing."""
+    import tempfile
+    from pathlib import Path
+    from aop_wiki_cli.data_export.full_text_search_export import export_full_text_search_results
+    row = {'entity_type': 'aop', 'entity_id': '1', 'title': 'T', 'field': 'title',
+           'snippet_count': 0, 'snippets': ''}
+    search_output = {
+        'by_entity_type': {
+            'aops': {'rows': [row], 'results': {'1': {}}},
+            'kers': {'rows': [], 'results': {}},
+        },
+        'combined_rows': [row],
+        'summary': {
+            'search_term': 'x', 'substring': False,
+            'fields_searched': {'aop': ['title'], 'ker': ['description']},
+            'matches_by_entity_type': {'aop': {}, 'ker': {}},
+        },
+    }
+    with tempfile.TemporaryDirectory() as out:
+        written = export_full_text_search_results(search_output, out, '01-01-2026')
+        names = sorted(Path(p).name for p in written)
+    assert not any('_kers_' in name for name in names)
+    assert 'full_text_search_x_aops_01-01-2026.json' in names
+    assert 'full_text_search_x_01-01-2026.json' in names  # combined still written
+
+
+def test_co_occurrence_honors_substring():
+    """A pair co-occurs under --substring when its stems do."""
+    from aop_wiki_cli.search.search_text_by_field import check_term_co_occurrence
+    text = "Apoptotic cells showed oxidative damage."
+    assert check_term_co_occurrence(text, ["apopto", "oxidat"]) is False
+    assert check_term_co_occurrence(text, ["apopto", "oxidat"], substring=True) is True
+
+
+def test_fields_override_rejects_unknown_field():
+    """A misspelt --fields on a config is refused, not run as zero matches."""
+    import typer
+    from aop_wiki_cli.cli import _apply_config_overrides
+    with pytest.raises(typer.Exit):
+        _apply_config_overrides(_regulatory_style_params(), None, 'measurment_method', False)
+
+
+def test_config_results_stem_keeps_narrowed_runs_apart():
+    """Every override changes the filename, so none overwrites a plain run."""
+    from aop_wiki_cli.cli import _config_results_stem
+    assert _config_results_stem('cfg', 'events', False) == 'cfg'
+    assert _config_results_stem('cfg', 'events', True) == 'cfg_events'
+    assert _config_results_stem('cfg', 'events', False, substring=True) == 'cfg_substring'
+    assert _config_results_stem('cfg', 'kers', False, 'ker', 'description', True) == \
+        'cfg_kers_custom_fields_substring'
+
+
+def _invoke_cli(args):
+    from typer.testing import CliRunner
+    from aop_wiki_cli.cli import app
+    return CliRunner().invoke(app, args)
+
+
+def test_format_with_config_is_refused():
+    result = _invoke_cli(['search', '--config', 'regulatory_relevance', '--format', 'csv'])
+    assert result.exit_code == 1
+    assert '--format applies to term searches only' in result.output
+
+
+def test_co_occurrence_only_with_term_is_refused():
+    result = _invoke_cli(['search', 'apoptosis', '--co-occurrence-only'])
+    assert result.exit_code == 1
+    assert '--co-occurrence-only applies to --config searches only' in result.output
+
+
+def test_adhoc_search_drops_entity_types_with_none_of_the_fields():
+    """--entity-type aop,ker --fields empirical_support searches KERs only."""
+    from unittest.mock import patch
+    captured = {}
+
+    def fake_search(**kwargs):
+        captured.update(kwargs)
+        return {'summary': {'search_term': kwargs['term'], 'substring': False,
+                            'fields_searched': {}, 'matches_by_entity_type': {},
+                            'total_entities_with_matches': 0, 'total_field_matches': 0},
+                'combined_rows': [], 'by_entity_type': {}}
+
+    with patch('aop_wiki_cli.cli.run_full_text_search', side_effect=fake_search):
+        result = _invoke_cli(['search', 'x', '--entity-type', 'aop,ker',
+                              '--fields', 'empirical_support'])
+    assert result.exit_code == 0, result.output
+    assert captured['entity_types'] == ['kers']
+    assert captured['fields_by_entity'] == {'kers': ['empirical_support']}
+    assert 'skipping it' in result.output
 
 
 def run_all_tests():
