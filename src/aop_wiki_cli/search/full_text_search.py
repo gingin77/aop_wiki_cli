@@ -153,7 +153,8 @@ def search_entity_type(entity_type, term, fields, work_date, cache_dir,
     )
 
     search_params = {
-        'fields_to_search': fields or list(SEARCHABLE_FIELDS[entity_type]),
+        # An explicit empty list means "no fields", not "all fields"
+        'fields_to_search': list(SEARCHABLE_FIELDS[entity_type]) if fields is None else list(fields),
         'terms': [term],
         'substring': substring,
     }

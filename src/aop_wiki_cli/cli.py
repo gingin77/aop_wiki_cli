@@ -690,6 +690,14 @@ def search(
         typer.echo(f"   Available configs: {', '.join(_available_search_configs())}")
         raise typer.Exit(code=1)
 
+    # Each path ignores the other's options; say so rather than drop them quietly
+    if config and output_format.lower() != "both":
+        typer.echo("❌ --format applies to term searches only; a config writes both CSV and JSON.")
+        raise typer.Exit(code=1)
+    if term and co_occurrence_only:
+        typer.echo("❌ --co-occurrence-only applies to --config searches only.")
+        raise typer.Exit(code=1)
+
     # Setup shared by both paths
     work_date = datetime.strptime(cache_date, '%m-%d-%Y').date() if cache_date else today
     work_date_str = work_date.strftime('%m-%d-%Y')
@@ -737,11 +745,22 @@ def _run_adhoc_text_search(term, entity_types, fields, substring, output_format,
         raise typer.Exit(code=1)
 
     for skipped_entity, skipped_fields in skipped.items():
-        typer.echo(
-            f"⚠️  {ENTITY_TYPE_LABELS[skipped_entity]} has no field(s) "
-            f"{', '.join(skipped_fields)}; searching "
-            f"{', '.join(fields_by_entity[skipped_entity]) or 'nothing'} instead"
-        )
+        remaining = fields_by_entity[skipped_entity]
+        if remaining:
+            typer.echo(
+                f"⚠️  {ENTITY_TYPE_LABELS[skipped_entity]} has no field(s) "
+                f"{', '.join(skipped_fields)}; searching {', '.join(remaining)} instead"
+            )
+        else:
+            typer.echo(
+                f"⚠️  {ENTITY_TYPE_LABELS[skipped_entity]} has none of the requested "
+                f"fields; skipping it"
+            )
+
+    # An entity type left with no fields is dropped rather than searched: an
+    # empty field list would otherwise fall back to every field it has.
+    entity_types = [e for e in entity_types if fields_by_entity[e]]
+    fields_by_entity = {e: fields_by_entity[e] for e in entity_types}
 
     search_output = run_full_text_search(
         term=term,
@@ -787,6 +806,12 @@ def _apply_config_overrides(search_params, entity_type_override, fields_override
 
     if fields_override:
         requested = [f.strip() for f in fields_override.split(',') if f.strip()]
+        # A misspelt field would otherwise run as a silent zero-match search
+        try:
+            resolve_fields(search_params.get("entity", ["events"]), fields_override)
+        except ValueError as e:
+            typer.echo(f"❌ {e}")
+            raise typer.Exit(code=1)
         search_params["fields_to_search"] = requested
         # priority_field only makes sense while the field it names is searched
         if search_params.get("priority_field") not in requested:
@@ -819,6 +844,25 @@ def _apply_config_overrides(search_params, entity_type_override, fields_override
                 )
 
     return search_params
+
+
+def _config_results_stem(config, entity_type, multiple_entity_types,
+                         entity_type_override=None, fields_override=None, substring=False):
+    """
+    Filename stem for one entity type's results from a config search.
+
+    A plain config run keeps its historical filename. Anything narrowed by CLI
+    overrides, or split across entity types, gets its own name so it cannot
+    overwrite the config's own results.
+    """
+    name_stem = config
+    if multiple_entity_types or entity_type_override:
+        name_stem = f"{name_stem}_{entity_type}"
+    if fields_override:
+        name_stem = f"{name_stem}_custom_fields"
+    if substring:
+        name_stem = f"{name_stem}_substring"
+    return name_stem
 
 
 def _run_config_search(config, work_date, work_date_str, cache_dir, force_refresh,
@@ -921,14 +965,10 @@ def _run_config_search(config, work_date, work_date_str, cache_dir, force_refres
                 if counts["unique_entities"] > 0:
                     typer.echo(f"  - {pair}: {counts['unique_entities']} unique {entity_type} ({counts['total_instances']} total instances)")
 
-        # A plain config run keeps its historical filename. Anything narrowed by
-        # CLI overrides, or split across entity types, gets its own name so it
-        # cannot overwrite the config's own results.
-        name_stem = config
-        if len(entity_types) > 1 or entity_type_override:
-            name_stem = f"{name_stem}_{entity_type}"
-        if fields_override:
-            name_stem = f"{name_stem}_custom_fields"
+        name_stem = _config_results_stem(
+            config, entity_type, len(entity_types) > 1,
+            entity_type_override, fields_override, substring,
+        )
         csv_filename = generate_search_results_filename(
             name_stem, work_date_str, co_occurrence_only, search_params, extension="csv"
         )

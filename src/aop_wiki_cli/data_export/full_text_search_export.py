@@ -128,7 +128,7 @@ def export_full_text_search_results(search_output: Dict, output_dir: Union[str, 
     """
     Write every output file for a full-text search run.
 
-    Per-entity files are always written for each entity type searched. The
+    Per-entity files are written for each entity type that had matches. The
     combined files are written only when more than one entity type was
     searched, since with a single type they would duplicate the per-entity pair.
 
@@ -153,7 +153,12 @@ def export_full_text_search_results(search_output: Dict, output_dir: Union[str, 
     for entity_type, bundle in search_output['by_entity_type'].items():
         entity_label = ENTITY_TYPE_LABELS[entity_type]
 
-        if write_csv_files and bundle['rows']:
+        # An entity type with no matches gets no files; the run's summary
+        # (and the combined JSON, when written) still reports its zero count
+        if not bundle['rows']:
+            continue
+
+        if write_csv_files:
             csv_path = output_dir / full_text_results_filename(
                 term, work_date_str, 'csv', entity_label
             )
