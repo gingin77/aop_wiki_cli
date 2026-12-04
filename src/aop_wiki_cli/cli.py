@@ -32,6 +32,7 @@ from aop_wiki_cli.data_export import (
     write_search_results_csv,
     write_combined_search_events_csv,
     generate_search_results_filename,
+    export_full_text_search_results,
     initiate_workbook_creation_for_harmonized_kers,
 )
 from aop_wiki_cli.parsers import (
@@ -53,6 +54,12 @@ from aop_wiki_cli.analysis.event_content_internal_alignment import (
 from aop_wiki_cli.collection.collect_associated_aop_wiki_entities import collect_events_from_matched_aops
 from aop_wiki_cli.search import (
     search_entity_data,
+    run_full_text_search,
+    normalize_entity_types,
+    resolve_fields,
+    describe_fields,
+    ENTITY_TYPE_LABELS,
+    SEARCHABLE_FIELDS,
     serialize_search_results,
     filter_by_co_occurrence,
     sort_by_priority_field,
@@ -366,7 +373,7 @@ def search_within_aops(
     (--behl-seizure-aops), by title (--aop-title-terms), or by holding a key
     event whose title matches (--ke-title-terms); the selectors are unioned and
     at least one is required. Every free-text field of each AOP, KE and KER is
-    searched with the same word-boundary matcher as search-with-config. KER
+    searched with the same word-boundary matcher as `search`. KER
     evidence tables are not searched.
 
     Terms are given singly (--term) or as named groups of spellings
@@ -582,10 +589,45 @@ def harmonize_ker_evidence(
 
 
 @app.command()
-def search_with_config(
-    config: str = typer.Argument(
-        ...,
-        help="Config module name from aop_wiki_cli.configs (e.g., 'lung_and_immune_aops', 'regulatory_relevance', 'methods_nams')"
+def search(
+    term: Optional[str] = typer.Argument(
+        None,
+        help="Search term or phrase, e.g. \"apoptosis\" or \"oxidative stress\". Omit when using --config."
+    ),
+    config: Optional[str] = typer.Option(
+        None,
+        "--config",
+        help=(
+            "Run a saved search config from aop_wiki_cli.configs instead of an ad-hoc term "
+            "(e.g. 'lung_and_immune_aops', 'regulatory_relevance', 'methods_nams')."
+        )
+    ),
+    entity_type: Optional[str] = typer.Option(
+        None,
+        "--entity-type",
+        "-e",
+        help="Entity type(s) to search: aop, event, ker (comma-separated). Defaults to all, or to the config's own entities."
+    ),
+    fields: Optional[str] = typer.Option(
+        None,
+        "--fields",
+        help="Comma-separated field names to search. Defaults to every text field, or to the config's own fields."
+    ),
+    substring: bool = typer.Option(
+        False,
+        "--substring",
+        help="Match inside words, so 'apopto' also finds 'apoptosis' and 'apoptotic'."
+    ),
+    output_format: str = typer.Option(
+        "both",
+        "--format",
+        help="Output format for an ad-hoc term search: both, csv or json."
+    ),
+    co_occurrence_only: bool = typer.Option(
+        False,
+        "--co-occurrence-only",
+        "-c",
+        help="Config searches only: return just the entities with co-occurrence matches."
     ),
     cache_date: Optional[str] = typer.Option(
         None,
@@ -599,25 +641,234 @@ def search_with_config(
         "-f",
         help="Force fresh data collection, ignoring cached files"
     ),
-    co_occurrence_only: bool = typer.Option(
+    list_fields: bool = typer.Option(
         False,
-        "--co-occurrence-only",
-        "-c",
-        help="Return only entities with co-occurrence matches (filters out entities with only individual term matches)"
+        "--list-fields",
+        help="List the searchable fields for each entity type and exit."
     )
 ):
-    """Search AOP-Wiki entities using parameters from a config file.
-    
-    Available configs:
-    - lung_and_immune_aops: Search AOPs for lung/immune co-occurrences
-    - regulatory_relevance: Search events for regulatory terms
-    - methods_nams: Search events for NAMs measurement methods
-    
-    Example:
-        aop-wiki-cli search-with-config lung_and_immune_aops
-        aop-wiki-cli search-with-config lung_and_immune_aops --co-occurrence-only
+    """Search AOP-Wiki entities for text, ad hoc or from a saved config.
+
+    Give a TERM to search it directly, or --config to run a saved set of search
+    parameters. Matches are whole-word and case-insensitive, with HTML stripped
+    before matching; --substring relaxes the word boundaries.
+
+    An ad-hoc term searches AOPs, Events and KERs by default, writing one
+    CSV/JSON pair per entity type plus a combined pair, under
+    <data-dir>/outputs/full_text_search/. A config search writes to the output
+    directory the config names, and --entity-type / --fields / --substring
+    narrow or redirect the config's own parameters.
+
+    Examples:
+        aop-wiki-cli search "apoptosis"
+        aop-wiki-cli search "apoptosis" --entity-type aop
+        aop-wiki-cli search "oxidative stress" --entity-type ker --fields empirical_support,description
+        aop-wiki-cli search "apopto" --substring
+        aop-wiki-cli search --config regulatory_relevance
+        aop-wiki-cli search --config regulatory_relevance --entity-type ker
+        aop-wiki-cli search --list-fields
     """
-    # Load the config module dynamically
+    if term and config:
+        typer.echo("❌ Give either a search term or --config, not both.")
+        raise typer.Exit(code=1)
+
+    try:
+        entity_types = normalize_entity_types(entity_type)
+    except ValueError as e:
+        typer.echo(f"❌ {e}")
+        raise typer.Exit(code=1)
+
+    if list_fields:
+        _print_searchable_fields(describe_fields(entity_types))
+        return
+
+    if not term and not config:
+        typer.echo(
+            "❌ A search term or --config is required "
+            "(or use --list-fields to see what can be searched)."
+        )
+        typer.echo(f"   Available configs: {', '.join(_available_search_configs())}")
+        raise typer.Exit(code=1)
+
+    # Each path ignores the other's options; say so rather than drop them quietly
+    if config and output_format.lower() != "both":
+        typer.echo("❌ --format applies to term searches only; a config writes both CSV and JSON.")
+        raise typer.Exit(code=1)
+    if term and co_occurrence_only:
+        typer.echo("❌ --co-occurrence-only applies to --config searches only.")
+        raise typer.Exit(code=1)
+
+    # Setup shared by both paths
+    work_date = datetime.strptime(cache_date, '%m-%d-%Y').date() if cache_date else today
+    work_date_str = work_date.strftime('%m-%d-%Y')
+    cache_dir = get_dated_cache_dir(cache_root(), work_date)
+
+    if config:
+        _run_config_search(
+            config=config,
+            work_date=work_date,
+            work_date_str=work_date_str,
+            cache_dir=cache_dir,
+            force_refresh=force_refresh,
+            co_occurrence_only=co_occurrence_only,
+            entity_type_override=entity_type,
+            fields_override=fields,
+            substring=substring,
+        )
+        return
+
+    _run_adhoc_text_search(
+        term=term,
+        entity_types=entity_types,
+        fields=fields,
+        substring=substring,
+        output_format=output_format,
+        work_date=work_date,
+        work_date_str=work_date_str,
+        cache_dir=cache_dir,
+        force_refresh=force_refresh,
+    )
+
+
+def _run_adhoc_text_search(term, entity_types, fields, substring, output_format,
+                           work_date, work_date_str, cache_dir, force_refresh):
+    """Search a single ad-hoc term across the given entity types."""
+    output_format = output_format.lower()
+    if output_format not in ("both", "csv", "json"):
+        typer.echo(f"❌ Unknown --format '{output_format}'. Choose from: both, csv, json")
+        raise typer.Exit(code=1)
+
+    try:
+        fields_by_entity, skipped = resolve_fields(entity_types, fields)
+    except ValueError as e:
+        typer.echo(f"❌ {e}")
+        raise typer.Exit(code=1)
+
+    for skipped_entity, skipped_fields in skipped.items():
+        remaining = fields_by_entity[skipped_entity]
+        if remaining:
+            typer.echo(
+                f"⚠️  {ENTITY_TYPE_LABELS[skipped_entity]} has no field(s) "
+                f"{', '.join(skipped_fields)}; searching {', '.join(remaining)} instead"
+            )
+        else:
+            typer.echo(
+                f"⚠️  {ENTITY_TYPE_LABELS[skipped_entity]} has none of the requested "
+                f"fields; skipping it"
+            )
+
+    # An entity type left with no fields is dropped rather than searched: an
+    # empty field list would otherwise fall back to every field it has.
+    entity_types = [e for e in entity_types if fields_by_entity[e]]
+    fields_by_entity = {e: fields_by_entity[e] for e in entity_types}
+
+    search_output = run_full_text_search(
+        term=term,
+        entity_types=entity_types,
+        fields_by_entity=fields_by_entity,
+        work_date=work_date,
+        cache_dir=cache_dir,
+        force_refresh=force_refresh,
+        logger=logger,
+        substring=substring,
+    )
+
+    _print_full_text_summary(search_output['summary'])
+
+    if not search_output['combined_rows']:
+        typer.echo(f"\nNo matches for '{term}'. Nothing written.")
+        return
+
+    # Resolved only now: a search with no hits should not leave an empty directory
+    output_dir = outputs_dir('full_text_search')
+    written = export_full_text_search_results(
+        search_output, output_dir, work_date_str, output_format
+    )
+
+    typer.echo(f"\n✓ Search complete. {len(written)} file(s) in {output_dir}")
+
+
+def _apply_config_overrides(search_params, entity_type_override, fields_override, substring):
+    """
+    Narrow a config's search parameters with CLI options.
+
+    Returns the parameters to use, or raises typer.Exit with an explanation when
+    an override cannot be honoured.
+    """
+    search_params = dict(search_params)
+
+    if entity_type_override:
+        try:
+            search_params["entity"] = normalize_entity_types(entity_type_override)
+        except ValueError as e:
+            typer.echo(f"❌ {e}")
+            raise typer.Exit(code=1)
+
+    if fields_override:
+        requested = [f.strip() for f in fields_override.split(',') if f.strip()]
+        # A misspelt field would otherwise run as a silent zero-match search
+        try:
+            resolve_fields(search_params.get("entity", ["events"]), fields_override)
+        except ValueError as e:
+            typer.echo(f"❌ {e}")
+            raise typer.Exit(code=1)
+        search_params["fields_to_search"] = requested
+        # priority_field only makes sense while the field it names is searched
+        if search_params.get("priority_field") not in requested:
+            search_params.pop("priority_field", None)
+
+    if substring:
+        search_params["substring"] = True
+
+    # Redirecting a config at another entity type can leave it searching fields
+    # that entity does not have, which reads as "0 matches" rather than as the
+    # mistake it is. Catch that here instead of writing an empty result set.
+    if entity_type_override and not fields_override:
+        config_fields = search_params.get("fields_to_search", [])
+        for entity_key in search_params["entity"]:
+            available = SEARCHABLE_FIELDS.get(entity_key, [])
+            usable = [f for f in config_fields if f in available]
+            if config_fields and not usable:
+                typer.echo(
+                    f"❌ This config searches {', '.join(config_fields)}, which "
+                    f"{ENTITY_TYPE_LABELS[entity_key]} does not have. "
+                    f"Add --fields to say what to search on "
+                    f"{ENTITY_TYPE_LABELS[entity_key]} instead."
+                )
+                raise typer.Exit(code=1)
+            missing = [f for f in config_fields if f not in available]
+            if missing:
+                typer.echo(
+                    f"⚠️  {ENTITY_TYPE_LABELS[entity_key]} has no field(s) "
+                    f"{', '.join(missing)}; searching {', '.join(usable)} instead"
+                )
+
+    return search_params
+
+
+def _config_results_stem(config, entity_type, multiple_entity_types,
+                         entity_type_override=None, fields_override=None, substring=False):
+    """
+    Filename stem for one entity type's results from a config search.
+
+    A plain config run keeps its historical filename. Anything narrowed by CLI
+    overrides, or split across entity types, gets its own name so it cannot
+    overwrite the config's own results.
+    """
+    name_stem = config
+    if multiple_entity_types or entity_type_override:
+        name_stem = f"{name_stem}_{entity_type}"
+    if fields_override:
+        name_stem = f"{name_stem}_custom_fields"
+    if substring:
+        name_stem = f"{name_stem}_substring"
+    return name_stem
+
+
+def _run_config_search(config, work_date, work_date_str, cache_dir, force_refresh,
+                       co_occurrence_only=False, entity_type_override=None,
+                       fields_override=None, substring=False):
+    """Run a saved search config, in whichever mode the config declares."""
     try:
         config_module = importlib.import_module(f'aop_wiki_cli.configs.{config}')
         search_params = config_module.SEARCH_PARAMS
@@ -626,99 +877,111 @@ def search_with_config(
         typer.echo(f"❌ Error loading config '{config}': {e}")
         typer.echo(f"Available configs: {', '.join(_available_search_configs())}")
         raise typer.Exit(code=1)
-    
-    # Setup
-    work_date = datetime.strptime(cache_date, '%m-%d-%Y').date() if cache_date else today
-    work_date_str = work_date.strftime('%m-%d-%Y')
-    cache_dir = get_dated_cache_dir(cache_root(), work_date)
-    
-    # Check for event_to_aop search mode (iterative search)
+
+    overrides_requested = bool(entity_type_override or fields_override or substring)
     search_mode = search_params.get("search_mode")
+
+    # The iterative and cross-comparison modes build their own entity/field plans,
+    # so an override would be silently ignored rather than applied
+    if overrides_requested and (search_mode == "event_to_aop" or "entities_and_fields" in search_params):
+        mode_name = "event_to_aop" if search_mode == "event_to_aop" else "entities_and_fields"
+        typer.echo(
+            f"❌ --entity-type / --fields / --substring cannot be applied to '{config}': "
+            f"it runs in {mode_name} mode, which defines its own entities and fields."
+        )
+        raise typer.Exit(code=1)
+
     if search_mode == "event_to_aop":
-        _run_event_to_aop_search(config, search_params, output_config, work_date, work_date_str, cache_dir, force_refresh)
+        _run_event_to_aop_search(config, search_params, output_config, work_date,
+                                 work_date_str, cache_dir, force_refresh)
         return
 
-    # Check for entities_and_fields mode (multi-entity search with cross-comparison)
     if "entities_and_fields" in search_params:
-        _run_entities_and_fields_search(config, search_params, output_config, work_date, work_date_str, cache_dir, force_refresh)
+        _run_entities_and_fields_search(config, search_params, output_config, work_date,
+                                        work_date_str, cache_dir, force_refresh)
         return
+
+    search_params = _apply_config_overrides(
+        search_params, entity_type_override, fields_override, substring
+    )
 
     entity_types = search_params.get("entity", ["events"])
-    
-    # Map entity types to collection functions
+
     collection_functions = {
         "events": collect_events_from_xml,
         "kers": collect_kers_from_xml,
         "aops": collect_aops_from_xml
     }
-    
+
     for entity_type in entity_types:
         if entity_type not in collection_functions:
             typer.echo(f"❌ Unknown entity type: {entity_type}")
             raise typer.Exit(code=1)
-    
-    # Create output directory
-    output_dir = ensure_dir(outputs_dir(output_config["directory"]))
-    
-    # Collect entity data with automatic caching from centralized cache
-    logger.info(f"Collecting {entity_type} data...")
-    entities = collect_entity_with_cache(
-        entity_type, 
-        collection_functions[entity_type], 
-        work_date, 
-        cache_dir, 
-        force_refresh, 
-        logger
-    )
-    
-    # Run search
-    logger.info(f"Searching {entity_type} with config '{config}'...")
-    summary, results = search_entity_data(entities, search_params)
 
-    # Serialize for export (JSON/CSV)
-    results = serialize_search_results(results)
-    
-    # Filter and sort if co-occurrence-only flag is set
-    priority_count = 0
-    if co_occurrence_only:
-        results = filter_by_co_occurrence(results, entity_type, logger)
-        
-    priority_field = search_params.get("priority_field")
-    if priority_field:
-        results, priority_count = sort_by_priority_field(results, priority_field, entity_type, logger)
-    
-    # Display search summary
-    _print_search_summary(summary, entity_type=entity_type, search_type=config.replace('_', ' ').upper())
-    
-    # Display filtering and co-occurrence details
-    if co_occurrence_only:
-        typer.echo(f"\n⚠️  Filtered to co-occurrence matches only: {len(results)}/{summary['total_entities_with_matches']} {entity_type}")
-        
-        if priority_count > 0:
-            typer.echo(f"   ⭐ {priority_count} have co-occurrences in priority field (listed first)")
-    
-    # Display co-occurrence summary if present
-    if "co_occurrence_matches" in summary and summary["co_occurrence_matches"]:
-        typer.echo(f"\nCo-occurrence matches:")
-        for pair, counts in summary["co_occurrence_matches"].items():
-            if counts["unique_entities"] > 0:
-                typer.echo(f"  - {pair}: {counts['unique_entities']} unique {entity_type} ({counts['total_instances']} total instances)")
-    
-    # Generate filenames with appropriate suffixes
-    csv_filename = generate_search_results_filename(
-        config, work_date_str, co_occurrence_only, search_params, extension="csv"
-    )
-    json_filename = generate_search_results_filename(
-        config, work_date_str, co_occurrence_only, search_params, extension="json"
-    )
-    
-    # Export results
-    json_path = os.path.join(output_dir, json_filename)
-    csv_path = os.path.join(output_dir, csv_filename)
-    
-    export_search_results_to_json(results, summary, json_path, config, work_date_str, co_occurrence_only)
-    write_search_results_csv(results, csv_path, entity_type, entities)
-    
+    output_dir = ensure_dir(outputs_dir(output_config["directory"]))
+
+    # Each declared entity type gets its own search and its own output files;
+    # previously only the last entry in the list was ever searched
+    for entity_type in entity_types:
+        logger.info(f"Collecting {entity_type} data...")
+        entities = collect_entity_with_cache(
+            entity_type,
+            collection_functions[entity_type],
+            work_date,
+            cache_dir,
+            force_refresh,
+            logger
+        )
+
+        logger.info(f"Searching {entity_type} with config '{config}'...")
+        summary, results = search_entity_data(entities, search_params)
+
+        # Serialize for export (JSON/CSV)
+        results = serialize_search_results(results)
+
+        # Filter and sort if co-occurrence-only flag is set
+        priority_count = 0
+        if co_occurrence_only:
+            results = filter_by_co_occurrence(results, entity_type, logger)
+
+        priority_field = search_params.get("priority_field")
+        if priority_field:
+            results, priority_count = sort_by_priority_field(results, priority_field, entity_type, logger)
+
+        # Display search summary
+        _print_search_summary(summary, entity_type=entity_type, search_type=config.replace('_', ' ').upper())
+
+        # Display filtering and co-occurrence details
+        if co_occurrence_only:
+            typer.echo(f"\n⚠️  Filtered to co-occurrence matches only: {len(results)}/{summary['total_entities_with_matches']} {entity_type}")
+
+            if priority_count > 0:
+                typer.echo(f"   ⭐ {priority_count} have co-occurrences in priority field (listed first)")
+
+        # Display co-occurrence summary if present
+        if "co_occurrence_matches" in summary and summary["co_occurrence_matches"]:
+            typer.echo(f"\nCo-occurrence matches:")
+            for pair, counts in summary["co_occurrence_matches"].items():
+                if counts["unique_entities"] > 0:
+                    typer.echo(f"  - {pair}: {counts['unique_entities']} unique {entity_type} ({counts['total_instances']} total instances)")
+
+        name_stem = _config_results_stem(
+            config, entity_type, len(entity_types) > 1,
+            entity_type_override, fields_override, substring,
+        )
+        csv_filename = generate_search_results_filename(
+            name_stem, work_date_str, co_occurrence_only, search_params, extension="csv"
+        )
+        json_filename = generate_search_results_filename(
+            name_stem, work_date_str, co_occurrence_only, search_params, extension="json"
+        )
+
+        json_path = os.path.join(output_dir, json_filename)
+        csv_path = os.path.join(output_dir, csv_filename)
+
+        export_search_results_to_json(results, summary, json_path, config, work_date_str, co_occurrence_only)
+        write_search_results_csv(results, csv_path, entity_type, entities)
+
     typer.echo(f"✓ Search complete. Results in {output_dir}")
 
 
@@ -749,7 +1012,7 @@ def pair_mies_and_aos(
 ):
     """Collect the AOPs, key events and KERs for a term set, then pair MIEs with AOs.
 
-    Runs the same event-first search as `search-with-config` for a config in
+    Runs the same event-first search as `search --config` for a config in
     event_to_aop mode, then adds the two things that search does not produce:
     the KERs belonging to the matched AOPs, and a table pairing each AOP's
     molecular initiating events with its adverse outcomes.
@@ -1040,7 +1303,7 @@ def event_level_llm_review(
 
 
 def _available_search_configs():
-    """Names of packaged config modules usable with `search-with-config`.
+    """Names of packaged config modules usable with `search --config`.
 
     A config qualifies by defining both SEARCH_PARAMS and OUTPUT_CONFIG, which
     is what this command reads; the other modules under configs/ hold settings
@@ -1316,6 +1579,40 @@ def _print_ker_lookup_summary(summary: dict, matched_kers: dict, limit: int) -> 
         if len(matched_kers) > limit:
             typer.echo(f"  ... and {len(matched_kers) - limit} more (raise --limit to see them)")
     typer.echo(f"{'='*60}\n")
+
+
+def _print_searchable_fields(fields_by_label: dict) -> None:
+    """Print the searchable fields available for each entity type."""
+    typer.echo("\nSearchable fields")
+    typer.echo("=" * 60)
+    for label, field_names in fields_by_label.items():
+        typer.echo(f"\n{label.upper()} ({len(field_names)} fields)")
+        for field_name in field_names:
+            typer.echo(f"  - {field_name}")
+    typer.echo("")
+
+
+def _print_full_text_summary(summary: dict) -> None:
+    """Print a per-entity-type breakdown of a full-text search run."""
+    match_style = "substring" if summary["substring"] else "whole word"
+    typer.echo("\n" + "=" * 60)
+    typer.echo(f"FULL-TEXT SEARCH: '{summary['search_term']}' ({match_style})")
+    typer.echo("=" * 60)
+
+    for label, counts in summary["matches_by_entity_type"].items():
+        field_count = len(summary["fields_searched"].get(label, []))
+        fields_label = "field" if field_count == 1 else "fields"
+        typer.echo(
+            f"  {label}: {counts['entities_with_matches']} of "
+            f"{counts['entities_searched']} matched "
+            f"({counts['field_matches']} field matches across "
+            f"{field_count} {fields_label} searched)"
+        )
+
+    typer.echo(
+        f"\n  Total: {summary['total_entities_with_matches']} entities, "
+        f"{summary['total_field_matches']} field matches"
+    )
 
 
 def _print_search_summary(summary: dict, entity_type: str = "entities", search_type: str = "SEARCH") -> None:

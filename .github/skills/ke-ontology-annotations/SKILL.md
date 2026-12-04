@@ -166,7 +166,7 @@ def annotate_ke_ontology(
 ```
 
 Command body:
-1. Parse `work_date` and `work_date_str` (same pattern as `search_with_config`).
+1. Parse `work_date` and `work_date_str` (same pattern as `search`).
 2. `cache_dir = get_dated_cache_dir(CACHE_DIR_ROOT, work_date)`.
 3. Load config → `output_dir`.
 4. Call `collect_annotated_ke_set(config, work_date, cache_dir, force_refresh)`.

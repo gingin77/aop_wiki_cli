@@ -16,7 +16,8 @@ XML data export. The CLI functions extract Adverse Outcome Pathways (AOPs), Key 
 - **Completion Scoring**: Automated calculation of data completeness metrics
 - **Event Ranking**: Scoring system for prioritizing Key Events based on multiple criteria
 - **Evidence Harmonization**: Tools for standardizing tabulated evidence across KERs
-- **Text Search**: Search AOP-Wiki entities for specific terms and patterns
+- **Text Search**: Search AOP-Wiki entities for terms and patterns — an ad-hoc term across AOPs,
+  Events and KERs, or a saved config for a repeatable screen
 - **Reference Analysis**: Search and analyze citations in AOP-Wiki content
 - **CLI Interface**: Command-line tools for common analysis workflows
 - **Tests**: Current test suite is limited to specific needs
@@ -107,8 +108,21 @@ aop-wiki-cli search-kers-for-concordance-text
 # Harmonize KER evidence tables
 aop-wiki-cli harmonize-ker-evidence
 
-# Search entities using a config file
-aop-wiki-cli search-with-config <config_name>
+# Search a term across AOPs, Events and KERs
+aop-wiki-cli search "apoptosis"
+
+# Narrow to one entity type, or to specific fields on it
+aop-wiki-cli search "apoptosis" --entity-type aop
+aop-wiki-cli search "oxidative stress" --entity-type ker --fields empirical_support,description
+
+# Match inside words, so 'apopto' also finds 'apoptotic'
+aop-wiki-cli search "apopto" --substring
+
+# Run a saved config instead of an ad-hoc term
+aop-wiki-cli search --config regulatory_relevance
+
+# See which fields each entity type exposes to the search
+aop-wiki-cli search --list-fields
 
 # Collect the AOPs, KEs and KERs for a term set, then pair each AOP's MIEs with its AOs
 aop-wiki-cli pair-mies-and-aos dili_aops
@@ -165,6 +179,68 @@ from aop_wiki_cli.database_ids import LEVEL_OF_BIOLOGICAL_ORGANIZATION_IDS
 
 LEVEL_OF_BIOLOGICAL_ORGANIZATION_IDS["Organ"]  # 4
 ```
+
+## Search
+
+`search` is the one text-search command. Give it a term to search ad hoc, or
+`--config` to run a saved set of search parameters from `aop_wiki_cli.configs`.
+
+```bash
+aop-wiki-cli search "oxidative stress" [--entity-type aop,ker] [--fields abstract,description]
+aop-wiki-cli search --config regulatory_relevance
+```
+
+| Option | Default | Meaning |
+| --- | --- | --- |
+| `--config` | none | Run a saved config instead of an ad-hoc term |
+| `--entity-type` / `-e` | all | `aop`, `event`, `ker`, comma-separated for several |
+| `--fields` | all text fields | Field names to search on each entity type |
+| `--substring` | off | Match inside words (`apopto` finds `apoptotic`) |
+| `--format` | `both` | `both`, `csv` or `json` (ad-hoc searches) |
+| `--co-occurrence-only` / `-c` | off | Config searches: keep only co-occurrence matches |
+| `--date` / `-d` | today | Date of the cached entity data to search (MM-DD-YYYY) |
+| `--force-refresh` / `-f` | off | Re-parse the XML instead of using the cache |
+| `--list-fields` | off | Print the searchable fields and exit |
+
+**Matching.** Terms are case-insensitive and whole-word by default, matched
+after HTML is stripped, so `apoptosis` does not match `apoptotic` unless
+`--substring` is passed. Multi-word phrases tolerate any whitespace between
+words. Each match carries the sentence it was found in; a match inside a
+sentence the extractor cannot close cleanly is still reported, with a snippet
+count of 0.
+
+**Fields.** With no `--fields`, each entity type searches its own curated list
+of text-bearing fields — free text, titles and references, not IDs, counts or
+scores. Run `--list-fields` to see them. When several entity types are searched
+and a named field belongs to only some of them, the others search whatever of
+the named fields they do have, and say so. A type with none of the named
+fields is skipped.
+
+**Configs.** `--config` loads `SEARCH_PARAMS` and `OUTPUT_CONFIG` from a module
+in `aop_wiki_cli.configs`, giving you multi-term screens, co-occurrence pairs,
+exclusion terms and priority fields. `--entity-type`, `--fields` and
+`--substring` narrow or redirect a config's own parameters, and a run narrowed
+that way writes to its own filename so it cannot overwrite the config's
+results. `--substring` applies to the config's terms and co-occurrence pairs;
+exclusion terms stay whole-word, so a short exclusion term can't knock out
+unrelated entities. Unknown `--fields` names are refused. Redirecting a config
+at an entity type that has none of its fields is refused rather than silently
+returning nothing. Configs using the `entities_and_fields` or `event_to_aop`
+modes define their own entities and fields, so they reject those overrides
+outright.
+
+**Output.** An ad-hoc term writes to `<data-dir>/outputs/full_text_search/`:
+one CSV/JSON pair per entity type with matches, plus a combined pair when more
+than one type was searched. `--format` and `--co-occurrence-only` each belong
+to one mode (term and config respectively) and are refused in the other. A CSV
+row is one entity + field, with the snippets from that field joined by ` | `;
+per-entity CSVs add that type's own metadata columns
+(event `integration_score`, KER `has_any_tables`, and so on). The JSON keeps the
+full per-entity results, grouped by field, alongside the flattened rows. A
+config search writes to the directory its `OUTPUT_CONFIG` names.
+
+**Not yet covered.** Stressors are not searchable: the XML carries `<stressor>`
+records, but no parser collects them into entities yet.
 
 ## Seizure AOP Workflow
 
@@ -419,6 +495,7 @@ At runtime, under the data directory (`--data-dir`, `$AOP_WIKI_CLI_DATA_DIR`, or
 │   ├── event_rankings/           # Event ranking results
 │   ├── ker_evidence/             # KER evidence data
 │   ├── ker_lookups/              # KER lookups by key event
+│   ├── full_text_search/         # ad-hoc `search` results (CSV + JSON)
 │   └── cache/                    # Cached XML/JSON data
 ├── xml_inputs/                   # Downloaded AOP-Wiki XML files
 └── logs/                         # Log files

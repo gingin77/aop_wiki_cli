@@ -8,7 +8,7 @@ says "liver" is still collected as long as one of its key events is hepatic.
 
 Run with::
 
-    aop-wiki-cli search-with-config dili_aops          # AOPs + key events
+    aop-wiki-cli search --config dili_aops             # AOPs + key events
     aop-wiki-cli pair-mies-and-aos dili_aops           # the same, plus KERs
                                                        # and the MIE/AO table
 """
