@@ -60,6 +60,18 @@ def test_findings_are_keyed_by_ke_id(events):
     assert found and all(f["ke_id"] == "1909" and "event_id" not in f for f in found)
 
 
+def test_organ_term_in_the_cell_term_field_is_named_as_misplaced():
+    """As AOP-Wiki Event 793 has it: an UBERON term recorded as the cell term."""
+    found = check_level("793", {
+        "level_of_biological_organization": "Organ",
+        "cell_term": {"source": "WIKI", "source_id": "UBERON:0001255", "term": "urinary bladder"},
+    })
+    notes = [f for f in found if f["severity"] == NOTE]
+    assert len(notes) == 1
+    assert notes[0]["message"].startswith("The cell term field holds a term that is not a cell type")
+    assert notes[0]["evidence"] == ['"urinary bladder" (UBERON:0001255)']
+
+
 # def test_schema_enums_hold_the_all_covering_values():
 #     assert {"Mixed", "Unspecific"} <= set(enum_values("SexTermEnum"))
 #     assert {"All life stages", "Not Otherwise Specified"} <= set(enum_values("LifeStageTermEnum"))

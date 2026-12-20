@@ -28,11 +28,13 @@ of the report has one of three:
   has cue words for other levels and none for the assigned level. The cue words
   found are listed. A person should read the Event.
 - ``note``: weaker, and worth a look only when reviewing that Event anyway. It
-  means one of two things, and the message says which:
+  means one of three things, and the message says which:
 
   - the description has text but no cue words for any level, so there was
     nothing to compare and no cue words are listed;
-  - a cell term is attached to an Event above the tissue level, and the cell
+  - the cell term field holds a term that is not a cell type, such as an organ
+    term recorded in the wrong field, and the term is listed;
+  - a cell type is attached to an Event above the tissue level, and the cell
     term is listed.
 
 - ``unchecked``: the Event has no description, so nothing was compared.
