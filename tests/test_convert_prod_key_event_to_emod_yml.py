@@ -18,6 +18,7 @@ from pathlib import Path
 import pytest
 import yaml
 from linkml.validator import validate
+from linkml_aop.checks.event_level import SCREEN_METHOD
 from typer.testing import CliRunner
 
 from aop_wiki_cli import cli, paths
@@ -76,10 +77,12 @@ def test_converted_event_has_the_schema_field_names(events):
             "any_open_for_adoption": True,
             "any_all_rights_reserved": False,
         },
+        # linkml-aop's keyword screen finds nothing against the Tissue level
+        "lobo_screening": {"outcome": "LEVEL_FITS", "method": SCREEN_METHOD},
         # title, level, measurement method (2), description, location, a
-        # completion score of 100 (3) and an endorsed AOP (3) earn 12; only open
-        # for adoption takes 4 off: 8 of 14
-        "quality_score": 57.1,
+        # completion score of 100 (3), an endorsed AOP (3) and a level that fits
+        # earn 13; only open for adoption takes 4 off: 9 of 14
+        "quality_score": 64.3,
     }
 
 
@@ -103,6 +106,14 @@ def test_aop_derived_properties_are_copied_from_the_events_cache(events):
     assert record["summary_licenses"]["only_open_for_adoption"] is events["300"]["summary_licenses"]["only_open_for_adoption"]
 
 
+def test_level_screening_is_linkml_aops_and_carries_the_date_given(events):
+    record = convert_event(events["300"], screened_on="2026-12-20")
+    assert record["lobo_screening"]["outcome"] == "LEVEL_UNCONFIRMED"
+    assert record["lobo_screening"]["screened_on"] == "2026-12-20"
+    assert "no level cue words" in record["lobo_screening"]["note"]
+    assert "screened_on" not in convert_event(events["300"])["lobo_screening"]
+
+
 def test_cell_term_keeps_the_ontology_identifier(events):
     assert convert_event(events["100"])["cell_term"] == {"id": "CL:0000182", "label": "hepatocyte"}
 
@@ -123,6 +134,8 @@ def test_html_becomes_plain_text_and_empty_fields_are_left_out():
         "cell_term": {"source": None, "source_id": None, "term": None},
         "organ_term": {"source": "UBERON", "source_id": "", "term": ""},
     })
+    # The description has no words the keyword screen can judge the level from
+    assert record.pop("lobo_screening")["outcome"] == "LEVEL_UNCONFIRMED"
     assert record == {
         "id": 7,
         "title": "Decreased, signalling",

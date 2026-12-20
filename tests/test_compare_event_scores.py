@@ -55,7 +55,7 @@ def test_quality_score_is_read_from_the_generated_yaml_when_there_is_one(events,
 
     # What is on disk is what is compared, even if it is not what conversion gives now
     path = tmp_path / "KE-200.yml"
-    path.write_text(path.read_text(encoding="utf-8").replace("quality_score: 57.1", "quality_score: 12.5"))
+    path.write_text(path.read_text(encoding="utf-8").replace("quality_score: 64.3", "quality_score: 12.5"))
     row = compare_event("200", events["200"], tmp_path)
     assert (row["quality_score"], row["quality_source"]) == (12.5, "yml")
 

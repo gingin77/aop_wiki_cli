@@ -1068,8 +1068,10 @@ def convert_prod_key_event_to_emod_yml(
 
     Writes one KE-<id>.yml per Key Event, in the shape of an Event in the
     linkml-aop schema: the wiki's field names become the schema's, HTML becomes
-    plain text, and empty fields are left out. The records are not checked here;
-    linkml-aop decides whether each one reaches the minimal or the EMOD level.
+    plain text, and empty fields are left out. Each record also gets linkml-aop's
+    keyword screen of its level against its description, and linkml-aop's quality
+    score. The records are not validated here; linkml-aop decides whether each
+    one reaches the minimal or the EMOD level.
 
     An events cache written before the parser kept ontology identifiers has
     cell and organ terms without an id. Use --force-refresh to rebuild it.
@@ -1089,7 +1091,7 @@ def convert_prod_key_event_to_emod_yml(
     )
     ids = [k.strip() for k in ke_ids.split(',') if k.strip()] if ke_ids else list(events)
     try:
-        written = write_event_records(events, ids, output_dir)
+        written = write_event_records(events, ids, output_dir, screened_on=today.isoformat())
     except KeyError as error:
         typer.echo(f"ERROR: {error.args[0]}", err=True)
         raise typer.Exit(code=1)

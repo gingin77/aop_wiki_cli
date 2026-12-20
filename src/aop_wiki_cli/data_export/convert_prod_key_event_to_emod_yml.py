@@ -34,9 +34,13 @@ The last four are the properties the parser derives from the AOPs a Key Event is
 part of. They are copied as they are; nothing about them is worked out here or
 in linkml-aop.
 
-One field is added that the events cache does not hold: ``quality_score``, the
-score linkml-aop gives the converted record against the quality criteria in the
-schema (``linkml_aop.checks.quality``). The completion and integration scores
+Two fields are added that the events cache does not hold, both from linkml-aop:
+
+- ``lobo_screening``: the result of linkml-aop's Event level check on the
+  converted record, a keyword screen of the level of biological organization
+  against the description (``linkml_aop.checks.event_level.screen_level``).
+- ``quality_score``: the score linkml-aop gives the converted record against the
+  quality criteria in the schema (``linkml_aop.checks.quality``). The completion and integration scores
 are the CLI's own, computed from the raw AOP-Wiki data.
 
 A field that is empty in the wiki is left out of the record rather than written
@@ -57,6 +61,7 @@ from pathlib import Path
 
 import yaml
 
+from linkml_aop.checks.event_level import screen_level
 from linkml_aop.checks.quality import score_event
 
 from aop_wiki_cli.utilities.html_text import html_to_text
@@ -106,8 +111,12 @@ def convert_location_term(term: dict | None) -> dict | None:
     return converted or None
 
 
-def convert_event(event: dict) -> dict:
-    """One Key Event from the events cache, in the shape of a linkml-aop Event."""
+def convert_event(event: dict, screened_on: str | None = None) -> dict:
+    """One Key Event from the events cache, in the shape of a linkml-aop Event.
+
+    ``screened_on`` is the date to record on the level screening result; it is
+    left off when not given.
+    """
     record = {"id": int(event["ke_id"])}
 
     for key in ("title", "short_name", "level_of_biological_organization"):
@@ -133,6 +142,7 @@ def convert_event(event: dict) -> dict:
 
     record.update(convert_aop_derived_properties(event))
 
+    record["lobo_screening"] = screen_level(record, screened_on=screened_on)
     record["quality_score"] = score_event(record)["score"]
     return record
 
@@ -161,10 +171,10 @@ def convert_aop_derived_properties(event: dict) -> dict:
     return derived
 
 
-def event_to_yaml(event: dict) -> str:
+def event_to_yaml(event: dict, screened_on: str | None = None) -> str:
     """The converted Key Event as YAML text."""
     return yaml.dump(
-        convert_event(event),
+        convert_event(event, screened_on=screened_on),
         Dumper=_RecordDumper,
         sort_keys=False,
         allow_unicode=True,
@@ -172,8 +182,10 @@ def event_to_yaml(event: dict) -> str:
     )
 
 
-def write_event_records(events: dict, ke_ids, output_dir) -> list[Path]:
+def write_event_records(events: dict, ke_ids, output_dir, screened_on: str | None = None) -> list[Path]:
     """Write ``KE-<id>.yml`` under output_dir for each id in ke_ids.
+
+    ``screened_on`` is recorded as the date of each level screening result.
 
     Raises KeyError naming the ids that are not in the events cache; nothing is
     written in that case.
@@ -188,7 +200,7 @@ def write_event_records(events: dict, ke_ids, output_dir) -> list[Path]:
     written = []
     for ke_id in ke_ids:
         path = output_dir / f"KE-{ke_id}.yml"
-        path.write_text(event_to_yaml(events[ke_id]), encoding="utf-8")
+        path.write_text(event_to_yaml(events[ke_id], screened_on=screened_on), encoding="utf-8")
         written.append(path)
     return written
 

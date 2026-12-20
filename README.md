@@ -128,8 +128,9 @@ aop-wiki-cli event-level-llm-review --limit 10
 
 # Convert Key Events into AOP EMOD YAML records, one KE-<id>.yml each, in the shape
 # of an Event in the linkml-aop schema (field names, plain text for HTML, empty
-# fields left out), with the properties derived from the Event's AOPs and the
-# quality score linkml-aop gives the record. Written to
+# fields left out), with the properties derived from the Event's AOPs, linkml-aop's
+# keyword screen of the level against the description, and the quality score
+# linkml-aop gives the record. Written to
 # outputs/emod_yml/<date>/key_events/. The records
 # are not checked here; linkml-aop decides which level each one reaches.
 # Defaults to every Event. Use --force-refresh if the events cache predates the
