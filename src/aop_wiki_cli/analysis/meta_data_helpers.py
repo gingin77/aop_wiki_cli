@@ -66,12 +66,13 @@ def add_integration_ranking_to_events_dict(events_dict):
         elif oecd_program and oecd_endorsed:
             score_for_integration += 3
         
-        # Promote Events that have text in the methods section
+        # Promote Events that have text in the methods section. Worth 2 points,
+        # as in the EMOD 3.0 web app's Event scoring
         method = event.get('measurement_method', None)
-        max_score += 1
+        max_score += 2
         has_method = method is not None and method.strip() != ""
         if has_method:
-            score_for_integration += 1
+            score_for_integration += 2
         
         # Promote Events based on how well they meet any search criteria
         search_source = event.get('source', None)

@@ -68,9 +68,9 @@ def test_average_completion_missing_score_counts_as_zero():
 def test_ranking_completion_tiers(percent, expected):
     events = {"e": _event(percent=percent)}
     out = add_integration_ranking_to_events_dict(events)
-    # only the completion tier contributes; max = 3 (completion) + 3 (oecd) + 1 (method)
+    # only the completion tier contributes; max = 3 (completion) + 3 (oecd) + 2 (method)
     assert out["e"]["integration_score"] == expected
-    assert out["e"]["max_i_score_sans_aop_count"] == 7
+    assert out["e"]["max_i_score_sans_aop_count"] == 8
 
 
 @pytest.mark.parametrize("program, endorsed, expected", [
@@ -83,10 +83,10 @@ def test_ranking_oecd_branches(program, endorsed, expected):
     assert out["e"]["integration_score"] == expected
 
 
-def test_ranking_method_present_sets_flag_and_point():
+def test_ranking_method_present_sets_flag_and_two_points():
     out = add_integration_ranking_to_events_dict({"e": _event(method="TUNEL assay")})
     assert out["e"]["has_method"] is True
-    assert out["e"]["integration_score"] == 1
+    assert out["e"]["integration_score"] == 2
 
 
 def test_ranking_blank_method_scores_nothing():
@@ -96,9 +96,9 @@ def test_ranking_blank_method_scores_nothing():
 
 
 @pytest.mark.parametrize("source, expected_score, expected_max", [
-    ("title_search", 2, 9),
-    ("full_text_search", 1, 9),
-    ("other", 0, 9),   # unknown source still widens max but scores nothing
+    ("title_search", 2, 10),
+    ("full_text_search", 1, 10),
+    ("other", 0, 10),   # unknown source still widens max but scores nothing
 ])
 def test_ranking_search_source(source, expected_score, expected_max):
     out = add_integration_ranking_to_events_dict({"e": _event(source=source)})
@@ -108,26 +108,26 @@ def test_ranking_search_source(source, expected_score, expected_max):
 
 def test_ranking_only_open_for_adoption_penalty():
     out = add_integration_ranking_to_events_dict({"e": _event(percent=90, only_open=True)})
-    # +3 completion, -4 penalty = -1; penalty does not change max (stays 7)
+    # +3 completion, -4 penalty = -1; penalty does not change max (stays 8)
     assert out["e"]["integration_score"] == -1
-    assert out["e"]["max_i_score_sans_aop_count"] == 7
+    assert out["e"]["max_i_score_sans_aop_count"] == 8
 
 
 def test_ranking_aop_count_is_added_but_held_out_of_percent():
     out = add_integration_ranking_to_events_dict({"e": _event(percent=90, aop_count=5)})
-    # score 3 of max 7 => 42.86% ; integration_score adds the unbounded count
+    # score 3 of max 8 => 37.5% ; integration_score adds the unbounded count
     assert out["e"]["integration_score"] == 3 + 5
-    assert out["e"]["percent_i_score_sans_aop_count"] == pytest.approx(3 / 7 * 100)
+    assert out["e"]["percent_i_score_sans_aop_count"] == pytest.approx(3 / 8 * 100)
 
 
 def test_ranking_full_house():
     event = _event(percent=90, program=True, endorsed=True, method="m",
                    source="title_search", aop_count=2)
     out = add_integration_ranking_to_events_dict({"e": event})
-    # 3 + 3 + 1 + 2 = 9 of max 9 => 100%, plus aop_count
-    assert out["e"]["max_i_score_sans_aop_count"] == 9
+    # 3 + 3 + 2 + 2 = 10 of max 10 => 100%, plus aop_count
+    assert out["e"]["max_i_score_sans_aop_count"] == 10
     assert out["e"]["percent_i_score_sans_aop_count"] == 100
-    assert out["e"]["integration_score"] == 9 + 2
+    assert out["e"]["integration_score"] == 10 + 2
 
 
 # ---------------------------------------------------------------------------
