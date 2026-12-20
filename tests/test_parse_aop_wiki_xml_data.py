@@ -66,7 +66,7 @@ def test_collect_events_tissue_event_fields(root, refs):
     ke = events["200"]
     assert ke["title"] == "Increased, apoptosis"
     assert ke["level_of_biological_organization"] == "Tissue"
-    assert ke["organ_term"] == {"source": "UBERON", "term": "liver"}
+    assert ke["organ_term"] == {"source": "UBERON", "source_id": "UBERON:0002107", "term": "liver"}
     assert ke["sex_terms"] == ["Male"]
     assert ke["life_stage_terms"] == ["Adult"]
     assert ke["taxonomy_terms"][0]["title"] == "Homo sapiens"
@@ -81,7 +81,7 @@ def test_collect_events_molecular_event_uses_cell_term(root, refs):
     events = collect_events_from_xml(root, NS, refs)
     mie = events["100"]
     assert mie["level_of_biological_organization"] == "Molecular"
-    assert mie["cell_term"] == {"source": "CL", "term": "hepatocyte"}
+    assert mie["cell_term"] == {"source": "CL", "source_id": "CL:0000182", "term": "hepatocyte"}
     assert mie["serves_as_mie"] is True
 
 

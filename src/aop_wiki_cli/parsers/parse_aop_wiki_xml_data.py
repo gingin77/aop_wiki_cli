@@ -50,19 +50,9 @@ def collect_events_from_xml(root, xml_namespace, refs):
     _, ke_to_aop_info = collect_base_aop_info_from_xml(root, xml_namespace, refs)
     for ke in root.findall(xml_namespace + 'key-event'):
         ke_id = refs['KE'][ke.get('id')]
-        cell_source = None
-        cell_term = None
-        organ_source = None
-        organ_term = None
-
         # Organ and Cell term extraction
-        if ke.find(xml_namespace + 'organ-term') is not None:
-            organ_source = ke.find(xml_namespace + 'organ-term').find(xml_namespace + 'source').text
-            organ_term = ke.find(xml_namespace + 'organ-term').find(xml_namespace + 'name').text
-
-        if ke.find(xml_namespace + 'cell-term') is not None:
-            cell_source = ke.find(xml_namespace + 'cell-term').find(xml_namespace + 'source').text
-            cell_term = ke.find(xml_namespace + 'cell-term').find(xml_namespace + 'name').text
+        organ_term = collect_location_term(ke.find(xml_namespace + 'organ-term'), xml_namespace)
+        cell_term = collect_location_term(ke.find(xml_namespace + 'cell-term'), xml_namespace)
 
         # ECS extraction
         ecs_from_xml = ke.find(xml_namespace + 'biological-events')
@@ -97,14 +87,8 @@ def collect_events_from_xml(root, xml_namespace, refs):
                 "measurement_method": ke.find(xml_namespace + 'measurement-methodology').text,
                 "level_of_biological_organization": ke.find(xml_namespace + 'biological-organization-level').text,
                 "references": ke.find(xml_namespace + 'references').text,
-                "cell_term": {
-                    "source": cell_source,
-                    "term": cell_term
-                },
-                "organ_term": {
-                    "source": organ_source,
-                    "term": organ_term
-                },
+                "cell_term": cell_term,
+                "organ_term": organ_term,
                 "ecs": ecs,
                 "sex_terms": doa_dict['sex_terms'],
                 "life_stage_terms": doa_dict['life_stage_terms'],
@@ -117,6 +101,31 @@ def collect_events_from_xml(root, xml_namespace, refs):
     events_with_completion_scores = add_completion_score_to_events(ke_to_aop_info)
     events_ranked = add_integration_ranking_to_events_dict(events_with_completion_scores)
     return events_ranked
+
+
+def collect_location_term(term_element, xml_namespace):
+    """
+    Read a Key Event's <cell-term> or <organ-term>.
+
+    Args:
+        term_element: the <cell-term> or <organ-term> element, or None when the
+            Key Event has none
+        xml_namespace: XML namespace
+
+    Returns:
+        Dictionary with the ontology name ("source"), the ontology identifier
+        ("source_id", e.g. "CL:0000255") and the label ("term"). Every value is
+        None when the Key Event has no such term; "source_id" is None when the
+        term has no <source-id>.
+    """
+    if term_element is None:
+        return {"source": None, "source_id": None, "term": None}
+    source_id = term_element.find(xml_namespace + 'source-id')
+    return {
+        "source": term_element.find(xml_namespace + 'source').text,
+        "source_id": source_id.text if source_id is not None else None,
+        "term": term_element.find(xml_namespace + 'name').text,
+    }
 
 
 def collect_kers_from_xml(root, xml_namespace, refs):

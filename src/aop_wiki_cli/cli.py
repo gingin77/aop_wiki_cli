@@ -50,6 +50,7 @@ from aop_wiki_cli.analysis.event_content_internal_alignment import (
     check_events as check_event_alignment,
     finding_rows as event_alignment_rows,
 )
+from aop_wiki_cli.data_export.convert_prod_key_event_to_emod_yml import write_event_records
 from aop_wiki_cli.collection.collect_associated_aop_wiki_entities import collect_events_from_matched_aops
 from aop_wiki_cli.search import (
     search_entity_data,
@@ -1037,6 +1038,59 @@ def event_level_llm_review(
     if summary["events_not_found"]:
         typer.echo(f"Not found in the snapshot: {', '.join(summary['events_not_found'])}")
     typer.echo(f"\n✓ Outputs written:\n  - {json_path}\n  - {csv_path}")
+
+
+@app.command()
+def convert_prod_key_event_to_emod_yml(
+    cache_date: Optional[str] = typer.Option(
+        None,
+        "--date",
+        "-d",
+        help="Date of cached data to use (MM-DD-YYYY). Defaults to today."
+    ),
+    ke_ids: Optional[str] = typer.Option(
+        None,
+        "--ke-ids",
+        help="Comma-separated Key Event IDs to convert. Defaults to every Event."
+    ),
+    force_refresh: bool = typer.Option(
+        False,
+        "--force-refresh",
+        "-f",
+        help="Force fresh data collection, ignoring cached files"
+    ),
+):
+    """Convert Key Events from the AOP-Wiki into AOP EMOD YAML records.
+
+    Writes one KE-<id>.yml per Key Event, in the shape of an Event in the
+    linkml-aop schema: the wiki's field names become the schema's, HTML becomes
+    plain text, and empty fields are left out. The records are not checked here;
+    linkml-aop decides whether each one reaches the minimal or the EMOD level.
+
+    An events cache written before the parser kept ontology identifiers has
+    cell and organ terms without an id. Use --force-refresh to rebuild it.
+    """
+    work_date = datetime.strptime(cache_date, '%m-%d-%Y').date() if cache_date else today
+    work_date_str = work_date.strftime('%m-%d-%Y')
+    cache_dir = get_dated_cache_dir(cache_root(), work_date)
+    output_dir = ensure_dir(outputs_dir('emod_yml', work_date_str, 'key_events'))
+
+    events = collect_entity_with_cache(
+        entity_type='events',
+        collection_function=collect_events_from_xml,
+        work_date=work_date,
+        output_dir=cache_dir,
+        force_refresh=force_refresh,
+        logger=logger,
+    )
+    ids = [k.strip() for k in ke_ids.split(',') if k.strip()] if ke_ids else list(events)
+    try:
+        written = write_event_records(events, ids, output_dir)
+    except KeyError as error:
+        typer.echo(f"ERROR: {error.args[0]}", err=True)
+        raise typer.Exit(code=1)
+
+    typer.echo(f"\n✓ {len(written)} Key Event record(s) written to {output_dir}")
 
 
 def _available_search_configs():

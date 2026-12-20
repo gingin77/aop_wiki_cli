@@ -46,6 +46,7 @@
     <evidence-supporting-taxonomic-applicability>Mammalian evidence.</evidence-supporting-taxonomic-applicability>
     <references>Smith 2020</references>
     <cell-term>
+      <source-id>CL:0000182</source-id>
       <source>CL</source>
       <name>hepatocyte</name>
     </cell-term>
@@ -60,6 +61,7 @@
     <evidence-supporting-taxonomic-applicability>Rodent evidence.</evidence-supporting-taxonomic-applicability>
     <references>Jones 2019</references>
     <organ-term>
+      <source-id>UBERON:0002107</source-id>
       <source>UBERON</source>
       <name>liver</name>
     </organ-term>
@@ -86,6 +88,7 @@
     <evidence-supporting-taxonomic-applicability>Human evidence.</evidence-supporting-taxonomic-applicability>
     <references>Lee 2021</references>
     <cell-term>
+      <source-id>CL:0000182</source-id>
       <source>CL</source>
       <name>hepatocyte</name>
     </cell-term>

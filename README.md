@@ -126,6 +126,15 @@ aop-wiki-cli event-content-internal-alignment --ke-ids 1908,1909
 aop-wiki-cli event-level-llm-review --ke-ids 97,1908
 aop-wiki-cli event-level-llm-review --limit 10
 
+# Convert Key Events into AOP EMOD YAML records, one KE-<id>.yml each, in the shape
+# of an Event in the linkml-aop schema (field names, plain text for HTML, empty
+# fields left out). Written to outputs/emod_yml/<date>/key_events/. The records
+# are not checked here; linkml-aop decides which level each one reaches.
+# Defaults to every Event. Use --force-refresh if the events cache predates the
+# parser keeping ontology identifiers for cell and organ terms.
+aop-wiki-cli convert-prod-key-event-to-emod-yml --ke-ids 1908,1909
+aop-wiki-cli convert-prod-key-event-to-emod-yml --force-refresh
+
 # Collect and harmonize seizure AOP data (interactive review)
 uv run python scripts/seizure_aops/runner.py collect-harmonized-seizure-aops
 uv run python scripts/seizure_aops/runner.py collect-harmonized-seizure-aops --date 02-20-2026
