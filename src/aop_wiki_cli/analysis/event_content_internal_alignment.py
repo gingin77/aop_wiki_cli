@@ -21,10 +21,23 @@ Three further checks - taxa, sex and life stage against the description and the
 domain-of-applicability text - are written and commented out further down, with
 the reason there.
 
-**This is a screening report, not a gate.** A ``flag`` means the structured
-value and the text look inconsistent and a person should read the Event; a
-``note`` is weaker; ``unchecked`` means the Event has no description, so nothing
-was compared. None is a verdict. See linkml-aop's ``src/docs/dev/checks.md``.
+**This is a screening report, not a gate.** No severity is a verdict. Each row
+of the report has one of three:
+
+- ``flag``: the level and the description look inconsistent. The description
+  has cue words for other levels and none for the assigned level. The cue words
+  found are listed. A person should read the Event.
+- ``note``: weaker, and worth a look only when reviewing that Event anyway. It
+  means one of two things, and the message says which:
+
+  - the description has text but no cue words for any level, so there was
+    nothing to compare and no cue words are listed;
+  - a cell term is attached to an Event above the tissue level, and the cell
+    term is listed.
+
+- ``unchecked``: the Event has no description, so nothing was compared.
+
+See linkml-aop's ``src/docs/dev/checks.md``.
 """
 
 from __future__ import annotations
