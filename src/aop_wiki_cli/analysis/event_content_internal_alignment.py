@@ -4,10 +4,16 @@ Event content internal alignment
 
 Checks whether an AOP-Wiki Event's structured properties agree with what its own
 free text says. It is meant to run before an Event's structured properties are
-used to decide what to look for elsewhere, so that an Event whose level, taxa,
-sex or life stage contradicts its own description is caught first.
+used to decide what to look for elsewhere, so that an Event whose level
+contradicts its own description is caught first.
 
-**Prototype scope: the level check only.** One check runs:
+**The check itself lives in linkml-aop** (``linkml_aop.checks.event_level``),
+with the schema whose definitions it reads. This module is the AOP-Wiki side of
+it: it puts an Event from the events cache into the schema's shape, runs
+linkml-aop's check, and builds the review report with the Event's text and its
+AOP-Wiki link.
+
+One check runs:
 
 - ``level``: the level of biological organization against the description.
 
@@ -15,25 +21,10 @@ Three further checks - taxa, sex and life stage against the description and the
 domain-of-applicability text - are written and commented out further down, with
 the reason there.
 
-Both halves of the level check come from the AOP-Wiki EMOD LinkML schema (the
-``linkml_aop`` package) rather than from this module: the permitted levels are
-BiologicalOrganizationEnum's values, and the words the check searches for are
-derived from each value's *definition*. Refining a definition in linkml-aop
-refines this check, with no edit here.
-
-**This is a screening report, not a gate.** Every check is a keyword heuristic
-over prose. A ``flag`` means the structured value and the text look inconsistent
-and a person should read the Event; a ``note`` is weaker, and is worth a look
-only when reviewing that Event anyway; ``unchecked`` means the text the check
-reads is empty, so nothing was compared. None is a verdict. In particular, the
-level check reads cue words for the level at which a change *happens*, and cannot
-tell that apart from where it happens to be *measured* - the distinction that
-makes it worth running at all has to be confirmed by a reader.
-
-The Handbook rule the level check rests on (AOP Developers' Handbook v2.8,
-Section 2): "KEs should be defined within a particular level of biological
-organisation. Only KERs should be used to transition from one level of
-organisation to another."
+**This is a screening report, not a gate.** A ``flag`` means the structured
+value and the text look inconsistent and a person should read the Event; a
+``note`` is weaker; ``unchecked`` means the Event has no description, so nothing
+was compared. None is a verdict. See linkml-aop's ``src/docs/dev/checks.md``.
 """
 
 from __future__ import annotations
@@ -44,21 +35,25 @@ from functools import lru_cache
 from importlib.resources import files
 from typing import Iterable
 
+from linkml_aop.checks import event_level
+from linkml_aop.checks.event_level import FLAG, NOTE, SEVERITIES, UNCHECKED, level_cues
 from linkml_runtime.utils.schemaview import SchemaView
 
-FLAG = "flag"
-NOTE = "note"
-# The check could not be made at all: the field it reads is empty. Kept separate
-# from NOTE so that "nothing to read" is never counted as a weak observation
-# about text. Most of AOP-Wiki's Events have no description.
-UNCHECKED = "unchecked"
-SEVERITIES = (FLAG, NOTE, UNCHECKED)
+from aop_wiki_cli.data_export.convert_prod_key_event_to_emod_yml import convert_location_term
+from aop_wiki_cli.utilities.html_text import html_to_text
+
+__all__ = [
+    "FLAG", "NOTE", "UNCHECKED", "SEVERITIES", "DESCRIPTION", "LEVEL_ENUM", "REPORT_COLUMNS",
+    "check_event", "check_events", "check_level", "enum_description", "enum_values",
+    "finding_rows", "level_cues", "strip_html",
+]
 
 # Text fields read by the checks. Measurement-method text is deliberately not
 # read: it names test systems, and a species used as a test system is not a
 # statement about the Event's applicability.
 DESCRIPTION = "description"
 DOMAIN_OF_APPLICABILITY = "doa_free_text"
+LEVEL_ENUM = "BiologicalOrganizationEnum"
 
 
 # ---------------------------------------------------------------------------
@@ -98,151 +93,35 @@ def strip_html(text: str | None) -> str:
     return re.sub(r"\s+", " ", html.unescape(text)).strip()
 
 
-def _find(patterns: Iterable[str], text: str) -> list[str]:
-    """Return the distinct matched strings, lowercased, in order of first match."""
-    found: list[str] = []
-    for pattern in patterns:
-        for match in re.finditer(pattern, text, flags=re.IGNORECASE):
-            word = match.group(0).lower()
-            if word not in found:
-                found.append(word)
-    return found
-
-
-def _finding(ke_id, check, severity, message, field=None, evidence=None, definition=None) -> dict:
-    """One finding. ``definition`` carries the schema text the check was made against."""
-    return {
-        "ke_id": str(ke_id),
-        "check": check,
-        "severity": severity,
-        "message": message,
-        "field": field,
-        "evidence": evidence or [],
-        "definition": definition,
-    }
-
-
 # ---------------------------------------------------------------------------
 # Level of biological organization
 # ---------------------------------------------------------------------------
 
-# The level check's vocabulary is derived from the schema's own definition of each
-# level (BiologicalOrganizationEnum), so refining a definition in linkml-aop changes
-# what this check looks for. Derivation is deliberately mechanical: take the words
-# of the definition, drop the quoted examples, drop a stop list of framework and
-# grammatical words, and match each remaining word with its plural.
-#
-# What that costs: a definition's incidental words become cues too. "described
-# without regard to the cell it occurs in" puts "cell" among the Molecular cues,
-# and an example-free definition yields no cue for a term it never spells
-# ("trachea" is not in the Organ definition). Both failures make the check quieter
-# rather than noisier, because a flag needs the assigned level to have *no* cue.
-LEVEL_ENUM = "BiologicalOrganizationEnum"
-
-# Words carried by the definitions that describe the framework rather than the
-# biology. They would otherwise match almost any Event text.
-DEFINITION_STOP_WORDS = frozenset("""
-a an and are as at be been between by can for from in is it its of on or other others
-rather than that the their these this to used using where which while with without within
-level levels event events key sits sit occurs occur example examples such state states
-unit units scale term terms list fixed permitted value values definition definitions
-adverse outcome outcomes initiating regulatory toxicity test tests endpoint endpoints
-apical typically mainly most also described regard mechanism inside group groups
-considered individuals amount handbook says wildlife pollinator pathway pathways concern
-will often demographic significance eusocial species them whose here type changes whole
-increase decrease loss reduction occur
-""".split())
-
-# Cues this module adds to the schema's own. Deliberately empty: a word the level
-# check needs is a gap in the schema definition, and belongs in linkml-aop rather
-# than here. Anything added here should carry a note saying why it could not.
-SUPPLEMENTARY_LEVEL_CUES: dict[str, list[str]] = {}
-
-
-def _cue_pattern(word: str) -> str:
-    """Word-boundary pattern for one cue word, matching its plural too."""
-    stem = word[:-1] if word.endswith("s") and not word.endswith(("ss", "is", "us")) else word
-    return rf"\b{re.escape(stem)}(?:s|es)?\b"
-
-
-@lru_cache(maxsize=1)
-def level_cues() -> dict[str, list[str]]:
-    """Cue patterns per level, derived from the schema's definition of each level.
-
-    Quoted examples are excluded: they illustrate the level with particular Key
-    Event titles, and their words (a receptor name, a cell type) are not vocabulary
-    for the level itself.
-    """
-    cues: dict[str, list[str]] = {}
-    for level in enum_values(LEVEL_ENUM):
-        definition = enum_description(LEVEL_ENUM, level) or ""
-        without_examples = re.sub(r'"[^"]*"', " ", definition)
-        words: list[str] = []
-        for token in re.findall(r"[A-Za-z][A-Za-z-]{3,}", without_examples.lower()):
-            if token not in DEFINITION_STOP_WORDS and token not in words:
-                words.append(token)
-        patterns = [_cue_pattern(w) for w in words]
-        patterns += [p for p in SUPPLEMENTARY_LEVEL_CUES.get(level, []) if p not in patterns]
-        cues[level] = patterns
-    return cues
-
-
-# Levels above which carrying a cell term is unexpected.
-_ABOVE_TISSUE = {"Organ", "Individual", "Population"}
+def _schema_event(event: dict) -> dict:
+    """The fields the level check reads, in the schema's shape, empty ones left out."""
+    record = {}
+    level = event.get("level_of_biological_organization")
+    if level:
+        record["level_of_biological_organization"] = level
+    description = html_to_text(event.get(DESCRIPTION))
+    if description:
+        record[DESCRIPTION] = description
+    cell_term = convert_location_term(event.get("cell_term"))
+    if cell_term:
+        record["cell_term"] = cell_term
+    return record
 
 
 def check_level(ke_id: str, event: dict) -> list[dict]:
-    """Compare the assigned level of biological organization with the description.
+    """Run linkml-aop's level check on one Event from the events cache.
 
-    Flags when the description carries cue words for other levels and none for
-    the assigned one. Notes when the description carries no cues at all (nothing
-    to judge from), and when a cell term is attached to an Event above tissue
-    level.
+    Returns its findings, each keyed by ``ke_id`` (a string, as in the cache)
+    in place of linkml-aop's ``event_id``.
     """
-    findings: list[dict] = []
-    level = event.get("level_of_biological_organization")
-    valid = enum_values("BiologicalOrganizationEnum")
-
-    if not level:
-        return [_finding(ke_id, "level", NOTE, "No level of biological organization is assigned.")]
-    if level not in valid:
-        return [_finding(ke_id, "level", FLAG,
-                         f"Assigned level {level!r} is not a value of BiologicalOrganizationEnum.",
-                         evidence=valid)]
-
-    text = strip_html(event.get(DESCRIPTION))
-    all_cues = level_cues()
-    cues = {lvl: _find(all_cues.get(lvl, []), text) for lvl in valid}
-    other = {lvl: words for lvl, words in cues.items() if lvl != level and words}
-
-    if not text:
-        findings.append(_finding(ke_id, "level", UNCHECKED,
-                                 f"The Event has no description, so its assigned level ({level}) "
-                                 "was not checked.", field=DESCRIPTION))
-    elif not any(cues.values()):
-        findings.append(_finding(ke_id, "level", NOTE,
-                                 "The description has text but no level cue words, so the assigned "
-                                 f"level ({level}) cannot be checked against it. The cue words come "
-                                 "from the schema's definitions, so this may be a gap in them.",
-                                 field=DESCRIPTION))
-    elif not cues[level] and other:
-        summary = "; ".join(f"{lvl}: {', '.join(words)}" for lvl, words in other.items())
-        findings.append(_finding(
-            ke_id, "level", FLAG,
-            f"Assigned level is {level}, but the description has no {level}-level cue words "
-            f"and does have cue words for other levels ({summary}). Read the description to "
-            "decide whether the change happens at another level, or whether the assigned "
-            "level reflects where the change is measured rather than where it happens.",
-            field=DESCRIPTION,
-            evidence=[f"{lvl}: {w}" for lvl, words in other.items() for w in words],
-            definition=enum_description(LEVEL_ENUM, level),
-        ))
-
-    cell_term = (event.get("cell_term") or {}).get("term")
-    if cell_term and level in _ABOVE_TISSUE:
-        findings.append(_finding(ke_id, "level", NOTE,
-                                 f"A cell term ({cell_term}) is attached to an Event at {level} level.",
-                                 field="cell_term", evidence=[cell_term]))
+    findings = []
+    for found in event_level.check_level(_schema_event(event)):
+        found.pop("event_id")
+        findings.append({"ke_id": str(ke_id), **found})
     return findings
 
 
@@ -261,6 +140,9 @@ def check_level(ke_id: str, event: dict) -> list[dict]:
 #   stage" is asserted here, because the permissible values of SexTermEnum and
 #   LifeStageTermEnum carry no descriptions. The SexTerm, LifeStageTerm and
 #   TaxonTerm *class* descriptions exist; the values themselves are bare.
+#
+# The helpers this code called (_find, _finding) went to linkml-aop with the level
+# check; they would need to come back with it.
 #
 # Restoring these means uncommenting the code below, adding the checks back to
 # CHECKS, and uncommenting their tests. Do it once the enum values are defined in

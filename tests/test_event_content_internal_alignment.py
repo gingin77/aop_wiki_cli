@@ -26,7 +26,6 @@ from aop_wiki_cli.analysis.event_content_internal_alignment import (
     FLAG,
     NOTE,
     UNCHECKED,
-    SUPPLEMENTARY_LEVEL_CUES,
     check_event,
     check_events,
     check_level,
@@ -48,29 +47,17 @@ def flags(findings, check=None):
 
 # --- schema ---------------------------------------------------------------
 
-def test_level_cues_come_from_the_schema_definitions():
-    """Every level has cue words, derived from that level's definition in the schema."""
-    levels = enum_values("BiologicalOrganizationEnum")
-    cues = level_cues()
-    assert set(cues) == set(levels)
-    for level in levels:
-        assert cues[level], f"{level} has no cue words; is its definition missing?"
+def test_the_level_check_is_linkml_aops():
+    """The check's logic and cue words live in linkml-aop; this module only adapts records to it."""
+    from linkml_aop.checks import event_level
+
+    assert level_cues is event_level.level_cues
+    assert set(level_cues()) == set(enum_values("BiologicalOrganizationEnum"))
 
 
-def test_level_cue_words_track_the_definition_text():
-    """A word in a level's definition is searched for; one absent from it is not."""
-    cues = level_cues()
-    assert any("fibrosis" in p for p in cues["Tissue"])
-    assert not any("fibrosis" in p for p in cues["Individual"])
-    assert any("survival" in p for p in cues["Individual"])
-    # Words that appear only inside a definition's quoted examples are not cues:
-    # "Increase, Mortality" illustrates the Individual level without defining it.
-    assert not any("mortality" in p for p in cues["Individual"])
-
-
-def test_no_local_cue_words_are_needed():
-    """Cue words belong in the schema definitions, not in this module."""
-    assert SUPPLEMENTARY_LEVEL_CUES == {}
+def test_findings_are_keyed_by_ke_id(events):
+    found = check_level("1909", events["1909"])
+    assert found and all(f["ke_id"] == "1909" and "event_id" not in f for f in found)
 
 
 # def test_schema_enums_hold_the_all_covering_values():
