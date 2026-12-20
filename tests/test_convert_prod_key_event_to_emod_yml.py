@@ -62,6 +62,8 @@ def test_converted_event_has_the_schema_field_names(events):
         "measurement_method": "TUNEL assay",
         "completion_score": 100.0,
         "integration_score": float(events["200"]["integration_score"]),
+        # title, level, measurement method (2), description and location: 6 of 8 points
+        "quality_score": 75.0,
     }
 
 
@@ -90,6 +92,8 @@ def test_html_becomes_plain_text_and_empty_fields_are_left_out():
         "title": "Decreased, signalling",
         "level_of_biological_organization": "Cellular",
         "description": "First paragraph.\n\n- one\n- two",
+        # title, level and description: 3 of 8 points
+        "quality_score": 37.5,
     }
 
 
@@ -97,6 +101,13 @@ def test_term_without_identifier_keeps_its_label():
     # An events cache from before the parser kept source_id
     assert convert_location_term({"source": "CL", "term": "hepatocyte"}) == {"label": "hepatocyte"}
     assert convert_location_term(None) is None
+
+
+def test_quality_score_is_linkml_aops_score_of_the_converted_record(events):
+    from linkml_aop.checks.quality import score_event
+
+    record = convert_event(events["100"])
+    assert record["quality_score"] == score_event(record)["score"]
 
 
 # ---------------------------------------------------------------------------

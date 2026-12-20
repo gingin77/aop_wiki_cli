@@ -26,6 +26,11 @@ completion_score.percent            completion_score
 integration_score                   integration_score
 ==================================  ==================================
 
+One field is added that the events cache does not hold: ``quality_score``, the
+score linkml-aop gives the converted record against the quality criteria in the
+schema (``linkml_aop.checks.quality``). The completion and integration scores
+are the CLI's own, computed from the raw AOP-Wiki data.
+
 A field that is empty in the wiki is left out of the record rather than written
 blank, because the schema checks that a field is present, not that it has
 content. An ontology identifier is written as the wiki gives it, so a wrong one
@@ -43,6 +48,8 @@ import json
 from pathlib import Path
 
 import yaml
+
+from linkml_aop.checks.quality import score_event
 
 from aop_wiki_cli.utilities.html_text import html_to_text
 
@@ -116,6 +123,7 @@ def convert_event(event: dict) -> dict:
     if event.get("integration_score") is not None:
         record["integration_score"] = float(event["integration_score"])
 
+    record["quality_score"] = score_event(record)["score"]
     return record
 
 
