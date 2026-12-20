@@ -1124,6 +1124,11 @@ def compare_event_scores(
     quality score linkml-aop gives the same Event once it is converted to the
     schema's shape. Writes one row per Key Event, widest gap first, and prints
     how closely the scores agree.
+
+    The quality score is read from the Event's generated YAML record under
+    outputs/emod_yml/<date>/key_events/ when `convert-prod-key-event-to-emod-yml`
+    has written one for that date; an Event without a record is converted on
+    the spot. The quality_source column says which.
     """
     work_date = datetime.strptime(cache_date, '%m-%d-%Y').date() if cache_date else today
     work_date_str = work_date.strftime('%m-%d-%Y')
@@ -1140,7 +1145,9 @@ def compare_event_scores(
     )
     ids = [k.strip() for k in ke_ids.split(',') if k.strip()] if ke_ids else None
     try:
-        result = compare_scores_of_events(events, ids)
+        result = compare_scores_of_events(
+            events, ids, yml_dir=outputs_dir('emod_yml', work_date_str, 'key_events')
+        )
     except KeyError as error:
         typer.echo(f"ERROR: {error.args[0]}", err=True)
         raise typer.Exit(code=1)
@@ -1155,7 +1162,10 @@ def compare_event_scores(
         writer.writerows(result["rows"])
 
     summary = result["summary"]
-    typer.echo(f"\n{summary['events']} Key Event(s) compared.")
+    typer.echo(
+        f"\n{summary['events']} Key Event(s) compared; quality score read from a "
+        f"generated YAML record for {summary['quality_from_yml']}."
+    )
     if summary["events"]:
         typer.echo(f"Quality score (linkml-aop): mean {summary['quality_mean']}")
         for name, label in (("completion", "Completion score"), ("integration", "Integration score, as a percentage")):

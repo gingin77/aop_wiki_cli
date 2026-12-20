@@ -20,7 +20,7 @@ from typer.testing import CliRunner
 from aop_wiki_cli import cli, paths
 from aop_wiki_cli.analysis.compare_event_scores import REPORT_COLUMNS, compare_event, compare_event_scores
 from aop_wiki_cli.collection.get_aop_wiki_xml_data import collect_refs
-from aop_wiki_cli.data_export.convert_prod_key_event_to_emod_yml import convert_event
+from aop_wiki_cli.data_export.convert_prod_key_event_to_emod_yml import convert_event, write_event_records
 from aop_wiki_cli.parsers.parse_aop_wiki_xml_data import collect_events_from_xml
 
 NS = "{http://www.aopkb.org/aop-xml}"
@@ -43,6 +43,21 @@ def test_row_holds_the_three_scores_as_the_two_sides_computed_them(events):
     assert row["integration_percent"] == round(events["300"]["percent_i_score_sans_aop_count"], 1)
     assert row["integration_score"] == events["300"]["integration_score"]
     assert row["quality_score"] == convert_event(events["300"])["quality_score"]
+    assert row["quality_source"] == "converted"
+
+
+def test_quality_score_is_read_from_the_generated_yaml_when_there_is_one(events, tmp_path):
+    write_event_records(events, ["200"], tmp_path)
+    result = compare_event_scores(events, yml_dir=tmp_path)
+    sources = {row["ke_id"]: row["quality_source"] for row in result["rows"]}
+    assert sources["200"] == "yml" and sources["300"] == "converted"
+    assert result["summary"]["quality_from_yml"] == 1
+
+    # What is on disk is what is compared, even if it is not what conversion gives now
+    path = tmp_path / "KE-200.yml"
+    path.write_text(path.read_text(encoding="utf-8").replace("quality_score: 57.1", "quality_score: 12.5"))
+    row = compare_event("200", events["200"], tmp_path)
+    assert (row["quality_score"], row["quality_source"]) == (12.5, "yml")
 
 
 def test_differences_are_quality_minus_the_other_score(events):
@@ -98,8 +113,17 @@ def test_command_writes_one_row_per_event_and_prints_the_summary(data_dir, event
         rows = list(csv.DictReader(fh))
     assert sorted(row["ke_id"] for row in rows) == sorted(events)
     assert list(rows[0]) == REPORT_COLUMNS
-    assert f"{len(events)} Key Event(s) compared." in result.output
+    assert f"{len(events)} Key Event(s) compared" in result.output
     assert "Quality score (linkml-aop): mean" in result.output
+
+
+def test_command_reads_the_yaml_the_conversion_command_wrote(data_dir, events):
+    converted = runner.invoke(
+        cli.app, ["--data-dir", str(data_dir), "convert-prod-key-event-to-emod-yml", "--date", DATE]
+    )
+    assert converted.exit_code == 0, converted.output
+    result = invoke(data_dir)
+    assert f"read from a generated YAML record for {len(events)}." in " ".join(result.output.split())
 
 
 def test_command_on_a_subset_keeps_the_full_report(data_dir):

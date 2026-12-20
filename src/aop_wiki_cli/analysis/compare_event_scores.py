@@ -11,13 +11,19 @@ Three scores, all percentages, for the same Key Event:
   schema's shape (``linkml_aop.checks.quality``), from criteria written in the
   schema.
 
-The first two are read from the events cache as they are; the third is computed
-on the converted record, exactly as ``convert-prod-key-event-to-emod-yml``
-writes it. Nothing is rescored here.
+The first two are read from the events cache (the JSON) as they are. The third
+is read from the Key Event's generated YAML record, ``KE-<id>.yml``, when a
+directory of them is given and holds one for that Event; otherwise it is
+computed on the converted record, exactly as ``convert-prod-key-event-to-emod-yml``
+would write it. The ``quality_source`` column says which. Nothing in the JSON is
+rescored here.
 """
 from __future__ import annotations
 
+from pathlib import Path
 from statistics import correlation, mean
+
+import yaml
 
 from aop_wiki_cli.data_export.convert_prod_key_event_to_emod_yml import convert_event
 
@@ -28,6 +34,7 @@ REPORT_COLUMNS = [
     "integration_percent",
     "integration_score",
     "quality_score",
+    "quality_source",
     "quality_minus_completion",
     "quality_minus_integration",
 ]
@@ -36,11 +43,29 @@ REPORT_COLUMNS = [
 FAR_APART = 25
 
 
-def compare_event(ke_id: str, event: dict) -> dict:
+def quality_score_from_yaml(ke_id: str, yml_dir) -> float | None:
+    """The quality score written in ``KE-<id>.yml`` under yml_dir, or None.
+
+    None when no directory is given, the Event has no file there, or its file
+    has no quality score.
+    """
+    if yml_dir is None:
+        return None
+    path = Path(yml_dir) / f"KE-{ke_id}.yml"
+    if not path.is_file():
+        return None
+    score = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("quality_score")
+    return None if score is None else float(score)
+
+
+def compare_event(ke_id: str, event: dict, yml_dir=None) -> dict:
     """One Key Event's three scores and the differences between them."""
     completion = float((event.get("completion_score") or {}).get("percent") or 0)
     integration = float(event.get("percent_i_score_sans_aop_count") or 0)
-    quality = float(convert_event(event)["quality_score"])
+    quality = quality_score_from_yaml(ke_id, yml_dir)
+    source = "yml"
+    if quality is None:
+        quality, source = float(convert_event(event)["quality_score"]), "converted"
     return {
         "ke_id": str(ke_id),
         "title": event.get("title"),
@@ -48,6 +73,7 @@ def compare_event(ke_id: str, event: dict) -> dict:
         "integration_percent": round(integration, 1),
         "integration_score": event.get("integration_score"),
         "quality_score": quality,
+        "quality_source": source,
         "quality_minus_completion": round(quality - completion, 1),
         "quality_minus_integration": round(quality - integration, 1),
     }
@@ -65,8 +91,11 @@ def _agreement(rows: list[dict], other: str, difference: str) -> dict:
     }
 
 
-def compare_event_scores(events: dict, ke_ids=None) -> dict:
+def compare_event_scores(events: dict, ke_ids=None, yml_dir=None) -> dict:
     """Compare the scores of the given Key Events, or of every one.
+
+    ``yml_dir`` is a directory of generated ``KE-<id>.yml`` records to read the
+    quality score from; an Event with no record there is converted instead.
 
     Returns ``{"rows", "summary"}``. ``rows`` has one entry per Key Event, widest
     gap between quality and integration first. ``summary`` gives, for the
@@ -81,9 +110,13 @@ def compare_event_scores(events: dict, ke_ids=None) -> dict:
     if missing:
         raise KeyError(f"Key Event id(s) not in the events cache: {', '.join(missing)}")
 
-    rows = [compare_event(ke_id, events[ke_id]) for ke_id in ids]
+    rows = [compare_event(ke_id, events[ke_id], yml_dir) for ke_id in ids]
     rows.sort(key=lambda row: -abs(row["quality_minus_integration"]))
-    summary = {"events": len(rows), "far_apart_threshold": FAR_APART}
+    summary = {
+        "events": len(rows),
+        "quality_from_yml": sum(1 for row in rows if row["quality_source"] == "yml"),
+        "far_apart_threshold": FAR_APART,
+    }
     if rows:
         summary["quality_mean"] = round(mean(row["quality_score"] for row in rows), 1)
         summary["completion"] = _agreement(rows, "completion_percent", "quality_minus_completion")

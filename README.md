@@ -140,7 +140,9 @@ aop-wiki-cli convert-prod-key-event-to-emod-yml --force-refresh
 # Put this package's completion and integration scores next to the quality score
 # linkml-aop gives the same Key Event after conversion. One row per Key Event,
 # widest gap first, in outputs/event_score_comparison/<date>/, with a printed
-# summary of how closely the scores agree. Defaults to every Event.
+# summary of how closely the scores agree. Defaults to every Event. The quality
+# score is read from the KE-<id>.yml records when the conversion above has been
+# run for the same date.
 aop-wiki-cli compare-event-scores
 aop-wiki-cli compare-event-scores --ke-ids 3,9
 

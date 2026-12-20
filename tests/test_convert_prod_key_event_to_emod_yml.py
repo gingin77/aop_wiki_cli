@@ -76,9 +76,10 @@ def test_converted_event_has_the_schema_field_names(events):
             "any_open_for_adoption": True,
             "any_all_rights_reserved": False,
         },
-        # title, level, measurement method (2), description, location and an
-        # endorsed AOP (3) earn 9; only open for adoption takes 4 off: 5 of 11
-        "quality_score": 45.5,
+        # title, level, measurement method (2), description, location, a
+        # completion score of 100 (3) and an endorsed AOP (3) earn 12; only open
+        # for adoption takes 4 off: 8 of 14
+        "quality_score": 57.1,
     }
 
 
@@ -127,8 +128,8 @@ def test_html_becomes_plain_text_and_empty_fields_are_left_out():
         "title": "Decreased, signalling",
         "level_of_biological_organization": "Cellular",
         "description": "First paragraph.\n\n- one\n- two",
-        # title, level and description: 3 of 11 points
-        "quality_score": 27.3,
+        # title, level and description: 3 of 14 points
+        "quality_score": 21.4,
     }
 
 
