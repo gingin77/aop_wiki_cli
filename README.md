@@ -128,13 +128,21 @@ aop-wiki-cli event-level-llm-review --limit 10
 
 # Convert Key Events into AOP EMOD YAML records, one KE-<id>.yml each, in the shape
 # of an Event in the linkml-aop schema (field names, plain text for HTML, empty
-# fields left out), with the quality score linkml-aop gives the record. Written to
+# fields left out), with the properties derived from the Event's AOPs and the
+# quality score linkml-aop gives the record. Written to
 # outputs/emod_yml/<date>/key_events/. The records
 # are not checked here; linkml-aop decides which level each one reaches.
 # Defaults to every Event. Use --force-refresh if the events cache predates the
 # parser keeping ontology identifiers for cell and organ terms.
 aop-wiki-cli convert-prod-key-event-to-emod-yml --ke-ids 1908,1909
 aop-wiki-cli convert-prod-key-event-to-emod-yml --force-refresh
+
+# Put this package's completion and integration scores next to the quality score
+# linkml-aop gives the same Key Event after conversion. One row per Key Event,
+# widest gap first, in outputs/event_score_comparison/<date>/, with a printed
+# summary of how closely the scores agree. Defaults to every Event.
+aop-wiki-cli compare-event-scores
+aop-wiki-cli compare-event-scores --ke-ids 3,9
 
 # Collect and harmonize seizure AOP data (interactive review)
 uv run python scripts/seizure_aops/runner.py collect-harmonized-seizure-aops

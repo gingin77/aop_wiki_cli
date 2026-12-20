@@ -19,7 +19,9 @@ dependencies = [
     "pyyaml>=6.0",
     # Pinned to a release tag because the schema is still being revised; bump it
     # deliberately and rerun the tests when it changes.
-    "linkml-aop @ git+https://github.com/EHS-Data-Standards/linkml-aop@v0.5.0",
+    # TEMPORARY: pinned to the head of linkml-aop's open branch
+    # claude/aop-derived-event-properties. Change to the release tag before merging.
+    "linkml-aop @ git+https://github.com/EHS-Data-Standards/linkml-aop@29a73e1534ecef1dc37693b906d615defc849e9e",
     "python-dotenv>=1.2.2",
     # Used only by the opt-in LLM review (analysis/event_level_llm_review.py);
     # the deterministic checks import nothing from it.

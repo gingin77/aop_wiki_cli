@@ -62,9 +62,44 @@ def test_converted_event_has_the_schema_field_names(events):
         "measurement_method": "TUNEL assay",
         "completion_score": 100.0,
         "integration_score": float(events["200"]["integration_score"]),
-        # title, level, measurement method (2), description and location: 6 of 8 points
-        "quality_score": 75.0,
+        "aop_count": 1,
+        "aop_ids": [1],
+        "summary_oecd_statuses": {
+            "statuses": ["WPHA/WNT Endorsed"],
+            "any_oecd_endorsed": True,
+            "in_oecd_aop_program": True,
+        },
+        "summary_licenses": {
+            "licenses": ["Open for adoption"],
+            "only_all_rights_reserved": False,
+            "only_open_for_adoption": True,
+            "any_open_for_adoption": True,
+            "any_all_rights_reserved": False,
+        },
+        # title, level, measurement method (2), description, location and an
+        # endorsed AOP (3) earn 9; only open for adoption takes 4 off: 5 of 11
+        "quality_score": 45.5,
     }
+
+
+def test_aop_derived_properties_are_copied_from_the_events_cache(events):
+    # KE 300 is in two AOPs; one has no OECD status and the licenses differ
+    record = convert_event(events["300"])
+    assert (record["aop_count"], record["aop_ids"]) == (2, [1, 2])
+    assert record["summary_oecd_statuses"] == {
+        "statuses": ["WPHA/WNT Endorsed"],
+        "any_oecd_endorsed": True,
+        "in_oecd_aop_program": True,
+    }
+    assert record["summary_licenses"] == {
+        "licenses": ["All rights reserved", "Open for adoption"],
+        "only_all_rights_reserved": False,
+        "only_open_for_adoption": False,
+        "any_open_for_adoption": True,
+        "any_all_rights_reserved": True,
+    }
+    # The cache's own values, not recomputed ones
+    assert record["summary_licenses"]["only_open_for_adoption"] is events["300"]["summary_licenses"]["only_open_for_adoption"]
 
 
 def test_cell_term_keeps_the_ontology_identifier(events):
@@ -92,8 +127,8 @@ def test_html_becomes_plain_text_and_empty_fields_are_left_out():
         "title": "Decreased, signalling",
         "level_of_biological_organization": "Cellular",
         "description": "First paragraph.\n\n- one\n- two",
-        # title, level and description: 3 of 8 points
-        "quality_score": 37.5,
+        # title, level and description: 3 of 11 points
+        "quality_score": 27.3,
     }
 
 

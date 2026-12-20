@@ -98,7 +98,7 @@ validation = [
 requires-dist = [
     { name = "anthropic", specifier = ">=0.50" },
     { name = "bs4", specifier = ">=0.0.2" },
-    { name = "linkml-aop", git = "https://github.com/EHS-Data-Standards/linkml-aop?rev=v0.5.0" },
+    { name = "linkml-aop", git = "https://github.com/EHS-Data-Standards/linkml-aop?rev=29a73e1534ecef1dc37693b906d615defc849e9e" },
     { name = "matplotlib", specifier = ">=3.10.7" },
     { name = "openpyxl", specifier = ">=3.1.5" },
     { name = "pandas", specifier = ">=2.3.3" },
@@ -1255,8 +1255,8 @@ wheels = [
 
 [[package]]
 name = "linkml-aop"
-version = "0.4.1.post6.dev0+b3500bb"
-source = { git = "https://github.com/EHS-Data-Standards/linkml-aop?rev=v0.5.0#b3500bbf9af55df2a75dfc76453965948778f146" }
+version = "0.5.0.post1.dev0+29a73e1"
+source = { git = "https://github.com/EHS-Data-Standards/linkml-aop?rev=29a73e1534ecef1dc37693b906d615defc849e9e#29a73e1534ecef1dc37693b906d615defc849e9e" }
 dependencies = [
     { name = "linkml-runtime" },
 ]

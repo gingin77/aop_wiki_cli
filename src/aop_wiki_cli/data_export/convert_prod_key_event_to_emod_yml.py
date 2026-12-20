@@ -24,7 +24,15 @@ description (HTML)                  description (plain text)
 measurement_method (HTML)           measurement_method (plain text)
 completion_score.percent            completion_score
 integration_score                   integration_score
+aop_count                           aop_count
+aop_ids                             aop_ids (integers)
+summary_oecd_statuses               summary_oecd_statuses
+summary_licenses                    summary_licenses
 ==================================  ==================================
+
+The last four are the properties the parser derives from the AOPs a Key Event is
+part of. They are copied as they are; nothing about them is worked out here or
+in linkml-aop.
 
 One field is added that the events cache does not hold: ``quality_score``, the
 score linkml-aop gives the converted record against the quality criteria in the
@@ -123,8 +131,34 @@ def convert_event(event: dict) -> dict:
     if event.get("integration_score") is not None:
         record["integration_score"] = float(event["integration_score"])
 
+    record.update(convert_aop_derived_properties(event))
+
     record["quality_score"] = score_event(record)["score"]
     return record
+
+
+def convert_aop_derived_properties(event: dict) -> dict:
+    """The properties the parser derived from a Key Event's AOPs, copied across.
+
+    The schema's fields mirror the events cache, so this only tidies: AOP ids
+    become integers, blank statuses and empty lists are left out, and licenses
+    are sorted so the same Event always writes the same file. A cache entry
+    without these properties yields nothing.
+    """
+    derived = {}
+    if event.get("aop_count") is not None:
+        derived["aop_count"] = int(event["aop_count"])
+    if event.get("aop_ids"):
+        derived["aop_ids"] = [int(aop_id) for aop_id in event["aop_ids"]]
+    for key, list_field in (("summary_oecd_statuses", "statuses"), ("summary_licenses", "licenses")):
+        summary = dict(event.get(key) or {})
+        if not summary:
+            continue
+        values = [value for value in summary.pop(list_field, None) or [] if _clean(value)]
+        if values:
+            summary = {list_field: sorted(values) if list_field == "licenses" else values, **summary}
+        derived[key] = summary
+    return derived
 
 
 def event_to_yaml(event: dict) -> str:

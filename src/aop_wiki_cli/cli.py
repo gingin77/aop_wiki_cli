@@ -51,6 +51,10 @@ from aop_wiki_cli.analysis.event_content_internal_alignment import (
     finding_rows as event_alignment_rows,
 )
 from aop_wiki_cli.data_export.convert_prod_key_event_to_emod_yml import write_event_records
+from aop_wiki_cli.analysis.compare_event_scores import (
+    REPORT_COLUMNS as SCORE_COMPARISON_COLUMNS,
+    compare_event_scores as compare_scores_of_events,
+)
 from aop_wiki_cli.collection.collect_associated_aop_wiki_entities import collect_events_from_matched_aops
 from aop_wiki_cli.search import (
     search_entity_data,
@@ -1091,6 +1095,78 @@ def convert_prod_key_event_to_emod_yml(
         raise typer.Exit(code=1)
 
     typer.echo(f"\n✓ {len(written)} Key Event record(s) written to {output_dir}")
+
+
+@app.command()
+def compare_event_scores(
+    cache_date: Optional[str] = typer.Option(
+        None,
+        "--date",
+        "-d",
+        help="Date of cached data to use (MM-DD-YYYY). Defaults to today."
+    ),
+    ke_ids: Optional[str] = typer.Option(
+        None,
+        "--ke-ids",
+        help="Comma-separated Key Event IDs to compare. Defaults to every Event."
+    ),
+    force_refresh: bool = typer.Option(
+        False,
+        "--force-refresh",
+        "-f",
+        help="Force fresh data collection, ignoring cached files"
+    ),
+):
+    """Compare this package's Event scores with linkml-aop's quality score.
+
+    For each Key Event, puts the completion score and the integration score
+    (both computed here, on the data parsed from the AOP-Wiki) next to the
+    quality score linkml-aop gives the same Event once it is converted to the
+    schema's shape. Writes one row per Key Event, widest gap first, and prints
+    how closely the scores agree.
+    """
+    work_date = datetime.strptime(cache_date, '%m-%d-%Y').date() if cache_date else today
+    work_date_str = work_date.strftime('%m-%d-%Y')
+    cache_dir = get_dated_cache_dir(cache_root(), work_date)
+    output_dir = ensure_dir(outputs_dir('event_score_comparison', work_date_str))
+
+    events = collect_entity_with_cache(
+        entity_type='events',
+        collection_function=collect_events_from_xml,
+        work_date=work_date,
+        output_dir=cache_dir,
+        force_refresh=force_refresh,
+        logger=logger,
+    )
+    ids = [k.strip() for k in ke_ids.split(',') if k.strip()] if ke_ids else None
+    try:
+        result = compare_scores_of_events(events, ids)
+    except KeyError as error:
+        typer.echo(f"ERROR: {error.args[0]}", err=True)
+        raise typer.Exit(code=1)
+
+    # A run over a subset gets its own filename, so comparing a few Events
+    # cannot overwrite the whole-snapshot report.
+    suffix = f"_subset_{datetime.now().strftime('%H%M%S')}" if ids else ""
+    csv_path = Path(output_dir) / f"event_score_comparison_{work_date_str}{suffix}.csv"
+    with open(csv_path, 'w', newline='', encoding='utf-8') as csv_file:
+        writer = csv.DictWriter(csv_file, fieldnames=SCORE_COMPARISON_COLUMNS)
+        writer.writeheader()
+        writer.writerows(result["rows"])
+
+    summary = result["summary"]
+    typer.echo(f"\n{summary['events']} Key Event(s) compared.")
+    if summary["events"]:
+        typer.echo(f"Quality score (linkml-aop): mean {summary['quality_mean']}")
+        for name, label in (("completion", "Completion score"), ("integration", "Integration score, as a percentage")):
+            part = summary[name]
+            correlation = "n/a" if part["correlation"] is None else part["correlation"]
+            typer.echo(
+                f"{label}: mean {part['mean']}; quality is {part['mean_difference']:+} points on average; "
+                f"correlation {correlation}; {part['far_apart']} Event(s) "
+                f"{summary['far_apart_threshold']} or more points apart"
+            )
+    typer.echo(f"\n✓ Output written:\n  - {csv_path}")
 
 
 def _available_search_configs():
