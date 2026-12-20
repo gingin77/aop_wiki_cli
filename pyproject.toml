@@ -21,7 +21,7 @@ dependencies = [
     # deliberately and rerun the tests when it changes.
     # TEMPORARY: pinned to the head of linkml-aop's open branch
     # claude/aop-derived-event-properties. Change to the release tag before merging.
-    "linkml-aop @ git+https://github.com/EHS-Data-Standards/linkml-aop@f53d8c6d3e07184b3899f4e3a44e9b655db963a2",
+    "linkml-aop @ git+https://github.com/EHS-Data-Standards/linkml-aop@bd41264f4f5476d5ed6b479c0cfb7b7a3fe3379d",
     "python-dotenv>=1.2.2",
     # Used only by the opt-in LLM review (analysis/event_level_llm_review.py);
     # the deterministic checks import nothing from it.
