@@ -1,0 +1,4169 @@
+# Key Event groupings by domain
+
+1611 records. A record appears under every label it carries, so group sizes sum to more than the total.
+
+## By toxicity type
+
+### Hepatotoxicity (141)
+
+- KE 8: Decreased, 3-hydroxyacyl-CoA dehydrogenase type-2 activity
+- KE 41: Inhibition, Bile Salt Export Pump (ABCB11)
+- KE 54: Up Regulation, CD36
+- KE 66: Activation, ChREBP
+- KE 77: Production, Critical Metabolites (CGA 330050 and CGA 265307)
+- KE 80: Up Regulation, CYP1A1
+- KE 89: Synthesis, De Novo Fatty Acid (FA)
+- KE 112: Antagonism, Estrogen receptor
+- KE 115: Increase, Fatty acid influx
+- KE 116: Activation, FAS
+- KE 130: Depletion, GSH
+- KE 139: N/A, Hepatotoxicity, Hepatopathy, including a constellation of observable effects
+- KE 140: Decreased, HSD17B10 expression
+- KE 142: Hyperplasia, Hyperplasia
+- KE 147: Inhibition, Inducible Nitric Oxide Synthase by Metabolite CGA 265307
+- KE 161: Increase, Liver and splenic hemosiderosis
+- KE 164: Induction, Liver “Dysfunctional” Changes by CGA 330050
+- KE 167: Activation, LXR
+- KE 214: Bile accumulation, Pathological condition
+- KE 227: Activation, PPARα
+- KE 228: peroxisome proliferator activated receptor promoter demethylation
+- KE 231: Decrease, Peroxisome proliferator-activated receptor alpha activity
+- KE 232: Decreased, PPAR-beta activation
+- KE 233: Decrease, Peroxisome proliferator-activated receptor gamma activity
+- KE 246: Increase, RBC congestion in liver
+- KE 258: Activation, SCD-1
+- KE 264: Activation, SREBP-1c
+- KE 265: Increase, Hepatic stellate cell activation
+- KE 269: Induction, Sustained Cell Proliferation
+- KE 270: Induction, Sustained Hepatotoxicity
+- KE 285: Reduction, Vitellogenin synthesis in liver
+- KE 288: Activation of specific nuclear receptors, Transcriptional change
+- KE 291: Accumulation, Triglyceride
+- KE 295: Induction, Upregulation of glucuronyltransferase activity
+- KE 307: Increase, Vitellogenin synthesis in liver
+- KE 327: Accumulation, Fatty acid
+- KE 334: Promotion, Hepatocelluar carcinoma
+- KE 344: Increase, Liver fibrosis
+- KE 345: N/A, Liver Steatosis
+- KE 347: Formation, Liver tumor
+- KE 357: Cholestasis, Pathology
+- KE 373: Formation, Pro-mutagenic DNA Adducts
+- KE 378: Tumorigenesis, Hepatocellular carcinoma
+- KE 409: Metabolism of AFB1, Production of Reactive Electrophiles
+- KE 450: Decrease, Very low-density lipoprotein export capacity
+- KE 451: Inhibition, Mitochondrial fatty acid beta-oxidation
+- KE 454: Increased, Triglyceride formation
+- KE 456: Suppression, Constitutive androstane receptor, NR1I3
+- KE 457: Activation, SREBF1
+- KE 458: Increased, De Novo FA synthesis
+- KE 459: Increase, Liver steatosis
+- KE 461: Suppression, HNF4alpha
+- KE 462: Up Regulation, SCD-1
+- KE 463: Up Regulation, FAS
+- KE 465: Increased, Fatty acid influx
+- KE 466: Up Regulation, LDLR (low density lipoprotein receptor)
+- KE 467: Increased, LDL uptake
+- KE 468: Inhibition, PPAR alpha
+- KE 471: Inhibition, FoxA2
+- KE 472: Down Regulation, CPT1A
+- KE 478: Activation, NRF2
+- KE 479: Activation, NR1H4
+- KE 480: Activation, SHP
+- KE 482: Decreased, DHB4/HSD17B4
+- KE 483: Activation, LXR alpha
+- KE 484: Activation, AKT2
+- KE 486: systemic inflammation leading to hepatic steatosis
+- KE 491: Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)
+- KE 493: Increased, Insufficient repair or mis-repair of pro-mutagenic DNA adducts
+- KE 716: Increase, cell proliferation (hepatocytes)
+- KE 719: Increase, hepatocellular adenomas and carcinomas
+- KE 774: Increase, Preneoplastic foci (hepatocytes)
+- KE 786: Increase, Cytotoxicity (hepatocytes)
+- KE 787: Increase, Regenerative cell proliferation (hepatocytes)
+- KE 833: Occurrence, Cytoplasmic vacuolization (hepatocyte)
+- KE 835: Occurrence, Ballooning degeneration (hepatocyte)
+- KE 836: Occurrence, Cytoplasmic vacuolization (Bile duct cell)
+- KE 837: Occurrence, Cytoplasmic vacuolization (kupffer cell)
+- KE 838: Induction, Microvesicular fat
+- KE 839: Formation, Mallory body
+- KE 840: Formation, Liver fibrosis
+- KE 844: Oxidation, Uroporphyrinogen
+- KE 853: Changes/Inhibition, Cellular Homeostasis and Apoptosis
+- KE 854: Alterations, Cellular proliferation / hyperplasia
+- KE 856: Formation, Hepatocellular and Bile duct tumors
+- KE 860: Decreased, Mitochondrial Fatty Acid Beta Oxidation
+- KE 878: Inhibition, SREBP1c
+- KE 879: Activation, MTTP
+- KE 881: Increased, Triglyceride
+- KE 901: Infiltration, Inflammatory cells
+- KE 902: Inflammation, Liver
+- KE 961: Increased, Clearance of thyroxine from serum
+- KE 1028: Activation of specific nuclear receptors, PPAR-gamma activation
+- KE 1057: Increased, PPAR-alpha activation
+- KE 1058: Decreased, bile flow
+- KE 1059: Increased, cholestasis
+- KE 1134: Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone
+- KE 1157: Activation, Hepatic nuclear receptor(s)
+- KE 1158: Increased, Hepatic thyroid hormone uptake/transport
+- KE 1170: Increase, Phenotypic enzyme activity
+- KE 1171: Increase, Clonal Expansion of Altered Hepatic Foci
+- KE 1214: Altered gene expression specific to CAR activation, Hepatocytes
+- KE 1284: Up Regulation, SREBF2
+- KE 1285: Up Regulation, Unsaturated fatty acid
+- KE 1286: Down Regulation, GSS and GSTs gene
+- KE 1287: Glutathione synthesis
+- KE 1288: Activation, 3-hydroxy-3-methylglutaryl-CoA reductase gene
+- KE 1289: Perturbation of cholesterol
+- KE 1290: Glutathione homeostasis
+- KE 1291: Hepatotoxicity
+- KE 1393: Hepatocytotoxicity
+- KE 1395: Liver Cancer
+- KE 1489: Increase, Steatohepatitis
+- KE 1549: Liver Injury
+- KE 1576: Activation, Tissue resident cells (Kuppfer cells)
+- KE 1606: Activation, Stellate cell
+- KE 1820: Immune mediated hepatitis
+- KE 2019: Non-alcoholic fatty liver disease
+- KE 2034: liver dysfunction
+- KE 2118: Succinate dehydrogenase, inhibited
+- KE 2131: Conjugation, GSH
+- KE 2218: Binding of (ant)agonist to liver X receptor
+- KE 2221: Altered Liver X receptor activity
+- KE 2224: Dysregulation of transcriptional expression within PPAR signaling network
+- KE 2225: Disrupted Lipid Storage
+- KE 2226: Stressor binding PPAR isoforms
+- KE 2227: Disrupted PPAR isoform nuclear signaling
+- KE 2348: Inhibition, Liver regeneration
+- KE 2414: COL3A1 Signaling Pathway
+- KE 2423: Hepatic SHP, decreased
+- KE 2424: Hepatic CYP7A1, increased
+- KE 2425: Intrahepatic bile acid burden, increased
+- KE 2426: Hepatic BSEP (ABCB11), decreased
+- KE 2427: Bile acid composition in bile and intestine, altered
+- KE 2454: Increase, small intestine steatosis
+- KE 2469: Decrease, 11β-Hydroxysteroid dehydrogenase type 1 reductase activity
+- KE 2470: Decrease, Adiponectin receptor 2 signaling
+- KE 2471: Agonism, Leptin receptor
+- KE 2472: Decrease, Glucocorticoid receptor transcriptional activity
+- KE 2473: Increase, Methionine adenosyltransferase 2A protein abundance
+- KE 2474: Decrease, Period circadian regulator 1 expression
+
+### Neurotoxicity (263)
+
+- KE 9: Activation, 5HT2c
+- KE 10: Acetylcholine accumulation in synapses
+- KE 12: Acetylcholinesterase (AchE) Inhibition
+- KE 39: Increased Cholinergic Signaling
+- KE 52: Decreased, Calcium influx
+- KE 64: Reduction, Ionotropic GABA receptor chloride channel conductance
+- KE 103: Increase, Ecdysone receptor hyperactivation
+- KE 147: Inhibition, Inducible Nitric Oxide Synthase by Metabolite CGA 265307
+- KE 166: Decreased, Long-term potentiation (LTP)
+- KE 186: Altered, Neuroanatomy
+- KE 188: Neuroinflammation
+- KE 191: Neuronal dysfunction
+- KE 192: Altered, Neurophysiology
+- KE 195: Inhibition, NMDARs
+- KE 201: Binding of antagonist, NMDA receptors
+- KE 272: Activation/Proliferation, T-cells
+- KE 280: Thyroxine (T4) in neuronal tissue, Decreased
+- KE 341: Impairment, Learning and memory
+- KE 352: N/A, Neurodegeneration
+- KE 363: Altered, Reproductive behaviour
+- KE 381: Reduced levels of BDNF
+- KE 382: Aberrant, Dendritic morphology
+- KE 383: Reduced, Presynaptic release of glutamate
+- KE 385: Decrease of synaptogenesis
+- KE 386: Decrease of neuronal network function
+- KE 388: Overactivation, NMDARs
+- KE 402: Cognitive function, decreased
+- KE 526: Inhibition, Inhibition of Dopamine-beta-hydroxylase
+- KE 528: Decreased, Synthesis of NE
+- KE 530: Decreased, GnRH pulsatility/release
+- KE 559: Activation, Nicotinic acetylcholine receptor
+- KE 560: Abnormal, Foraging activity and behavior
+- KE 561: Reduced, Food storage
+- KE 565: Reduced, Brood care
+- KE 568: impaired, Hive thermoregulation
+- KE 584: Inhibition, sodium channel
+- KE 585: Decreased, Sodium conductance 1
+- KE 586: Reduced, swimming speed
+- KE 587: Reduced, feeding 1
+- KE 588: Increased, predation
+- KE 593: Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel
+- KE 598: modulation, sodium channel
+- KE 599: prolonged, Depolarization of neuronal membrane
+- KE 600: Overactivation, Neuronotransmitter release
+- KE 602: Increased, Ataxia, paralysis, or hyperactivity
+- KE 613: Occurrence, Epileptic seizure
+- KE 616: Occurrence, A paroxysmal depolarizing shift
+- KE 618: Decreased, Neuronal network function in adult brain
+- KE 619: Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)
+- KE 622: Increased, locomotion
+- KE 623: Increase, predation
+- KE 624: Increased, foot detachment
+- KE 626: Increased, serotonin (5-HT)
+- KE 627: Decreased, anxiety
+- KE 629: Decreased, sheltering
+- KE 633: Decrease, histaminergic neuron excitation
+- KE 634: N/A, sedation
+- KE 635: Decreased, locomotion
+- KE 637: impaired, Learning and memory
+- KE 638: Antagonism, Histamine Receptor (H2)
+- KE 663: Desensitization, Nicotinic acetylcholine receptor
+- KE 667: Binding at picrotoxin site, iGABAR chloride channel
+- KE 669: Reduction, Neuronal synaptic inhibition
+- KE 673: Reduced, Spawning behavior
+- KE 674: Reduced, Ability to attract spawning mates
+- KE 682: Generation, Amplified excitatory postsynaptic potential (EPSP)
+- KE 687: Reduced, Prostaglandin E2 concentration, hypothalamus
+- KE 689: Reduced, Gonadotropin releasing hormone, hypothalamus
+- KE 697: impaired, ion channels
+- KE 698: Altered, Action Potential
+- KE 743: Decreased, Testosterone binding to androgen receptor (hypothalamus)
+- KE 746: Increase, Dopaminergic activity
+- KE 756: Hippocampal gene expression, Altered
+- KE 757: Hippocampal anatomy, Altered
+- KE 758: Hippocampal Physiology, Altered
+- KE 760: Activation, Glutamate-gated chloride channel
+- KE 761: Increased, Chloride conductance
+- KE 762: Activation, ionotropic GABA Receptor chloride channel
+- KE 763: hyperpolarisation, neuron
+- KE 764: N/A, Ataxia, paralysis, or hyperactivity
+- KE 848: Decreased, Binding of NE to NE receptors on GnRH neurons
+- KE 849: Inhibition, Antgonism of NE receptor
+- KE 851: Decrease of GABAergic interneurons
+- KE 875: Binding of agonist, Ionotropic glutamate receptors
+- KE 890: Degeneration of dopaminergic neurons of the nigrostriatal pathway
+- KE 896: Parkinsonian motor deficits
+- KE 968: Decreased, release of kisspeptin from anteroventral periventricular nucleus (AVPV) neurons
+- KE 969: Decreased GnRH Release, Decreased Kisspeptin stimulation of GnRH neurons
+- KE 1005: Reduced, Swimming performance
+- KE 1012: Increased, Inhibitory postsynaptic potential
+- KE 1014: Induction, Somatic muscle paralysis
+- KE 1015: Increased, Neuronal synaptic inhibition
+- KE 1016: Inhibition, Feeding
+- KE 1018: Activation, Glutamate-gated chloride channels
+- KE 1019: Induction, pharyngeal muscle paralysis
+- KE 1038: Activation, beta-2 adrenergic receptor
+- KE 1039: Increased activity, beta-2 adrenergic receptor
+- KE 1046: Suppression, Estrogen receptor (ER) activity
+- KE 1047: Increased, secretion of GnRH from hypothalamus
+- KE 1056: Decrease, E2 blood concentrations at hypothalamus
+- KE 1071: Decreased, GnRH pulsatility/release in hypothalamus
+- KE 1083: Decreased, Dopaminergic activity
+- KE 1177: Decreased, Ionotropic GABA receptor chloride channel conductance
+- KE 1179: Decreased, GABA release
+- KE 1215: TRPA1 activation, TRPA1 Receptor
+- KE 1218: Opening of calcium channel, Calcium influx
+- KE 1220: Trigeminal nerve activation
+- KE 1222: SP (Substance P) release, Local increase of SP
+- KE 1223: Trigeminal and/or vagal nerve excitation causes Airway Hyper-responsiveness,Cough, Dyspnea
+- KE 1259: narcosis
+- KE 1267: Decrease, Ecdysis motor program activity
+- KE 1316: Inhibit, serotonin transporter activity
+- KE 1317: Decreased, serotonin transporter activity
+- KE 1320: Increased, extracellular serotonin
+- KE 1323: Decreased, intracellular serotonin
+- KE 1324: Decreased, packaged serotonin
+- KE 1325: Decreased, synaptic release
+- KE 1326: Increased, 5-HT3 (5-hydroxytryptamine)
+- KE 1328: Inactivated, 5-HTR (serotonin receptors)
+- KE 1329: Brain-derived neurotrophic factor (BDNF) gene expression, reduced
+- KE 1330: Decreased, neuroplasticity
+- KE 1336: Activation, 5-HT2A (Serotonin 2A)
+- KE 1339: Increase, intracellular calcium
+- KE 1344: Increased, seizure
+- KE 1345: Increased, agitation
+- KE 1346: Increased, depression
+- KE 1347: Decreased, extracellular serotonin
+- KE 1348: Increase, seizure
+- KE 1349: Activated, presynaptic neuron 1
+- KE 1350: Increased, glutamate
+- KE 1351: Activated, NMDA receptor
+- KE 1352: Activated, voltage-gated sodium channel
+- KE 1353: Binding to voltage-gated sodium channel
+- KE 1355: Activated, membrane depolarization
+- KE 1356: Inactive, membrane depolarization
+- KE 1358: Repress, GABA-A receptor
+- KE 1359: Activate, GABA-A receptor
+- KE 1360: Activate, presynaptic neuron 2
+- KE 1361: Increase, GABA
+- KE 1362: Increased, hippocampal hyperdepolarization
+- KE 1363: Increased, epilepsy
+- KE 1387: 7α-hydroxypregnenolone synthesis in the brain, decreased
+- KE 1388: Dopamine release in the brain, decreased
+- KE 1389: Locomotor activity, decreased
+- KE 1390: Sexual behavior, decreased
+- KE 1397: Increased, serotonin transporter activity
+- KE 1398: Increased, intracellular serotonin
+- KE 1399: Increased, packaged serotonin
+- KE 1400: Increased, synaptic release
+- KE 1401: Decreased, 5-HT3
+- KE 1413: Reduced, presynaptic neuron 2 activity
+- KE 1414: Decreased, GABA
+- KE 1415: Reduced, GABA-A receptor activation
+- KE 1425: Mu Opioid Receptor Agonism
+- KE 1428: Analgesia
+- KE 1429: Inhibition of N-type Ca ion channels
+- KE 1430: Inhibition of neurotransmitter vesicle release
+- KE 1431: Serotonin 1A Receptor Agonism
+- KE 1432: Anti-depressant Activity
+- KE 1433: Increased CGRP, neuronal release of CGRP
+- KE 1435: Increased neurokinin A (NKA) by neuronal cells
+- KE 1450: decreased dopamine
+- KE 1451: decreased reward
+- KE 1452: decreased DNA methylation of tyrosine hydroxylase
+- KE 1453: decreased methylation of dopamine transporter promoter
+- KE 1487: Binding, Thiol/seleno-proteins involved in protection against oxidative stress
+- KE 1488: Glutamate dyshomeostasis
+- KE 1508: CYP2E1 Activation
+- KE 1509: Protein Adduct Formation
+- KE 1514: Neurodegeneration
+- KE 1527: Increase, Cell membrane depolarization
+- KE 1538: Decreased protection against oxidative stress
+- KE 1557: Neural crest cell migration, reduced
+- KE 1561: Neural tube defects
+- KE 1582: Impaired axonial transport
+- KE 1583: Sensory axonal peripheral neuropathy
+- KE 1602: Increased Muscarinic Acetylcholine Receptors
+- KE 1623: Occurrence, Focal Seizure
+- KE 1681: Disruption, Neural crest cell migration
+- KE 1705: Impaired coordination and movement
+- KE 1788: Status epilepticus
+- KE 1841: Encephalitis
+- KE 1849: Impaired gustatory nerve
+- KE 1853: Hyperactivation of ACE/Ang-II/AT1R axis
+- KE 1867: Bradykinin system, hyperactivated
+- KE 1871: olfactory sensory neurons, decrease
+- KE 1874: blood brain barrier disruption
+- KE 1875: Cerebrovascular disease (stroke)
+- KE 1884: Inhibition of Fyna
+- KE 1906: Cystic Fibrosis Transmembrane Regulator Function, Decreased
+- KE 1941: Memory Loss
+- KE 1942: Accumulation, Cytosolic toxic Tau oligomers
+- KE 1943: Hyperphosphorylation of Tau
+- KE 1944: Synaptic dysfunction
+- KE 1961: Prolongation of Action Potential Duration
+- KE 1977: Disruption of sodium channel gating kinetics
+- KE 1978: Increase risk, microcephaly
+- KE 1983: Disruption, action potential generation
+- KE 1985: Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV)
+- KE 1998: Activation, Microglia
+- KE 2005: Altered neurotransmission in development
+- KE 2036: Activation of metabotropic glutamate receptor
+- KE 2039: Inhibition GABAA receptor
+- KE 2052: Decrease, dopa decarboxylase
+- KE 2075: Cognitive, sensed as hypoxic/low oxygen environment
+- KE 2077: Increase, pulmonate breathing
+- KE 2078: Loss of drebrin
+- KE 2093: Brain thyroid hormone (T4/T3) decreased
+- KE 2094: Abnormal, neuroblast migration
+- KE 2095: Periventricular heterotopia formation
+- KE 2098: Increase, Abnormal Neural Remodeling
+- KE 2105: Decreased, myelin basic protein expression in oligodendrocytes
+- KE 2106: Impaired, oligodendrocyte maturation
+- KE 2107: Hypomyelination
+- KE 2108: Altered, white brain matter
+- KE 2111: Decreased, neural progenitor cell adhesion to laminin
+- KE 2112: Disturbed, radial glia cell alignment and migration
+- KE 2113: Decreased, radial glia cell density
+- KE 2114: Disturbed, cortical architecture
+- KE 2116: Decreased, oligodendrocyte differentiation
+- KE 2121: decreased, Intellectual Quotient
+- KE 2137: Increase, Gonadotropins concentration in plasma
+- KE 2146: Activation of mitogen-activated protein kinase kinase, extracellular signal-regulated kinase 1/2
+- KE 2148: Increased LCN2/iron complex  binds to SLC22A17 receptor in neuron
+- KE 2150: Neurological disorder
+- KE 2151: Disruption, neurotransmitter release
+- KE 2186: Ryanodine receptor activation
+- KE 2187: Opening, voltage-gated calcium channels
+- KE 2195: Increase, CNS Neural cell death
+- KE 2200: decline, neural progenitor cells
+- KE 2203: Decreased proliferation of cortical neural progenitor cells
+- KE 2204: Altered brain morphology
+- KE 2208: Aberrant, synaptic formation and plasticity
+- KE 2209: autism-like behavior
+- KE 2210: Reduced cortical thickness
+- KE 2211: Microcephaly
+- KE 2223: Reduced number of oligodendrocytes
+- KE 2228: Cerebellar gene expression. Altered
+- KE 2229: Cerebellar neuronal differentiation. Decreased
+- KE 2230: Cerebellar hypoplasia
+- KE 2231: Locomotor function. Impaired
+- KE 2242: Abnormality, dendritic spine morphology
+- KE 2262: Neuropathy target esterase, inhibited
+- KE 2265: Oligodendrocyte death, increased
+- KE 2266: Demyelination, increased
+- KE 2267: Delayed neuropathy, increased
+- KE 2282: Cardiac ion channels blockade
+- KE 2289: Hyperphosphorylation of ryanodine receptor (RyR2)
+- KE 2301: Abnormal, Behavior
+- KE 2308: Increased, stimulation of brain serotonin 5-HT1a, 5-HT2c receptors
+- KE 2370: Agonism binding, α1-Adrenoreceptor
+- KE 2371: Increased cortisol
+- KE 2377: Decrease, neural network maturation
+- KE 2378: Impaired axonal insulation
+- KE 2379: Disruption of the regulatory function of dopamine signaling components.
+- KE 2380: Increase, transcription of the dopamine transporter (SLC6A3) gene
+- KE 2381: Increase, transcription of the dopamine receptor (drd) gene.
+- KE 2382: Increase, nerve spasm
+- KE 2416: human amyotrophic lateral sclerosis (ALS)
+- KE 2448: Brain insulin-degrading enzyme (IDE), inhibition
+- KE 2449: Brain amyloid-beta (Aβ) accumulation, increased
+- KE 2450: Cognitive Decline
+- KE 2451: Increase, TDP-43 aggregation
+
+### Immunotoxicity / inflammation (119)
+
+- KE 87: Release, Cytokine
+- KE 145: Induction, IKB inhibitory protein
+- KE 149: Increase, Inflammation
+- KE 152: Suppression, Inflammatory cytokines
+- KE 161: Increase, Liver and splenic hemosiderosis
+- KE 168: Decreased, Lymphocytes
+- KE 188: Neuroinflammation
+- KE 202: Inhibition, Nuclear factor kappa B (NF-kB)
+- KE 272: Activation/Proliferation, T-cells
+- KE 313: Increase, Allergic Respiratory Hypersensitivity Response
+- KE 323: Increased, Disease susceptibility
+- KE 376: Increased, Induced Mutations in Critical Genes
+- KE 396: Covalent Binding, Protein
+- KE 398: Activation, Dendritic Cells
+- KE 403: Suppression, Immune system
+- KE 486: systemic inflammation leading to hepatic steatosis
+- KE 576: Increased, Viral susceptibility
+- KE 768: Increase, Cytotoxicity
+- KE 777: Increase, Inflammation (corneal cells)
+- KE 826: Activation, Keratinocytes
+- KE 827: sensitisation, skin
+- KE 901: Infiltration, Inflammatory cells
+- KE 902: Inflammation, Liver
+- KE 979: Interference, nuclear localization of NFAT
+- KE 980: Inhibition, Calcineurin Activity
+- KE 981: Reduction, NFAT/AP-1 complex formation
+- KE 984: Impairment, T-cell dependent antibody response
+- KE 1087: Increased, inflammation
+- KE 1109: Increased, Deformed Wing Virus levels
+- KE 1172: Increased activation, Nuclear factor kappa B (NF-kB)
+- KE 1198: Activation, Macrophages
+- KE 1202: Suppression, IL-2 and IL-4 production
+- KE 1223: Trigeminal and/or vagal nerve excitation causes Airway Hyper-responsiveness,Cough, Dyspnea
+- KE 1226: Increased Respiratory irritability and Chronic Cough,
+- KE 1377: Decrease, leukocyte adherence
+- KE 1378: Increase, leukocyte adherence
+- KE 1379: Activate, leukocyte
+- KE 1394: Induction, persistent proliferation/sustained proliferation
+- KE 1410: Increased, leukocyte adherence
+- KE 1411: Increased, leukocyte activation
+- KE 1412: Helicobacter pylori infection
+- KE 1492: Tissue resident cell activation
+- KE 1493: Increased Pro-inflammatory mediators
+- KE 1494: Leukocyte recruitment/activation
+- KE 1495: Substance interaction with the lung resident cell membrane components
+- KE 1496: Increased, secretion of proinflammatory mediators
+- KE 1497: Increased, recruitment of inflammatory cells
+- KE 1499: Increased, activation of T (T) helper (h) type 2 cells
+- KE 1574: Inhibition, IKK complex
+- KE 1579: Increase, proinflammatory mediators (TNFalpha)
+- KE 1599: Inflamatory events in light-exposed tissues
+- KE 1633: Increase in inflammation
+- KE 1668: Frustrated phagocytosis
+- KE 1700: Impaired IL-1R1 signaling in T cell
+- KE 1702: Suppression of  T cell activation
+- KE 1706: Stimulation, TLR7/8
+- KE 1707: Increase, IL-23 from matured dendritic cells
+- KE 1708: Th17 cell migration and inflammation induction
+- KE 1710: Binding to estrogen receptor (ER)-α in immune cells
+- KE 1711: Induction of GATA3 expression
+- KE 1712: Increase of Th2 cells producing IL-4
+- KE 1713: Increase of anti-DNA antibody from autoreactive B cell
+- KE 1714: Exacerbation of systemic lupus erythematosus (SLE)
+- KE 1715: Inhibition of JAK3
+- KE 1716: Blockade of STAT5 phosphorylation
+- KE 1717: Suppression of STAT5 binding to cytokine gene promoters
+- KE 1718: Suppression of IL-4 production
+- KE 1719: Impairment of T-cell dependent antibody response
+- KE 1738: SARS-CoV-2 cell entry
+- KE 1750: Increased inflammatory immune responses
+- KE 1792: Toll-like receptor 4 activation
+- KE 1818: Immune cell activation
+- KE 1819: IFNγ signaling
+- KE 1820: Immune mediated hepatitis
+- KE 1822: Maturation of TNF/iNOS-Producing Dendritic Cells
+- KE 1842: Prolonged TLR9 activation
+- KE 1844: systemic inflammatory response syndrome
+- KE 1847: Increased SARS-CoV-2 production
+- KE 1848: Toll Like Receptor (TLR) Dysregulation
+- KE 1857: Platelet-neutrophil interactions, Increased
+- KE 1867: Bradykinin system, hyperactivated
+- KE 1868: Hyperinflammation
+- KE 1895: NLRP3 inflammasome activity, increased
+- KE 1897: increased MyD88 activation
+- KE 1898: Increase, Damage-associated molecular pattern release
+- KE 1899: formation of neutrophil extracellular traps (NETs)
+- KE 1900: increased platelet surface TLR9 expression
+- KE 1901: Interferon-I antiviral response, antagonized by SARS-CoV-2
+- KE 1915: Neutrophil activation, Increased
+- KE 1921: Altered gene expression, NF-kB dependent Interleukin-6 pathway
+- KE 1933: Increased, Interleukin-6 production
+- KE 1939: Viral infection and host-to-host transmission, proliferated
+- KE 1950: Increase, TNF
+- KE 2009: Activation of inflammation pathway
+- KE 2010: Pulmonary inflammation
+- KE 2086: Airway inflammation
+- KE 2097: Increase, Pro-Inflammatory Mediators
+- KE 2132: Increased pro-inflammatory cytokine expression
+- KE 2169: Activation of Angiogenic cytokines
+- KE 2180: Immune mechanisms antagonized by viral proteins
+- KE 2192: Influenza A Virus production increased
+- KE 2193: Influenza A Virus (IAV) budding
+- KE 2194: Influenza A Virus (IAV) shedding and transmission
+- KE 2252: Human leukocyte antigen DQ2/8-gluten complexes, formation
+- KE 2253: Gluten-reactive T cell receptors, generation
+- KE 2254: Gluten-reactive and transglutaminase 2 reactive B cell receptors, generation
+- KE 2255: Innate immune response, activation
+- KE 2256: Gluten-reactive B cells and transglutaminase 2-reactive B cells, activation
+- KE 2260: Gluten-reactive CD4+ T cells, activation
+- KE 2275: Gluten reactive adaptive T-cells with antigen presenting cells, co-localization
+- KE 2323: Over-expression of PD-L1 in cancer cells
+- KE 2324: Increased of Treg/Th17 cell ratio
+- KE 2326: CTL cytotoxic activity disruption
+- KE 2346: Decrease, Proliferating Cell Nuclear Antigen
+- KE 2394: Diminished survival of naive B lymphocytes
+- KE 2395: Diminished proliferation of activated B lymphocytes
+- KE 2396: Diminished differentiation of activated B lymphocytes
+- KE 2397: Diminished vaccine response
+- KE 2398: Reduced antibody production
+
+### Nephrotoxicity (42)
+
+- KE 252: Increase, Renal pathology due to VTG deposition
+- KE 418: Increased, Vitellogenin synthesis
+- KE 419: Increased, renal vitellogenin deposition
+- KE 421: Increased, glomerular rupture and renal hemorrhaging
+- KE 422: Increased, nephropathy
+- KE 708: Increased, Accumulation of alpha2u microglobulin (proximal tubular epithelium)
+- KE 709: Increase, Cytotoxicity (renal tubular cell)
+- KE 710: Increase, Regenerative cell proliferation (tubular epithelial cells)
+- KE 713: Increase, Adenomas/carcinomas (renal tubular)
+- KE 714: Increased, Binding of chemicals to 2u (serum)
+- KE 759: Increased, Kidney Failure
+- KE 767: Increase, Hyperplasia (renal tubular cells)
+- KE 783: Increase, Cytotoxicity (tubular epithelial cells)
+- KE 784: Increase, Hyperplasia (tubular epithelial cells)
+- KE 793: Increase, Urinary bladder calculi
+- KE 794: Increase, Cytotoxicity (urothelial cells)
+- KE 795: Increase, Regenerative cell proliferation (urothelial cells)
+- KE 796: Increase, Hyperplasia (urothelial)
+- KE 797: Increase, Adenomas/carcinomas (urothelial)
+- KE 813: Increased, Serum creatinine
+- KE 814: Occurrence, Kidney toxicity
+- KE 818: Occurrence, Cytoplasmic vacuolization (Renal tubule)
+- KE 819: Decreased, Glomerular filtration
+- KE 820: Decreased, Renal plasma flow
+- KE 821: Decreased, Sodium reabsorption
+- KE 823: Occurrence, Cystic dilatation (renal tubule)
+- KE 824: Occurrence, Cytoplasmic vacuolization (podocyte)
+- KE 825: Decreased, Renal ability to dilute urine
+- KE 877: Inhibition, organic anion transporter 1 (OAT1)
+- KE 1096: Increased, blood uric acid concentration
+- KE 1097: Occurrence, renal proximal tubular necrosis
+- KE 1102: Occurrence, tophi (urate) deposition
+- KE 1105: Occurrence, renal ischemia
+- KE 1563: Decreased proximal tubular vectorial transport
+- KE 1564: Chemical induced Fanconi syndrome
+- KE 1603: Chronic kidney disease
+- KE 1762: Urothelial cell injury/death
+- KE 1763: Urothelial Tumor
+- KE 1768: Increase, Abnormal osmoregulation
+- KE 2404: Increase, kidney fibrosis
+- KE 2464: Increase, tubular epithelial cells exhibiting a failed-repair phenotype
+- KE 2465: Increase, renal tubular epithelial cell injury
+
+### Cardiovascular toxicity (111)
+
+- KE 28: Reduction, Angiogenesis
+- KE 110: Impairment, Endothelial network
+- KE 246: Increase, RBC congestion in liver
+- KE 298: Insufficiency, Vascular
+- KE 305: Inhibition, VegfR2
+- KE 317: Altered, Cardiovascular development/function
+- KE 444: Increased, Atrioventricular block and bradycardia
+- KE 593: Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel
+- KE 699: Increased, cardiac arrthymia
+- KE 927: KE1 : S-Glutathionylation, eNOS
+- KE 932: KE4 : Uncoupling, eNOS
+- KE 934: KE3 : Decrease, Tetrahydrobiopterin
+- KE 935: KE2 : Decrease, GTPCH-1
+- KE 937: KE7 : Impaired, Vasodilation
+- KE 948: reduced production, VEGF
+- KE 951: KE8 : Increase, Vascular Resistance
+- KE 952: Hypertension
+- KE 973: KE5 : Decrease, AKT/eNOS activity
+- KE 1037: Increased, hemagiosarcoma
+- KE 1040: relaxation, smooth muscle
+- KE 1042: Proliferation/Clonal Expansion, smooth muscle
+- KE 1043: Hypertrophy/hyperplasia, smooth muscle
+- KE 1105: Occurrence, renal ischemia
+- KE 1106: Occurrence, cardiac arrhythmia
+- KE 1130: Failure in vascular repair mechanisms, Unresolved blood loss (hemorrhage)
+- KE 1151: Osteoporosis and vascular calcification, Bone deterioration
+- KE 1189: Increased, Proliferation (Endothelial cells)
+- KE 1190: Increased, Migration (Endothelial Cells)
+- KE 1213: Increased, Angiogenesis
+- KE 1266: Decrease, Circulating crustacean cardioactive peptide
+- KE 1342: Increase, vascular smooth muscle contraction
+- KE 1343: Increase, hypertension
+- KE 1376: Increase, angiogenesis
+- KE 1409: Decreased, angiogenesis
+- KE 1442: Foam cell formation
+- KE 1443: Atherosclerosis
+- KE 1529: Blockade, L-Type Calcium Channels
+- KE 1531: Decrease, Calcium binding to Troponin C
+- KE 1532: Decrease, Cardiac contractility
+- KE 1533: Decrease, Cardiac ejection fraction
+- KE 1535: Heart failure
+- KE 1537: Disruption, Sarcomere assembly
+- KE 1666: Induced, dysfunction of microcirculation
+- KE 1682: Disruption, Progenitor cells of second heart field
+- KE 1684: Abnormalities, Cardiac outflow tract formation
+- KE 1685: Anomalies, Congenital cardiac conotruncal
+- KE 1703: Dysregulation of heart rate and vascular tone
+- KE 1739: Binding to ACE2
+- KE 1740: Induced dysregulation of ACE2
+- KE 1741: Induced, Angiotensin (Ang) II accumulation
+- KE 1743: Increase plasma Ang II
+- KE 1752: Increased Angiotensin II
+- KE 1787: Downregulation, ACE2
+- KE 1851: Binding of agonist, Angiotensin II receptor type 1 receptor (AT1R)
+- KE 1852: Increased Ang II type 1 receptor (AT1R)
+- KE 1853: Hyperactivation of ACE/Ang-II/AT1R axis
+- KE 1854: Dysregulation, ACE2 expression and activity
+- KE 1855: Increased Sodium-sensitive hypertension
+- KE 1867: Bradykinin system, hyperactivated
+- KE 1875: Cerebrovascular disease (stroke)
+- KE 1891: abnormal, placental vasculature morphology
+- KE 1913: Endothelial cell dysfunction
+- KE 1924: Increased，Cardiac fibrosis
+- KE 1928: increased，Vascular endothelial dysfunction
+- KE 1929: Increased incidence of cardiovascular morbidity and mortality in the general population
+- KE 1934: Myocardial Infarction
+- KE 1935: Angiotensin (1-7) levels diminished
+- KE 1936: Angiotensin II degradation reduced
+- KE 1938: ACE2 increased shedding
+- KE 1946: Impaired mechanotransduction of pericytes
+- KE 1947: Pericyte dysfunction
+- KE 1948: Increased ACE2 expression
+- KE 1962: Prolongation of QT interval
+- KE 1963: Torsades de Pointes
+- KE 1964: Sudden cardiac death
+- KE 1970: transposition of the great arteries
+- KE 1986: Decreased, Gonadotropins
+- KE 2067: Altered, Nitric Oxide Levels
+- KE 2068: Increase, Endothelial Dysfunction
+- KE 2069: Occurrence, Abnormal Vascular Remodeling
+- KE 2084: Increase, Cardiac remodelling
+- KE 2096: Occurrence, (Micro)vascular dysfunction
+- KE 2099: hERG channel blockade
+- KE 2100: Inhibition of rapid delayed rectifying potassium current
+- KE 2157: Abnormal Cardiac Structure and Function
+- KE 2161: Increase, Vascular disrupting effects
+- KE 2168: Activation of angiopoietin like protein 4
+- KE 2169: Activation of Angiogenic cytokines
+- KE 2170: Activated ANG/Tie2 pathway
+- KE 2174: Inhibition VEGF/VEGFR pathway
+- KE 2178: Vascular barrier disruption
+- KE 2181: Angiogenesis dysfunction
+- KE 2215: Decrease Left Ventricular function
+- KE 2238: Increased, Blood viscosity
+- KE 2239: Increased, Cardiac stress
+- KE 2261: Decreased, blood plasma volume
+- KE 2280: Increased delay in heart electrical conduction
+- KE 2281: Increased uncoordinated cardiac contraction
+- KE 2282: Cardiac ion channels blockade
+- KE 2283: Increased the early premature depolarizations during repolarization
+- KE 2285: Increased the delayed and early afterdepolarizations
+- KE 2290: Inhibition of Funny current (If)
+- KE 2291: Slowed Heart Rate
+- KE 2292: Altered Cardiac Electrical Conduction
+- KE 2295: HCN Channel Inhibition
+- KE 2296: Reduced Pacemaker Activity in SA Node
+- KE 2383: Increase, Hemopericardium
+- KE 2384: Decrease, Vascular integrity
+- KE 2435: Increase, Myocardial and vascular structural remodeling
+- KE 2438: Increase, Cardiovascular aging
+- KE 2445: Increase, Blood pressure
+
+### Respiratory toxicity (70)
+
+- KE 313: Increase, Allergic Respiratory Hypersensitivity Response
+- KE 321: N/A, Cyanosis occurs
+- KE 445: Respiratory distress/arrest
+- KE 621: Increase, cilia movement
+- KE 733: Increase, Necrosis (terminal bronchiolar cells)
+- KE 734: Increase, Regenerative cell proliferation (terminal bronchiolar epithelial cells)
+- KE 735: Increase, Hyperplasia (terminal bronchiolar cells)
+- KE 736: Increase, Adenomas/carcinomas (bronchioloalveolar)
+- KE 770: Increase, Cytotoxicity (club cells)
+- KE 869: Increase, Respiratory or Squamous Metaplasia
+- KE 870: Increase, Cell Proliferation
+- KE 872: Increase, Site of Contact Nasal Tumors
+- KE 941: Activation, EGFR
+- KE 962: Increase, Mucin production
+- KE 1086: persistent, cytotoxicity (pleura or peritoneum)
+- KE 1089: Increased, Cell Proliferation (mesothelium)
+- KE 1090: Increased, mesotheliomas
+- KE 1220: Trigeminal nerve activation
+- KE 1223: Trigeminal and/or vagal nerve excitation causes Airway Hyper-responsiveness,Cough, Dyspnea
+- KE 1226: Increased Respiratory irritability and Chronic Cough,
+- KE 1250: Decrease, Lung function
+- KE 1276: Lung fibrosis
+- KE 1381: Increase, surfactant
+- KE 1382: Decrease, surfactant
+- KE 1433: Increased CGRP, neuronal release of CGRP
+- KE 1434: Irritation of nasal mucosa inducing sneeze reflex
+- KE 1435: Increased neurokinin A (NKA) by neuronal cells
+- KE 1438: Transcription of genes encoding acute phase proteins, Increased
+- KE 1458: Pulmonary fibrosis
+- KE 1495: Substance interaction with the lung resident cell membrane components
+- KE 1498: Loss of alveolar capillary membrane integrity
+- KE 1556: Increase, lung cancer
+- KE 1586: Airway epithelial injury
+- KE 1587: Fibroproliferative airway lesions
+- KE 1588: Bronchiolitis obliterans
+- KE 1670: Lung cancer
+- KE 1672: Inhibition of lung surfactant function
+- KE 1673: Alveolar collapse
+- KE 1677: Reduced tidal volume
+- KE 1748: Increase, the risk of acute respiratory failure
+- KE 1843: Multi Organ Failure involving Acute Respiratory Distress Syndrome
+- KE 1870: Sustentacular cells, decrease
+- KE 1871: olfactory sensory neurons, decrease
+- KE 1873: impaired olfactory function (anosmia)
+- KE 1906: Cystic Fibrosis Transmembrane Regulator Function, Decreased
+- KE 1907: Airway Surface Liquid Height, Decreased
+- KE 1908: Cilia Beat Frequency, Decreased
+- KE 1909: Mucociliary Clearance, Decreased
+- KE 1911: FOXJ1 Protein, Decreased
+- KE 1912: Motile Cilia Number/Length, Decreased
+- KE 2008: Chronic obstructive pulmonary disease
+- KE 2010: Pulmonary inflammation
+- KE 2011: Emphysema
+- KE 2013: Airway remodeling
+- KE 2077: Increase, pulmonate breathing
+- KE 2085: Pulmonary epithelial injury
+- KE 2086: Airway inflammation
+- KE 2087: Increased incidence of respiratory disease
+- KE 2088: Dysfunction of respiratory system
+- KE 2117: Increase, goblet cell number
+- KE 2120: Superoxide generation, increased
+- KE 2158: Influenza A Virus (IAV) binds sialic acid glycan receptor
+- KE 2159: Influenza A virus (IAV) cell entry
+- KE 2180: Immune mechanisms antagonized by viral proteins
+- KE 2192: Influenza A Virus production increased
+- KE 2193: Influenza A Virus (IAV) budding
+- KE 2236: Decreased, Sodium uptake in gills
+- KE 2312: Increased, nasal lesions
+- KE 2316: Increased, pulmonary edema
+- KE 2317: Loss of olfactory function
+
+### Reproductive toxicity (207)
+
+- KE 3: Reduction, 17beta-estradiol synthesis by ovarian granulosa cells
+- KE 49: Reduction, Ca and HCO3 transport to shell gland
+- KE 78: Reduction, Cumulative fecundity and spawning
+- KE 106: Reduction, Eggshell thickness
+- KE 119: N/A, Gap
+- KE 129: Reduction, Gonadotropins, circulating concentrations
+- KE 220: Increase, Plasma vitellogenin concentrations
+- KE 221: Reduction, Plasma vitellogenin concentrations
+- KE 239: Activation, Pregnane-X receptor, NR1I2
+- KE 240: Feminisation or incomplete development, Primary and accessory male sex organs
+- KE 252: Increase, Renal pathology due to VTG deposition
+- KE 253: N/A, Reproductive failure
+- KE 274: Reduction, Testosterone synthesis by ovarian theca cells
+- KE 285: Reduction, Vitellogenin synthesis in liver
+- KE 307: Increase, Vitellogenin synthesis in liver
+- KE 309: Reduction, Vitellogenin accumulation into oocytes and oocyte growth/development
+- KE 328: Decrease, Fecundity
+- KE 330: Decrease, Fertility
+- KE 337: N/A, Impairment of reproductive capacity
+- KE 348: Malformation, Male reproductive tract
+- KE 363: Altered, Reproductive behaviour
+- KE 364: Impaired development of, Reproductive organs
+- KE 405: disrupted, ovarian cycle
+- KE 406: decreased, Fertility
+- KE 408: reduction in ovarian granulosa cells, Aromatase (Cyp19a1)
+- KE 413: Reduction, Testosterone synthesis in Leydig cells
+- KE 414: Increase, Luteinizing hormone (LH)
+- KE 415: Hyperplasia, Leydig cell
+- KE 416: Increase proliferation, Leydig cell
+- KE 417: skewed, sex ratio
+- KE 418: Increased, Vitellogenin synthesis
+- KE 419: Increased, renal vitellogenin deposition
+- KE 488: Decrease, Ovulation
+- KE 494: Glucocorticoid Receptor Agonist, Activation
+- KE 495: Repressed expression of steroidogenic enzymes
+- KE 496: Increased apoptosis, decreased fetal/adult Leydig Cells
+- KE 505: Decreased sperm quantity / quality in the adult, Decreased fertility
+- KE 520: Decreased sperm quantity or quality in the adult, Decreased fertility
+- KE 525: Apoptosis of adult Leydig cells, Decreased testosterone by adult Leydig cells
+- KE 527: Decreased, Decreased fecundity
+- KE 529: Decreased, GnRH cfos activity
+- KE 530: Decreased, GnRH pulsatility/release
+- KE 531: Decreased, LH Surge
+- KE 532: Delayed, Ovulation
+- KE 533: Decreased, Cortical granule release/distribution upon fertilization
+- KE 534: Altered, Formation of cortical envelope
+- KE 535: Abnormal, Sperm penetration (polyspermy)
+- KE 540: Decreased testosterone by the fetal Leydig cells, Dysgensis of fetal Leydig cells
+- KE 541: Decreased testosterone by the fetal Leydig cells, Decreased COUP-TFII stem Leydig cells
+- KE 543: Decreased fertility in the adult, Decreased sperm quantity and/or quality in the adult testis
+- KE 565: Reduced, Brood care
+- KE 640: Decreased steroidogenesis, Proteomic alterations in the adult Leydig cell
+- KE 645: Decreased Cholesterol, Decreased Testosterone Production by Adult Leydig Cells
+- KE 646: Decreased Cholesterol, Decreased sperm quantity and/or quality in the adult testis
+- KE 648: Decreased steroidogenesis, Increased Apoptosis of Adult Leydig Cells
+- KE 649: Decreased steroidogenesis, Alterations in the Leydig Cell Cytoskeleton
+- KE 650: Stimulation of adult Leydig cells via the Adrenal Corticosterone, Increased Glucocorticoid
+- KE 651: Glucocorticoid Receptor mediated alterations in steriodogenic enzymes, Decreased testosterone by adult Leydig cells
+- KE 652: Direct effects of Corticosterone on steroidogenesis, Decreased testosterone by adult Leydig cells
+- KE 653: Decreased testosterone by the fetal Leydig cells, Increased corticosterone
+- KE 654: Decreased testosterone by the fetal Leydig cells, Activation by other glucocorticoid receptor agonists
+- KE 655: Decreased testosterone by the fetal Leydig cells, Increased COUP-TFII in fetal Leydig cells
+- KE 656: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII)
+- KE 657: Decreased testosterone by the fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 658: Decreased testosterone by the fetal Leydig cells, Increased estradiol
+- KE 659: Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists
+- KE 660: decreased testosterone by fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 661: Decreased testosterone by the fetal Leydig cells, Alterations in the fetal testis proteome
+- KE 662: Decreased testosterone by the fetal Leydig cells, Hypermethylation in the fetal testis
+- KE 672: Reduced, Prostaglandin F2alpha synthesis, ovary
+- KE 673: Reduced, Spawning behavior
+- KE 674: Reduced, Ability to attract spawning mates
+- KE 675: Reduced, Reproductive Success
+- KE 678: Reduced, Pheromone release
+- KE 681: Decreased, Prostaglandin F2alpha synthesis, ovary
+- KE 685: Reduced, Prostaglandins, ovary
+- KE 692: Reduced, Maturation inducing steroid receptor signalling, oocyte
+- KE 694: Reduced, Meiotic prophase I/metaphase I transition, oocyte
+- KE 695: Upregulated, Spindle assembly checkpoint protein Mad2-oocyte
+- KE 696: Increased, Chromosome misseggregation
+- KE 721: Disorganization, Meiotic Spindle
+- KE 723: Altered, Chromosome number
+- KE 739: Increase, Hypertrophy and proliferation (follicular cell)
+- KE 740: Increase, Hyperplasia (follicular cells)
+- KE 741: Increase, Adenomas/carcinomas (follicular cell)
+- KE 744: Increase, Hyperplasia (Leydig cells)
+- KE 745: Increase, Leydig cell tumors
+- KE 749: Decreased, Progesterone from corpus luteum
+- KE 752: Altered, Meiotic chromosome dynamics
+- KE 772: Increase, Hyperplasia (glandular epithelial cells of endometrium)
+- KE 773: Increase, Endometrial adenocarcinomas
+- KE 800: Decreased, Aromatase (Cyp19a1) mRNA
+- KE 809: malformed, Male reproductive tract
+- KE 964: Inhibition of Aromatase Enzyme, Chemical exposure during critical window of estrous cycle between diestrus 2 and proestrus inhibits aromatase conversion of testosterone to estradiol
+- KE 971: Ovulation of oocytes Reduced, Delayed, or Blocked, Decrease or delay in LH surge required for ovulation
+- KE 972: Decreased fertility, Reduced number of oocytes ovulated
+- KE 1044: Promotion, mesovarian leiomyomas
+- KE 1045: Decreased, Ovarian E2
+- KE 1049: Increased, secrection of FSH from anterior pituitary
+- KE 1051: Hyperplasia, ovarian stromal cells
+- KE 1052: Hyperplasia, ovarian epithelium
+- KE 1053: Promotion, ovarian adenomas
+- KE 1054: Promotion, ovarian granular cell tumors
+- KE 1066: Promotion, Sine oculis homeobox 1 positive progenitor cells in endometrium
+- KE 1068: Endometrial squamous metaplasia, Increase
+- KE 1070: Increased, adenosquamous carcinomas of endometrium
+- KE 1074: interruption, Ovulation
+- KE 1075: prolonged, estrus cycle
+- KE 1078: Hyperplasia, Mammary gland
+- KE 1079: Increased, Adenomas/carcinomas (mammary)
+- KE 1085: Increased, hyperplasia (mammary gland)
+- KE 1141: Decreased, Reproductive Success
+- KE 1161: Increased, oocyte maturation
+- KE 1163: Increased, Reproductive Success
+- KE 1192: Increased, Ductal Hyperplasia
+- KE 1193: N/A, Breast Cancer
+- KE 1209: Induction, Male reproductive tract
+- KE 1255: induced spawning
+- KE 1257: Induced parturition
+- KE 1277: Reproductive failure
+- KE 1366: Decrease, Oogenesis
+- KE 1376: Increase, angiogenesis
+- KE 1444: Increase, Follicular atresia
+- KE 1506: Testicular atrophy
+- KE 1515: Spermatocyte depletion
+- KE 1615: Impaired inguinoscrotal testicular descent phase
+- KE 1616: Malformation, cryptorchidism - maldescended testis
+- KE 1688: anogenital distance (AGD), decreased
+- KE 1695: Impaired ovulation
+- KE 1696: Decrease of egg production and cummulative fecundity
+- KE 1757: Decrease, Sperm count
+- KE 1758: Impaired, Spermatogenesis
+- KE 1775: Increase, Oocyte apoptosis
+- KE 1776: Increase, Ovarian somatic cell apoptosis
+- KE 1777: Increase, Ovarian follicle breakdown
+- KE 1780: Increase, Oocyte apoptosis (F3)
+- KE 1781: Decrease, Fecundity (F3)
+- KE 1782: Decrease, Oogenesis (F3)
+- KE 1783: Increase, Ovarian somatic cell apoptosis (F3)
+- KE 1784: Increase, Ovarian follicle breakdown (F3)
+- KE 1786: Nipple retention (NR), increased
+- KE 1789: Reduction, 17beta-estradiol synthesis by the undifferentiated gonad
+- KE 1790: Increased, Differentiation to Testis
+- KE 1791: Increased, Male Biased Sex Ratio
+- KE 1798: Decreased spermatogenesis
+- KE 1800: Granulosa cell proliferation of gonadotropin-independent follicles, Reduced
+- KE 1837: decreased oocyte maturation
+- KE 1839: Testicular Cancer
+- KE 1863: Decrease, Reproduction
+- KE 1882: Disrupted, initiation of meiosis of oogonia in the ovary
+- KE 1883: Decreased, size of the ovarian reserve
+- KE 1889: Increased premature meiotic initiation in fetal male germ cells
+- KE 1890: Decrease (loss of) fetal male germ cells
+- KE 1891: abnormal, placental vasculature morphology
+- KE 1892: increase, placental insufficiency
+- KE 1893: increase, Preeclampsia
+- KE 1971: Increased, tumor growth
+- KE 1972: Increased, Steroidogenic acute regulatory protein (StAR)
+- KE 1973: Increased, estrogens
+- KE 1982: metastatic breast cancer
+- KE 1988: Decreased, Maturation Inducing Steroid Surge by Granulosa cells
+- KE 1989: Impaired, Oocyte maturation and ovulation
+- KE 1990: Increased, Oocyte Atresia
+- KE 1991: Impaired, Reproduction
+- KE 2046: Increase, Vitellogenin mRNA
+- KE 2047: Delay, Ovarian maturation
+- KE 2049: Increase, sex ratio (F/M)
+- KE 2056: Increase,  delay in oviposition
+- KE 2057: Decrease,  hatching of egg
+- KE 2080: Impaired, blood testis barrier
+- KE 2082: Hypospadias, increased
+- KE 2092: Promotion, Ovarian Cancer
+- KE 2103: Decreased trophoblast invasion/migration
+- KE 2135: Prostate cancer
+- KE 2136: prostatic intraepithelial neoplasia
+- KE 2142: Depletion, Ectoplasmic specialization (ES)
+- KE 2147: Decreased, Viable Offspring
+- KE 2154: Uterine adenocarcinoma (endometrioid adenocarcinoma Type I)
+- KE 2155: Inhibition of Sulfotransferase E1 (SULT1E1)
+- KE 2205: Increased, essential element imbalance
+- KE 2206: Increased, histomorphological alteration of testis
+- KE 2212: Epididymal agenesis
+- KE 2213: Impaired, urethral tube closure
+- KE 2250: 17β-Hydroxysteroid dehydrogenase 2, inhibition
+- KE 2251: Estradiol availability, increased
+- KE 2293: Aromatase, induction
+- KE 2298: Decrease, intratesticular testosterone levels
+- KE 2305: Premature ovarian Insufficiency
+- KE 2306: Persistent vaginal cornification
+- KE 2355: Disrupted, Spermatogenesis and Sperm quality
+- KE 2365: Anogenital distance (AGD), increased
+- KE 2366: ovarian retardation
+- KE 2369: Granulosa cell damage
+- KE 2390: KE5: Altered circulating reproductive hormones
+- KE 2391: Reduced fertility / fecundity
+- KE 2393: Androgen receptor nuclear transcriptional activity in genital-tubercle tissues, reduced
+- KE 2399: Fibroblast growth factor 10, fibroblast growth factor receptor 2 isoform IIIb signaling in genital tissue, reduced
+- KE 2400: Preputial epithelial morphogenesis, disrupted
+- KE 2401: Male preputial separation, failed/delayed
+- KE 2402: Increased, estradiol (E2) production in ovaries
+- KE 2413: Increased, uterine weight
+- KE 2415: Precocious puberty
+- KE 2417: Increased, differentiation to ovaries
+- KE 2418: Increased, phenotypic female-biased sex ratio
+- KE 2455: Endometriosis
+- KE 2462: Yield loss in cereal crops
+- KE 2463: Early vaginal opening
+
+### Endocrine disruption (208)
+
+- KE 3: Reduction, 17beta-estradiol synthesis by ovarian granulosa cells
+- KE 25: Agonism, Androgen receptor
+- KE 26: Antagonism, Androgen receptor
+- KE 36: Inhibition, Aromatase
+- KE 103: Increase, Ecdysone receptor hyperactivation
+- KE 111: Agonism, Estrogen receptor
+- KE 112: Antagonism, Estrogen receptor
+- KE 122: Increase, Glucocorticoid receptor activation
+- KE 129: Reduction, Gonadotropins, circulating concentrations
+- KE 219: Reduction, Plasma 17beta-estradiol concentrations
+- KE 220: Increase, Plasma vitellogenin concentrations
+- KE 221: Reduction, Plasma vitellogenin concentrations
+- KE 252: Increase, Renal pathology due to VTG deposition
+- KE 266: Decrease, Steroidogenic acute regulatory protein (STAR)
+- KE 274: Reduction, Testosterone synthesis by ovarian theca cells
+- KE 277: Thyroid hormone synthesis, Decreased
+- KE 279: Thyroperoxidase, Inhibition
+- KE 280: Thyroxine (T4) in neuronal tissue, Decreased
+- KE 281: Thyroxine (T4) in serum, Decreased
+- KE 285: Reduction, Vitellogenin synthesis in liver
+- KE 286: Altered, Transcription of genes by the androgen receptor
+- KE 289: Decrease, Translocator protein (TSPO)
+- KE 307: Increase, Vitellogenin synthesis in liver
+- KE 309: Reduction, Vitellogenin accumulation into oocytes and oocyte growth/development
+- KE 408: reduction in ovarian granulosa cells, Aromatase (Cyp19a1)
+- KE 413: Reduction, Testosterone synthesis in Leydig cells
+- KE 414: Increase, Luteinizing hormone (LH)
+- KE 415: Hyperplasia, Leydig cell
+- KE 416: Increase proliferation, Leydig cell
+- KE 418: Increased, Vitellogenin synthesis
+- KE 419: Increased, renal vitellogenin deposition
+- KE 424: Inhibition, Na+/I- symporter (NIS)
+- KE 425: Decrease of Thyroidal iodide
+- KE 446: Reduction, fetal/adult testosterone
+- KE 447: Reduction, Cholesterol transport in mitochondria
+- KE 456: Suppression, Constitutive androstane receptor, NR1I3
+- KE 494: Glucocorticoid Receptor Agonist, Activation
+- KE 495: Repressed expression of steroidogenic enzymes
+- KE 496: Increased apoptosis, decreased fetal/adult Leydig Cells
+- KE 525: Apoptosis of adult Leydig cells, Decreased testosterone by adult Leydig cells
+- KE 529: Decreased, GnRH cfos activity
+- KE 530: Decreased, GnRH pulsatility/release
+- KE 531: Decreased, LH Surge
+- KE 540: Decreased testosterone by the fetal Leydig cells, Dysgensis of fetal Leydig cells
+- KE 541: Decreased testosterone by the fetal Leydig cells, Decreased COUP-TFII stem Leydig cells
+- KE 640: Decreased steroidogenesis, Proteomic alterations in the adult Leydig cell
+- KE 645: Decreased Cholesterol, Decreased Testosterone Production by Adult Leydig Cells
+- KE 647: Decreased, steroidogenic protein expression
+- KE 648: Decreased steroidogenesis, Increased Apoptosis of Adult Leydig Cells
+- KE 649: Decreased steroidogenesis, Alterations in the Leydig Cell Cytoskeleton
+- KE 650: Stimulation of adult Leydig cells via the Adrenal Corticosterone, Increased Glucocorticoid
+- KE 651: Glucocorticoid Receptor mediated alterations in steriodogenic enzymes, Decreased testosterone by adult Leydig cells
+- KE 652: Direct effects of Corticosterone on steroidogenesis, Decreased testosterone by adult Leydig cells
+- KE 653: Decreased testosterone by the fetal Leydig cells, Increased corticosterone
+- KE 654: Decreased testosterone by the fetal Leydig cells, Activation by other glucocorticoid receptor agonists
+- KE 655: Decreased testosterone by the fetal Leydig cells, Increased COUP-TFII in fetal Leydig cells
+- KE 656: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII)
+- KE 657: Decreased testosterone by the fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 658: Decreased testosterone by the fetal Leydig cells, Increased estradiol
+- KE 659: Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists
+- KE 660: decreased testosterone by fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 661: Decreased testosterone by the fetal Leydig cells, Alterations in the fetal testis proteome
+- KE 662: Decreased testosterone by the fetal Leydig cells, Hypermethylation in the fetal testis
+- KE 687: Reduced, Prostaglandin E2 concentration, hypothalamus
+- KE 689: Reduced, Gonadotropin releasing hormone, hypothalamus
+- KE 690: Reduced, Luteinizing hormone (LH), plasma
+- KE 691: Reduced, Maturation inducing steroid, plasma
+- KE 692: Reduced, Maturation inducing steroid receptor signalling, oocyte
+- KE 715: Activation, Constitutive androstane receptor
+- KE 739: Increase, Hypertrophy and proliferation (follicular cell)
+- KE 740: Increase, Hyperplasia (follicular cells)
+- KE 741: Increase, Adenomas/carcinomas (follicular cell)
+- KE 743: Decreased, Testosterone binding to androgen receptor (hypothalamus)
+- KE 744: Increase, Hyperplasia (Leydig cells)
+- KE 745: Increase, Leydig cell tumors
+- KE 747: Decreased, Prolactin
+- KE 748: Increased, Estrogen receptor (ER) activity
+- KE 749: Decreased, Progesterone from corpus luteum
+- KE 754: Increased, Luteinizing hormone (LH)
+- KE 771: Decrease, Serum thyroid hormone (T4/T3)
+- KE 791: Increased, Leutinizing hormone (LH)
+- KE 800: Decreased, Aromatase (Cyp19a1) mRNA
+- KE 848: Decreased, Binding of NE to NE receptors on GnRH neurons
+- KE 957: Binding, Transthyretin in serum
+- KE 958: Displacement, Serum thyroxine (T4) from transthyretin
+- KE 959: Increased, Free serum thyroxine (T4)
+- KE 960: Increased, Uptake of thyroxine into tissue
+- KE 961: Increased, Clearance of thyroxine from serum
+- KE 964: Inhibition of Aromatase Enzyme, Chemical exposure during critical window of estrous cycle between diestrus 2 and proestrus inhibits aromatase conversion of testosterone to estradiol
+- KE 968: Decreased, release of kisspeptin from anteroventral periventricular nucleus (AVPV) neurons
+- KE 969: Decreased GnRH Release, Decreased Kisspeptin stimulation of GnRH neurons
+- KE 970: Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs
+- KE 971: Ovulation of oocytes Reduced, Delayed, or Blocked, Decrease or delay in LH surge required for ovulation
+- KE 988: Decrease, Circulating ecdysis triggering hormone
+- KE 990: Increase, Incomplete ecdysis
+- KE 1002: Inhibition, Deiodinase 2
+- KE 1003: Decreased, Triiodothyronine (T3)
+- KE 1009: Inhibition, Deiodinase 1
+- KE 1023: Increased, Thyroid-stimulating hormone (TSH)
+- KE 1034: Increased, IGF-1 (mouse)
+- KE 1045: Decreased, Ovarian E2
+- KE 1046: Suppression, Estrogen receptor (ER) activity
+- KE 1047: Increased, secretion of GnRH from hypothalamus
+- KE 1049: Increased, secrection of FSH from anterior pituitary
+- KE 1050: Increased, secretion of LH from anterior pituitary
+- KE 1056: Decrease, E2 blood concentrations at hypothalamus
+- KE 1065: Activation, estrogen receptor alpha
+- KE 1071: Decreased, GnRH pulsatility/release in hypothalamus
+- KE 1072: Decreased, LH Surge from anterior pituitary
+- KE 1076: Increased, circulating estrogen levels
+- KE 1077: Increased, prolactin exposure
+- KE 1081: Increased, lactotroph hyperplasia and hypertrophy
+- KE 1082: Increased, adenomas (pituitary)
+- KE 1084: Increased, prolactin secretion
+- KE 1116: Decreased, Triiodothyronine (T3) in tissues
+- KE 1134: Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone
+- KE 1152: Inhibition, Iodotyrosine deiodinase (IYD)
+- KE 1153: Inhibition, Deiodinase 3
+- KE 1154: Increased, Triiodothyronine (T3) in tissues
+- KE 1158: Increased, Hepatic thyroid hormone uptake/transport
+- KE 1187: Increased, ER binding to DNA (classical pathway)
+- KE 1188: Increased, ER binding to T.F. to DNA (non-classical pathway)
+- KE 1205: Activation, Juvenile hormone receptor
+- KE 1222: SP (Substance P) release, Local increase of SP
+- KE 1265: Decrease, Fushi tarazu factor-1 gene expression
+- KE 1267: Decrease, Ecdysis motor program activity
+- KE 1334: Increase, cortisone
+- KE 1396: Increased, glucocorticoid receptor activity
+- KE 1433: Increased CGRP, neuronal release of CGRP
+- KE 1435: Increased neurokinin A (NKA) by neuronal cells
+- KE 1524: Increase, Premature molting
+- KE 1609: Inhibition, Cytochrome P450 enzyme (CYP17A1) activity
+- KE 1610: Reduction, dehydroepiandrosterone
+- KE 1611: Reduction, androstenedione
+- KE 1613: Decrease, dihydrotestosterone (DHT) levels
+- KE 1614: Decrease, androgen receptor activation
+- KE 1617: Inhibition, 5α-reductase
+- KE 1656: Antagonism, Thyroid Receptor
+- KE 1688: anogenital distance (AGD), decreased
+- KE 1690: Decrease, circulating testosterone levels
+- KE 1691: Antagonism,LH receptor
+- KE 1692: Reduction, Progesterone synthesis
+- KE 1693: Decreased, Progesterone levels
+- KE 1694: Reduction, progesterone uptake, decresed maturation
+- KE 1698: Increase, hypermethylation of the promotor region of gonadotropin releasing hormone receptor
+- KE 1699: Decrease, expression of gonadotropin releasing hormone receptor
+- KE 1710: Binding to estrogen receptor (ER)-α in immune cells
+- KE 1756: Decreased,  plasma 11-ketotestosterone level
+- KE 1789: Reduction, 17beta-estradiol synthesis by the undifferentiated gonad
+- KE 1796: 11β-hydroxylase inhibition
+- KE 1799: Inhibition of 11β-HSD
+- KE 1800: Granulosa cell proliferation of gonadotropin-independent follicles, Reduced
+- KE 1828: Increased, Thyroxine (T4) in serum
+- KE 1829: Altered, Thyroid hormone-dependent gene expression
+- KE 1830: Displacement, Serum thyroxine (T4) from carrier protein
+- KE 1831: Binding, Thyroid binding globulin in serum
+- KE 1835: Cortisol and 11β-(OH) testosterone decreased
+- KE 1836: Decreased plasma Cortisol level
+- KE 1972: Increased, Steroidogenic acute regulatory protein (StAR)
+- KE 1973: Increased, estrogens
+- KE 1985: Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV)
+- KE 1986: Decreased, Gonadotropins
+- KE 1987: Decreased, Androgen and Progestin
+- KE 1988: Decreased, Maturation Inducing Steroid Surge by Granulosa cells
+- KE 2029: protein-coupled estrogen receptor 1 (GPER) activation
+- KE 2046: Increase, Vitellogenin mRNA
+- KE 2058: Decrease, 20-hydroxyecdysone
+- KE 2092: Promotion, Ovarian Cancer
+- KE 2093: Brain thyroid hormone (T4/T3) decreased
+- KE 2104: Decreased, thyroid hormone binding to thyroid hormone receptor
+- KE 2126: Estrogen receptor alpha inactivation
+- KE 2134: Increase, Androgen receptor protein expression/abundance
+- KE 2137: Increase, Gonadotropins concentration in plasma
+- KE 2139: Reduction, the ratio of 17beta-estradiol/11-Keto Testosterone in plasma
+- KE 2141: Disruption, Estrogen receptor
+- KE 2155: Inhibition of Sulfotransferase E1 (SULT1E1)
+- KE 2214: Decreased, Insulin-like peptide 3 (INSL3)
+- KE 2216: Binding of antagonist to thyroid hormone receptor
+- KE 2217: Binding of antagonist to glucocorticoid hormone receptor
+- KE 2220: Antagonism, Glucocorticoid hormone receptor
+- KE 2233: Decreased, ERαβ heterodimers
+- KE 2250: 17β-Hydroxysteroid dehydrogenase 2, inhibition
+- KE 2251: Estradiol availability, increased
+- KE 2258: Inhibition, monocarboxylate transporter 8 (MCT8)
+- KE 2274: Androgen receptor activation, increased
+- KE 2277: Inhibition, aromatase activity in plasma
+- KE 2293: Aromatase, induction
+- KE 2294: Plasma estradiol, increased
+- KE 2298: Decrease, intratesticular testosterone levels
+- KE 2303: Increased plasma estradiol to progesterone ratio (estrogen dominance/unopposed estrogen)
+- KE 2331: Activation, Mineralocorticoid Receptor
+- KE 2365: Anogenital distance (AGD), increased
+- KE 2367: Steroidogenesis Dysregulation
+- KE 2370: Agonism binding, α1-Adrenoreceptor
+- KE 2371: Increased cortisol
+- KE 2373: Increase, Mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- KE 2374: Increase, Ecdysone receptor antagonism
+- KE 2375: Decrease, Mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- KE 2387: MIE-A: Direct ligand interaction with nuclear hormone receptors (ERα/ERβ, AR) or interference with steroidogenic enzymes (e.g., CYP19A1) → receptor activation/antagonism or enzyme inhibition.
+- KE 2389: KE1: Altered steroidogenesis (gene/protein level)
+- KE 2390: KE5: Altered circulating reproductive hormones
+- KE 2393: Androgen receptor nuclear transcriptional activity in genital-tubercle tissues, reduced
+- KE 2402: Increased, estradiol (E2) production in ovaries
+- KE 2409: Decrease, 11β-Hydroxysteroid dehydrogenase type 2 activity
+- KE 2444: Increase, Progesterone resistance
+- KE 2469: Decrease, 11β-Hydroxysteroid dehydrogenase type 1 reductase activity
+- KE 2472: Decrease, Glucocorticoid receptor transcriptional activity
+- KE 2475: Decrease, Circulating fibroblast growth factor 21 level
+
+### Gastrointestinal toxicity (39)
+
+- KE 49: Reduction, Ca and HCO3 transport to shell gland
+- KE 781: Increase, Regenerative cell proliferation (forestomach epithelial cells)
+- KE 782: Increase, Hyperplasia (forestomach epithelial cells)
+- KE 872: Increase, Site of Contact Nasal Tumors
+- KE 996: Decrease, Digestion of old cuticle
+- KE 1061: prolonged, elevation of serun CCK
+- KE 1062: Increased, Cellular proliferation / hyperplasia of acinar cells
+- KE 1063: Increased, Pancreatic acinar tumors
+- KE 1367: Inhibit, gastric ulcer formation
+- KE 1372: Increase, bicarbonate
+- KE 1373: Increase, mucous
+- KE 1374: Increase, mucosal blood flow
+- KE 1380: Activate, mucosal defense
+- KE 1385: Activated, gastric ulcer formation
+- KE 1404: Decreased, mucosal blood flow
+- KE 1405: Reduced, mucosal defense
+- KE 1406: Decreased, mucous
+- KE 1407: Decreased, bicarbonate
+- KE 1434: Irritation of nasal mucosa inducing sneeze reflex
+- KE 1651: Treatment-resistant gastric cancer
+- KE 1720: Trypsin inhibition
+- KE 1721: Increased intestinal monitor peptide level
+- KE 1722: Increased blood CCK level
+- KE 1723: Increased exocrine secretion from pancreatic acinar cells
+- KE 1724: Acinar cell proliferation
+- KE 1725: Pancreatic acinar cell tumors
+- KE 1931: Intestinal barrier, disruption
+- KE 1954: Gut microbiota, alteration
+- KE 2252: Human leukocyte antigen DQ2/8-gluten complexes, formation
+- KE 2255: Innate immune response, activation
+- KE 2256: Gluten-reactive B cells and transglutaminase 2-reactive B cells, activation
+- KE 2257: Celiac disease
+- KE 2260: Gluten-reactive CD4+ T cells, activation
+- KE 2275: Gluten reactive adaptive T-cells with antigen presenting cells, co-localization
+- KE 2421: Inhibition, Intestinal FXR
+- KE 2422: Ileal FGF15/FGF19 secretion, decreased
+- KE 2427: Bile acid composition in bile and intestine, altered
+- KE 2428: Gut derived PAMPs, increased
+- KE 2454: Increase, small intestine steatosis
+
+### Dermal toxicity (9)
+
+- KE 826: Activation, Keratinocytes
+- KE 827: sensitisation, skin
+- KE 941: Activation, EGFR
+- KE 1627: Inhibition of tyrosinase
+- KE 1629: Reduction in melanin level
+- KE 1630: Reduction of melanosome level
+- KE 1631: Reduction fo Pigmentation pattern
+- KE 1709: Psoriatic skin disease
+- KE 2055: Increase,  pigmentation
+
+### Sensory organ toxicity (ocular / oto / olfactory) (22)
+
+- KE 319: Loss, Cochlear function
+- KE 776: Increase, Cytotoxicity (corneal cells)
+- KE 777: Increase, Inflammation (corneal cells)
+- KE 778: Increase, Regenerative cell proliferation (corneal cells)
+- KE 868: Increase, Tissue Degeneration, Necrosis & Atrophy
+- KE 869: Increase, Respiratory or Squamous Metaplasia
+- KE 872: Increase, Site of Contact Nasal Tumors
+- KE 1008: Reduced, Hearing
+- KE 1640: Altered, Photoreceptor patterning
+- KE 1643: Altered, Visual function
+- KE 1850: dysgeusia
+- KE 1856: Imbalanced salty and sweet taste responses
+- KE 1870: Sustentacular cells, decrease
+- KE 1871: olfactory sensory neurons, decrease
+- KE 1872: Olfactory epithelium degeneration
+- KE 1873: impaired olfactory function (anosmia)
+- KE 1877: Altered, retinal layer structure
+- KE 1878: Decreased, Eye size
+- KE 1885: Inhibition of Plxna2
+- KE 1930: altered, inner ear development
+- KE 2083: Occurrence of Cataracts
+- KE 2317: Loss of olfactory function
+
+### Musculoskeletal toxicity (23)
+
+- KE 601: Overactivation, muscle contraction
+- KE 602: Increased, Ataxia, paralysis, or hyperactivity
+- KE 625: Increased, muscular waves in foot
+- KE 764: N/A, Ataxia, paralysis, or hyperactivity
+- KE 863: Increased, Catabolism of Muscle Protein
+- KE 993: Decrease, Abdominal muscle contraction
+- KE 1014: Induction, Somatic muscle paralysis
+- KE 1019: Induction, pharyngeal muscle paralysis
+- KE 1142: Increased, valve movement
+- KE 1151: Osteoporosis and vascular calcification, Bone deterioration
+- KE 1169: Anticoagulant rodenticide interferes with carboxylation of Gla proteins in bone, Impairment of post-translational modification (carboxylation) of osteocalcin
+- KE 1466: Notochord distortion or malformations
+- KE 1559: Facial cartilage structures are reduced in size and morphologically distorted
+- KE 1688: anogenital distance (AGD), decreased
+- KE 1761: Inhibition, Fin regeneration
+- KE 1825: Increase, Cell death
+- KE 1944: Synaptic dysfunction
+- KE 2041: Decrease, facial prominence outgrowth
+- KE 2042: Increase, Orofacial clefting
+- KE 2089: Altered Bone Cell Homeostasis
+- KE 2090: Increase, Bone Remodeling
+- KE 2091: Occurrence, Bone Loss
+- KE 2365: Anogenital distance (AGD), increased
+
+### Hematotoxicity (34)
+
+- KE 21: Altered regulation, Alpha hemoglobin
+- KE 54: Up Regulation, CD36
+- KE 118: Formation, Formation of hemoglobin adducts
+- KE 173: N/A, Methemoglobinemia, decreased hemoglobin, hematocrit, red blood cell number
+- KE 213: N/A, Parent compound is converted to the reactive metabolite and forms free radicals leading to oxidation of heme iron(II) in hemoglobin to iron(III)
+- KE 246: Increase, RBC congestion in liver
+- KE 250: Damaging, Red blood cells; hemolysis
+- KE 321: N/A, Cyanosis occurs
+- KE 369: Uroporphyria
+- KE 421: Increased, glomerular rupture and renal hemorrhaging
+- KE 478: Activation, NRF2
+- KE 846: Accumulation, Highly carboxylated porphyrins
+- KE 1122: Under carboxylated clotting factors will not assemble on cell surfaces to form clot, Failure of secondary hemostasis
+- KE 1130: Failure in vascular repair mechanisms, Unresolved blood loss (hemorrhage)
+- KE 1131: Failure in gamma-glutamyl carboxylation of  clotting factors II, VII, IX and X, Under carboxylation of clotting factors (e.g., des-gamma-carboxy prothrombin)
+- KE 1132: Blood loss and development of anemia, Impaired oxygen delivery and nutrient delivery to tissue, impaired carbon dioxide and waste product removal
+- KE 1133: Hemostasis, Depletion from blood of fully functional carboxylated clotting factors
+- KE 1134: Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone
+- KE 1254: Infant leukaemia
+- KE 1266: Decrease, Circulating crustacean cardioactive peptide
+- KE 1375: Increase, platelet aggregation
+- KE 1403: Reduced, platelet aggregation
+- KE 1661: Increased Homocysteine level
+- KE 1665: Increased, Plasma HCY level
+- KE 1845: Coagulation
+- KE 1846: Thrombosis and Disseminated Intravascular Coagulation
+- KE 1857: Platelet-neutrophil interactions, Increased
+- KE 1866: Fibrinolysis, decreased
+- KE 1900: increased platelet surface TLR9 expression
+- KE 1914: Platelet activation, Increased
+- KE 1916: Thromboinflammation, Increased
+- KE 1955: Acute Myeloid Leukemia
+- KE 2179: Impaired Platelet Aggregation
+- KE 2254: Gluten-reactive and transglutaminase 2 reactive B cell receptors, generation
+
+### Metabolic disruption (130)
+
+- KE 89: Synthesis, De Novo Fatty Acid (FA)
+- KE 115: Increase, Fatty acid influx
+- KE 116: Activation, FAS
+- KE 131: Down Regulation, Gulcose-6-phosphate dehydrogenase
+- KE 167: Activation, LXR
+- KE 179: Decrease, Fatty acid beta-oxidation
+- KE 216: Decreased, PCK1 expression (control point for glycolysis/gluconeogenesis pathway)
+- KE 227: Activation, PPARα
+- KE 228: peroxisome proliferator activated receptor promoter demethylation
+- KE 231: Decrease, Peroxisome proliferator-activated receptor alpha activity
+- KE 232: Decreased, PPAR-beta activation
+- KE 233: Decrease, Peroxisome proliferator-activated receptor gamma activity
+- KE 258: Activation, SCD-1
+- KE 264: Activation, SREBP-1c
+- KE 291: Accumulation, Triglyceride
+- KE 327: Accumulation, Fatty acid
+- KE 447: Reduction, Cholesterol transport in mitochondria
+- KE 451: Inhibition, Mitochondrial fatty acid beta-oxidation
+- KE 454: Increased, Triglyceride formation
+- KE 457: Activation, SREBF1
+- KE 458: Increased, De Novo FA synthesis
+- KE 462: Up Regulation, SCD-1
+- KE 463: Up Regulation, FAS
+- KE 465: Increased, Fatty acid influx
+- KE 466: Up Regulation, LDLR (low density lipoprotein receptor)
+- KE 467: Increased, LDL uptake
+- KE 468: Inhibition, PPAR alpha
+- KE 470: Up Regulation, Acetyl-CoA carboxylase-1 (ACC-1)
+- KE 477: Decreased, Ketogenesis
+- KE 483: Activation, LXR alpha
+- KE 573: Increase, Energetic demands and therefore metabolic stress
+- KE 578: Decreased, Glucose oxidase enzyme activity
+- KE 642: Decreased Cholesterol, Decreased De Novo Biosynthesis of Choleseterol
+- KE 643: Decreased Cholesterol, Decreased Uptake of Lipoproteins
+- KE 644: Decreased Cholesterol, Decreased Transport of Cholesterol to the Inner Mitochondrial Membrane
+- KE 645: Decreased Cholesterol, Decreased Testosterone Production by Adult Leydig Cells
+- KE 646: Decreased Cholesterol, Decreased sperm quantity and/or quality in the adult testis
+- KE 804: Inhibition, HMG-CoA reductase
+- KE 805: Decreased, mevalonate
+- KE 807: Decreased, cholesterol
+- KE 858: Decreased, PPARalpha transactivation of gene expression
+- KE 860: Decreased, Mitochondrial Fatty Acid Beta Oxidation
+- KE 861: Decreased, Ketogenesis (production of ketone bodies)
+- KE 862: Not Increased, Circulating Ketone Bodies
+- KE 878: Inhibition, SREBP1c
+- KE 879: Activation, MTTP
+- KE 880: Increased, ApoB100
+- KE 881: Increased, Triglyceride
+- KE 998: Binding of antagonist, PPAR alpha
+- KE 1000: stabilization, PPAR alpha co-repressor
+- KE 1028: Activation of specific nuclear receptors, PPAR-gamma activation
+- KE 1029: Increased, adipogenesis
+- KE 1036: Increased, liposarcoma
+- KE 1057: Increased, PPAR-alpha activation
+- KE 1060: Alteration, lipid metabolism
+- KE 1110: Increased, Energetic demands and therefore metabolic stress
+- KE 1143: Depletion, energy reserves
+- KE 1270: Inactivation of PPARγ
+- KE 1284: Up Regulation, SREBF2
+- KE 1285: Up Regulation, Unsaturated fatty acid
+- KE 1289: Perturbation of cholesterol
+- KE 1305: Increase, cytosolic fatty acid
+- KE 1312: Increase, Fatty acid beta-oxidation
+- KE 1421: Activated, LXR
+- KE 1422: Reduced, PPARalpha
+- KE 1424: Reduced, fatty acid beta oxidation
+- KE 1445: Increase, Lipid peroxidation
+- KE 1447: obesity
+- KE 1449: increased adipogenesis
+- KE 1454: chronic high fat diet
+- KE 1476: Decrease, Glycolysis
+- KE 1490: Inhibition, Fatty Acid Beta Oxidation
+- KE 1507: Activation of PPARγ
+- KE 1528: Fatty Acid Beta Oxidation, Decreased
+- KE 1772: Decrease, Triglyceride
+- KE 1824: Decrease, Fatty acid β-oxidation
+- KE 1834: Decrease, Acyl-CoA dehydrogenases
+- KE 1949: Decrease, GLUT4
+- KE 1951: Decrease, Glucose uptake
+- KE 1952: Abnormal, Glucose homeostasis
+- KE 1953: Gestational diabetes mellitus
+- KE 1995: Abnormal lipid metabolism
+- KE 2023: Inhibition of Ceramide Synthase
+- KE 2024: Reduced complex sphingolipids
+- KE 2033: Increased sphingolipid-1-phosphate
+- KE 2065: Inhibition, Fatty acid oxidation
+- KE 2070: Increase, Glycolysis
+- KE 2071: Decrease, Glucose pool
+- KE 2115: Altered, cholesterol metabolism
+- KE 2119: Increase, Insulin resistance
+- KE 2125: Increased fat mass
+- KE 2127: Increased adipocyte size
+- KE 2128: Increased adipocyte numbers
+- KE 2129: Metabolically unhealthy Obesity
+- KE 2130: increased lipid accumulation
+- KE 2144: Impaired insulin signaling
+- KE 2145: Metabolic syndrome
+- KE 2165: Activation of PPAR
+- KE 2199: Increased, Expression of LXR activated genes
+- KE 2214: Decreased, Insulin-like peptide 3 (INSL3)
+- KE 2218: Binding of (ant)agonist to liver X receptor
+- KE 2219: Binding of (ant)agonist to peroxisome proliferator–activated receptor alpha
+- KE 2221: Altered Liver X receptor activity
+- KE 2222: Altered peroxisome proliferator–activated receptor alpha activity
+- KE 2224: Dysregulation of transcriptional expression within PPAR signaling network
+- KE 2225: Disrupted Lipid Storage
+- KE 2226: Stressor binding PPAR isoforms
+- KE 2227: Disrupted PPAR isoform nuclear signaling
+- KE 2268: Decreased, insulin-induced gene 1 (INSIG1) protein activity
+- KE 2269: Increased, Sterol Regulatory Element Binding Protein 2 (SREBP2) protein expression
+- KE 2270: Increased, cholesterol synthesis enzymes
+- KE 2271: Increased, plasma low-density lipoprotein (LDL) cholesterol
+- KE 2276: Increased, protein expression of proprotein convertase subtilisin/kexin type 9 (PCSK9)
+- KE 2300: Disruption, Glucolipid metabolism
+- KE 2332: Increase, Lipid droplet
+- KE 2333: Increase, Fat mass
+- KE 2334: Increase, DGAT1
+- KE 2335: Increase, body mass index
+- KE 2336: Increase, SREBF1
+- KE 2337: Increase, perilipin-2
+- KE 2347: Increase, Lipid degradation
+- KE 2350: Decreased, Glycolysis
+- KE 2353: Disrupted, energy metabolism
+- KE 2403: Metabolic impairment
+- KE 2441: Increased , Fatty acid synthesis and transport
+- KE 2446: Increase, lipid accumulation
+- KE 2448: Brain insulin-degrading enzyme (IDE), inhibition
+- KE 2452: Inhibition to Microsomal Triglyceride Transfer Protein
+- KE 2453: reduced efflux of lipid
+- KE 2470: Decrease, Adiponectin receptor 2 signaling
+
+### Carcinogenicity / proliferative lesions (68)
+
+- KE 142: Hyperplasia, Hyperplasia
+- KE 334: Promotion, Hepatocelluar carcinoma
+- KE 347: Formation, Liver tumor
+- KE 376: Increased, Induced Mutations in Critical Genes
+- KE 378: Tumorigenesis, Hepatocellular carcinoma
+- KE 415: Hyperplasia, Leydig cell
+- KE 491: Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)
+- KE 529: Decreased, GnRH cfos activity
+- KE 713: Increase, Adenomas/carcinomas (renal tubular)
+- KE 719: Increase, hepatocellular adenomas and carcinomas
+- KE 735: Increase, Hyperplasia (terminal bronchiolar cells)
+- KE 736: Increase, Adenomas/carcinomas (bronchioloalveolar)
+- KE 740: Increase, Hyperplasia (follicular cells)
+- KE 741: Increase, Adenomas/carcinomas (follicular cell)
+- KE 744: Increase, Hyperplasia (Leydig cells)
+- KE 745: Increase, Leydig cell tumors
+- KE 767: Increase, Hyperplasia (renal tubular cells)
+- KE 772: Increase, Hyperplasia (glandular epithelial cells of endometrium)
+- KE 773: Increase, Endometrial adenocarcinomas
+- KE 774: Increase, Preneoplastic foci (hepatocytes)
+- KE 779: Increase, Papillomas/carcinomas (squamous cells)
+- KE 782: Increase, Hyperplasia (forestomach epithelial cells)
+- KE 784: Increase, Hyperplasia (tubular epithelial cells)
+- KE 796: Increase, Hyperplasia (urothelial)
+- KE 797: Increase, Adenomas/carcinomas (urothelial)
+- KE 854: Alterations, Cellular proliferation / hyperplasia
+- KE 856: Formation, Hepatocellular and Bile duct tumors
+- KE 872: Increase, Site of Contact Nasal Tumors
+- KE 885: Increase, Cancer
+- KE 1042: Proliferation/Clonal Expansion, smooth muscle
+- KE 1043: Hypertrophy/hyperplasia, smooth muscle
+- KE 1044: Promotion, mesovarian leiomyomas
+- KE 1051: Hyperplasia, ovarian stromal cells
+- KE 1052: Hyperplasia, ovarian epithelium
+- KE 1053: Promotion, ovarian adenomas
+- KE 1054: Promotion, ovarian granular cell tumors
+- KE 1062: Increased, Cellular proliferation / hyperplasia of acinar cells
+- KE 1063: Increased, Pancreatic acinar tumors
+- KE 1070: Increased, adenosquamous carcinomas of endometrium
+- KE 1078: Hyperplasia, Mammary gland
+- KE 1079: Increased, Adenomas/carcinomas (mammary)
+- KE 1080: Increased, latency period
+- KE 1081: Increased, lactotroph hyperplasia and hypertrophy
+- KE 1082: Increased, adenomas (pituitary)
+- KE 1085: Increased, hyperplasia (mammary gland)
+- KE 1090: Increased, mesotheliomas
+- KE 1171: Increase, Clonal Expansion of Altered Hepatic Foci
+- KE 1192: Increased, Ductal Hyperplasia
+- KE 1193: N/A, Breast Cancer
+- KE 1254: Infant leukaemia
+- KE 1376: Increase, angiogenesis
+- KE 1394: Induction, persistent proliferation/sustained proliferation
+- KE 1395: Liver Cancer
+- KE 1556: Increase, lung cancer
+- KE 1651: Treatment-resistant gastric cancer
+- KE 1670: Lung cancer
+- KE 1725: Pancreatic acinar cell tumors
+- KE 1763: Urothelial Tumor
+- KE 1839: Testicular Cancer
+- KE 1868: Hyperinflammation
+- KE 1955: Acute Myeloid Leukemia
+- KE 1971: Increased, tumor growth
+- KE 1974: Activation of Tumor Protein 53
+- KE 1982: metastatic breast cancer
+- KE 2092: Promotion, Ovarian Cancer
+- KE 2135: Prostate cancer
+- KE 2136: prostatic intraepithelial neoplasia
+- KE 2323: Over-expression of PD-L1 in cancer cells
+
+### Genotoxicity / mutagenicity (29)
+
+- KE 97: Alkylation, DNA
+- KE 155: Inadequate DNA repair
+- KE 185: Increase, Mutations
+- KE 336: Increase, Heritable mutations in offspring
+- KE 373: Formation, Pro-mutagenic DNA Adducts
+- KE 376: Increased, Induced Mutations in Critical Genes
+- KE 493: Increased, Insufficient repair or mis-repair of pro-mutagenic DNA adducts
+- KE 536: Altered, Chromosome number (polyploid) zygote
+- KE 664: Overwhelmed, Mitochondrial DNA repair mechanisms
+- KE 696: Increased, Chromosome misseggregation
+- KE 723: Altered, Chromosome number
+- KE 728: Increase, Aneuploid offspring
+- KE 752: Altered, Meiotic chromosome dynamics
+- KE 876: Increase, Mutations in Critical Genes
+- KE 1194: Increase, DNA damage
+- KE 1252: Binding to (interferes with) topoisomerase II enzyme
+- KE 1253: MLL chromosomal translocation
+- KE 1281: Increased, DNA Damage-Repair
+- KE 1461: Increase, DNA double-strand breaks
+- KE 1554: Increase Chromosomal Aberrations
+- KE 1634: Increase, Oxidative DNA damage
+- KE 1635: Increase, DNA strand breaks
+- KE 1636: Increase, Chromosomal aberrations
+- KE 1669: Increased, DNA damage and mutation
+- KE 1778: Decrease, Heritable DNA methylation (F3)
+- KE 1879: Bulky DNA adducts, increase
+- KE 1896: Genomic instability
+- KE 2006: Secondary genotoxicity
+- KE 2278: Increased LMNA Mutation
+
+### Developmental toxicity (94)
+
+- KE 110: Impairment, Endothelial network
+- KE 186: Altered, Neuroanatomy
+- KE 240: Feminisation or incomplete development, Primary and accessory male sex organs
+- KE 298: Insufficiency, Vascular
+- KE 309: Reduction, Vitellogenin accumulation into oocytes and oocyte growth/development
+- KE 317: Altered, Cardiovascular development/function
+- KE 336: Increase, Heritable mutations in offspring
+- KE 339: Altered, Larval development
+- KE 348: Malformation, Male reproductive tract
+- KE 364: Impaired development of, Reproductive organs
+- KE 382: Aberrant, Dendritic morphology
+- KE 446: Reduction, fetal/adult testosterone
+- KE 496: Increased apoptosis, decreased fetal/adult Leydig Cells
+- KE 540: Decreased testosterone by the fetal Leydig cells, Dysgensis of fetal Leydig cells
+- KE 541: Decreased testosterone by the fetal Leydig cells, Decreased COUP-TFII stem Leydig cells
+- KE 566: impaired, Larval development
+- KE 577: impaired, Development
+- KE 591: Increased, amputations
+- KE 653: Decreased testosterone by the fetal Leydig cells, Increased corticosterone
+- KE 654: Decreased testosterone by the fetal Leydig cells, Activation by other glucocorticoid receptor agonists
+- KE 655: Decreased testosterone by the fetal Leydig cells, Increased COUP-TFII in fetal Leydig cells
+- KE 657: Decreased testosterone by the fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 658: Decreased testosterone by the fetal Leydig cells, Increased estradiol
+- KE 659: Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists
+- KE 660: decreased testosterone by fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 661: Decreased testosterone by the fetal Leydig cells, Alterations in the fetal testis proteome
+- KE 662: Decreased testosterone by the fetal Leydig cells, Hypermethylation in the fetal testis
+- KE 728: Increase, Aneuploid offspring
+- KE 757: Hippocampal anatomy, Altered
+- KE 809: malformed, Male reproductive tract
+- KE 947: Increase, Early Life Stage Mortality
+- KE 1001: Increased, Developmental Defects
+- KE 1004: Reduced, Posterior swim bladder inflation
+- KE 1007: Reduced, Anterior swim bladder inflation
+- KE 1101: Altered, Amphibian metamorphosis
+- KE 1208: Increased, Male offspring
+- KE 1253: MLL chromosomal translocation
+- KE 1254: Infant leukaemia
+- KE 1295: Defect of Embryogenesis
+- KE 1466: Notochord distortion or malformations
+- KE 1479: Decrease, Leaf development
+- KE 1523: Decrease, Cuticular chitin content
+- KE 1524: Increase, Premature molting
+- KE 1557: Neural crest cell migration, reduced
+- KE 1561: Neural tube defects
+- KE 1615: Impaired inguinoscrotal testicular descent phase
+- KE 1616: Malformation, cryptorchidism - maldescended testis
+- KE 1667: Impaired,anterior-posterior axis development
+- KE 1680: Inhibition, TBX1
+- KE 1681: Disruption, Neural crest cell migration
+- KE 1683: Impairment, Fourth pharyngeal arch development
+- KE 1685: Anomalies, Congenital cardiac conotruncal
+- KE 1688: anogenital distance (AGD), decreased
+- KE 1786: Nipple retention (NR), increased
+- KE 1790: Increased, Differentiation to Testis
+- KE 1800: Granulosa cell proliferation of gonadotropin-independent follicles, Reduced
+- KE 1880: Decreased, ALDH1A (RALDH) enzyme activity
+- KE 1881: Decreased, all-trans retinoic acid (atRA) concentration
+- KE 1883: Decreased, size of the ovarian reserve
+- KE 1887: Inhibition of CYP26B1 activity
+- KE 1888: Increased all-trans retinoic acid concentration
+- KE 1889: Increased premature meiotic initiation in fetal male germ cells
+- KE 1890: Decrease (loss of) fetal male germ cells
+- KE 1930: altered, inner ear development
+- KE 1953: Gestational diabetes mellitus
+- KE 1978: Increase risk, microcephaly
+- KE 2005: Altered neurotransmission in development
+- KE 2025: Affected folate transporter
+- KE 2026: decreased folate uptake
+- KE 2027: Antagonism, Smoothened receptor
+- KE 2028: Decrease, GLI1/2 translocation to nucleus
+- KE 2040: Decrease, GLI1/2 target gene expression
+- KE 2042: Increase, Orofacial clefting
+- KE 2043: Decrease, Sonic Hedgehog second messenger production
+- KE 2044: Decrease, Smoothend relocation and activation
+- KE 2050: Increase, developmental abnormalities
+- KE 2057: Decrease,  hatching of egg
+- KE 2078: Loss of drebrin
+- KE 2082: Hypospadias, increased
+- KE 2090: Increase, Bone Remodeling
+- KE 2147: Decreased, Viable Offspring
+- KE 2201: Agonism, Retinoic acid receptor
+- KE 2211: Microcephaly
+- KE 2213: Impaired, urethral tube closure
+- KE 2232: Antagonism, Retinoic acid receptors
+- KE 2302: Increase, Malformations
+- KE 2365: Anogenital distance (AGD), increased
+- KE 2400: Preputial epithelial morphogenesis, disrupted
+- KE 2415: Precocious puberty
+- KE 2417: Increased, differentiation to ovaries
+- KE 2419: Decreased, Retinoic Acid Receptor Activation
+- KE 2420: Increased, Retinoic Acid Receptor Activation
+- KE 2461: Reduced, grain filling
+- KE 2463: Early vaginal opening
+
+### Acute toxicity / lethality (15)
+
+- KE 350: Increase, Mortality
+- KE 351: Increased Mortality
+- KE 445: Respiratory distress/arrest
+- KE 563: Death/Failure, Colony
+- KE 592: Reduced, survival
+- KE 636: Decreased, survival
+- KE 947: Increase, Early Life Stage Mortality
+- KE 1135: Reduced fitness or even mortality, Acidosis, hypovolemic shock and organ dysfunction
+- KE 1259: narcosis
+- KE 1535: Heart failure
+- KE 1748: Increase, the risk of acute respiratory failure
+- KE 1843: Multi Organ Failure involving Acute Respiratory Distress Syndrome
+- KE 1929: Increased incidence of cardiovascular morbidity and mortality in the general population
+- KE 1964: Sudden cardiac death
+- KE 2394: Diminished survival of naive B lymphocytes
+
+### Ecotoxicity / population-level effects (144)
+
+- KE 10: Acetylcholine accumulation in synapses
+- KE 49: Reduction, Ca and HCO3 transport to shell gland
+- KE 78: Reduction, Cumulative fecundity and spawning
+- KE 103: Increase, Ecdysone receptor hyperactivation
+- KE 106: Reduction, Eggshell thickness
+- KE 119: N/A, Gap
+- KE 220: Increase, Plasma vitellogenin concentrations
+- KE 221: Reduction, Plasma vitellogenin concentrations
+- KE 252: Increase, Renal pathology due to VTG deposition
+- KE 274: Reduction, Testosterone synthesis by ovarian theca cells
+- KE 285: Reduction, Vitellogenin synthesis in liver
+- KE 307: Increase, Vitellogenin synthesis in liver
+- KE 309: Reduction, Vitellogenin accumulation into oocytes and oocyte growth/development
+- KE 328: Decrease, Fecundity
+- KE 339: Altered, Larval development
+- KE 350: Increase, Mortality
+- KE 351: Increased Mortality
+- KE 360: Decrease, Population growth rate
+- KE 361: Decline, Population
+- KE 417: skewed, sex ratio
+- KE 418: Increased, Vitellogenin synthesis
+- KE 419: Increased, renal vitellogenin deposition
+- KE 442: Decreased, Population trajectory
+- KE 527: Decreased, Decreased fecundity
+- KE 560: Abnormal, Foraging activity and behavior
+- KE 561: Reduced, Food storage
+- KE 563: Death/Failure, Colony
+- KE 564: Abnormal, Roll change within caste
+- KE 565: Reduced, Brood care
+- KE 566: impaired, Larval development
+- KE 568: impaired, Hive thermoregulation
+- KE 572: Decrease, Number of worker bees
+- KE 580: Reduced, Antiseptic incorporated in food
+- KE 586: Reduced, swimming speed
+- KE 588: Increased, predation
+- KE 592: Reduced, survival
+- KE 623: Increase, predation
+- KE 636: Decreased, survival
+- KE 673: Reduced, Spawning behavior
+- KE 674: Reduced, Ability to attract spawning mates
+- KE 679: Decline, Population trajectory
+- KE 759: Increased, Kidney Failure
+- KE 765: Decreased, population 1
+- KE 800: Decreased, Aromatase (Cyp19a1) mRNA
+- KE 988: Decrease, Circulating ecdysis triggering hormone
+- KE 990: Increase, Incomplete ecdysis
+- KE 996: Decrease, Digestion of old cuticle
+- KE 997: Decreased, Population size
+- KE 1003: Decreased, Triiodothyronine (T3)
+- KE 1004: Reduced, Posterior swim bladder inflation
+- KE 1005: Reduced, Swimming performance
+- KE 1007: Reduced, Anterior swim bladder inflation
+- KE 1101: Altered, Amphibian metamorphosis
+- KE 1107: Weakened, Colony
+- KE 1108: Abnormal, Role change within caste
+- KE 1116: Decreased, Triiodothyronine (T3) in tissues
+- KE 1136: Impaired recruitment , Population trajectory
+- KE 1154: Increased, Triiodothyronine (T3) in tissues
+- KE 1155: Inhibition, Pendrin
+- KE 1158: Increased, Hepatic thyroid hormone uptake/transport
+- KE 1164: Increased, Population
+- KE 1205: Activation, Juvenile hormone receptor
+- KE 1208: Increased, Male offspring
+- KE 1210: Alteration, Food-web structures
+- KE 1255: induced spawning
+- KE 1256: increased mantel display
+- KE 1267: Decrease, Ecdysis motor program activity
+- KE 1386: CYP7B activity, inhibition
+- KE 1390: Sexual behavior, decreased
+- KE 1472: Decrease, ATP production
+- KE 1473: Decrease, Chlorophyll synthesis
+- KE 1474: Decrease, Light harvest capacity
+- KE 1475: Decrease, Photosynthesis
+- KE 1478: Decrease, Leaf cell mitosis
+- KE 1479: Decrease, Leaf development
+- KE 1522: Inhibition, Chitin synthase 1
+- KE 1523: Decrease, Cuticular chitin content
+- KE 1524: Increase, Premature molting
+- KE 1545: Decreased, mitochondrial oxidative phosphorylation
+- KE 1643: Altered, Visual function
+- KE 1696: Decrease of egg production and cummulative fecundity
+- KE 1761: Inhibition, Fin regeneration
+- KE 1768: Increase, Abnormal osmoregulation
+- KE 1781: Decrease, Fecundity (F3)
+- KE 1791: Increased, Male Biased Sex Ratio
+- KE 1806: Inhibition, Chitinase
+- KE 1807: Inhibition, Chitobiase
+- KE 1828: Increased, Thyroxine (T4) in serum
+- KE 1829: Altered, Thyroid hormone-dependent gene expression
+- KE 1830: Displacement, Serum thyroxine (T4) from carrier protein
+- KE 1861: Increase, D1 protein deactivation
+- KE 1862: Decrease, Photosystem II efficiency
+- KE 1865: Increase, Oxygen-evolving complex damage
+- KE 1877: Altered, retinal layer structure
+- KE 1878: Decreased, Eye size
+- KE 1884: Inhibition of Fyna
+- KE 1885: Inhibition of Plxna2
+- KE 1886: Overexpression of rasl11b
+- KE 1902: Repression of Gbx2 expression
+- KE 1903: foxi1 expression, increased
+- KE 1905: eya1 expression, inhibited
+- KE 1929: Increased incidence of cardiovascular morbidity and mortality in the general population
+- KE 1930: altered, inner ear development
+- KE 1965: Increase, Pollen abnormal
+- KE 1991: Impaired, Reproduction
+- KE 2046: Increase, Vitellogenin mRNA
+- KE 2049: Increase, sex ratio (F/M)
+- KE 2053: Increase, Defects in tanning of new cuticle
+- KE 2054: Increase,  impairment of cuticle sclerotization
+- KE 2056: Increase,  delay in oviposition
+- KE 2057: Decrease,  hatching of egg
+- KE 2058: Decrease, 20-hydroxyecdysone
+- KE 2059: Decrease, knickkopf gene
+- KE 2060: Decrease, Chitin laminar organization
+- KE 2061: Decrease, Prevent chitin degradation by chitinases
+- KE 2062: Weak, Procuticle protection
+- KE 2063: Decrease, New cuticle secretion
+- KE 2073: increase oxidation of the di-copper moiety of the hemocyanin active site
+- KE 2074: Decreased, oxygen binding capacity by hemocyanin
+- KE 2075: Cognitive, sensed as hypoxic/low oxygen environment
+- KE 2076: Increase, hemocyanin mRNA
+- KE 2121: decreased, Intellectual Quotient
+- KE 2122: increased, socio-economic burden
+- KE 2134: Increase, Androgen receptor protein expression/abundance
+- KE 2145: Metabolic syndrome
+- KE 2231: Locomotor function. Impaired
+- KE 2236: Decreased, Sodium uptake in gills
+- KE 2299: Altered, Redox Homeostasis
+- KE 2300: Disruption, Glucolipid metabolism
+- KE 2301: Abnormal, Behavior
+- KE 2302: Increase, Malformations
+- KE 2307: Binding of plastoquinone B (QB) within D1 protein of Photosystem II
+- KE 2373: Increase, Mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- KE 2374: Increase, Ecdysone receptor antagonism
+- KE 2375: Decrease, Mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- KE 2391: Reduced fertility / fecundity
+- KE 2417: Increased, differentiation to ovaries
+- KE 2418: Increased, phenotypic female-biased sex ratio
+- KE 2456: Photosystem II inhibition
+- KE 2457: Decreased, electron transport in photosystem II
+- KE 2459: Reduced carbon fixation in Calvin cycle
+- KE 2460: Reduced, biomass accumulation
+- KE 2462: Yield loss in cereal crops
+- KE 2473: Increase, Methionine adenosyltransferase 2A protein abundance
+
+### Cytotoxicity / cellular stress / proliferation (non-organ-specific mechanism) (225)
+
+- KE 40: Mitochondrial ATP production, decreased
+- KE 50: Increase, Ca++ (intracellular)
+- KE 51: Inhibition, Ca++ ATPase
+- KE 52: Decreased, Calcium influx
+- KE 55: Increase, Cell injury/death
+- KE 57: Proliferation, Cell proliferation in the absence of cytotoxicity
+- KE 105: Inhibition, Mitochondrial Electron Transport Chain Complexes
+- KE 130: Depletion, GSH
+- KE 169: Disruption, Membrane integrity
+- KE 177: Increase, Mitochondrial dysfunction
+- KE 178: Mitochondrial electron transport chain, disrupted
+- KE 191: Neuronal dysfunction
+- KE 209: Peptide Oxidation
+- KE 213: N/A, Parent compound is converted to the reactive metabolite and forms free radicals leading to oxidation of heme iron(II) in hemoglobin to iron(III)
+- KE 227: Activation, PPARα
+- KE 228: peroxisome proliferator activated receptor promoter demethylation
+- KE 231: Decrease, Peroxisome proliferator-activated receptor alpha activity
+- KE 232: Decreased, PPAR-beta activation
+- KE 233: Decrease, Peroxisome proliferator-activated receptor gamma activity
+- KE 244: Alkylation, Protein
+- KE 269: Induction, Sustained Cell Proliferation
+- KE 272: Activation/Proliferation, T-cells
+- KE 376: Increased, Induced Mutations in Critical Genes
+- KE 389: Increased, Intracellular Calcium overload
+- KE 416: Increase proliferation, Leydig cell
+- KE 447: Reduction, Cholesterol transport in mitochondria
+- KE 451: Inhibition, Mitochondrial fatty acid beta-oxidation
+- KE 468: Inhibition, PPAR alpha
+- KE 474: Down Regulation, HMGCS2
+- KE 478: Activation, NRF2
+- KE 491: Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)
+- KE 496: Increased apoptosis, decreased fetal/adult Leydig Cells
+- KE 525: Apoptosis of adult Leydig cells, Decreased testosterone by adult Leydig cells
+- KE 570: Accumulation, Damaged mitochondrial DNA
+- KE 579: Decreased, Hydrogen peroxide production
+- KE 644: Decreased Cholesterol, Decreased Transport of Cholesterol to the Inner Mitochondrial Membrane
+- KE 648: Decreased steroidogenesis, Increased Apoptosis of Adult Leydig Cells
+- KE 664: Overwhelmed, Mitochondrial DNA repair mechanisms
+- KE 694: Reduced, Meiotic prophase I/metaphase I transition, oocyte
+- KE 697: impaired, ion channels
+- KE 709: Increase, Cytotoxicity (renal tubular cell)
+- KE 710: Increase, Regenerative cell proliferation (tubular epithelial cells)
+- KE 716: Increase, cell proliferation (hepatocytes)
+- KE 718: Binding, Tubulin
+- KE 720: Disruption, Microtubule dynamics
+- KE 724: Inhibition, Pyruvate dehydrogenase kinase (PDK) enzyme
+- KE 733: Increase, Necrosis (terminal bronchiolar cells)
+- KE 734: Increase, Regenerative cell proliferation (terminal bronchiolar epithelial cells)
+- KE 739: Increase, Hypertrophy and proliferation (follicular cell)
+- KE 768: Increase, Cytotoxicity
+- KE 769: Increase, Oxidative metabolism
+- KE 770: Increase, Cytotoxicity (club cells)
+- KE 776: Increase, Cytotoxicity (corneal cells)
+- KE 778: Increase, Regenerative cell proliferation (corneal cells)
+- KE 780: Increase, Cytotoxicity (epithelial cells)
+- KE 781: Increase, Regenerative cell proliferation (forestomach epithelial cells)
+- KE 783: Increase, Cytotoxicity (tubular epithelial cells)
+- KE 786: Increase, Cytotoxicity (hepatocytes)
+- KE 787: Increase, Regenerative cell proliferation (hepatocytes)
+- KE 794: Increase, Cytotoxicity (urothelial cells)
+- KE 795: Increase, Regenerative cell proliferation (urothelial cells)
+- KE 818: Occurrence, Cytoplasmic vacuolization (Renal tubule)
+- KE 829: Damage, Lipid bilayer
+- KE 831: Disturbance, Lysosomal function
+- KE 833: Occurrence, Cytoplasmic vacuolization (hepatocyte)
+- KE 835: Occurrence, Ballooning degeneration (hepatocyte)
+- KE 836: Occurrence, Cytoplasmic vacuolization (Bile duct cell)
+- KE 837: Occurrence, Cytoplasmic vacuolization (kupffer cell)
+- KE 853: Changes/Inhibition, Cellular Homeostasis and Apoptosis
+- KE 854: Alterations, Cellular proliferation / hyperplasia
+- KE 858: Decreased, PPARalpha transactivation of gene expression
+- KE 860: Decreased, Mitochondrial Fatty Acid Beta Oxidation
+- KE 868: Increase, Tissue Degeneration, Necrosis & Atrophy
+- KE 870: Increase, Cell Proliferation
+- KE 887: Inhibition, NADH-ubiquinone oxidoreductase  (complex I)
+- KE 888: Binding of inhibitor, NADH-ubiquinone oxidoreductase (complex I)
+- KE 889: Proteostasis, impaired
+- KE 898: Disruption, Lysosome
+- KE 926: Oxidation, Glutathione (To be considered with MIE)
+- KE 932: KE4 : Uncoupling, eNOS
+- KE 935: KE2 : Decrease, GTPCH-1
+- KE 998: Binding of antagonist, PPAR alpha
+- KE 1028: Activation of specific nuclear receptors, PPAR-gamma activation
+- KE 1033: Increased, proliferation of mesenchymal cells
+- KE 1042: Proliferation/Clonal Expansion, smooth muscle
+- KE 1057: Increased, PPAR-alpha activation
+- KE 1062: Increased, Cellular proliferation / hyperplasia of acinar cells
+- KE 1066: Promotion, Sine oculis homeobox 1 positive progenitor cells in endometrium
+- KE 1086: persistent, cytotoxicity (pleura or peritoneum)
+- KE 1089: Increased, Cell Proliferation (mesothelium)
+- KE 1097: Occurrence, renal proximal tubular necrosis
+- KE 1115: Increase, Reactive oxygen species
+- KE 1138: Uncoupling of oxidative phosphorylation, Reduced ability to generate ATP
+- KE 1182: Increase, Cell Proliferation (Epithelial Cells)
+- KE 1183: Decreased, Apoptosis (Epithelial Cells)
+- KE 1189: Increased, Proliferation (Endothelial cells)
+- KE 1218: Opening of calcium channel, Calcium influx
+- KE 1238: Activation of oxidative stress pathway
+- KE 1243: Altered, Ca2+-calmodulin activated signal transduction
+- KE 1260: Direct mitochondrial inhibition
+- KE 1262: Apoptosis
+- KE 1263: Necrosis
+- KE 1279: Increase, Oxidative Stress / Activation, PMK-1 P38 MAPK
+- KE 1286: Down Regulation, GSS and GSTs gene
+- KE 1287: Glutathione synthesis
+- KE 1290: Glutathione homeostasis
+- KE 1339: Increase, intracellular calcium
+- KE 1365: Increase, Apoptosis
+- KE 1392: Increase, Oxidative Stress
+- KE 1394: Induction, persistent proliferation/sustained proliferation
+- KE 1417: NFE2/Nrf2 repression
+- KE 1445: Increase, Lipid peroxidation
+- KE 1446: Decrease, Coupling of oxidative phosphorylation
+- KE 1462: Thiol group of chemicals interact with sulfuhydryl groups of proteins to form thiol adducts
+- KE 1471: Increase, Uncoupling of photophosphorylation
+- KE 1472: Decrease, ATP production
+- KE 1477: Oxidative phosphorylation, decreased
+- KE 1481: Inhibition of mitochondrial DNA polymerase gamma (Pol gamma)
+- KE 1482: Depletion, mtDNA
+- KE 1487: Binding, Thiol/seleno-proteins involved in protection against oxidative stress
+- KE 1491: Increased, Oncotic Necrosis
+- KE 1498: Loss of alveolar capillary membrane integrity
+- KE 1500: Increased, fibroblast proliferation and myofibroblast differentiation
+- KE 1505: Increase, Cell cycle disruption
+- KE 1509: Protein Adduct Formation
+- KE 1511: Lipid Peroxidation
+- KE 1512: Unfolded Protein Response
+- KE 1513: General Apoptosis
+- KE 1536: Disruption, Intracellular calcium mobilization
+- KE 1538: Decreased protection against oxidative stress
+- KE 1539: Endocytotic lysosomal uptake
+- KE 1541: Mitochondrial Complex I inhibition
+- KE 1542: Inhibition, Mitochondrial complex III
+- KE 1543: Mitochondrial Complex IV inhibition
+- KE 1544: Mitochondrial Complex V inhibition
+- KE 1545: Decreased, mitochondrial oxidative phosphorylation
+- KE 1547: Mitochondrial Injury
+- KE 1548: Necrotic Tissue
+- KE 1555: Increase cell proliferation
+- KE 1575: Activation, Caspase 8 pathway
+- KE 1580: Binding of microtubule stabilizing agents (MSA) to microtubules
+- KE 1581: Disturbance in microtubule dynamic instability
+- KE 1585: Proteasomal dysfunction
+- KE 1594: Oxidation of membrane lipids
+- KE 1605: Accumulation of misfolded proteins
+- KE 1607: Increase, Necrosis
+- KE 1632: Increase in reactive oxygen and nitrogen species (RONS)
+- KE 1634: Increase, Oxidative DNA damage
+- KE 1653: Binding of inhibitor to mitochondrial complex III
+- KE 1654: Binding of inhibitor to mitochondrial complex IV
+- KE 1655: Binding of inhibitor to mitochondrial complex V
+- KE 1724: Acinar cell proliferation
+- KE 1762: Urothelial cell injury/death
+- KE 1767: Increase, Protein oxidation
+- KE 1770: Decrease, Mitochondrial membrane potential
+- KE 1771: Decrease, Adenosine triphosphate pool
+- KE 1774: Increase, Caspase transcription
+- KE 1775: Increase, Oocyte apoptosis
+- KE 1776: Increase, Ovarian somatic cell apoptosis
+- KE 1779: Increase, Caspase transcription (F3)
+- KE 1780: Increase, Oocyte apoptosis (F3)
+- KE 1783: Increase, Ovarian somatic cell apoptosis (F3)
+- KE 1785: Increase, Mitochondrial ATP synthase antagonism
+- KE 1800: Granulosa cell proliferation of gonadotropin-independent follicles, Reduced
+- KE 1809: Increase, Tissue/organ damage
+- KE 1812: Increase, Cytochrome c release
+- KE 1814: benzoquinone imine and acylglucuronide metabolites
+- KE 1815: Increase, Endoplasmic reticulum stress
+- KE 1816: Mitochondrial dysfunction EMPTY
+- KE 1817: Apoptotic cell death
+- KE 1821: Decrease, Cell proliferation
+- KE 1825: Increase, Cell death
+- KE 1840: Inhibition, cytochrome oxidase
+- KE 1864: Increase, Programmed cell death
+- KE 1868: Hyperinflammation
+- KE 1869: Diminished protective oxidative stress response
+- KE 1917: Altered gene expression, NRF2 dependent antioxidant pathway
+- KE 1922: Increased, Reactive metabolites production
+- KE 1923: Altered gene expression, P53 dependent apoptosis pathway
+- KE 1939: Viral infection and host-to-host transmission, proliferated
+- KE 1945: Dysfunctional Autophagy
+- KE 1967: Pyroptosis
+- KE 1994: Increase, Ferroptosis
+- KE 2012: Fibroblast proliferation and differentiation
+- KE 2017: Endoplasmic reticulum stress
+- KE 2030: Activation, PARP1
+- KE 2031: Releasing, Apoptosis-Inducing Factor (AIF)
+- KE 2038: Activation of calpain signalling
+- KE 2064: Increase, Cytosolic calcium
+- KE 2068: Increase, Endothelial Dysfunction
+- KE 2072: Increase, Mitochondrial swelling
+- KE 2081: Increased Modified Proteins
+- KE 2120: Superoxide generation, increased
+- KE 2123: decreased, Bcl-2 expression
+- KE 2124: increased, Bax expression
+- KE 2131: Conjugation, GSH
+- KE 2149: Increased intracelluar Iron accumulation
+- KE 2153: Expression of factors ruling proliferation, modified
+- KE 2188: Activation, caspases
+- KE 2194: Influenza A Virus (IAV) shedding and transmission
+- KE 2195: Increase, CNS Neural cell death
+- KE 2202: Altered expression of cell cycle genes
+- KE 2203: Decreased proliferation of cortical neural progenitor cells
+- KE 2219: Binding of (ant)agonist to peroxisome proliferator–activated receptor alpha
+- KE 2222: Altered peroxisome proliferator–activated receptor alpha activity
+- KE 2227: Disrupted PPAR isoform nuclear signaling
+- KE 2241: Ferroptosis related pathways activation
+- KE 2265: Oligodendrocyte death, increased
+- KE 2299: Altered, Redox Homeostasis
+- KE 2326: CTL cytotoxic activity disruption
+- KE 2327: Decrease, Cell growth
+- KE 2343: Cuproptosis, increased
+- KE 2346: Decrease, Proliferating Cell Nuclear Antigen
+- KE 2351: Increased, OXPHOS
+- KE 2354: Activation, Apoptosis signaling
+- KE 2362: Redox cycling of a chemical by mitochondria
+- KE 2363: Elevated mitochondrial ROS and dysfunction
+- KE 2385: Suppression of Keap1 cysteine oxidation
+- KE 2388: MIE-B: Photoactivation / photoproduct formation leading to ROS generation
+- KE 2395: Diminished proliferation of activated B lymphocytes
+- KE 2432: Increase, Cell cycle arrest
+- KE 2439: Increase, Telomere attrition
+- KE 2457: Decreased, electron transport in photosystem II
+- KE 2458: Reduced, assimilatory power
+- KE 2465: Increase, renal tubular epithelial cell injury
+
+### Fibrosis / tissue remodelling (42)
+
+- KE 68: Increase, Collagen accumulation
+- KE 344: Increase, Liver fibrosis
+- KE 570: Accumulation, Damaged mitochondrial DNA
+- KE 710: Increase, Regenerative cell proliferation (tubular epithelial cells)
+- KE 734: Increase, Regenerative cell proliferation (terminal bronchiolar epithelial cells)
+- KE 778: Increase, Regenerative cell proliferation (corneal cells)
+- KE 781: Increase, Regenerative cell proliferation (forestomach epithelial cells)
+- KE 787: Increase, Regenerative cell proliferation (hepatocytes)
+- KE 795: Increase, Regenerative cell proliferation (urothelial cells)
+- KE 840: Formation, Liver fibrosis
+- KE 1035: Increased, Firbrosarcoma
+- KE 1130: Failure in vascular repair mechanisms, Unresolved blood loss (hemorrhage)
+- KE 1195: modulation, Extracellular Matrix Composition
+- KE 1197: Activation, Fibroblasts
+- KE 1271: Increase, Transforming growth factor-beta signaling
+- KE 1275: Collagen Deposition
+- KE 1276: Lung fibrosis
+- KE 1283: Activation, TGF-beta pathway
+- KE 1456: Increase, Differentiation of fibroblasts
+- KE 1457: Epithelial Mesenchymal Transition
+- KE 1458: Pulmonary fibrosis
+- KE 1464: Reduction of collagen crosslinking
+- KE 1465: Weak collagen matrix
+- KE 1468: Activation, Latent Transforming Growth Factor Beta 1
+- KE 1469: Activation, Transforming Growth Factor beta pathway
+- KE 1500: Increased, fibroblast proliferation and myofibroblast differentiation
+- KE 1501: Increase, Extracellular matrix deposition
+- KE 1558: Collagen production, reduced
+- KE 1761: Inhibition, Fin regeneration
+- KE 1795: Latent Transforming growth Factor beta expression
+- KE 1906: Cystic Fibrosis Transmembrane Regulator Function, Decreased
+- KE 1920: Altered gene expression, TGF-β dependent fibrosis pathway
+- KE 1924: Increased，Cardiac fibrosis
+- KE 2012: Fibroblast proliferation and differentiation
+- KE 2109: Binding, extracellular matrix protein laminin
+- KE 2171: Activated BMP/TGF-beta pathway
+- KE 2312: Increased, nasal lesions
+- KE 2348: Inhibition, Liver regeneration
+- KE 2399: Fibroblast growth factor 10, fibroblast growth factor receptor 2 isoform IIIb signaling in genital tissue, reduced
+- KE 2404: Increase, kidney fibrosis
+- KE 2414: COL3A1 Signaling Pathway
+- KE 2475: Decrease, Circulating fibroblast growth factor 21 level
+
+### Systemic toxicity (growth / body weight / feeding) (11)
+
+- KE 253: N/A, Reproductive failure
+- KE 561: Reduced, Food storage
+- KE 574: Increased, Appetite and hunger
+- KE 587: Reduced, feeding 1
+- KE 864: Decreased, Body Weight
+- KE 1016: Inhibition, Feeding
+- KE 1467: Growth, reduction
+- KE 1521: Decrease, Growth
+- KE 1843: Multi Organ Failure involving Acute Respiratory Distress Syndrome
+- KE 2077: Increase, pulmonate breathing
+- KE 2460: Reduced, biomass accumulation
+
+### No toxicity type identified (161)
+
+- KE 17: Altered gene expression, AHR nuclear translocator (ARNT)-dependent pathway
+- KE 18: Activation, AhR
+- KE 46: Accumulation, Biological membranes
+- KE 79: Inhibition, Cyclooxygenase activity
+- KE 165: Activation, Long term AHR receptor driven direct and indirect gene expression changes
+- KE 193: Decreased, Nitric Oxide
+- KE 243: Reduction, Prostaglandin E2 concentration
+- KE 245: Activation, PXR/SXR
+- KE 294: N/A, Unknown
+- KE 310: Alteration, Wnt pathway
+- KE 571: Accelerated, Aging
+- KE 590: N/A, hypoxia
+- KE 671: Reduced, Prostaglandin F2alpha concentration, plasma
+- KE 693: Increased, cyclic adenosine monophosphate
+- KE 726: Increased, Induction of pyruvate dehydrogenase (PDH)
+- KE 766: Inhibition, 4-hydroxyphenyl-pyruvate dioxygenase (HPPD) enzyme
+- KE 775: Increased, Plasma tyrosine
+- KE 798: Inhibition, Prolyl hydroxylases
+- KE 799: Increased, HIF-1 heterodimer
+- KE 801: modulation, Unknown
+- KE 802: Increased, HIF-1 alpha transcription
+- KE 828: Inhibition, Phospholipase A
+- KE 845: Inhibition, UROD
+- KE 850: Induction, CYP1A2/CYP1A5
+- KE 867: Decrease, Intracellular pH
+- KE 933: KE6 : Depletion, Nitric Oxide
+- KE 944: dimerization, AHR/ARNT
+- KE 945: reduced dimerization, ARNT/HIF1-alpha
+- KE 1032: Increased, secretion of local growth factors
+- KE 1098: Increased, blood potassium concentration
+- KE 1103: Inhibition, Cyclooxygenase 1 activity
+- KE 1104: Decreased, Prostaglandin F2alpha concentration, plasma
+- KE 1114: Unknown, MIE
+- KE 1139: Increased, water retention in foot
+- KE 1156: Inhibition, Dual oxidase
+- KE 1174: Activation, NADPH Oxidase
+- KE 1176: Decreased, sodium conductance 2
+- KE 1191: Increased, Non-genomic signaling
+- KE 1196: Increased, Invasion
+- KE 1206: Induction, Doublesex1 gene
+- KE 1239: Altered, Gene Expression
+- KE 1240: Altered, Protein Production
+- KE 1241: Increased, Motility
+- KE 1242: Increased, Second Messenger Production
+- KE 1258: Decompartmentalization
+- KE 1264: Increase, Nuclear receptor E75b gene expression
+- KE 1269: Increase, COX-2 expression
+- KE 1280: Activation, HIF-1
+- KE 1282: Activation, JAK/STAT pathway
+- KE 1292: Activation, JNK
+- KE 1293: Activation, FOXO
+- KE 1294: Inhibition, Wnt pathway
+- KE 1299: Activation, AKT
+- KE 1300: Activation, mTORC1
+- KE 1310: Activation, PI3K
+- KE 1318: Decreased, extracellular sodium (Na+)
+- KE 1319: Decreased, extracellular chloride (Cl-)
+- KE 1321: Increased, intracellular sodium (Na+)
+- KE 1322: Increased, intracellular chloride (Cl-)
+- KE 1337: Activate, PLC (Phospholipase C)
+- KE 1338: Increase, inositol triphosphate
+- KE 1340: Activate, calmodulin
+- KE 1341: Increase, myosin light chain phosphorylation
+- KE 1354: Treat, carbamazepine
+- KE 1357: Increased, RDX dose
+- KE 1368: Inhibition, PTGS-1 (Prostaglandin-endoperoxide synthase 1)
+- KE 1369: Activation, PTGS-1 (Prostaglandin-endoperoxide synthase 1)
+- KE 1370: Activation, PTGS-2 (Prostaglandin-endoperoxide synthase 2)
+- KE 1371: Inhibition, PTGS-2 (Prostaglandin-endoperoxide synthase 2)
+- KE 1383: Activate, phospholipase
+- KE 1384: Increase, ammonium (NH4+)
+- KE 1391: Activation of Cyp2E1
+- KE 1402: Reduced, PTGS1 function
+- KE 1408: Reduced, PTGS2 function
+- KE 1416: Decreased, intracellular chloride
+- KE 1423: Reduced, HSD17B4 activity
+- KE 1426: Release of G Proteins
+- KE 1427: Opening of G protein gated inward rectifying K channels
+- KE 1439: Systemic acute phase response
+- KE 1448: activation of CCAAT/enhancer-binding protein alpha
+- KE 1463: Inhibition of lysyl oxidase
+- KE 1486: Binding of substrate, endocytic receptor
+- KE 1502: Histone deacetylase inhibition
+- KE 1503: Histone acetylation, increase
+- KE 1525: Increase, Sulfonylurea receptor binding
+- KE 1526: Increase, Opening of voltage-dependent calcium channel
+- KE 1530: Decrease, Calcium currents
+- KE 1550: Deposition of Ionizing Energy
+- KE 1560: Cell differentiation, altered
+- KE 1562: Decreased Na/K ATPase activity
+- KE 1584: Interaction of α-diketones with arginine residues
+- KE 1595: Oxidation/denatuation of membrane proteins
+- KE 1604: Inhibition of N-linked glycosylation
+- KE 1619: Increase, DNA methyltransferase inhibition
+- KE 1628: Reduction of L-Dopaquinone
+- KE 1647: GSK3beta inactivation
+- KE 1657: Inhibition of cystathionine beta-synthase
+- KE 1686: Deposition of Energy
+- KE 1697: Increase, DNA methyltransferase expression
+- KE 1754: Increase, porcupine-induced Wnt secretion and Wnt signaling activation
+- KE 1755: beta-catenin activation
+- KE 1769: Increase, Body fluid overload
+- KE 1773: Decrease, Global DNA methylation
+- KE 1793: Activator protein 1 activation
+- KE 1794: Pin-1 activation
+- KE 1904: six1b expression, increased
+- KE 1937: ADAM17 expression induction
+- KE 1979: Premature cell differentiation
+- KE 1980: Increased microRNA expression
+- KE 1981: Decreased SIRT1 expression
+- KE 2007: Non-coding RNA expression profile alteration
+- KE 2020: Decrease, sox9 expression
+- KE 2021: Increase, slincR expression
+- KE 2037: Inositol triphosphate receptor activation
+- KE 2045: Increase, Alcohol dehydrogenase
+- KE 2048: Increase, Body volume of female adults
+- KE 2051: Decrease, Tyrosine
+- KE 2066: Altered Signaling Pathways
+- KE 2079: Increased, glycolipid levels
+- KE 2110: Disrupted binding, laminin-beta1-integrin receptors with laminin
+- KE 2152: Epigenetic modification process
+- KE 2162: Activation, HIF1α
+- KE 2163: Activation Sema6A
+- KE 2164: Activation, Dll4-Notch pathway
+- KE 2166: Abnormal expression of NO
+- KE 2167: Activation of MMP-2 MMP-9
+- KE 2172: Activated Wnt/Frizzled pathway
+- KE 2173: Activated AKT/ERK/PI3K pathway
+- KE 2196: Decrease, elavl3
+- KE 2197: Decrease, sox10
+- KE 2198: Decrease, mbp
+- KE 2207: inhibition, EKR1/2 signaling pathway
+- KE 2237: Decreased, Plasma sodium concentrations
+- KE 2240: The NO synthase pathway activation
+- KE 2243: Succinate Accumulation
+- KE 2244: Altered Stress Response Signaling
+- KE 2245: Altered Cell Differentiation Signaling
+- KE 2263: Lysolecithin, increased
+- KE 2264: Lysolecithin cell membrane integration, increased
+- KE 2279: Structural changes in lamin A/C
+- KE 2284: Increased Intracellular cAMP Levels
+- KE 2287: Impaired Sodium-Calcium Exchange
+- KE 2288: Phosphodiesterase inhibition
+- KE 2309: Decreased DNA methylation of FAM50B/PTCHD3
+- KE 2310: Elevated gene expression of FAM50B/PTCHD3
+- KE 2311: Inhibition of PI3K-Akt pathway
+- KE 2329: Sine oculis homeobox 1 gene expression, increased
+- KE 2330: Sine oculis homeobox 1 protein expression, increased
+- KE 2339: Intracellular copper, increased
+- KE 2340: Oligomerisation of dihydrolipoamide acetyltransferase (DLAT), increased
+- KE 2341: Tricarboxylic acid (TCA) cycle, disrupted
+- KE 2342: Iron-sulfur cluster assembly, impaired
+- KE 2344: Upregulation, growth arrest and DNA-damage-inducible beta a
+- KE 2345: Activation, MAPK
+- KE 2349: Inhibition of  LDH activity
+- KE 2352: Increased, MMP
+- KE 2376: Inhibition, organic anion-transporting polypeptide 1C1 (OATP1C1)
+- KE 2430: Aryl hydrocarbon receptor（AhR）activation
+- KE 2431: Impact on sirtuins-related aging signaling pathway gene expression
+- KE 2466: Increase, Prostaglandin E2 concentration
+- KE 2467: Decreased, MMP
+
+## By organ system
+
+### Liver / hepatobiliary (141)
+
+- KE 8: Decreased, 3-hydroxyacyl-CoA dehydrogenase type-2 activity
+- KE 41: Inhibition, Bile Salt Export Pump (ABCB11)
+- KE 54: Up Regulation, CD36
+- KE 66: Activation, ChREBP
+- KE 77: Production, Critical Metabolites (CGA 330050 and CGA 265307)
+- KE 80: Up Regulation, CYP1A1
+- KE 89: Synthesis, De Novo Fatty Acid (FA)
+- KE 112: Antagonism, Estrogen receptor
+- KE 115: Increase, Fatty acid influx
+- KE 116: Activation, FAS
+- KE 130: Depletion, GSH
+- KE 139: N/A, Hepatotoxicity, Hepatopathy, including a constellation of observable effects
+- KE 140: Decreased, HSD17B10 expression
+- KE 142: Hyperplasia, Hyperplasia
+- KE 147: Inhibition, Inducible Nitric Oxide Synthase by Metabolite CGA 265307
+- KE 161: Increase, Liver and splenic hemosiderosis
+- KE 164: Induction, Liver “Dysfunctional” Changes by CGA 330050
+- KE 167: Activation, LXR
+- KE 214: Bile accumulation, Pathological condition
+- KE 227: Activation, PPARα
+- KE 228: peroxisome proliferator activated receptor promoter demethylation
+- KE 231: Decrease, Peroxisome proliferator-activated receptor alpha activity
+- KE 232: Decreased, PPAR-beta activation
+- KE 233: Decrease, Peroxisome proliferator-activated receptor gamma activity
+- KE 246: Increase, RBC congestion in liver
+- KE 258: Activation, SCD-1
+- KE 264: Activation, SREBP-1c
+- KE 265: Increase, Hepatic stellate cell activation
+- KE 269: Induction, Sustained Cell Proliferation
+- KE 270: Induction, Sustained Hepatotoxicity
+- KE 285: Reduction, Vitellogenin synthesis in liver
+- KE 288: Activation of specific nuclear receptors, Transcriptional change
+- KE 291: Accumulation, Triglyceride
+- KE 295: Induction, Upregulation of glucuronyltransferase activity
+- KE 307: Increase, Vitellogenin synthesis in liver
+- KE 327: Accumulation, Fatty acid
+- KE 334: Promotion, Hepatocelluar carcinoma
+- KE 344: Increase, Liver fibrosis
+- KE 345: N/A, Liver Steatosis
+- KE 347: Formation, Liver tumor
+- KE 357: Cholestasis, Pathology
+- KE 373: Formation, Pro-mutagenic DNA Adducts
+- KE 378: Tumorigenesis, Hepatocellular carcinoma
+- KE 409: Metabolism of AFB1, Production of Reactive Electrophiles
+- KE 450: Decrease, Very low-density lipoprotein export capacity
+- KE 451: Inhibition, Mitochondrial fatty acid beta-oxidation
+- KE 454: Increased, Triglyceride formation
+- KE 456: Suppression, Constitutive androstane receptor, NR1I3
+- KE 457: Activation, SREBF1
+- KE 458: Increased, De Novo FA synthesis
+- KE 459: Increase, Liver steatosis
+- KE 461: Suppression, HNF4alpha
+- KE 462: Up Regulation, SCD-1
+- KE 463: Up Regulation, FAS
+- KE 465: Increased, Fatty acid influx
+- KE 466: Up Regulation, LDLR (low density lipoprotein receptor)
+- KE 467: Increased, LDL uptake
+- KE 468: Inhibition, PPAR alpha
+- KE 471: Inhibition, FoxA2
+- KE 472: Down Regulation, CPT1A
+- KE 478: Activation, NRF2
+- KE 479: Activation, NR1H4
+- KE 480: Activation, SHP
+- KE 482: Decreased, DHB4/HSD17B4
+- KE 483: Activation, LXR alpha
+- KE 484: Activation, AKT2
+- KE 486: systemic inflammation leading to hepatic steatosis
+- KE 491: Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)
+- KE 493: Increased, Insufficient repair or mis-repair of pro-mutagenic DNA adducts
+- KE 716: Increase, cell proliferation (hepatocytes)
+- KE 719: Increase, hepatocellular adenomas and carcinomas
+- KE 774: Increase, Preneoplastic foci (hepatocytes)
+- KE 786: Increase, Cytotoxicity (hepatocytes)
+- KE 787: Increase, Regenerative cell proliferation (hepatocytes)
+- KE 833: Occurrence, Cytoplasmic vacuolization (hepatocyte)
+- KE 835: Occurrence, Ballooning degeneration (hepatocyte)
+- KE 836: Occurrence, Cytoplasmic vacuolization (Bile duct cell)
+- KE 837: Occurrence, Cytoplasmic vacuolization (kupffer cell)
+- KE 838: Induction, Microvesicular fat
+- KE 839: Formation, Mallory body
+- KE 840: Formation, Liver fibrosis
+- KE 844: Oxidation, Uroporphyrinogen
+- KE 853: Changes/Inhibition, Cellular Homeostasis and Apoptosis
+- KE 854: Alterations, Cellular proliferation / hyperplasia
+- KE 856: Formation, Hepatocellular and Bile duct tumors
+- KE 860: Decreased, Mitochondrial Fatty Acid Beta Oxidation
+- KE 878: Inhibition, SREBP1c
+- KE 879: Activation, MTTP
+- KE 881: Increased, Triglyceride
+- KE 901: Infiltration, Inflammatory cells
+- KE 902: Inflammation, Liver
+- KE 961: Increased, Clearance of thyroxine from serum
+- KE 1028: Activation of specific nuclear receptors, PPAR-gamma activation
+- KE 1057: Increased, PPAR-alpha activation
+- KE 1058: Decreased, bile flow
+- KE 1059: Increased, cholestasis
+- KE 1134: Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone
+- KE 1157: Activation, Hepatic nuclear receptor(s)
+- KE 1158: Increased, Hepatic thyroid hormone uptake/transport
+- KE 1170: Increase, Phenotypic enzyme activity
+- KE 1171: Increase, Clonal Expansion of Altered Hepatic Foci
+- KE 1214: Altered gene expression specific to CAR activation, Hepatocytes
+- KE 1284: Up Regulation, SREBF2
+- KE 1285: Up Regulation, Unsaturated fatty acid
+- KE 1286: Down Regulation, GSS and GSTs gene
+- KE 1287: Glutathione synthesis
+- KE 1288: Activation, 3-hydroxy-3-methylglutaryl-CoA reductase gene
+- KE 1289: Perturbation of cholesterol
+- KE 1290: Glutathione homeostasis
+- KE 1291: Hepatotoxicity
+- KE 1393: Hepatocytotoxicity
+- KE 1395: Liver Cancer
+- KE 1489: Increase, Steatohepatitis
+- KE 1549: Liver Injury
+- KE 1576: Activation, Tissue resident cells (Kuppfer cells)
+- KE 1606: Activation, Stellate cell
+- KE 1820: Immune mediated hepatitis
+- KE 2019: Non-alcoholic fatty liver disease
+- KE 2034: liver dysfunction
+- KE 2118: Succinate dehydrogenase, inhibited
+- KE 2131: Conjugation, GSH
+- KE 2218: Binding of (ant)agonist to liver X receptor
+- KE 2221: Altered Liver X receptor activity
+- KE 2224: Dysregulation of transcriptional expression within PPAR signaling network
+- KE 2225: Disrupted Lipid Storage
+- KE 2226: Stressor binding PPAR isoforms
+- KE 2227: Disrupted PPAR isoform nuclear signaling
+- KE 2348: Inhibition, Liver regeneration
+- KE 2414: COL3A1 Signaling Pathway
+- KE 2423: Hepatic SHP, decreased
+- KE 2424: Hepatic CYP7A1, increased
+- KE 2425: Intrahepatic bile acid burden, increased
+- KE 2426: Hepatic BSEP (ABCB11), decreased
+- KE 2427: Bile acid composition in bile and intestine, altered
+- KE 2454: Increase, small intestine steatosis
+- KE 2469: Decrease, 11β-Hydroxysteroid dehydrogenase type 1 reductase activity
+- KE 2470: Decrease, Adiponectin receptor 2 signaling
+- KE 2471: Agonism, Leptin receptor
+- KE 2472: Decrease, Glucocorticoid receptor transcriptional activity
+- KE 2473: Increase, Methionine adenosyltransferase 2A protein abundance
+- KE 2474: Decrease, Period circadian regulator 1 expression
+
+### Nervous system (263)
+
+- KE 9: Activation, 5HT2c
+- KE 10: Acetylcholine accumulation in synapses
+- KE 12: Acetylcholinesterase (AchE) Inhibition
+- KE 39: Increased Cholinergic Signaling
+- KE 52: Decreased, Calcium influx
+- KE 64: Reduction, Ionotropic GABA receptor chloride channel conductance
+- KE 103: Increase, Ecdysone receptor hyperactivation
+- KE 147: Inhibition, Inducible Nitric Oxide Synthase by Metabolite CGA 265307
+- KE 166: Decreased, Long-term potentiation (LTP)
+- KE 186: Altered, Neuroanatomy
+- KE 188: Neuroinflammation
+- KE 191: Neuronal dysfunction
+- KE 192: Altered, Neurophysiology
+- KE 195: Inhibition, NMDARs
+- KE 201: Binding of antagonist, NMDA receptors
+- KE 272: Activation/Proliferation, T-cells
+- KE 280: Thyroxine (T4) in neuronal tissue, Decreased
+- KE 341: Impairment, Learning and memory
+- KE 352: N/A, Neurodegeneration
+- KE 363: Altered, Reproductive behaviour
+- KE 381: Reduced levels of BDNF
+- KE 382: Aberrant, Dendritic morphology
+- KE 383: Reduced, Presynaptic release of glutamate
+- KE 385: Decrease of synaptogenesis
+- KE 386: Decrease of neuronal network function
+- KE 388: Overactivation, NMDARs
+- KE 402: Cognitive function, decreased
+- KE 526: Inhibition, Inhibition of Dopamine-beta-hydroxylase
+- KE 528: Decreased, Synthesis of NE
+- KE 530: Decreased, GnRH pulsatility/release
+- KE 559: Activation, Nicotinic acetylcholine receptor
+- KE 560: Abnormal, Foraging activity and behavior
+- KE 561: Reduced, Food storage
+- KE 565: Reduced, Brood care
+- KE 568: impaired, Hive thermoregulation
+- KE 584: Inhibition, sodium channel
+- KE 585: Decreased, Sodium conductance 1
+- KE 586: Reduced, swimming speed
+- KE 587: Reduced, feeding 1
+- KE 588: Increased, predation
+- KE 593: Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel
+- KE 598: modulation, sodium channel
+- KE 599: prolonged, Depolarization of neuronal membrane
+- KE 600: Overactivation, Neuronotransmitter release
+- KE 602: Increased, Ataxia, paralysis, or hyperactivity
+- KE 613: Occurrence, Epileptic seizure
+- KE 616: Occurrence, A paroxysmal depolarizing shift
+- KE 618: Decreased, Neuronal network function in adult brain
+- KE 619: Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT)
+- KE 622: Increased, locomotion
+- KE 623: Increase, predation
+- KE 624: Increased, foot detachment
+- KE 626: Increased, serotonin (5-HT)
+- KE 627: Decreased, anxiety
+- KE 629: Decreased, sheltering
+- KE 633: Decrease, histaminergic neuron excitation
+- KE 634: N/A, sedation
+- KE 635: Decreased, locomotion
+- KE 637: impaired, Learning and memory
+- KE 638: Antagonism, Histamine Receptor (H2)
+- KE 663: Desensitization, Nicotinic acetylcholine receptor
+- KE 667: Binding at picrotoxin site, iGABAR chloride channel
+- KE 669: Reduction, Neuronal synaptic inhibition
+- KE 673: Reduced, Spawning behavior
+- KE 674: Reduced, Ability to attract spawning mates
+- KE 682: Generation, Amplified excitatory postsynaptic potential (EPSP)
+- KE 687: Reduced, Prostaglandin E2 concentration, hypothalamus
+- KE 689: Reduced, Gonadotropin releasing hormone, hypothalamus
+- KE 697: impaired, ion channels
+- KE 698: Altered, Action Potential
+- KE 743: Decreased, Testosterone binding to androgen receptor (hypothalamus)
+- KE 746: Increase, Dopaminergic activity
+- KE 756: Hippocampal gene expression, Altered
+- KE 757: Hippocampal anatomy, Altered
+- KE 758: Hippocampal Physiology, Altered
+- KE 760: Activation, Glutamate-gated chloride channel
+- KE 761: Increased, Chloride conductance
+- KE 762: Activation, ionotropic GABA Receptor chloride channel
+- KE 763: hyperpolarisation, neuron
+- KE 764: N/A, Ataxia, paralysis, or hyperactivity
+- KE 848: Decreased, Binding of NE to NE receptors on GnRH neurons
+- KE 849: Inhibition, Antgonism of NE receptor
+- KE 851: Decrease of GABAergic interneurons
+- KE 875: Binding of agonist, Ionotropic glutamate receptors
+- KE 890: Degeneration of dopaminergic neurons of the nigrostriatal pathway
+- KE 896: Parkinsonian motor deficits
+- KE 968: Decreased, release of kisspeptin from anteroventral periventricular nucleus (AVPV) neurons
+- KE 969: Decreased GnRH Release, Decreased Kisspeptin stimulation of GnRH neurons
+- KE 1005: Reduced, Swimming performance
+- KE 1012: Increased, Inhibitory postsynaptic potential
+- KE 1014: Induction, Somatic muscle paralysis
+- KE 1015: Increased, Neuronal synaptic inhibition
+- KE 1016: Inhibition, Feeding
+- KE 1018: Activation, Glutamate-gated chloride channels
+- KE 1019: Induction, pharyngeal muscle paralysis
+- KE 1038: Activation, beta-2 adrenergic receptor
+- KE 1039: Increased activity, beta-2 adrenergic receptor
+- KE 1046: Suppression, Estrogen receptor (ER) activity
+- KE 1047: Increased, secretion of GnRH from hypothalamus
+- KE 1056: Decrease, E2 blood concentrations at hypothalamus
+- KE 1071: Decreased, GnRH pulsatility/release in hypothalamus
+- KE 1083: Decreased, Dopaminergic activity
+- KE 1177: Decreased, Ionotropic GABA receptor chloride channel conductance
+- KE 1179: Decreased, GABA release
+- KE 1215: TRPA1 activation, TRPA1 Receptor
+- KE 1218: Opening of calcium channel, Calcium influx
+- KE 1220: Trigeminal nerve activation
+- KE 1222: SP (Substance P) release, Local increase of SP
+- KE 1223: Trigeminal and/or vagal nerve excitation causes Airway Hyper-responsiveness,Cough, Dyspnea
+- KE 1259: narcosis
+- KE 1267: Decrease, Ecdysis motor program activity
+- KE 1316: Inhibit, serotonin transporter activity
+- KE 1317: Decreased, serotonin transporter activity
+- KE 1320: Increased, extracellular serotonin
+- KE 1323: Decreased, intracellular serotonin
+- KE 1324: Decreased, packaged serotonin
+- KE 1325: Decreased, synaptic release
+- KE 1326: Increased, 5-HT3 (5-hydroxytryptamine)
+- KE 1328: Inactivated, 5-HTR (serotonin receptors)
+- KE 1329: Brain-derived neurotrophic factor (BDNF) gene expression, reduced
+- KE 1330: Decreased, neuroplasticity
+- KE 1336: Activation, 5-HT2A (Serotonin 2A)
+- KE 1339: Increase, intracellular calcium
+- KE 1344: Increased, seizure
+- KE 1345: Increased, agitation
+- KE 1346: Increased, depression
+- KE 1347: Decreased, extracellular serotonin
+- KE 1348: Increase, seizure
+- KE 1349: Activated, presynaptic neuron 1
+- KE 1350: Increased, glutamate
+- KE 1351: Activated, NMDA receptor
+- KE 1352: Activated, voltage-gated sodium channel
+- KE 1353: Binding to voltage-gated sodium channel
+- KE 1355: Activated, membrane depolarization
+- KE 1356: Inactive, membrane depolarization
+- KE 1358: Repress, GABA-A receptor
+- KE 1359: Activate, GABA-A receptor
+- KE 1360: Activate, presynaptic neuron 2
+- KE 1361: Increase, GABA
+- KE 1362: Increased, hippocampal hyperdepolarization
+- KE 1363: Increased, epilepsy
+- KE 1387: 7α-hydroxypregnenolone synthesis in the brain, decreased
+- KE 1388: Dopamine release in the brain, decreased
+- KE 1389: Locomotor activity, decreased
+- KE 1390: Sexual behavior, decreased
+- KE 1397: Increased, serotonin transporter activity
+- KE 1398: Increased, intracellular serotonin
+- KE 1399: Increased, packaged serotonin
+- KE 1400: Increased, synaptic release
+- KE 1401: Decreased, 5-HT3
+- KE 1413: Reduced, presynaptic neuron 2 activity
+- KE 1414: Decreased, GABA
+- KE 1415: Reduced, GABA-A receptor activation
+- KE 1425: Mu Opioid Receptor Agonism
+- KE 1428: Analgesia
+- KE 1429: Inhibition of N-type Ca ion channels
+- KE 1430: Inhibition of neurotransmitter vesicle release
+- KE 1431: Serotonin 1A Receptor Agonism
+- KE 1432: Anti-depressant Activity
+- KE 1433: Increased CGRP, neuronal release of CGRP
+- KE 1435: Increased neurokinin A (NKA) by neuronal cells
+- KE 1450: decreased dopamine
+- KE 1451: decreased reward
+- KE 1452: decreased DNA methylation of tyrosine hydroxylase
+- KE 1453: decreased methylation of dopamine transporter promoter
+- KE 1487: Binding, Thiol/seleno-proteins involved in protection against oxidative stress
+- KE 1488: Glutamate dyshomeostasis
+- KE 1508: CYP2E1 Activation
+- KE 1509: Protein Adduct Formation
+- KE 1514: Neurodegeneration
+- KE 1527: Increase, Cell membrane depolarization
+- KE 1538: Decreased protection against oxidative stress
+- KE 1557: Neural crest cell migration, reduced
+- KE 1561: Neural tube defects
+- KE 1582: Impaired axonial transport
+- KE 1583: Sensory axonal peripheral neuropathy
+- KE 1602: Increased Muscarinic Acetylcholine Receptors
+- KE 1623: Occurrence, Focal Seizure
+- KE 1681: Disruption, Neural crest cell migration
+- KE 1705: Impaired coordination and movement
+- KE 1788: Status epilepticus
+- KE 1841: Encephalitis
+- KE 1849: Impaired gustatory nerve
+- KE 1853: Hyperactivation of ACE/Ang-II/AT1R axis
+- KE 1867: Bradykinin system, hyperactivated
+- KE 1871: olfactory sensory neurons, decrease
+- KE 1874: blood brain barrier disruption
+- KE 1875: Cerebrovascular disease (stroke)
+- KE 1884: Inhibition of Fyna
+- KE 1906: Cystic Fibrosis Transmembrane Regulator Function, Decreased
+- KE 1941: Memory Loss
+- KE 1942: Accumulation, Cytosolic toxic Tau oligomers
+- KE 1943: Hyperphosphorylation of Tau
+- KE 1944: Synaptic dysfunction
+- KE 1961: Prolongation of Action Potential Duration
+- KE 1977: Disruption of sodium channel gating kinetics
+- KE 1978: Increase risk, microcephaly
+- KE 1983: Disruption, action potential generation
+- KE 1985: Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV)
+- KE 1998: Activation, Microglia
+- KE 2005: Altered neurotransmission in development
+- KE 2036: Activation of metabotropic glutamate receptor
+- KE 2039: Inhibition GABAA receptor
+- KE 2052: Decrease, dopa decarboxylase
+- KE 2075: Cognitive, sensed as hypoxic/low oxygen environment
+- KE 2077: Increase, pulmonate breathing
+- KE 2078: Loss of drebrin
+- KE 2093: Brain thyroid hormone (T4/T3) decreased
+- KE 2094: Abnormal, neuroblast migration
+- KE 2095: Periventricular heterotopia formation
+- KE 2098: Increase, Abnormal Neural Remodeling
+- KE 2105: Decreased, myelin basic protein expression in oligodendrocytes
+- KE 2106: Impaired, oligodendrocyte maturation
+- KE 2107: Hypomyelination
+- KE 2108: Altered, white brain matter
+- KE 2111: Decreased, neural progenitor cell adhesion to laminin
+- KE 2112: Disturbed, radial glia cell alignment and migration
+- KE 2113: Decreased, radial glia cell density
+- KE 2114: Disturbed, cortical architecture
+- KE 2116: Decreased, oligodendrocyte differentiation
+- KE 2121: decreased, Intellectual Quotient
+- KE 2137: Increase, Gonadotropins concentration in plasma
+- KE 2146: Activation of mitogen-activated protein kinase kinase, extracellular signal-regulated kinase 1/2
+- KE 2148: Increased LCN2/iron complex  binds to SLC22A17 receptor in neuron
+- KE 2150: Neurological disorder
+- KE 2151: Disruption, neurotransmitter release
+- KE 2186: Ryanodine receptor activation
+- KE 2187: Opening, voltage-gated calcium channels
+- KE 2195: Increase, CNS Neural cell death
+- KE 2200: decline, neural progenitor cells
+- KE 2203: Decreased proliferation of cortical neural progenitor cells
+- KE 2204: Altered brain morphology
+- KE 2208: Aberrant, synaptic formation and plasticity
+- KE 2209: autism-like behavior
+- KE 2210: Reduced cortical thickness
+- KE 2211: Microcephaly
+- KE 2223: Reduced number of oligodendrocytes
+- KE 2228: Cerebellar gene expression. Altered
+- KE 2229: Cerebellar neuronal differentiation. Decreased
+- KE 2230: Cerebellar hypoplasia
+- KE 2231: Locomotor function. Impaired
+- KE 2242: Abnormality, dendritic spine morphology
+- KE 2262: Neuropathy target esterase, inhibited
+- KE 2265: Oligodendrocyte death, increased
+- KE 2266: Demyelination, increased
+- KE 2267: Delayed neuropathy, increased
+- KE 2282: Cardiac ion channels blockade
+- KE 2289: Hyperphosphorylation of ryanodine receptor (RyR2)
+- KE 2301: Abnormal, Behavior
+- KE 2308: Increased, stimulation of brain serotonin 5-HT1a, 5-HT2c receptors
+- KE 2370: Agonism binding, α1-Adrenoreceptor
+- KE 2371: Increased cortisol
+- KE 2377: Decrease, neural network maturation
+- KE 2378: Impaired axonal insulation
+- KE 2379: Disruption of the regulatory function of dopamine signaling components.
+- KE 2380: Increase, transcription of the dopamine transporter (SLC6A3) gene
+- KE 2381: Increase, transcription of the dopamine receptor (drd) gene.
+- KE 2382: Increase, nerve spasm
+- KE 2416: human amyotrophic lateral sclerosis (ALS)
+- KE 2448: Brain insulin-degrading enzyme (IDE), inhibition
+- KE 2449: Brain amyloid-beta (Aβ) accumulation, increased
+- KE 2450: Cognitive Decline
+- KE 2451: Increase, TDP-43 aggregation
+
+### Immune system (119)
+
+- KE 87: Release, Cytokine
+- KE 145: Induction, IKB inhibitory protein
+- KE 149: Increase, Inflammation
+- KE 152: Suppression, Inflammatory cytokines
+- KE 161: Increase, Liver and splenic hemosiderosis
+- KE 168: Decreased, Lymphocytes
+- KE 188: Neuroinflammation
+- KE 202: Inhibition, Nuclear factor kappa B (NF-kB)
+- KE 272: Activation/Proliferation, T-cells
+- KE 313: Increase, Allergic Respiratory Hypersensitivity Response
+- KE 323: Increased, Disease susceptibility
+- KE 376: Increased, Induced Mutations in Critical Genes
+- KE 396: Covalent Binding, Protein
+- KE 398: Activation, Dendritic Cells
+- KE 403: Suppression, Immune system
+- KE 486: systemic inflammation leading to hepatic steatosis
+- KE 576: Increased, Viral susceptibility
+- KE 768: Increase, Cytotoxicity
+- KE 777: Increase, Inflammation (corneal cells)
+- KE 826: Activation, Keratinocytes
+- KE 827: sensitisation, skin
+- KE 901: Infiltration, Inflammatory cells
+- KE 902: Inflammation, Liver
+- KE 979: Interference, nuclear localization of NFAT
+- KE 980: Inhibition, Calcineurin Activity
+- KE 981: Reduction, NFAT/AP-1 complex formation
+- KE 984: Impairment, T-cell dependent antibody response
+- KE 1087: Increased, inflammation
+- KE 1109: Increased, Deformed Wing Virus levels
+- KE 1172: Increased activation, Nuclear factor kappa B (NF-kB)
+- KE 1198: Activation, Macrophages
+- KE 1202: Suppression, IL-2 and IL-4 production
+- KE 1223: Trigeminal and/or vagal nerve excitation causes Airway Hyper-responsiveness,Cough, Dyspnea
+- KE 1226: Increased Respiratory irritability and Chronic Cough,
+- KE 1377: Decrease, leukocyte adherence
+- KE 1378: Increase, leukocyte adherence
+- KE 1379: Activate, leukocyte
+- KE 1394: Induction, persistent proliferation/sustained proliferation
+- KE 1410: Increased, leukocyte adherence
+- KE 1411: Increased, leukocyte activation
+- KE 1412: Helicobacter pylori infection
+- KE 1492: Tissue resident cell activation
+- KE 1493: Increased Pro-inflammatory mediators
+- KE 1494: Leukocyte recruitment/activation
+- KE 1495: Substance interaction with the lung resident cell membrane components
+- KE 1496: Increased, secretion of proinflammatory mediators
+- KE 1497: Increased, recruitment of inflammatory cells
+- KE 1499: Increased, activation of T (T) helper (h) type 2 cells
+- KE 1574: Inhibition, IKK complex
+- KE 1579: Increase, proinflammatory mediators (TNFalpha)
+- KE 1599: Inflamatory events in light-exposed tissues
+- KE 1633: Increase in inflammation
+- KE 1668: Frustrated phagocytosis
+- KE 1700: Impaired IL-1R1 signaling in T cell
+- KE 1702: Suppression of  T cell activation
+- KE 1706: Stimulation, TLR7/8
+- KE 1707: Increase, IL-23 from matured dendritic cells
+- KE 1708: Th17 cell migration and inflammation induction
+- KE 1710: Binding to estrogen receptor (ER)-α in immune cells
+- KE 1711: Induction of GATA3 expression
+- KE 1712: Increase of Th2 cells producing IL-4
+- KE 1713: Increase of anti-DNA antibody from autoreactive B cell
+- KE 1714: Exacerbation of systemic lupus erythematosus (SLE)
+- KE 1715: Inhibition of JAK3
+- KE 1716: Blockade of STAT5 phosphorylation
+- KE 1717: Suppression of STAT5 binding to cytokine gene promoters
+- KE 1718: Suppression of IL-4 production
+- KE 1719: Impairment of T-cell dependent antibody response
+- KE 1738: SARS-CoV-2 cell entry
+- KE 1750: Increased inflammatory immune responses
+- KE 1792: Toll-like receptor 4 activation
+- KE 1818: Immune cell activation
+- KE 1819: IFNγ signaling
+- KE 1820: Immune mediated hepatitis
+- KE 1822: Maturation of TNF/iNOS-Producing Dendritic Cells
+- KE 1842: Prolonged TLR9 activation
+- KE 1844: systemic inflammatory response syndrome
+- KE 1847: Increased SARS-CoV-2 production
+- KE 1848: Toll Like Receptor (TLR) Dysregulation
+- KE 1857: Platelet-neutrophil interactions, Increased
+- KE 1867: Bradykinin system, hyperactivated
+- KE 1868: Hyperinflammation
+- KE 1895: NLRP3 inflammasome activity, increased
+- KE 1897: increased MyD88 activation
+- KE 1898: Increase, Damage-associated molecular pattern release
+- KE 1899: formation of neutrophil extracellular traps (NETs)
+- KE 1900: increased platelet surface TLR9 expression
+- KE 1901: Interferon-I antiviral response, antagonized by SARS-CoV-2
+- KE 1915: Neutrophil activation, Increased
+- KE 1921: Altered gene expression, NF-kB dependent Interleukin-6 pathway
+- KE 1933: Increased, Interleukin-6 production
+- KE 1939: Viral infection and host-to-host transmission, proliferated
+- KE 1950: Increase, TNF
+- KE 2009: Activation of inflammation pathway
+- KE 2010: Pulmonary inflammation
+- KE 2086: Airway inflammation
+- KE 2097: Increase, Pro-Inflammatory Mediators
+- KE 2132: Increased pro-inflammatory cytokine expression
+- KE 2169: Activation of Angiogenic cytokines
+- KE 2180: Immune mechanisms antagonized by viral proteins
+- KE 2192: Influenza A Virus production increased
+- KE 2193: Influenza A Virus (IAV) budding
+- KE 2194: Influenza A Virus (IAV) shedding and transmission
+- KE 2252: Human leukocyte antigen DQ2/8-gluten complexes, formation
+- KE 2253: Gluten-reactive T cell receptors, generation
+- KE 2254: Gluten-reactive and transglutaminase 2 reactive B cell receptors, generation
+- KE 2255: Innate immune response, activation
+- KE 2256: Gluten-reactive B cells and transglutaminase 2-reactive B cells, activation
+- KE 2260: Gluten-reactive CD4+ T cells, activation
+- KE 2275: Gluten reactive adaptive T-cells with antigen presenting cells, co-localization
+- KE 2323: Over-expression of PD-L1 in cancer cells
+- KE 2324: Increased of Treg/Th17 cell ratio
+- KE 2326: CTL cytotoxic activity disruption
+- KE 2346: Decrease, Proliferating Cell Nuclear Antigen
+- KE 2394: Diminished survival of naive B lymphocytes
+- KE 2395: Diminished proliferation of activated B lymphocytes
+- KE 2396: Diminished differentiation of activated B lymphocytes
+- KE 2397: Diminished vaccine response
+- KE 2398: Reduced antibody production
+
+### Kidney / urinary system (42)
+
+- KE 252: Increase, Renal pathology due to VTG deposition
+- KE 418: Increased, Vitellogenin synthesis
+- KE 419: Increased, renal vitellogenin deposition
+- KE 421: Increased, glomerular rupture and renal hemorrhaging
+- KE 422: Increased, nephropathy
+- KE 708: Increased, Accumulation of alpha2u microglobulin (proximal tubular epithelium)
+- KE 709: Increase, Cytotoxicity (renal tubular cell)
+- KE 710: Increase, Regenerative cell proliferation (tubular epithelial cells)
+- KE 713: Increase, Adenomas/carcinomas (renal tubular)
+- KE 714: Increased, Binding of chemicals to 2u (serum)
+- KE 759: Increased, Kidney Failure
+- KE 767: Increase, Hyperplasia (renal tubular cells)
+- KE 783: Increase, Cytotoxicity (tubular epithelial cells)
+- KE 784: Increase, Hyperplasia (tubular epithelial cells)
+- KE 793: Increase, Urinary bladder calculi
+- KE 794: Increase, Cytotoxicity (urothelial cells)
+- KE 795: Increase, Regenerative cell proliferation (urothelial cells)
+- KE 796: Increase, Hyperplasia (urothelial)
+- KE 797: Increase, Adenomas/carcinomas (urothelial)
+- KE 813: Increased, Serum creatinine
+- KE 814: Occurrence, Kidney toxicity
+- KE 818: Occurrence, Cytoplasmic vacuolization (Renal tubule)
+- KE 819: Decreased, Glomerular filtration
+- KE 820: Decreased, Renal plasma flow
+- KE 821: Decreased, Sodium reabsorption
+- KE 823: Occurrence, Cystic dilatation (renal tubule)
+- KE 824: Occurrence, Cytoplasmic vacuolization (podocyte)
+- KE 825: Decreased, Renal ability to dilute urine
+- KE 877: Inhibition, organic anion transporter 1 (OAT1)
+- KE 1096: Increased, blood uric acid concentration
+- KE 1097: Occurrence, renal proximal tubular necrosis
+- KE 1102: Occurrence, tophi (urate) deposition
+- KE 1105: Occurrence, renal ischemia
+- KE 1563: Decreased proximal tubular vectorial transport
+- KE 1564: Chemical induced Fanconi syndrome
+- KE 1603: Chronic kidney disease
+- KE 1762: Urothelial cell injury/death
+- KE 1763: Urothelial Tumor
+- KE 1768: Increase, Abnormal osmoregulation
+- KE 2404: Increase, kidney fibrosis
+- KE 2464: Increase, tubular epithelial cells exhibiting a failed-repair phenotype
+- KE 2465: Increase, renal tubular epithelial cell injury
+
+### Cardiovascular system (111)
+
+- KE 28: Reduction, Angiogenesis
+- KE 110: Impairment, Endothelial network
+- KE 246: Increase, RBC congestion in liver
+- KE 298: Insufficiency, Vascular
+- KE 305: Inhibition, VegfR2
+- KE 317: Altered, Cardiovascular development/function
+- KE 444: Increased, Atrioventricular block and bradycardia
+- KE 593: Inhibition, Ether-a-go-go (ERG) voltage-gated potassium channel
+- KE 699: Increased, cardiac arrthymia
+- KE 927: KE1 : S-Glutathionylation, eNOS
+- KE 932: KE4 : Uncoupling, eNOS
+- KE 934: KE3 : Decrease, Tetrahydrobiopterin
+- KE 935: KE2 : Decrease, GTPCH-1
+- KE 937: KE7 : Impaired, Vasodilation
+- KE 948: reduced production, VEGF
+- KE 951: KE8 : Increase, Vascular Resistance
+- KE 952: Hypertension
+- KE 973: KE5 : Decrease, AKT/eNOS activity
+- KE 1037: Increased, hemagiosarcoma
+- KE 1040: relaxation, smooth muscle
+- KE 1042: Proliferation/Clonal Expansion, smooth muscle
+- KE 1043: Hypertrophy/hyperplasia, smooth muscle
+- KE 1105: Occurrence, renal ischemia
+- KE 1106: Occurrence, cardiac arrhythmia
+- KE 1130: Failure in vascular repair mechanisms, Unresolved blood loss (hemorrhage)
+- KE 1151: Osteoporosis and vascular calcification, Bone deterioration
+- KE 1189: Increased, Proliferation (Endothelial cells)
+- KE 1190: Increased, Migration (Endothelial Cells)
+- KE 1213: Increased, Angiogenesis
+- KE 1266: Decrease, Circulating crustacean cardioactive peptide
+- KE 1342: Increase, vascular smooth muscle contraction
+- KE 1343: Increase, hypertension
+- KE 1376: Increase, angiogenesis
+- KE 1409: Decreased, angiogenesis
+- KE 1442: Foam cell formation
+- KE 1443: Atherosclerosis
+- KE 1529: Blockade, L-Type Calcium Channels
+- KE 1531: Decrease, Calcium binding to Troponin C
+- KE 1532: Decrease, Cardiac contractility
+- KE 1533: Decrease, Cardiac ejection fraction
+- KE 1535: Heart failure
+- KE 1537: Disruption, Sarcomere assembly
+- KE 1666: Induced, dysfunction of microcirculation
+- KE 1682: Disruption, Progenitor cells of second heart field
+- KE 1684: Abnormalities, Cardiac outflow tract formation
+- KE 1685: Anomalies, Congenital cardiac conotruncal
+- KE 1703: Dysregulation of heart rate and vascular tone
+- KE 1739: Binding to ACE2
+- KE 1740: Induced dysregulation of ACE2
+- KE 1741: Induced, Angiotensin (Ang) II accumulation
+- KE 1743: Increase plasma Ang II
+- KE 1752: Increased Angiotensin II
+- KE 1787: Downregulation, ACE2
+- KE 1851: Binding of agonist, Angiotensin II receptor type 1 receptor (AT1R)
+- KE 1852: Increased Ang II type 1 receptor (AT1R)
+- KE 1853: Hyperactivation of ACE/Ang-II/AT1R axis
+- KE 1854: Dysregulation, ACE2 expression and activity
+- KE 1855: Increased Sodium-sensitive hypertension
+- KE 1867: Bradykinin system, hyperactivated
+- KE 1875: Cerebrovascular disease (stroke)
+- KE 1891: abnormal, placental vasculature morphology
+- KE 1913: Endothelial cell dysfunction
+- KE 1924: Increased，Cardiac fibrosis
+- KE 1928: increased，Vascular endothelial dysfunction
+- KE 1929: Increased incidence of cardiovascular morbidity and mortality in the general population
+- KE 1934: Myocardial Infarction
+- KE 1935: Angiotensin (1-7) levels diminished
+- KE 1936: Angiotensin II degradation reduced
+- KE 1938: ACE2 increased shedding
+- KE 1946: Impaired mechanotransduction of pericytes
+- KE 1947: Pericyte dysfunction
+- KE 1948: Increased ACE2 expression
+- KE 1962: Prolongation of QT interval
+- KE 1963: Torsades de Pointes
+- KE 1964: Sudden cardiac death
+- KE 1970: transposition of the great arteries
+- KE 1986: Decreased, Gonadotropins
+- KE 2067: Altered, Nitric Oxide Levels
+- KE 2068: Increase, Endothelial Dysfunction
+- KE 2069: Occurrence, Abnormal Vascular Remodeling
+- KE 2084: Increase, Cardiac remodelling
+- KE 2096: Occurrence, (Micro)vascular dysfunction
+- KE 2099: hERG channel blockade
+- KE 2100: Inhibition of rapid delayed rectifying potassium current
+- KE 2157: Abnormal Cardiac Structure and Function
+- KE 2161: Increase, Vascular disrupting effects
+- KE 2168: Activation of angiopoietin like protein 4
+- KE 2169: Activation of Angiogenic cytokines
+- KE 2170: Activated ANG/Tie2 pathway
+- KE 2174: Inhibition VEGF/VEGFR pathway
+- KE 2178: Vascular barrier disruption
+- KE 2181: Angiogenesis dysfunction
+- KE 2215: Decrease Left Ventricular function
+- KE 2238: Increased, Blood viscosity
+- KE 2239: Increased, Cardiac stress
+- KE 2261: Decreased, blood plasma volume
+- KE 2280: Increased delay in heart electrical conduction
+- KE 2281: Increased uncoordinated cardiac contraction
+- KE 2282: Cardiac ion channels blockade
+- KE 2283: Increased the early premature depolarizations during repolarization
+- KE 2285: Increased the delayed and early afterdepolarizations
+- KE 2290: Inhibition of Funny current (If)
+- KE 2291: Slowed Heart Rate
+- KE 2292: Altered Cardiac Electrical Conduction
+- KE 2295: HCN Channel Inhibition
+- KE 2296: Reduced Pacemaker Activity in SA Node
+- KE 2383: Increase, Hemopericardium
+- KE 2384: Decrease, Vascular integrity
+- KE 2435: Increase, Myocardial and vascular structural remodeling
+- KE 2438: Increase, Cardiovascular aging
+- KE 2445: Increase, Blood pressure
+
+### Respiratory system (70)
+
+- KE 313: Increase, Allergic Respiratory Hypersensitivity Response
+- KE 321: N/A, Cyanosis occurs
+- KE 445: Respiratory distress/arrest
+- KE 621: Increase, cilia movement
+- KE 733: Increase, Necrosis (terminal bronchiolar cells)
+- KE 734: Increase, Regenerative cell proliferation (terminal bronchiolar epithelial cells)
+- KE 735: Increase, Hyperplasia (terminal bronchiolar cells)
+- KE 736: Increase, Adenomas/carcinomas (bronchioloalveolar)
+- KE 770: Increase, Cytotoxicity (club cells)
+- KE 869: Increase, Respiratory or Squamous Metaplasia
+- KE 870: Increase, Cell Proliferation
+- KE 872: Increase, Site of Contact Nasal Tumors
+- KE 941: Activation, EGFR
+- KE 962: Increase, Mucin production
+- KE 1086: persistent, cytotoxicity (pleura or peritoneum)
+- KE 1089: Increased, Cell Proliferation (mesothelium)
+- KE 1090: Increased, mesotheliomas
+- KE 1220: Trigeminal nerve activation
+- KE 1223: Trigeminal and/or vagal nerve excitation causes Airway Hyper-responsiveness,Cough, Dyspnea
+- KE 1226: Increased Respiratory irritability and Chronic Cough,
+- KE 1250: Decrease, Lung function
+- KE 1276: Lung fibrosis
+- KE 1381: Increase, surfactant
+- KE 1382: Decrease, surfactant
+- KE 1433: Increased CGRP, neuronal release of CGRP
+- KE 1434: Irritation of nasal mucosa inducing sneeze reflex
+- KE 1435: Increased neurokinin A (NKA) by neuronal cells
+- KE 1438: Transcription of genes encoding acute phase proteins, Increased
+- KE 1458: Pulmonary fibrosis
+- KE 1495: Substance interaction with the lung resident cell membrane components
+- KE 1498: Loss of alveolar capillary membrane integrity
+- KE 1556: Increase, lung cancer
+- KE 1586: Airway epithelial injury
+- KE 1587: Fibroproliferative airway lesions
+- KE 1588: Bronchiolitis obliterans
+- KE 1670: Lung cancer
+- KE 1672: Inhibition of lung surfactant function
+- KE 1673: Alveolar collapse
+- KE 1677: Reduced tidal volume
+- KE 1748: Increase, the risk of acute respiratory failure
+- KE 1843: Multi Organ Failure involving Acute Respiratory Distress Syndrome
+- KE 1870: Sustentacular cells, decrease
+- KE 1871: olfactory sensory neurons, decrease
+- KE 1873: impaired olfactory function (anosmia)
+- KE 1906: Cystic Fibrosis Transmembrane Regulator Function, Decreased
+- KE 1907: Airway Surface Liquid Height, Decreased
+- KE 1908: Cilia Beat Frequency, Decreased
+- KE 1909: Mucociliary Clearance, Decreased
+- KE 1911: FOXJ1 Protein, Decreased
+- KE 1912: Motile Cilia Number/Length, Decreased
+- KE 2008: Chronic obstructive pulmonary disease
+- KE 2010: Pulmonary inflammation
+- KE 2011: Emphysema
+- KE 2013: Airway remodeling
+- KE 2077: Increase, pulmonate breathing
+- KE 2085: Pulmonary epithelial injury
+- KE 2086: Airway inflammation
+- KE 2087: Increased incidence of respiratory disease
+- KE 2088: Dysfunction of respiratory system
+- KE 2117: Increase, goblet cell number
+- KE 2120: Superoxide generation, increased
+- KE 2158: Influenza A Virus (IAV) binds sialic acid glycan receptor
+- KE 2159: Influenza A virus (IAV) cell entry
+- KE 2180: Immune mechanisms antagonized by viral proteins
+- KE 2192: Influenza A Virus production increased
+- KE 2193: Influenza A Virus (IAV) budding
+- KE 2236: Decreased, Sodium uptake in gills
+- KE 2312: Increased, nasal lesions
+- KE 2316: Increased, pulmonary edema
+- KE 2317: Loss of olfactory function
+
+### Reproductive system (207)
+
+- KE 3: Reduction, 17beta-estradiol synthesis by ovarian granulosa cells
+- KE 49: Reduction, Ca and HCO3 transport to shell gland
+- KE 78: Reduction, Cumulative fecundity and spawning
+- KE 106: Reduction, Eggshell thickness
+- KE 119: N/A, Gap
+- KE 129: Reduction, Gonadotropins, circulating concentrations
+- KE 220: Increase, Plasma vitellogenin concentrations
+- KE 221: Reduction, Plasma vitellogenin concentrations
+- KE 239: Activation, Pregnane-X receptor, NR1I2
+- KE 240: Feminisation or incomplete development, Primary and accessory male sex organs
+- KE 252: Increase, Renal pathology due to VTG deposition
+- KE 253: N/A, Reproductive failure
+- KE 274: Reduction, Testosterone synthesis by ovarian theca cells
+- KE 285: Reduction, Vitellogenin synthesis in liver
+- KE 307: Increase, Vitellogenin synthesis in liver
+- KE 309: Reduction, Vitellogenin accumulation into oocytes and oocyte growth/development
+- KE 328: Decrease, Fecundity
+- KE 330: Decrease, Fertility
+- KE 337: N/A, Impairment of reproductive capacity
+- KE 348: Malformation, Male reproductive tract
+- KE 363: Altered, Reproductive behaviour
+- KE 364: Impaired development of, Reproductive organs
+- KE 405: disrupted, ovarian cycle
+- KE 406: decreased, Fertility
+- KE 408: reduction in ovarian granulosa cells, Aromatase (Cyp19a1)
+- KE 413: Reduction, Testosterone synthesis in Leydig cells
+- KE 414: Increase, Luteinizing hormone (LH)
+- KE 415: Hyperplasia, Leydig cell
+- KE 416: Increase proliferation, Leydig cell
+- KE 417: skewed, sex ratio
+- KE 418: Increased, Vitellogenin synthesis
+- KE 419: Increased, renal vitellogenin deposition
+- KE 488: Decrease, Ovulation
+- KE 494: Glucocorticoid Receptor Agonist, Activation
+- KE 495: Repressed expression of steroidogenic enzymes
+- KE 496: Increased apoptosis, decreased fetal/adult Leydig Cells
+- KE 505: Decreased sperm quantity / quality in the adult, Decreased fertility
+- KE 520: Decreased sperm quantity or quality in the adult, Decreased fertility
+- KE 525: Apoptosis of adult Leydig cells, Decreased testosterone by adult Leydig cells
+- KE 527: Decreased, Decreased fecundity
+- KE 529: Decreased, GnRH cfos activity
+- KE 530: Decreased, GnRH pulsatility/release
+- KE 531: Decreased, LH Surge
+- KE 532: Delayed, Ovulation
+- KE 533: Decreased, Cortical granule release/distribution upon fertilization
+- KE 534: Altered, Formation of cortical envelope
+- KE 535: Abnormal, Sperm penetration (polyspermy)
+- KE 540: Decreased testosterone by the fetal Leydig cells, Dysgensis of fetal Leydig cells
+- KE 541: Decreased testosterone by the fetal Leydig cells, Decreased COUP-TFII stem Leydig cells
+- KE 543: Decreased fertility in the adult, Decreased sperm quantity and/or quality in the adult testis
+- KE 565: Reduced, Brood care
+- KE 640: Decreased steroidogenesis, Proteomic alterations in the adult Leydig cell
+- KE 645: Decreased Cholesterol, Decreased Testosterone Production by Adult Leydig Cells
+- KE 646: Decreased Cholesterol, Decreased sperm quantity and/or quality in the adult testis
+- KE 648: Decreased steroidogenesis, Increased Apoptosis of Adult Leydig Cells
+- KE 649: Decreased steroidogenesis, Alterations in the Leydig Cell Cytoskeleton
+- KE 650: Stimulation of adult Leydig cells via the Adrenal Corticosterone, Increased Glucocorticoid
+- KE 651: Glucocorticoid Receptor mediated alterations in steriodogenic enzymes, Decreased testosterone by adult Leydig cells
+- KE 652: Direct effects of Corticosterone on steroidogenesis, Decreased testosterone by adult Leydig cells
+- KE 653: Decreased testosterone by the fetal Leydig cells, Increased corticosterone
+- KE 654: Decreased testosterone by the fetal Leydig cells, Activation by other glucocorticoid receptor agonists
+- KE 655: Decreased testosterone by the fetal Leydig cells, Increased COUP-TFII in fetal Leydig cells
+- KE 656: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII)
+- KE 657: Decreased testosterone by the fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 658: Decreased testosterone by the fetal Leydig cells, Increased estradiol
+- KE 659: Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists
+- KE 660: decreased testosterone by fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 661: Decreased testosterone by the fetal Leydig cells, Alterations in the fetal testis proteome
+- KE 662: Decreased testosterone by the fetal Leydig cells, Hypermethylation in the fetal testis
+- KE 672: Reduced, Prostaglandin F2alpha synthesis, ovary
+- KE 673: Reduced, Spawning behavior
+- KE 674: Reduced, Ability to attract spawning mates
+- KE 675: Reduced, Reproductive Success
+- KE 678: Reduced, Pheromone release
+- KE 681: Decreased, Prostaglandin F2alpha synthesis, ovary
+- KE 685: Reduced, Prostaglandins, ovary
+- KE 692: Reduced, Maturation inducing steroid receptor signalling, oocyte
+- KE 694: Reduced, Meiotic prophase I/metaphase I transition, oocyte
+- KE 695: Upregulated, Spindle assembly checkpoint protein Mad2-oocyte
+- KE 696: Increased, Chromosome misseggregation
+- KE 721: Disorganization, Meiotic Spindle
+- KE 723: Altered, Chromosome number
+- KE 739: Increase, Hypertrophy and proliferation (follicular cell)
+- KE 740: Increase, Hyperplasia (follicular cells)
+- KE 741: Increase, Adenomas/carcinomas (follicular cell)
+- KE 744: Increase, Hyperplasia (Leydig cells)
+- KE 745: Increase, Leydig cell tumors
+- KE 749: Decreased, Progesterone from corpus luteum
+- KE 752: Altered, Meiotic chromosome dynamics
+- KE 772: Increase, Hyperplasia (glandular epithelial cells of endometrium)
+- KE 773: Increase, Endometrial adenocarcinomas
+- KE 800: Decreased, Aromatase (Cyp19a1) mRNA
+- KE 809: malformed, Male reproductive tract
+- KE 964: Inhibition of Aromatase Enzyme, Chemical exposure during critical window of estrous cycle between diestrus 2 and proestrus inhibits aromatase conversion of testosterone to estradiol
+- KE 971: Ovulation of oocytes Reduced, Delayed, or Blocked, Decrease or delay in LH surge required for ovulation
+- KE 972: Decreased fertility, Reduced number of oocytes ovulated
+- KE 1044: Promotion, mesovarian leiomyomas
+- KE 1045: Decreased, Ovarian E2
+- KE 1049: Increased, secrection of FSH from anterior pituitary
+- KE 1051: Hyperplasia, ovarian stromal cells
+- KE 1052: Hyperplasia, ovarian epithelium
+- KE 1053: Promotion, ovarian adenomas
+- KE 1054: Promotion, ovarian granular cell tumors
+- KE 1066: Promotion, Sine oculis homeobox 1 positive progenitor cells in endometrium
+- KE 1068: Endometrial squamous metaplasia, Increase
+- KE 1070: Increased, adenosquamous carcinomas of endometrium
+- KE 1074: interruption, Ovulation
+- KE 1075: prolonged, estrus cycle
+- KE 1078: Hyperplasia, Mammary gland
+- KE 1079: Increased, Adenomas/carcinomas (mammary)
+- KE 1085: Increased, hyperplasia (mammary gland)
+- KE 1141: Decreased, Reproductive Success
+- KE 1161: Increased, oocyte maturation
+- KE 1163: Increased, Reproductive Success
+- KE 1192: Increased, Ductal Hyperplasia
+- KE 1193: N/A, Breast Cancer
+- KE 1209: Induction, Male reproductive tract
+- KE 1255: induced spawning
+- KE 1257: Induced parturition
+- KE 1277: Reproductive failure
+- KE 1366: Decrease, Oogenesis
+- KE 1376: Increase, angiogenesis
+- KE 1444: Increase, Follicular atresia
+- KE 1506: Testicular atrophy
+- KE 1515: Spermatocyte depletion
+- KE 1615: Impaired inguinoscrotal testicular descent phase
+- KE 1616: Malformation, cryptorchidism - maldescended testis
+- KE 1688: anogenital distance (AGD), decreased
+- KE 1695: Impaired ovulation
+- KE 1696: Decrease of egg production and cummulative fecundity
+- KE 1757: Decrease, Sperm count
+- KE 1758: Impaired, Spermatogenesis
+- KE 1775: Increase, Oocyte apoptosis
+- KE 1776: Increase, Ovarian somatic cell apoptosis
+- KE 1777: Increase, Ovarian follicle breakdown
+- KE 1780: Increase, Oocyte apoptosis (F3)
+- KE 1781: Decrease, Fecundity (F3)
+- KE 1782: Decrease, Oogenesis (F3)
+- KE 1783: Increase, Ovarian somatic cell apoptosis (F3)
+- KE 1784: Increase, Ovarian follicle breakdown (F3)
+- KE 1786: Nipple retention (NR), increased
+- KE 1789: Reduction, 17beta-estradiol synthesis by the undifferentiated gonad
+- KE 1790: Increased, Differentiation to Testis
+- KE 1791: Increased, Male Biased Sex Ratio
+- KE 1798: Decreased spermatogenesis
+- KE 1800: Granulosa cell proliferation of gonadotropin-independent follicles, Reduced
+- KE 1837: decreased oocyte maturation
+- KE 1839: Testicular Cancer
+- KE 1863: Decrease, Reproduction
+- KE 1882: Disrupted, initiation of meiosis of oogonia in the ovary
+- KE 1883: Decreased, size of the ovarian reserve
+- KE 1889: Increased premature meiotic initiation in fetal male germ cells
+- KE 1890: Decrease (loss of) fetal male germ cells
+- KE 1891: abnormal, placental vasculature morphology
+- KE 1892: increase, placental insufficiency
+- KE 1893: increase, Preeclampsia
+- KE 1971: Increased, tumor growth
+- KE 1972: Increased, Steroidogenic acute regulatory protein (StAR)
+- KE 1973: Increased, estrogens
+- KE 1982: metastatic breast cancer
+- KE 1988: Decreased, Maturation Inducing Steroid Surge by Granulosa cells
+- KE 1989: Impaired, Oocyte maturation and ovulation
+- KE 1990: Increased, Oocyte Atresia
+- KE 1991: Impaired, Reproduction
+- KE 2046: Increase, Vitellogenin mRNA
+- KE 2047: Delay, Ovarian maturation
+- KE 2049: Increase, sex ratio (F/M)
+- KE 2056: Increase,  delay in oviposition
+- KE 2057: Decrease,  hatching of egg
+- KE 2080: Impaired, blood testis barrier
+- KE 2082: Hypospadias, increased
+- KE 2092: Promotion, Ovarian Cancer
+- KE 2103: Decreased trophoblast invasion/migration
+- KE 2135: Prostate cancer
+- KE 2136: prostatic intraepithelial neoplasia
+- KE 2142: Depletion, Ectoplasmic specialization (ES)
+- KE 2147: Decreased, Viable Offspring
+- KE 2154: Uterine adenocarcinoma (endometrioid adenocarcinoma Type I)
+- KE 2155: Inhibition of Sulfotransferase E1 (SULT1E1)
+- KE 2205: Increased, essential element imbalance
+- KE 2206: Increased, histomorphological alteration of testis
+- KE 2212: Epididymal agenesis
+- KE 2213: Impaired, urethral tube closure
+- KE 2250: 17β-Hydroxysteroid dehydrogenase 2, inhibition
+- KE 2251: Estradiol availability, increased
+- KE 2293: Aromatase, induction
+- KE 2298: Decrease, intratesticular testosterone levels
+- KE 2305: Premature ovarian Insufficiency
+- KE 2306: Persistent vaginal cornification
+- KE 2355: Disrupted, Spermatogenesis and Sperm quality
+- KE 2365: Anogenital distance (AGD), increased
+- KE 2366: ovarian retardation
+- KE 2369: Granulosa cell damage
+- KE 2390: KE5: Altered circulating reproductive hormones
+- KE 2391: Reduced fertility / fecundity
+- KE 2393: Androgen receptor nuclear transcriptional activity in genital-tubercle tissues, reduced
+- KE 2399: Fibroblast growth factor 10, fibroblast growth factor receptor 2 isoform IIIb signaling in genital tissue, reduced
+- KE 2400: Preputial epithelial morphogenesis, disrupted
+- KE 2401: Male preputial separation, failed/delayed
+- KE 2402: Increased, estradiol (E2) production in ovaries
+- KE 2413: Increased, uterine weight
+- KE 2415: Precocious puberty
+- KE 2417: Increased, differentiation to ovaries
+- KE 2418: Increased, phenotypic female-biased sex ratio
+- KE 2455: Endometriosis
+- KE 2462: Yield loss in cereal crops
+- KE 2463: Early vaginal opening
+
+### Endocrine system (208)
+
+- KE 3: Reduction, 17beta-estradiol synthesis by ovarian granulosa cells
+- KE 25: Agonism, Androgen receptor
+- KE 26: Antagonism, Androgen receptor
+- KE 36: Inhibition, Aromatase
+- KE 103: Increase, Ecdysone receptor hyperactivation
+- KE 111: Agonism, Estrogen receptor
+- KE 112: Antagonism, Estrogen receptor
+- KE 122: Increase, Glucocorticoid receptor activation
+- KE 129: Reduction, Gonadotropins, circulating concentrations
+- KE 219: Reduction, Plasma 17beta-estradiol concentrations
+- KE 220: Increase, Plasma vitellogenin concentrations
+- KE 221: Reduction, Plasma vitellogenin concentrations
+- KE 252: Increase, Renal pathology due to VTG deposition
+- KE 266: Decrease, Steroidogenic acute regulatory protein (STAR)
+- KE 274: Reduction, Testosterone synthesis by ovarian theca cells
+- KE 277: Thyroid hormone synthesis, Decreased
+- KE 279: Thyroperoxidase, Inhibition
+- KE 280: Thyroxine (T4) in neuronal tissue, Decreased
+- KE 281: Thyroxine (T4) in serum, Decreased
+- KE 285: Reduction, Vitellogenin synthesis in liver
+- KE 286: Altered, Transcription of genes by the androgen receptor
+- KE 289: Decrease, Translocator protein (TSPO)
+- KE 307: Increase, Vitellogenin synthesis in liver
+- KE 309: Reduction, Vitellogenin accumulation into oocytes and oocyte growth/development
+- KE 408: reduction in ovarian granulosa cells, Aromatase (Cyp19a1)
+- KE 413: Reduction, Testosterone synthesis in Leydig cells
+- KE 414: Increase, Luteinizing hormone (LH)
+- KE 415: Hyperplasia, Leydig cell
+- KE 416: Increase proliferation, Leydig cell
+- KE 418: Increased, Vitellogenin synthesis
+- KE 419: Increased, renal vitellogenin deposition
+- KE 424: Inhibition, Na+/I- symporter (NIS)
+- KE 425: Decrease of Thyroidal iodide
+- KE 446: Reduction, fetal/adult testosterone
+- KE 447: Reduction, Cholesterol transport in mitochondria
+- KE 456: Suppression, Constitutive androstane receptor, NR1I3
+- KE 494: Glucocorticoid Receptor Agonist, Activation
+- KE 495: Repressed expression of steroidogenic enzymes
+- KE 496: Increased apoptosis, decreased fetal/adult Leydig Cells
+- KE 525: Apoptosis of adult Leydig cells, Decreased testosterone by adult Leydig cells
+- KE 529: Decreased, GnRH cfos activity
+- KE 530: Decreased, GnRH pulsatility/release
+- KE 531: Decreased, LH Surge
+- KE 540: Decreased testosterone by the fetal Leydig cells, Dysgensis of fetal Leydig cells
+- KE 541: Decreased testosterone by the fetal Leydig cells, Decreased COUP-TFII stem Leydig cells
+- KE 640: Decreased steroidogenesis, Proteomic alterations in the adult Leydig cell
+- KE 645: Decreased Cholesterol, Decreased Testosterone Production by Adult Leydig Cells
+- KE 647: Decreased, steroidogenic protein expression
+- KE 648: Decreased steroidogenesis, Increased Apoptosis of Adult Leydig Cells
+- KE 649: Decreased steroidogenesis, Alterations in the Leydig Cell Cytoskeleton
+- KE 650: Stimulation of adult Leydig cells via the Adrenal Corticosterone, Increased Glucocorticoid
+- KE 651: Glucocorticoid Receptor mediated alterations in steriodogenic enzymes, Decreased testosterone by adult Leydig cells
+- KE 652: Direct effects of Corticosterone on steroidogenesis, Decreased testosterone by adult Leydig cells
+- KE 653: Decreased testosterone by the fetal Leydig cells, Increased corticosterone
+- KE 654: Decreased testosterone by the fetal Leydig cells, Activation by other glucocorticoid receptor agonists
+- KE 655: Decreased testosterone by the fetal Leydig cells, Increased COUP-TFII in fetal Leydig cells
+- KE 656: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII)
+- KE 657: Decreased testosterone by the fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 658: Decreased testosterone by the fetal Leydig cells, Increased estradiol
+- KE 659: Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists
+- KE 660: decreased testosterone by fetal Leydig cells, Dysgenesis of fetal Leydig cells
+- KE 661: Decreased testosterone by the fetal Leydig cells, Alterations in the fetal testis proteome
+- KE 662: Decreased testosterone by the fetal Leydig cells, Hypermethylation in the fetal testis
+- KE 687: Reduced, Prostaglandin E2 concentration, hypothalamus
+- KE 689: Reduced, Gonadotropin releasing hormone, hypothalamus
+- KE 690: Reduced, Luteinizing hormone (LH), plasma
+- KE 691: Reduced, Maturation inducing steroid, plasma
+- KE 692: Reduced, Maturation inducing steroid receptor signalling, oocyte
+- KE 715: Activation, Constitutive androstane receptor
+- KE 739: Increase, Hypertrophy and proliferation (follicular cell)
+- KE 740: Increase, Hyperplasia (follicular cells)
+- KE 741: Increase, Adenomas/carcinomas (follicular cell)
+- KE 743: Decreased, Testosterone binding to androgen receptor (hypothalamus)
+- KE 744: Increase, Hyperplasia (Leydig cells)
+- KE 745: Increase, Leydig cell tumors
+- KE 747: Decreased, Prolactin
+- KE 748: Increased, Estrogen receptor (ER) activity
+- KE 749: Decreased, Progesterone from corpus luteum
+- KE 754: Increased, Luteinizing hormone (LH)
+- KE 771: Decrease, Serum thyroid hormone (T4/T3)
+- KE 791: Increased, Leutinizing hormone (LH)
+- KE 800: Decreased, Aromatase (Cyp19a1) mRNA
+- KE 848: Decreased, Binding of NE to NE receptors on GnRH neurons
+- KE 957: Binding, Transthyretin in serum
+- KE 958: Displacement, Serum thyroxine (T4) from transthyretin
+- KE 959: Increased, Free serum thyroxine (T4)
+- KE 960: Increased, Uptake of thyroxine into tissue
+- KE 961: Increased, Clearance of thyroxine from serum
+- KE 964: Inhibition of Aromatase Enzyme, Chemical exposure during critical window of estrous cycle between diestrus 2 and proestrus inhibits aromatase conversion of testosterone to estradiol
+- KE 968: Decreased, release of kisspeptin from anteroventral periventricular nucleus (AVPV) neurons
+- KE 969: Decreased GnRH Release, Decreased Kisspeptin stimulation of GnRH neurons
+- KE 970: Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs
+- KE 971: Ovulation of oocytes Reduced, Delayed, or Blocked, Decrease or delay in LH surge required for ovulation
+- KE 988: Decrease, Circulating ecdysis triggering hormone
+- KE 990: Increase, Incomplete ecdysis
+- KE 1002: Inhibition, Deiodinase 2
+- KE 1003: Decreased, Triiodothyronine (T3)
+- KE 1009: Inhibition, Deiodinase 1
+- KE 1023: Increased, Thyroid-stimulating hormone (TSH)
+- KE 1034: Increased, IGF-1 (mouse)
+- KE 1045: Decreased, Ovarian E2
+- KE 1046: Suppression, Estrogen receptor (ER) activity
+- KE 1047: Increased, secretion of GnRH from hypothalamus
+- KE 1049: Increased, secrection of FSH from anterior pituitary
+- KE 1050: Increased, secretion of LH from anterior pituitary
+- KE 1056: Decrease, E2 blood concentrations at hypothalamus
+- KE 1065: Activation, estrogen receptor alpha
+- KE 1071: Decreased, GnRH pulsatility/release in hypothalamus
+- KE 1072: Decreased, LH Surge from anterior pituitary
+- KE 1076: Increased, circulating estrogen levels
+- KE 1077: Increased, prolactin exposure
+- KE 1081: Increased, lactotroph hyperplasia and hypertrophy
+- KE 1082: Increased, adenomas (pituitary)
+- KE 1084: Increased, prolactin secretion
+- KE 1116: Decreased, Triiodothyronine (T3) in tissues
+- KE 1134: Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone
+- KE 1152: Inhibition, Iodotyrosine deiodinase (IYD)
+- KE 1153: Inhibition, Deiodinase 3
+- KE 1154: Increased, Triiodothyronine (T3) in tissues
+- KE 1158: Increased, Hepatic thyroid hormone uptake/transport
+- KE 1187: Increased, ER binding to DNA (classical pathway)
+- KE 1188: Increased, ER binding to T.F. to DNA (non-classical pathway)
+- KE 1205: Activation, Juvenile hormone receptor
+- KE 1222: SP (Substance P) release, Local increase of SP
+- KE 1265: Decrease, Fushi tarazu factor-1 gene expression
+- KE 1267: Decrease, Ecdysis motor program activity
+- KE 1334: Increase, cortisone
+- KE 1396: Increased, glucocorticoid receptor activity
+- KE 1433: Increased CGRP, neuronal release of CGRP
+- KE 1435: Increased neurokinin A (NKA) by neuronal cells
+- KE 1524: Increase, Premature molting
+- KE 1609: Inhibition, Cytochrome P450 enzyme (CYP17A1) activity
+- KE 1610: Reduction, dehydroepiandrosterone
+- KE 1611: Reduction, androstenedione
+- KE 1613: Decrease, dihydrotestosterone (DHT) levels
+- KE 1614: Decrease, androgen receptor activation
+- KE 1617: Inhibition, 5α-reductase
+- KE 1656: Antagonism, Thyroid Receptor
+- KE 1688: anogenital distance (AGD), decreased
+- KE 1690: Decrease, circulating testosterone levels
+- KE 1691: Antagonism,LH receptor
+- KE 1692: Reduction, Progesterone synthesis
+- KE 1693: Decreased, Progesterone levels
+- KE 1694: Reduction, progesterone uptake, decresed maturation
+- KE 1698: Increase, hypermethylation of the promotor region of gonadotropin releasing hormone receptor
+- KE 1699: Decrease, expression of gonadotropin releasing hormone receptor
+- KE 1710: Binding to estrogen receptor (ER)-α in immune cells
+- KE 1756: Decreased,  plasma 11-ketotestosterone level
+- KE 1789: Reduction, 17beta-estradiol synthesis by the undifferentiated gonad
+- KE 1796: 11β-hydroxylase inhibition
+- KE 1799: Inhibition of 11β-HSD
+- KE 1800: Granulosa cell proliferation of gonadotropin-independent follicles, Reduced
+- KE 1828: Increased, Thyroxine (T4) in serum
+- KE 1829: Altered, Thyroid hormone-dependent gene expression
+- KE 1830: Displacement, Serum thyroxine (T4) from carrier protein
+- KE 1831: Binding, Thyroid binding globulin in serum
+- KE 1835: Cortisol and 11β-(OH) testosterone decreased
+- KE 1836: Decreased plasma Cortisol level
+- KE 1972: Increased, Steroidogenic acute regulatory protein (StAR)
+- KE 1973: Increased, estrogens
+- KE 1985: Increased Kisspeptin levels in anteroventral periventricular nucleus (AVPV)
+- KE 1986: Decreased, Gonadotropins
+- KE 1987: Decreased, Androgen and Progestin
+- KE 1988: Decreased, Maturation Inducing Steroid Surge by Granulosa cells
+- KE 2029: protein-coupled estrogen receptor 1 (GPER) activation
+- KE 2046: Increase, Vitellogenin mRNA
+- KE 2058: Decrease, 20-hydroxyecdysone
+- KE 2092: Promotion, Ovarian Cancer
+- KE 2093: Brain thyroid hormone (T4/T3) decreased
+- KE 2104: Decreased, thyroid hormone binding to thyroid hormone receptor
+- KE 2126: Estrogen receptor alpha inactivation
+- KE 2134: Increase, Androgen receptor protein expression/abundance
+- KE 2137: Increase, Gonadotropins concentration in plasma
+- KE 2139: Reduction, the ratio of 17beta-estradiol/11-Keto Testosterone in plasma
+- KE 2141: Disruption, Estrogen receptor
+- KE 2155: Inhibition of Sulfotransferase E1 (SULT1E1)
+- KE 2214: Decreased, Insulin-like peptide 3 (INSL3)
+- KE 2216: Binding of antagonist to thyroid hormone receptor
+- KE 2217: Binding of antagonist to glucocorticoid hormone receptor
+- KE 2220: Antagonism, Glucocorticoid hormone receptor
+- KE 2233: Decreased, ERαβ heterodimers
+- KE 2250: 17β-Hydroxysteroid dehydrogenase 2, inhibition
+- KE 2251: Estradiol availability, increased
+- KE 2258: Inhibition, monocarboxylate transporter 8 (MCT8)
+- KE 2274: Androgen receptor activation, increased
+- KE 2277: Inhibition, aromatase activity in plasma
+- KE 2293: Aromatase, induction
+- KE 2294: Plasma estradiol, increased
+- KE 2298: Decrease, intratesticular testosterone levels
+- KE 2303: Increased plasma estradiol to progesterone ratio (estrogen dominance/unopposed estrogen)
+- KE 2331: Activation, Mineralocorticoid Receptor
+- KE 2365: Anogenital distance (AGD), increased
+- KE 2367: Steroidogenesis Dysregulation
+- KE 2370: Agonism binding, α1-Adrenoreceptor
+- KE 2371: Increased cortisol
+- KE 2373: Increase, Mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- KE 2374: Increase, Ecdysone receptor antagonism
+- KE 2375: Decrease, Mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- KE 2387: MIE-A: Direct ligand interaction with nuclear hormone receptors (ERα/ERβ, AR) or interference with steroidogenic enzymes (e.g., CYP19A1) → receptor activation/antagonism or enzyme inhibition.
+- KE 2389: KE1: Altered steroidogenesis (gene/protein level)
+- KE 2390: KE5: Altered circulating reproductive hormones
+- KE 2393: Androgen receptor nuclear transcriptional activity in genital-tubercle tissues, reduced
+- KE 2402: Increased, estradiol (E2) production in ovaries
+- KE 2409: Decrease, 11β-Hydroxysteroid dehydrogenase type 2 activity
+- KE 2444: Increase, Progesterone resistance
+- KE 2469: Decrease, 11β-Hydroxysteroid dehydrogenase type 1 reductase activity
+- KE 2472: Decrease, Glucocorticoid receptor transcriptional activity
+- KE 2475: Decrease, Circulating fibroblast growth factor 21 level
+
+### Gastrointestinal system (39)
+
+- KE 49: Reduction, Ca and HCO3 transport to shell gland
+- KE 781: Increase, Regenerative cell proliferation (forestomach epithelial cells)
+- KE 782: Increase, Hyperplasia (forestomach epithelial cells)
+- KE 872: Increase, Site of Contact Nasal Tumors
+- KE 996: Decrease, Digestion of old cuticle
+- KE 1061: prolonged, elevation of serun CCK
+- KE 1062: Increased, Cellular proliferation / hyperplasia of acinar cells
+- KE 1063: Increased, Pancreatic acinar tumors
+- KE 1367: Inhibit, gastric ulcer formation
+- KE 1372: Increase, bicarbonate
+- KE 1373: Increase, mucous
+- KE 1374: Increase, mucosal blood flow
+- KE 1380: Activate, mucosal defense
+- KE 1385: Activated, gastric ulcer formation
+- KE 1404: Decreased, mucosal blood flow
+- KE 1405: Reduced, mucosal defense
+- KE 1406: Decreased, mucous
+- KE 1407: Decreased, bicarbonate
+- KE 1434: Irritation of nasal mucosa inducing sneeze reflex
+- KE 1651: Treatment-resistant gastric cancer
+- KE 1720: Trypsin inhibition
+- KE 1721: Increased intestinal monitor peptide level
+- KE 1722: Increased blood CCK level
+- KE 1723: Increased exocrine secretion from pancreatic acinar cells
+- KE 1724: Acinar cell proliferation
+- KE 1725: Pancreatic acinar cell tumors
+- KE 1931: Intestinal barrier, disruption
+- KE 1954: Gut microbiota, alteration
+- KE 2252: Human leukocyte antigen DQ2/8-gluten complexes, formation
+- KE 2255: Innate immune response, activation
+- KE 2256: Gluten-reactive B cells and transglutaminase 2-reactive B cells, activation
+- KE 2257: Celiac disease
+- KE 2260: Gluten-reactive CD4+ T cells, activation
+- KE 2275: Gluten reactive adaptive T-cells with antigen presenting cells, co-localization
+- KE 2421: Inhibition, Intestinal FXR
+- KE 2422: Ileal FGF15/FGF19 secretion, decreased
+- KE 2427: Bile acid composition in bile and intestine, altered
+- KE 2428: Gut derived PAMPs, increased
+- KE 2454: Increase, small intestine steatosis
+
+### Skin (9)
+
+- KE 826: Activation, Keratinocytes
+- KE 827: sensitisation, skin
+- KE 941: Activation, EGFR
+- KE 1627: Inhibition of tyrosinase
+- KE 1629: Reduction in melanin level
+- KE 1630: Reduction of melanosome level
+- KE 1631: Reduction fo Pigmentation pattern
+- KE 1709: Psoriatic skin disease
+- KE 2055: Increase,  pigmentation
+
+### Sensory organs (eye, ear, olfaction) (22)
+
+- KE 319: Loss, Cochlear function
+- KE 776: Increase, Cytotoxicity (corneal cells)
+- KE 777: Increase, Inflammation (corneal cells)
+- KE 778: Increase, Regenerative cell proliferation (corneal cells)
+- KE 868: Increase, Tissue Degeneration, Necrosis & Atrophy
+- KE 869: Increase, Respiratory or Squamous Metaplasia
+- KE 872: Increase, Site of Contact Nasal Tumors
+- KE 1008: Reduced, Hearing
+- KE 1640: Altered, Photoreceptor patterning
+- KE 1643: Altered, Visual function
+- KE 1850: dysgeusia
+- KE 1856: Imbalanced salty and sweet taste responses
+- KE 1870: Sustentacular cells, decrease
+- KE 1871: olfactory sensory neurons, decrease
+- KE 1872: Olfactory epithelium degeneration
+- KE 1873: impaired olfactory function (anosmia)
+- KE 1877: Altered, retinal layer structure
+- KE 1878: Decreased, Eye size
+- KE 1885: Inhibition of Plxna2
+- KE 1930: altered, inner ear development
+- KE 2083: Occurrence of Cataracts
+- KE 2317: Loss of olfactory function
+
+### Musculoskeletal system (23)
+
+- KE 601: Overactivation, muscle contraction
+- KE 602: Increased, Ataxia, paralysis, or hyperactivity
+- KE 625: Increased, muscular waves in foot
+- KE 764: N/A, Ataxia, paralysis, or hyperactivity
+- KE 863: Increased, Catabolism of Muscle Protein
+- KE 993: Decrease, Abdominal muscle contraction
+- KE 1014: Induction, Somatic muscle paralysis
+- KE 1019: Induction, pharyngeal muscle paralysis
+- KE 1142: Increased, valve movement
+- KE 1151: Osteoporosis and vascular calcification, Bone deterioration
+- KE 1169: Anticoagulant rodenticide interferes with carboxylation of Gla proteins in bone, Impairment of post-translational modification (carboxylation) of osteocalcin
+- KE 1466: Notochord distortion or malformations
+- KE 1559: Facial cartilage structures are reduced in size and morphologically distorted
+- KE 1688: anogenital distance (AGD), decreased
+- KE 1761: Inhibition, Fin regeneration
+- KE 1825: Increase, Cell death
+- KE 1944: Synaptic dysfunction
+- KE 2041: Decrease, facial prominence outgrowth
+- KE 2042: Increase, Orofacial clefting
+- KE 2089: Altered Bone Cell Homeostasis
+- KE 2090: Increase, Bone Remodeling
+- KE 2091: Occurrence, Bone Loss
+- KE 2365: Anogenital distance (AGD), increased
+
+### Blood / hematopoietic system (34)
+
+- KE 21: Altered regulation, Alpha hemoglobin
+- KE 54: Up Regulation, CD36
+- KE 118: Formation, Formation of hemoglobin adducts
+- KE 173: N/A, Methemoglobinemia, decreased hemoglobin, hematocrit, red blood cell number
+- KE 213: N/A, Parent compound is converted to the reactive metabolite and forms free radicals leading to oxidation of heme iron(II) in hemoglobin to iron(III)
+- KE 246: Increase, RBC congestion in liver
+- KE 250: Damaging, Red blood cells; hemolysis
+- KE 321: N/A, Cyanosis occurs
+- KE 369: Uroporphyria
+- KE 421: Increased, glomerular rupture and renal hemorrhaging
+- KE 478: Activation, NRF2
+- KE 846: Accumulation, Highly carboxylated porphyrins
+- KE 1122: Under carboxylated clotting factors will not assemble on cell surfaces to form clot, Failure of secondary hemostasis
+- KE 1130: Failure in vascular repair mechanisms, Unresolved blood loss (hemorrhage)
+- KE 1131: Failure in gamma-glutamyl carboxylation of  clotting factors II, VII, IX and X, Under carboxylation of clotting factors (e.g., des-gamma-carboxy prothrombin)
+- KE 1132: Blood loss and development of anemia, Impaired oxygen delivery and nutrient delivery to tissue, impaired carbon dioxide and waste product removal
+- KE 1133: Hemostasis, Depletion from blood of fully functional carboxylated clotting factors
+- KE 1134: Irreversible inhibition of hepatic VKOR by binding of AR at tyrosine 139, Failure to cycle vitamin K epoxide to vitamin K to form vitamin K hydroquinone
+- KE 1254: Infant leukaemia
+- KE 1266: Decrease, Circulating crustacean cardioactive peptide
+- KE 1375: Increase, platelet aggregation
+- KE 1403: Reduced, platelet aggregation
+- KE 1661: Increased Homocysteine level
+- KE 1665: Increased, Plasma HCY level
+- KE 1845: Coagulation
+- KE 1846: Thrombosis and Disseminated Intravascular Coagulation
+- KE 1857: Platelet-neutrophil interactions, Increased
+- KE 1866: Fibrinolysis, decreased
+- KE 1900: increased platelet surface TLR9 expression
+- KE 1914: Platelet activation, Increased
+- KE 1916: Thromboinflammation, Increased
+- KE 1955: Acute Myeloid Leukemia
+- KE 2179: Impaired Platelet Aggregation
+- KE 2254: Gluten-reactive and transglutaminase 2 reactive B cell receptors, generation
+
+### Metabolic / adipose / endocrine pancreas (130)
+
+- KE 89: Synthesis, De Novo Fatty Acid (FA)
+- KE 115: Increase, Fatty acid influx
+- KE 116: Activation, FAS
+- KE 131: Down Regulation, Gulcose-6-phosphate dehydrogenase
+- KE 167: Activation, LXR
+- KE 179: Decrease, Fatty acid beta-oxidation
+- KE 216: Decreased, PCK1 expression (control point for glycolysis/gluconeogenesis pathway)
+- KE 227: Activation, PPARα
+- KE 228: peroxisome proliferator activated receptor promoter demethylation
+- KE 231: Decrease, Peroxisome proliferator-activated receptor alpha activity
+- KE 232: Decreased, PPAR-beta activation
+- KE 233: Decrease, Peroxisome proliferator-activated receptor gamma activity
+- KE 258: Activation, SCD-1
+- KE 264: Activation, SREBP-1c
+- KE 291: Accumulation, Triglyceride
+- KE 327: Accumulation, Fatty acid
+- KE 447: Reduction, Cholesterol transport in mitochondria
+- KE 451: Inhibition, Mitochondrial fatty acid beta-oxidation
+- KE 454: Increased, Triglyceride formation
+- KE 457: Activation, SREBF1
+- KE 458: Increased, De Novo FA synthesis
+- KE 462: Up Regulation, SCD-1
+- KE 463: Up Regulation, FAS
+- KE 465: Increased, Fatty acid influx
+- KE 466: Up Regulation, LDLR (low density lipoprotein receptor)
+- KE 467: Increased, LDL uptake
+- KE 468: Inhibition, PPAR alpha
+- KE 470: Up Regulation, Acetyl-CoA carboxylase-1 (ACC-1)
+- KE 477: Decreased, Ketogenesis
+- KE 483: Activation, LXR alpha
+- KE 573: Increase, Energetic demands and therefore metabolic stress
+- KE 578: Decreased, Glucose oxidase enzyme activity
+- KE 642: Decreased Cholesterol, Decreased De Novo Biosynthesis of Choleseterol
+- KE 643: Decreased Cholesterol, Decreased Uptake of Lipoproteins
+- KE 644: Decreased Cholesterol, Decreased Transport of Cholesterol to the Inner Mitochondrial Membrane
+- KE 645: Decreased Cholesterol, Decreased Testosterone Production by Adult Leydig Cells
+- KE 646: Decreased Cholesterol, Decreased sperm quantity and/or quality in the adult testis
+- KE 804: Inhibition, HMG-CoA reductase
+- KE 805: Decreased, mevalonate
+- KE 807: Decreased, cholesterol
+- KE 858: Decreased, PPARalpha transactivation of gene expression
+- KE 860: Decreased, Mitochondrial Fatty Acid Beta Oxidation
+- KE 861: Decreased, Ketogenesis (production of ketone bodies)
+- KE 862: Not Increased, Circulating Ketone Bodies
+- KE 878: Inhibition, SREBP1c
+- KE 879: Activation, MTTP
+- KE 880: Increased, ApoB100
+- KE 881: Increased, Triglyceride
+- KE 998: Binding of antagonist, PPAR alpha
+- KE 1000: stabilization, PPAR alpha co-repressor
+- KE 1028: Activation of specific nuclear receptors, PPAR-gamma activation
+- KE 1029: Increased, adipogenesis
+- KE 1036: Increased, liposarcoma
+- KE 1057: Increased, PPAR-alpha activation
+- KE 1060: Alteration, lipid metabolism
+- KE 1110: Increased, Energetic demands and therefore metabolic stress
+- KE 1143: Depletion, energy reserves
+- KE 1270: Inactivation of PPARγ
+- KE 1284: Up Regulation, SREBF2
+- KE 1285: Up Regulation, Unsaturated fatty acid
+- KE 1289: Perturbation of cholesterol
+- KE 1305: Increase, cytosolic fatty acid
+- KE 1312: Increase, Fatty acid beta-oxidation
+- KE 1421: Activated, LXR
+- KE 1422: Reduced, PPARalpha
+- KE 1424: Reduced, fatty acid beta oxidation
+- KE 1445: Increase, Lipid peroxidation
+- KE 1447: obesity
+- KE 1449: increased adipogenesis
+- KE 1454: chronic high fat diet
+- KE 1476: Decrease, Glycolysis
+- KE 1490: Inhibition, Fatty Acid Beta Oxidation
+- KE 1507: Activation of PPARγ
+- KE 1528: Fatty Acid Beta Oxidation, Decreased
+- KE 1772: Decrease, Triglyceride
+- KE 1824: Decrease, Fatty acid β-oxidation
+- KE 1834: Decrease, Acyl-CoA dehydrogenases
+- KE 1949: Decrease, GLUT4
+- KE 1951: Decrease, Glucose uptake
+- KE 1952: Abnormal, Glucose homeostasis
+- KE 1953: Gestational diabetes mellitus
+- KE 1995: Abnormal lipid metabolism
+- KE 2023: Inhibition of Ceramide Synthase
+- KE 2024: Reduced complex sphingolipids
+- KE 2033: Increased sphingolipid-1-phosphate
+- KE 2065: Inhibition, Fatty acid oxidation
+- KE 2070: Increase, Glycolysis
+- KE 2071: Decrease, Glucose pool
+- KE 2115: Altered, cholesterol metabolism
+- KE 2119: Increase, Insulin resistance
+- KE 2125: Increased fat mass
+- KE 2127: Increased adipocyte size
+- KE 2128: Increased adipocyte numbers
+- KE 2129: Metabolically unhealthy Obesity
+- KE 2130: increased lipid accumulation
+- KE 2144: Impaired insulin signaling
+- KE 2145: Metabolic syndrome
+- KE 2165: Activation of PPAR
+- KE 2199: Increased, Expression of LXR activated genes
+- KE 2214: Decreased, Insulin-like peptide 3 (INSL3)
+- KE 2218: Binding of (ant)agonist to liver X receptor
+- KE 2219: Binding of (ant)agonist to peroxisome proliferator–activated receptor alpha
+- KE 2221: Altered Liver X receptor activity
+- KE 2222: Altered peroxisome proliferator–activated receptor alpha activity
+- KE 2224: Dysregulation of transcriptional expression within PPAR signaling network
+- KE 2225: Disrupted Lipid Storage
+- KE 2226: Stressor binding PPAR isoforms
+- KE 2227: Disrupted PPAR isoform nuclear signaling
+- KE 2268: Decreased, insulin-induced gene 1 (INSIG1) protein activity
+- KE 2269: Increased, Sterol Regulatory Element Binding Protein 2 (SREBP2) protein expression
+- KE 2270: Increased, cholesterol synthesis enzymes
+- KE 2271: Increased, plasma low-density lipoprotein (LDL) cholesterol
+- KE 2276: Increased, protein expression of proprotein convertase subtilisin/kexin type 9 (PCSK9)
+- KE 2300: Disruption, Glucolipid metabolism
+- KE 2332: Increase, Lipid droplet
+- KE 2333: Increase, Fat mass
+- KE 2334: Increase, DGAT1
+- KE 2335: Increase, body mass index
+- KE 2336: Increase, SREBF1
+- KE 2337: Increase, perilipin-2
+- KE 2347: Increase, Lipid degradation
+- KE 2350: Decreased, Glycolysis
+- KE 2353: Disrupted, energy metabolism
+- KE 2403: Metabolic impairment
+- KE 2441: Increased , Fatty acid synthesis and transport
+- KE 2446: Increase, lipid accumulation
+- KE 2448: Brain insulin-degrading enzyme (IDE), inhibition
+- KE 2452: Inhibition to Microsomal Triglyceride Transfer Protein
+- KE 2453: reduced efflux of lipid
+- KE 2470: Decrease, Adiponectin receptor 2 signaling
+
+### No organ system identified (generic molecular / cellular event) (423)
+
+- KE 17: Altered gene expression, AHR nuclear translocator (ARNT)-dependent pathway
+- KE 18: Activation, AhR
+- KE 40: Mitochondrial ATP production, decreased
+- KE 46: Accumulation, Biological membranes
+- KE 50: Increase, Ca++ (intracellular)
+- KE 51: Inhibition, Ca++ ATPase
+- KE 55: Increase, Cell injury/death
+- KE 57: Proliferation, Cell proliferation in the absence of cytotoxicity
+- KE 68: Increase, Collagen accumulation
+- KE 79: Inhibition, Cyclooxygenase activity
+- KE 97: Alkylation, DNA
+- KE 105: Inhibition, Mitochondrial Electron Transport Chain Complexes
+- KE 155: Inadequate DNA repair
+- KE 165: Activation, Long term AHR receptor driven direct and indirect gene expression changes
+- KE 169: Disruption, Membrane integrity
+- KE 177: Increase, Mitochondrial dysfunction
+- KE 178: Mitochondrial electron transport chain, disrupted
+- KE 185: Increase, Mutations
+- KE 193: Decreased, Nitric Oxide
+- KE 209: Peptide Oxidation
+- KE 243: Reduction, Prostaglandin E2 concentration
+- KE 244: Alkylation, Protein
+- KE 245: Activation, PXR/SXR
+- KE 294: N/A, Unknown
+- KE 310: Alteration, Wnt pathway
+- KE 336: Increase, Heritable mutations in offspring
+- KE 339: Altered, Larval development
+- KE 350: Increase, Mortality
+- KE 351: Increased Mortality
+- KE 360: Decrease, Population growth rate
+- KE 361: Decline, Population
+- KE 389: Increased, Intracellular Calcium overload
+- KE 442: Decreased, Population trajectory
+- KE 474: Down Regulation, HMGCS2
+- KE 536: Altered, Chromosome number (polyploid) zygote
+- KE 563: Death/Failure, Colony
+- KE 564: Abnormal, Roll change within caste
+- KE 566: impaired, Larval development
+- KE 570: Accumulation, Damaged mitochondrial DNA
+- KE 571: Accelerated, Aging
+- KE 572: Decrease, Number of worker bees
+- KE 574: Increased, Appetite and hunger
+- KE 577: impaired, Development
+- KE 579: Decreased, Hydrogen peroxide production
+- KE 580: Reduced, Antiseptic incorporated in food
+- KE 590: N/A, hypoxia
+- KE 591: Increased, amputations
+- KE 592: Reduced, survival
+- KE 636: Decreased, survival
+- KE 664: Overwhelmed, Mitochondrial DNA repair mechanisms
+- KE 671: Reduced, Prostaglandin F2alpha concentration, plasma
+- KE 679: Decline, Population trajectory
+- KE 693: Increased, cyclic adenosine monophosphate
+- KE 718: Binding, Tubulin
+- KE 720: Disruption, Microtubule dynamics
+- KE 724: Inhibition, Pyruvate dehydrogenase kinase (PDK) enzyme
+- KE 726: Increased, Induction of pyruvate dehydrogenase (PDH)
+- KE 728: Increase, Aneuploid offspring
+- KE 765: Decreased, population 1
+- KE 766: Inhibition, 4-hydroxyphenyl-pyruvate dioxygenase (HPPD) enzyme
+- KE 769: Increase, Oxidative metabolism
+- KE 775: Increased, Plasma tyrosine
+- KE 779: Increase, Papillomas/carcinomas (squamous cells)
+- KE 780: Increase, Cytotoxicity (epithelial cells)
+- KE 798: Inhibition, Prolyl hydroxylases
+- KE 799: Increased, HIF-1 heterodimer
+- KE 801: modulation, Unknown
+- KE 802: Increased, HIF-1 alpha transcription
+- KE 828: Inhibition, Phospholipase A
+- KE 829: Damage, Lipid bilayer
+- KE 831: Disturbance, Lysosomal function
+- KE 845: Inhibition, UROD
+- KE 850: Induction, CYP1A2/CYP1A5
+- KE 864: Decreased, Body Weight
+- KE 867: Decrease, Intracellular pH
+- KE 876: Increase, Mutations in Critical Genes
+- KE 885: Increase, Cancer
+- KE 887: Inhibition, NADH-ubiquinone oxidoreductase  (complex I)
+- KE 888: Binding of inhibitor, NADH-ubiquinone oxidoreductase (complex I)
+- KE 889: Proteostasis, impaired
+- KE 898: Disruption, Lysosome
+- KE 926: Oxidation, Glutathione (To be considered with MIE)
+- KE 933: KE6 : Depletion, Nitric Oxide
+- KE 944: dimerization, AHR/ARNT
+- KE 945: reduced dimerization, ARNT/HIF1-alpha
+- KE 947: Increase, Early Life Stage Mortality
+- KE 997: Decreased, Population size
+- KE 1001: Increased, Developmental Defects
+- KE 1004: Reduced, Posterior swim bladder inflation
+- KE 1007: Reduced, Anterior swim bladder inflation
+- KE 1032: Increased, secretion of local growth factors
+- KE 1033: Increased, proliferation of mesenchymal cells
+- KE 1035: Increased, Firbrosarcoma
+- KE 1080: Increased, latency period
+- KE 1098: Increased, blood potassium concentration
+- KE 1101: Altered, Amphibian metamorphosis
+- KE 1103: Inhibition, Cyclooxygenase 1 activity
+- KE 1104: Decreased, Prostaglandin F2alpha concentration, plasma
+- KE 1107: Weakened, Colony
+- KE 1108: Abnormal, Role change within caste
+- KE 1114: Unknown, MIE
+- KE 1115: Increase, Reactive oxygen species
+- KE 1135: Reduced fitness or even mortality, Acidosis, hypovolemic shock and organ dysfunction
+- KE 1136: Impaired recruitment , Population trajectory
+- KE 1138: Uncoupling of oxidative phosphorylation, Reduced ability to generate ATP
+- KE 1139: Increased, water retention in foot
+- KE 1155: Inhibition, Pendrin
+- KE 1156: Inhibition, Dual oxidase
+- KE 1164: Increased, Population
+- KE 1174: Activation, NADPH Oxidase
+- KE 1176: Decreased, sodium conductance 2
+- KE 1182: Increase, Cell Proliferation (Epithelial Cells)
+- KE 1183: Decreased, Apoptosis (Epithelial Cells)
+- KE 1191: Increased, Non-genomic signaling
+- KE 1194: Increase, DNA damage
+- KE 1195: modulation, Extracellular Matrix Composition
+- KE 1196: Increased, Invasion
+- KE 1197: Activation, Fibroblasts
+- KE 1206: Induction, Doublesex1 gene
+- KE 1208: Increased, Male offspring
+- KE 1210: Alteration, Food-web structures
+- KE 1238: Activation of oxidative stress pathway
+- KE 1239: Altered, Gene Expression
+- KE 1240: Altered, Protein Production
+- KE 1241: Increased, Motility
+- KE 1242: Increased, Second Messenger Production
+- KE 1243: Altered, Ca2+-calmodulin activated signal transduction
+- KE 1252: Binding to (interferes with) topoisomerase II enzyme
+- KE 1253: MLL chromosomal translocation
+- KE 1256: increased mantel display
+- KE 1258: Decompartmentalization
+- KE 1260: Direct mitochondrial inhibition
+- KE 1262: Apoptosis
+- KE 1263: Necrosis
+- KE 1264: Increase, Nuclear receptor E75b gene expression
+- KE 1269: Increase, COX-2 expression
+- KE 1271: Increase, Transforming growth factor-beta signaling
+- KE 1275: Collagen Deposition
+- KE 1279: Increase, Oxidative Stress / Activation, PMK-1 P38 MAPK
+- KE 1280: Activation, HIF-1
+- KE 1281: Increased, DNA Damage-Repair
+- KE 1282: Activation, JAK/STAT pathway
+- KE 1283: Activation, TGF-beta pathway
+- KE 1292: Activation, JNK
+- KE 1293: Activation, FOXO
+- KE 1294: Inhibition, Wnt pathway
+- KE 1295: Defect of Embryogenesis
+- KE 1299: Activation, AKT
+- KE 1300: Activation, mTORC1
+- KE 1310: Activation, PI3K
+- KE 1318: Decreased, extracellular sodium (Na+)
+- KE 1319: Decreased, extracellular chloride (Cl-)
+- KE 1321: Increased, intracellular sodium (Na+)
+- KE 1322: Increased, intracellular chloride (Cl-)
+- KE 1337: Activate, PLC (Phospholipase C)
+- KE 1338: Increase, inositol triphosphate
+- KE 1340: Activate, calmodulin
+- KE 1341: Increase, myosin light chain phosphorylation
+- KE 1354: Treat, carbamazepine
+- KE 1357: Increased, RDX dose
+- KE 1365: Increase, Apoptosis
+- KE 1368: Inhibition, PTGS-1 (Prostaglandin-endoperoxide synthase 1)
+- KE 1369: Activation, PTGS-1 (Prostaglandin-endoperoxide synthase 1)
+- KE 1370: Activation, PTGS-2 (Prostaglandin-endoperoxide synthase 2)
+- KE 1371: Inhibition, PTGS-2 (Prostaglandin-endoperoxide synthase 2)
+- KE 1383: Activate, phospholipase
+- KE 1384: Increase, ammonium (NH4+)
+- KE 1386: CYP7B activity, inhibition
+- KE 1391: Activation of Cyp2E1
+- KE 1392: Increase, Oxidative Stress
+- KE 1402: Reduced, PTGS1 function
+- KE 1408: Reduced, PTGS2 function
+- KE 1416: Decreased, intracellular chloride
+- KE 1417: NFE2/Nrf2 repression
+- KE 1423: Reduced, HSD17B4 activity
+- KE 1426: Release of G Proteins
+- KE 1427: Opening of G protein gated inward rectifying K channels
+- KE 1439: Systemic acute phase response
+- KE 1446: Decrease, Coupling of oxidative phosphorylation
+- KE 1448: activation of CCAAT/enhancer-binding protein alpha
+- KE 1456: Increase, Differentiation of fibroblasts
+- KE 1457: Epithelial Mesenchymal Transition
+- KE 1461: Increase, DNA double-strand breaks
+- KE 1462: Thiol group of chemicals interact with sulfuhydryl groups of proteins to form thiol adducts
+- KE 1463: Inhibition of lysyl oxidase
+- KE 1464: Reduction of collagen crosslinking
+- KE 1465: Weak collagen matrix
+- KE 1467: Growth, reduction
+- KE 1468: Activation, Latent Transforming Growth Factor Beta 1
+- KE 1469: Activation, Transforming Growth Factor beta pathway
+- KE 1471: Increase, Uncoupling of photophosphorylation
+- KE 1472: Decrease, ATP production
+- KE 1473: Decrease, Chlorophyll synthesis
+- KE 1474: Decrease, Light harvest capacity
+- KE 1475: Decrease, Photosynthesis
+- KE 1477: Oxidative phosphorylation, decreased
+- KE 1478: Decrease, Leaf cell mitosis
+- KE 1479: Decrease, Leaf development
+- KE 1481: Inhibition of mitochondrial DNA polymerase gamma (Pol gamma)
+- KE 1482: Depletion, mtDNA
+- KE 1486: Binding of substrate, endocytic receptor
+- KE 1491: Increased, Oncotic Necrosis
+- KE 1500: Increased, fibroblast proliferation and myofibroblast differentiation
+- KE 1501: Increase, Extracellular matrix deposition
+- KE 1502: Histone deacetylase inhibition
+- KE 1503: Histone acetylation, increase
+- KE 1505: Increase, Cell cycle disruption
+- KE 1511: Lipid Peroxidation
+- KE 1512: Unfolded Protein Response
+- KE 1513: General Apoptosis
+- KE 1521: Decrease, Growth
+- KE 1522: Inhibition, Chitin synthase 1
+- KE 1523: Decrease, Cuticular chitin content
+- KE 1525: Increase, Sulfonylurea receptor binding
+- KE 1526: Increase, Opening of voltage-dependent calcium channel
+- KE 1530: Decrease, Calcium currents
+- KE 1536: Disruption, Intracellular calcium mobilization
+- KE 1539: Endocytotic lysosomal uptake
+- KE 1541: Mitochondrial Complex I inhibition
+- KE 1542: Inhibition, Mitochondrial complex III
+- KE 1543: Mitochondrial Complex IV inhibition
+- KE 1544: Mitochondrial Complex V inhibition
+- KE 1545: Decreased, mitochondrial oxidative phosphorylation
+- KE 1547: Mitochondrial Injury
+- KE 1548: Necrotic Tissue
+- KE 1550: Deposition of Ionizing Energy
+- KE 1554: Increase Chromosomal Aberrations
+- KE 1555: Increase cell proliferation
+- KE 1558: Collagen production, reduced
+- KE 1560: Cell differentiation, altered
+- KE 1562: Decreased Na/K ATPase activity
+- KE 1575: Activation, Caspase 8 pathway
+- KE 1580: Binding of microtubule stabilizing agents (MSA) to microtubules
+- KE 1581: Disturbance in microtubule dynamic instability
+- KE 1584: Interaction of α-diketones with arginine residues
+- KE 1585: Proteasomal dysfunction
+- KE 1594: Oxidation of membrane lipids
+- KE 1595: Oxidation/denatuation of membrane proteins
+- KE 1604: Inhibition of N-linked glycosylation
+- KE 1605: Accumulation of misfolded proteins
+- KE 1607: Increase, Necrosis
+- KE 1619: Increase, DNA methyltransferase inhibition
+- KE 1628: Reduction of L-Dopaquinone
+- KE 1632: Increase in reactive oxygen and nitrogen species (RONS)
+- KE 1634: Increase, Oxidative DNA damage
+- KE 1635: Increase, DNA strand breaks
+- KE 1636: Increase, Chromosomal aberrations
+- KE 1647: GSK3beta inactivation
+- KE 1653: Binding of inhibitor to mitochondrial complex III
+- KE 1654: Binding of inhibitor to mitochondrial complex IV
+- KE 1655: Binding of inhibitor to mitochondrial complex V
+- KE 1657: Inhibition of cystathionine beta-synthase
+- KE 1667: Impaired,anterior-posterior axis development
+- KE 1669: Increased, DNA damage and mutation
+- KE 1680: Inhibition, TBX1
+- KE 1683: Impairment, Fourth pharyngeal arch development
+- KE 1686: Deposition of Energy
+- KE 1697: Increase, DNA methyltransferase expression
+- KE 1754: Increase, porcupine-induced Wnt secretion and Wnt signaling activation
+- KE 1755: beta-catenin activation
+- KE 1767: Increase, Protein oxidation
+- KE 1769: Increase, Body fluid overload
+- KE 1770: Decrease, Mitochondrial membrane potential
+- KE 1771: Decrease, Adenosine triphosphate pool
+- KE 1773: Decrease, Global DNA methylation
+- KE 1774: Increase, Caspase transcription
+- KE 1778: Decrease, Heritable DNA methylation (F3)
+- KE 1779: Increase, Caspase transcription (F3)
+- KE 1785: Increase, Mitochondrial ATP synthase antagonism
+- KE 1793: Activator protein 1 activation
+- KE 1794: Pin-1 activation
+- KE 1795: Latent Transforming growth Factor beta expression
+- KE 1806: Inhibition, Chitinase
+- KE 1807: Inhibition, Chitobiase
+- KE 1809: Increase, Tissue/organ damage
+- KE 1812: Increase, Cytochrome c release
+- KE 1814: benzoquinone imine and acylglucuronide metabolites
+- KE 1815: Increase, Endoplasmic reticulum stress
+- KE 1816: Mitochondrial dysfunction EMPTY
+- KE 1817: Apoptotic cell death
+- KE 1821: Decrease, Cell proliferation
+- KE 1840: Inhibition, cytochrome oxidase
+- KE 1861: Increase, D1 protein deactivation
+- KE 1862: Decrease, Photosystem II efficiency
+- KE 1864: Increase, Programmed cell death
+- KE 1865: Increase, Oxygen-evolving complex damage
+- KE 1869: Diminished protective oxidative stress response
+- KE 1879: Bulky DNA adducts, increase
+- KE 1880: Decreased, ALDH1A (RALDH) enzyme activity
+- KE 1881: Decreased, all-trans retinoic acid (atRA) concentration
+- KE 1886: Overexpression of rasl11b
+- KE 1887: Inhibition of CYP26B1 activity
+- KE 1888: Increased all-trans retinoic acid concentration
+- KE 1896: Genomic instability
+- KE 1902: Repression of Gbx2 expression
+- KE 1903: foxi1 expression, increased
+- KE 1904: six1b expression, increased
+- KE 1905: eya1 expression, inhibited
+- KE 1917: Altered gene expression, NRF2 dependent antioxidant pathway
+- KE 1920: Altered gene expression, TGF-β dependent fibrosis pathway
+- KE 1922: Increased, Reactive metabolites production
+- KE 1923: Altered gene expression, P53 dependent apoptosis pathway
+- KE 1937: ADAM17 expression induction
+- KE 1945: Dysfunctional Autophagy
+- KE 1965: Increase, Pollen abnormal
+- KE 1967: Pyroptosis
+- KE 1974: Activation of Tumor Protein 53
+- KE 1979: Premature cell differentiation
+- KE 1980: Increased microRNA expression
+- KE 1981: Decreased SIRT1 expression
+- KE 1994: Increase, Ferroptosis
+- KE 2006: Secondary genotoxicity
+- KE 2007: Non-coding RNA expression profile alteration
+- KE 2012: Fibroblast proliferation and differentiation
+- KE 2017: Endoplasmic reticulum stress
+- KE 2020: Decrease, sox9 expression
+- KE 2021: Increase, slincR expression
+- KE 2025: Affected folate transporter
+- KE 2026: decreased folate uptake
+- KE 2027: Antagonism, Smoothened receptor
+- KE 2028: Decrease, GLI1/2 translocation to nucleus
+- KE 2030: Activation, PARP1
+- KE 2031: Releasing, Apoptosis-Inducing Factor (AIF)
+- KE 2037: Inositol triphosphate receptor activation
+- KE 2038: Activation of calpain signalling
+- KE 2040: Decrease, GLI1/2 target gene expression
+- KE 2043: Decrease, Sonic Hedgehog second messenger production
+- KE 2044: Decrease, Smoothend relocation and activation
+- KE 2045: Increase, Alcohol dehydrogenase
+- KE 2048: Increase, Body volume of female adults
+- KE 2050: Increase, developmental abnormalities
+- KE 2051: Decrease, Tyrosine
+- KE 2053: Increase, Defects in tanning of new cuticle
+- KE 2054: Increase,  impairment of cuticle sclerotization
+- KE 2059: Decrease, knickkopf gene
+- KE 2060: Decrease, Chitin laminar organization
+- KE 2061: Decrease, Prevent chitin degradation by chitinases
+- KE 2062: Weak, Procuticle protection
+- KE 2063: Decrease, New cuticle secretion
+- KE 2064: Increase, Cytosolic calcium
+- KE 2066: Altered Signaling Pathways
+- KE 2072: Increase, Mitochondrial swelling
+- KE 2073: increase oxidation of the di-copper moiety of the hemocyanin active site
+- KE 2074: Decreased, oxygen binding capacity by hemocyanin
+- KE 2076: Increase, hemocyanin mRNA
+- KE 2079: Increased, glycolipid levels
+- KE 2081: Increased Modified Proteins
+- KE 2109: Binding, extracellular matrix protein laminin
+- KE 2110: Disrupted binding, laminin-beta1-integrin receptors with laminin
+- KE 2122: increased, socio-economic burden
+- KE 2123: decreased, Bcl-2 expression
+- KE 2124: increased, Bax expression
+- KE 2149: Increased intracelluar Iron accumulation
+- KE 2152: Epigenetic modification process
+- KE 2153: Expression of factors ruling proliferation, modified
+- KE 2162: Activation, HIF1α
+- KE 2163: Activation Sema6A
+- KE 2164: Activation, Dll4-Notch pathway
+- KE 2166: Abnormal expression of NO
+- KE 2167: Activation of MMP-2 MMP-9
+- KE 2171: Activated BMP/TGF-beta pathway
+- KE 2172: Activated Wnt/Frizzled pathway
+- KE 2173: Activated AKT/ERK/PI3K pathway
+- KE 2188: Activation, caspases
+- KE 2196: Decrease, elavl3
+- KE 2197: Decrease, sox10
+- KE 2198: Decrease, mbp
+- KE 2201: Agonism, Retinoic acid receptor
+- KE 2202: Altered expression of cell cycle genes
+- KE 2207: inhibition, EKR1/2 signaling pathway
+- KE 2232: Antagonism, Retinoic acid receptors
+- KE 2237: Decreased, Plasma sodium concentrations
+- KE 2240: The NO synthase pathway activation
+- KE 2241: Ferroptosis related pathways activation
+- KE 2243: Succinate Accumulation
+- KE 2244: Altered Stress Response Signaling
+- KE 2245: Altered Cell Differentiation Signaling
+- KE 2263: Lysolecithin, increased
+- KE 2264: Lysolecithin cell membrane integration, increased
+- KE 2278: Increased LMNA Mutation
+- KE 2279: Structural changes in lamin A/C
+- KE 2284: Increased Intracellular cAMP Levels
+- KE 2287: Impaired Sodium-Calcium Exchange
+- KE 2288: Phosphodiesterase inhibition
+- KE 2299: Altered, Redox Homeostasis
+- KE 2302: Increase, Malformations
+- KE 2307: Binding of plastoquinone B (QB) within D1 protein of Photosystem II
+- KE 2309: Decreased DNA methylation of FAM50B/PTCHD3
+- KE 2310: Elevated gene expression of FAM50B/PTCHD3
+- KE 2311: Inhibition of PI3K-Akt pathway
+- KE 2327: Decrease, Cell growth
+- KE 2329: Sine oculis homeobox 1 gene expression, increased
+- KE 2330: Sine oculis homeobox 1 protein expression, increased
+- KE 2339: Intracellular copper, increased
+- KE 2340: Oligomerisation of dihydrolipoamide acetyltransferase (DLAT), increased
+- KE 2341: Tricarboxylic acid (TCA) cycle, disrupted
+- KE 2342: Iron-sulfur cluster assembly, impaired
+- KE 2343: Cuproptosis, increased
+- KE 2344: Upregulation, growth arrest and DNA-damage-inducible beta a
+- KE 2345: Activation, MAPK
+- KE 2349: Inhibition of  LDH activity
+- KE 2351: Increased, OXPHOS
+- KE 2352: Increased, MMP
+- KE 2354: Activation, Apoptosis signaling
+- KE 2362: Redox cycling of a chemical by mitochondria
+- KE 2363: Elevated mitochondrial ROS and dysfunction
+- KE 2376: Inhibition, organic anion-transporting polypeptide 1C1 (OATP1C1)
+- KE 2385: Suppression of Keap1 cysteine oxidation
+- KE 2388: MIE-B: Photoactivation / photoproduct formation leading to ROS generation
+- KE 2419: Decreased, Retinoic Acid Receptor Activation
+- KE 2420: Increased, Retinoic Acid Receptor Activation
+- KE 2430: Aryl hydrocarbon receptor（AhR）activation
+- KE 2431: Impact on sirtuins-related aging signaling pathway gene expression
+- KE 2432: Increase, Cell cycle arrest
+- KE 2439: Increase, Telomere attrition
+- KE 2456: Photosystem II inhibition
+- KE 2457: Decreased, electron transport in photosystem II
+- KE 2458: Reduced, assimilatory power
+- KE 2459: Reduced carbon fixation in Calvin cycle
+- KE 2460: Reduced, biomass accumulation
+- KE 2461: Reduced, grain filling
+- KE 2466: Increase, Prostaglandin E2 concentration
+- KE 2467: Decreased, MMP

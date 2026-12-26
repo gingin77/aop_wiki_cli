@@ -165,6 +165,12 @@ along with those AOPs' key events and KERs, and writes a table pairing each AOP'
 events with its adverse outcomes. See [docs/dili_aop_collection.md](docs/dili_aop_collection.md) for the
 search terms, the outputs, and how to adapt the config to another organ or disease area.
 
+## Domain analysis
+
+`scripts/domain_analysis/classify_domains.py` classifies every AOP and Key Event by organ system and by type
+of toxicity, and writes the classifications and groupings. See [docs/domain_analysis.md](docs/domain_analysis.md)
+for the method, the outputs, and how to change the keyword rules.
+
 ## Database identifiers
 
 The XML export gives an Event's level of biological organization by name only. The

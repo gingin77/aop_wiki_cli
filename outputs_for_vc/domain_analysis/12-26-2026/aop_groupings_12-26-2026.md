@@ -1,0 +1,2496 @@
+# AOP groupings by domain
+
+604 records. A record appears under every label it carries, so group sizes sum to more than the total.
+
+## By toxicity type
+
+### Hepatotoxicity (72)
+
+- AOP 1: Uncharacterized liver damage leading to hepatocellular carcinoma
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 27: Cholestatic Liver Injury induced by Inhibition of the Bile Salt Export Pump (ABCB11)
+- AOP 32: Inhibition of iNOS, hepatotoxicity, and regenerative proliferation leading to liver tumors
+- AOP 34: LXR activation leading to hepatic steatosis
+- AOP 36: Peroxisomal Fatty Acid Beta-Oxidation Inhibition Leading to Steatosis
+- AOP 37: PPARα activation leading to hepatocellular adenomas and carcinomas in rodents
+- AOP 38: Protein Alkylation leading to Liver Fibrosis
+- AOP 41: Sustained AhR Activation leading to Rodent Liver Tumours
+- AOP 44: Mutagenic MOA for Cancer: Pro-mutagenic DNA Adducts leading to Hepatocellular Carcinoma (HCC)
+- AOP 45: Pro-mutagenic DNA Adducts leading to Hepatocellular Carcinoma (HCC)
+- AOP 46: AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)
+- AOP 57: AhR activation leading to hepatic steatosis
+- AOP 58: NR1I3 (CAR) suppression leading to hepatic steatosis
+- AOP 59: HNF4alpha suppression leading to hepatic steatosis
+- AOP 60: NR1I2 (Pregnane X Receptor, PXR)  activation leading to hepatic steatosis
+- AOP 61: NFE2L2/FXR activation leading to hepatic steatosis
+- AOP 62: AKT2 activation leading to hepatic steatosis
+- AOP 107: Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat
+- AOP 108: Inhibition of pyruvate dehydrogenase kinase leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 117: Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 118: Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 130: Phospholipase A2 (LPLA2) inhibitors leading to hepatotoxicity
+- AOP 144: Endocytic lysosomal uptake leading to liver fibrosis
+- AOP 162: Enhanced hepatic clearance of thyroid hormones leading to thyroid follicular cell adenomas and carcinomas in the rat and mouse
+- AOP 194: Hepatic nuclear receptor activation leading to altered amphibian metamorphosis
+- AOP 209: Perturbation of cholesterol and glutathione homeostasis leading to hepatotoxicity: Integrated multi-OMICS approach for building AOP
+- AOP 213: Inhibition of fatty acid beta oxidation leading to nonalcoholic steatohepatitis (NASH)
+- AOP 220: Cyp2E1 Activation Leading to Liver Cancer
+- AOP 232: NFE2/Nrf2 repression to steatosis
+- AOP 240: DNA Adducts Leading to Liver Hemangiosarcoma
+- AOP 273: Mitochondrial complex inhibition leading to liver injury
+- AOP 278: IKK complex inhibition leading to liver injury
+- AOP 285: Inhibition of N-linked glycosylation leads to liver injury
+- AOP 318: Glucocorticoid Receptor activation leading to hepatic steatosis
+- AOP 362: Immune mediated hepatitis
+- AOP 383: Inhibition of Angiotensin-converting enzyme 2 leading to liver fibrosis
+- AOP 401: G protein-coupled estrogen receptor 1 (GPER) signal pathway in the lipid metabolism disrupting effects
+- AOP 421: PPARG activation leading to intrahepatic cholestasis
+- AOP 423: Toxicological mechanisms of hepatocyte apoptosis through the PARP1 dependent cell death pathway
+- AOP 454: PM2.5-related AOP frameworks on liver diseases
+- AOP 458: AhR activation in the liver leading to Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 463: The AOP framwork on silica nanopariticles induced hepatoxicity
+- AOP 474: Succinate dehydrogenase inactivation leads to cancer by promoting EMT
+- AOP 494: AhR activation leading to liver fibrosis
+- AOP 514: PLK1 Activation leading to hepatocyte apoptosis-associate liver injury via autophagy-mediated excessive COX6A1 degradation and impaired function of mitochondrial respiratory chain complex IV
+- AOP 517: Pregnane X Receptor (PXR) activation leads to liver steatosis
+- AOP 518: Liver X Receptor (LXR) activation leads to liver steatosis
+- AOP 529: Xenobiotic binding to peroxisome proliferator-activated receptors (PPARs) causes dysregulation of lipid metabolism leading to liver steatosis
+- AOP 534: Succinate dehydrogenase (SDH) inhibition leads to oxidative stress
+- AOP 537: Estrogen receptor agonism leads to reduced fecundity via increased vitellogenin in the liver
+- AOP 546: Succinate dehydrogenase inactivation leads to cancer through hypoxic-like mechanisms
+- AOP 582: Inhibition of EphA2 phosphorylation leads to liver damage via the ERK/ MDM2/p53 axis
+- AOP 584: SQLE accumulation leads to hepatotoxicity via cholesterol/sphingolipid metabolic disturbance and lysosomal damage
+- AOP 591: DBDPE-induced DNA damage increase in liver leading to Non-alcoholic fatty liver disease via liver steatosis and inhibition of regeneration
+- AOP 615: Suppression of Keap1 cysteine oxidation leading to liver inflammation
+- AOP 624: Decreased adiponectin receptor 2 signaling leading to increased liver fibrosis
+- AOP 625: Estrogen receptor antagonism leading to increased liver fibrosis
+- AOP 626: Decreased peroxisome proliferator-activated receptor alpha activity leading to increased liver fibrosis
+- AOP 627: Decreased peroxisome proliferator-activated receptor gamma activity leading to increased liver fibrosis
+- AOP 628: Decreased 11-beta-hydroxysteroid dehydrogenase type 1 reductase activity leading to increased liver fibrosis
+- AOP 629: Leptin receptor agonism leading to increased liver fibrosis
+- AOP 630: Decreased 11β-Hydroxysteroid dehydrogenase type 2 activity leading to MASLD progression via insulin resistance-associated mitochondrial dysfunction
+- AOP 631: Decreased thyroid hormone receptor beta transcriptional activity leading to MASLD progression via endoplasmic reticulum stress
+- AOP 632: Increased adrenal glucocorticoid production leading to MASLD progression (3)
+- AOP 633: Increased adrenal glucocorticoid production leading to MASLD progression (4)
+- AOP 634: Increased adrenal glucocorticoid production leading to MASLD progression (5)
+- AOP 635: Increased adrenal glucocorticoid production leading to MASLD progression (6)
+- AOP 638: Co-exposure to microplastics and cadmium leading to progression from NAFLD to liver tumorigenesis
+- AOP 642: Intestinal FXR inhibition leading to steatohepatitis via gut‑liver axis dysregulation
+- AOP 650: Polystyrene nanoplastic-induced PPAR signaling dysregulation leading to hepatic steatosis and metabolic dysfunction via oxidative stress-driven lipid metabolism reprogramming
+- AOP 653: Inhibition to Microsomal Triglyceride Transfer Protein Leads to Steatosis
+
+### Neurotoxicity (147)
+
+- AOP 3: Inhibition of the mitochondrial complex I of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 10: Binding to the picrotoxin site of ionotropic GABA receptors leading to epileptic seizures in adult brain
+- AOP 12: Chronic binding of antagonist to N-methyl-D-aspartate receptors (NMDARs) during brain development leads to neurodegeneration with impairment in learning and memory in aging
+- AOP 13: Chronic binding of antagonist to N-methyl-D-aspartate receptors (NMDARs) during brain development induces impairment of learning and memory abilities
+- AOP 16: Acetylcholinesterase inhibition leading to acute mortality
+- AOP 17: Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress during brain development leads to impairment of learning and memory
+- AOP 26: Calcium-mediated neuronal ROS production and energy imbalance
+- AOP 29: Estrogen receptor agonism leading to reproductive dysfunction
+- AOP 35: Narcosis leading to respiratory failure
+- AOP 42: Inhibition of Thyroperoxidase and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 48: Binding of agonists to ionotropic glutamate receptors in adult brain causes excitotoxicity that mediates neuronal cell death, contributing to learning and memory impairment.
+- AOP 54: Inhibition of Na+/I- symporter (NIS) leads to learning and memory impairment
+- AOP 65: XX Inhibition of Sodium Iodide Symporter and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 73: Xenobiotic Inhibition of Dopamine-beta-Hydroxylase and subsequent reduced fecundity
+- AOP 77: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony death/failure 1
+- AOP 78: Nicotinic acetylcholine receptor activation contributes to abnormal role change within the worker bee caste leading to colony death failure 1
+- AOP 79: Nicotinic acetylcholine receptor activation contributes to impaired hive thermoregulation and leads to colony loss/failure
+- AOP 80: Nicotinic acetylcholine receptor activation contributes to accumulation of damaged mitochondrial DNA and leads to colony loss/failure
+- AOP 81: Increased metabolic stress contributes to abnormal foraging and leads to colony loss/failure
+- AOP 82: Abnormal role change in worker caste contributes to reduced brood care and leads to colony loss/failure
+- AOP 84: Suppression of immune system contributes to impaired development and leads to colony loss/failure
+- AOP 85: Suppression of immune system contributes to abnormal foraging and leads to colony loss/failure
+- AOP 87: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony loss/failure
+- AOP 88: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony loss/failure via abnormal role change within caste
+- AOP 89: Nicotinic acetylcholine receptor activation followed by desensitization contributes to abnormal foraging and directly leads to colony loss/failure
+- AOP 90: Nicotinic acetylcholine receptor activation contributes to abnormal roll change within the worker bee caste leading to colony loss/failure 2
+- AOP 91: Sodium channel inhibition leading to reduced survival
+- AOP 93: sodium channel inhibition leading to increased predation
+- AOP 94: Sodium channel inhibition leading to congenital malformations
+- AOP 95: Ether-a-go-go (ERG) voltage-gated potassium channel inhibition leading to reduced survival
+- AOP 96: Axonal sodium channel modulation leading to acute mortality
+- AOP 97: 5-hydroxytryptamine transporter (5-HTT; SERT) inhibition leading to population decline
+- AOP 98: 5-hydroxytryptamine transporter (5-HTT; SERT) inhibition leading to decreased shelter seeking and increased predation
+- AOP 99: Histamine (H2) receptor antagonism leading to reduced survival
+- AOP 100: Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of female spawning behavior
+- AOP 104: Altered ion channel activity leading impaired heart function
+- AOP 112: Increased dopaminergic activity leading to endometrial adenocarcinomas (in Wistar rat)
+- AOP 113: Glutamate-gated chloride channel activation leading to acute mortality
+- AOP 126: Alpha-noradrenergic antagonism leads to reduced fecundity via delayed ovulation
+- AOP 134: Sodium Iodide Symporter (NIS) Inhibition and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 152: Interference with thyroid serum binding protein transthyretin and subsequent adverse human neurodevelopmental toxicity
+- AOP 160: Ionotropic gamma-aminobutyric acid receptor activation mediated neurotransmission inhibition leading to mortality
+- AOP 161: Glutamate-gated chloride channel activation leading to neurotransmission inhibition associated mortality
+- AOP 164: Beta-2 adrenergic agonist activity leading to mesovarian leiomyomas in the rat and mouse
+- AOP 170: Anti-dopaminergic activity leading to mammary adenomas and carcinomas in the SD rat
+- AOP 178: Nicotinic acetylcholine receptor activation contributes to mitochondrial dysfunction and leads to colony loss/failure
+- AOP 180: Varroa mite infestation contributes to abnormal foraging leading to colony loss/failure
+- AOP 182: Weather event contributes abnormal foraging leading to colony loss/failure
+- AOP 195: 5-hydroxytryptamine transporter (5-HTT) inhibition leading to population increase
+- AOP 196: Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation
+- AOP 197: Sodium channel (Nav1.1) inhibition leading to population decline
+- AOP 203: 5-hydroxytryptamine transporter inhibition leading to decreased reproductive success and population decline
+- AOP 204: 5-hydroxytryptamine transporter inhibition leading to increased reproductive success and population increase
+- AOP 205: AOP from chemical insult to cell death
+- AOP 214: Network of SSRIs (selective serotonin reuptake inhibitors)
+- AOP 215: Molecular events lead to epilepsy
+- AOP 218: Inhibition of CYP7B activity leads to decreased reproductive success via decreased locomotor activity
+- AOP 219: Inhibition of CYP7B activity leads to decreased reproductive success via decreased sexual behavior
+- AOP 221: Mental stress to depression
+- AOP 222: Mental stress to agitation
+- AOP 223: Serotonin transporter activation to seizure
+- AOP 224: Serotonin transporter activation to depression
+- AOP 225: Serotonin transporter activation to agitation
+- AOP 226: SSRI (Selective serotonin reuptake inhibitor) to hypertension
+- AOP 230: presynaptic neuron 1 activation to epilepsy
+- AOP 231: presynaptic neuron 2 repression to epilepsy
+- AOP 233: Mu Opioid Receptor Agonism leading to Analgesia via K Channel Opening
+- AOP 234: Mu Opioid Receptor Agonism leading to Analgesia via Ca Channel Inhibition
+- AOP 235: Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via K Channel Opening
+- AOP 236: Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via Ca Channel Inhibition
+- AOP 242: Inhibition of lysyl oxidase leading to enhanced chronic fish toxicity
+- AOP 260: CYP2E1 activation and formation of protein adducts leading to neurodegeneration
+- AOP 266: Uncoupling of oxidative phosphorylation leading to growth inhibition via decreased Na-K ATPase activity
+- AOP 270: Elevated ATP demand for detoxification and repair mechanisms leading to impaired locomotor activity
+- AOP 275: Histone deacetylase inhibition leads to neural tube defects
+- AOP 279: Microtubule interacting drugs lead to peripheral neuropathy
+- AOP 281: Acetylcholinesterase Inhibition Leading to Neurodegeneration
+- AOP 300: Thyroid Receptor Antagonism and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 312: Acetylcholinesterase Inhibition leading to Acute Mortality via Impaired Coordination & Movement​
+- AOP 342: Ecdysone receptor hyperactivation leading to mortality via mis-timed activation of nuclear receptor cascade
+- AOP 361: Sulfonylureareceptor binding leading to mortality
+- AOP 374: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on brain cells (neuronal and non-neuronal) leads to neuroinflammation resulting in encephalitis
+- AOP 375: test AOP
+- AOP 384: Hyperactivation of ACE/Ang-II/AT1R axis leading to chronic kidney disease
+- AOP 395: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on pericytes leads to disseminated intravascular coagulation resulting in cerebrovascular disease (stroke)
+- AOP 402: Thyroid peroxidase (TPO) inhibition leads to periventricular heterotopia formation in the developing rat brain
+- AOP 405: Organo-Phosphate Chemicals induced inhibition of AChE  leading to impaired cognitive function
+- AOP 429: A cholesterol/glucose dysmetabolism initiated Tau-driven AOP toward memory loss (AO) in sporadic Alzheimer's Disease with plausible MIE's plug-ins for environmental neurotoxicants
+- AOP 434: CYP26 inhibition leading to disturbed dorsal lateral hinge point bending which causes neural tube closure defects
+- AOP 440: Hypothalamus estrogen receptors activity suppression leading to ovarian cancer via ovarian epithelial cell hyperplasia
+- AOP 441: Ionizing radiation-induced DNA damage leads to microcephaly via apoptosis and premature cell differentiation
+- AOP 442: Binding to voltage gate sodium channels during development leads to cognitive impairment
+- AOP 448: ROS, inflammation, and activation of nAChR lead to increased incidence of cardiovascular morbidity and mortality
+- AOP 449: Ceramide synthase inhibition leading to neural tube defects
+- AOP 450: Inhibition of AChE and activation of CYP2E1 leading to sensory axonal peripheral neuropathy and mortality
+- AOP 458: AhR activation in the liver leading to Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 459: AhR activation in the thyroid leading to Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 464: Calcium overload in dopaminergic neurons of the substantia nigra leading to parkinsonian motor deficits
+- AOP 471: Neuron defect induced early behavioral change
+- AOP 475: Binding of chemicals to ionotropic glutamate receptors leads to impairment of learning and memory via loss of drebrin from dendritic spines of neurons
+- AOP 483: Deposition of Energy Leading to Learning and Memory Impairment
+- AOP 485: Thyroid hormone antagonism leading to impaired oligodendrocyte maturation during development and subsequent decreased cognition
+- AOP 486: Binding to the extracellular protein laminin leading to decreased cognitive function
+- AOP 487: Unknown MIE altering cholesterol metabolism leading to decreased cognition
+- AOP 488: Increased reactive oxygen species production leading to decreased cognitive function
+- AOP 489: Inhibition of voltage-gated sodium channels leading to decreased cognition
+- AOP 490: Co-activation of IP3R and RyR leads to reduced IQ and increased socio-economic burden through non-cholinergic mechanisms
+- AOP 498: Increased LCN2/iron complex leading to neurological disorders
+- AOP 499: Activation of MEK-ERK1/2 leads to deficits in learning and cognition via disrupted neurotransmitter release
+- AOP 500: Activation of MEK-ERK1/2 leads to deficits in learning and cognition via ROS and apoptosis
+- AOP 501: Excessive iron accumulation leading to neurological disorders
+- AOP 519: Cardiac ion channels blockade  leading to  increased incidence of cardiovascular morbidity and mortality
+- AOP 520: Retinoic acid receptor agonism during neurodevelopment leading to impaired learning and memory
+- AOP 522: Estrogen antagonism leading to increased risk of autism-like behavior
+- AOP 523: Retinoic acid receptor agonism during neurodevelopment leading to microcephaly
+- AOP 525: Reduced oligodendrocyte differentiation during neurodevelopment leading to impaired learning and memory
+- AOP 532: Retinoic acid receptor agonism during cerebellar development leading to impaired locomotor function
+- AOP 533: Retinoic acid receptor antagonism during neurodevelopment leading to impaired learning and memory
+- AOP 535: Binding and activation of GPER leading to learning and memory impairments
+- AOP 543: Inhibition of neuropathy target esterase leading to delayed neuropathy via lysolecithin cell membrane integration
+- AOP 544: Inhibition of neuropathy target esterase leading to delayed neuropathy via increased inflammation
+- AOP 551: Increased Muscarinic M2 Receptor leading to Arrhythmia
+- AOP 553: Inhibition of Voltage-gated sodium channels (Na⁺ channels)  leading to heart failure
+- AOP 554: β-adrenergic receptor agonists leading to arrhythmias.
+- AOP 555: Inhibition, Ether-a-go-go (ERG) Voltage-Gated Potassium Channel leading to heart failure
+- AOP 559: Inhibition of acetylcholinesterase (AChE) leading to arrhythmias
+- AOP 564: DBDPE-induced inhibition of mitochondrial complex Ⅰ leading to population decline via neurotoxicity and metabotoxicity.
+- AOP 568: Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT) leads to Inhibition, Feeding
+- AOP 569: Decreased DNA methylation of FAM50B/PTCHD3 leading to IQ loss of children via PI3K-Akt pathway
+- AOP 572: BMP4 Suppression Disrupting Cytoskeletal Remodeling Leading to Neural Tube Closure Defects
+- AOP 581: Glucocorticoid receptor (GR) activation during development leads to cognitive function (COG) decrease
+- AOP 587: Inhibition of the mitochondrial complex III of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 588: Inhibition of the mitochondrial complex II of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 589: Inhibition of the mitochondrial complex IV of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 593: Redox cycling of a chemical by mitochondria leads to degeneration of nigrostriatal dopaminergic neurons
+- AOP 604: Binding of Alpha 1-Adrenergics to Agonists Leading to Depression
+- AOP 605: Thyroid Peroxidase Inhibition Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 607: Per and Polyfluoro Alkylating Substances and Microbiota-Gut-Brain Axis
+- AOP 608: Thyroid Hormone Excess Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 610: Decreased thyroid hormone levels in the brain regulated via transport, metabolism and TR activation leading to decreased cognition and motor function
+- AOP 611: Behavioral abnormalities due to increased expression of dopamine transporter and receptor-related genes
+- AOP 621: NOX2 Driven Oxidative Stress-Induced α-Synuclein Radical Formation and Tau Nitration Leading to Neurodegeneration
+- AOP 636: Increase in reactive oxygen species (ROS) leading to human amyotrophic lateral sclerosis (ALS)
+- AOP 648: Nanomaterial-induced ferritinophagy activation leading to Parkinson's-like motor dysfunction via iron-dependent ferroptotic neurodegeneration
+- AOP 649: Photocatalytic ROS generation by titanium dioxide nanoparticles leading to visual dysfunction and reduced larval survival via retinal photoreceptor oxidative damage
+- AOP 652: Inhibition of brain insulin-degrading enzyme (IDE) leads to cognitive decline (adult)
+
+### Immunotoxicity / inflammation (52)
+
+- AOP 14: Glucocorticoid Receptor Activation Leading to Increased Disease Susceptibility
+- AOP 39: Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response
+- AOP 40: Covalent Protein binding leading to Skin Sensitisation
+- AOP 84: Suppression of immune system contributes to impaired development and leads to colony loss/failure
+- AOP 85: Suppression of immune system contributes to abnormal foraging and leads to colony loss/failure
+- AOP 154: Inhibition of Calcineurin Activity Leading to Impaired T-Cell Dependent Antibody Response
+- AOP 179: Varroa mite infestation increases virus levels leading to colony loss/failure
+- AOP 183: Nosema infection increases energetic demands leading to colony loss/failure
+- AOP 184: Nosema infection causes abnormal role change that leads to colony loss/failure
+- AOP 196: Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation
+- AOP 259: Sensitization induction of the intestinal tract by food proteins
+- AOP 277: Impaired IL-1R1 signaling leading to Impaired T-Cell Dependent Antibody Response
+- AOP 278: IKK complex inhibition leading to liver injury
+- AOP 282: Adverse outcome pathway on photochemical toxicity initiated by light exposure
+- AOP 303: Frustrated phagocytosis-induced lung cancer
+- AOP 313: Stimulation of TLR7/8 in dendric cells leading to Psoriatic skin disease
+- AOP 314: Binding to estrogen receptor (ER)-α in immune cells leading to exacerbation of systemic lupus erythematosus (SLE)
+- AOP 315: Inhibition of JAK3 leading to impairment of T-Cell Dependent Antibody Response
+- AOP 320: Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality
+- AOP 347: Toll-like receptor 4 activation and peroxisome proliferator-activated receptor gamma inactivation leading to pulmonary fibrosis
+- AOP 362: Immune mediated hepatitis
+- AOP 377: Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)
+- AOP 378: Dysregulated underperforming Toll Like Receptors (TLRs) leading to high pathogen load
+- AOP 379: Binding to ACE2 leading to thrombosis and disseminated intravascular coagulation
+- AOP 381: Binding of viral S-glycoprotein to ACE2 receptor leading to dysgeusia
+- AOP 385: Viral spike protein interaction with ACE2 leads to microvascular dysfunction, via ACE2 dysregulation
+- AOP 392: Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation
+- AOP 394: SARS-CoV-2 infection of olfactory epithelium leading to impaired olfactory function (short-term anosmia)
+- AOP 404: Metabolic Syndrome leading to Toll Like Receptor dysregulation
+- AOP 406: SARS-CoV-2 infection leading to hyperinflammation
+- AOP 407: SARS-CoV-2 infection leading to pyroptosis
+- AOP 409: Frustrated phagocytosis leads to malignant mesothelioma
+- AOP 415: Aryl hydrocarbon receptor activation leading to lung fibrosis through IL-6 toxicity pathway
+- AOP 416: Aryl hydrocarbon receptor activation leading to lung cancer through IL-6 toxicity pathway
+- AOP 422: Binding of SARS-CoV-2 to ACE2 in enterocytes leads to intestinal barrier disruption
+- AOP 426: SARS-CoV-2 spike protein binding to ACE2 receptors expressed on pericytes leads to endothelial cell dysfunction, microvascular injury and myocardial infarction.
+- AOP 427: ACE2 downregulation following SARS-CoV-2 infection triggers dysregulation of RAAS and can lead to heart failure.
+- AOP 430: Binding of SARS-CoV-2 to ACE2 leads to viral infection proliferation
+- AOP 431: Increased tumor necrosis factor (TNF) leading to increased risk of gestational diabetes mellitus (GDM)
+- AOP 447: Kidney failure induced by inhibition of mitochondrial electron transfer chain through apoptosis, inflammation and oxidative stress pathways
+- AOP 448: ROS, inflammation, and activation of nAChR lead to increased incidence of cardiovascular morbidity and mortality
+- AOP 468: Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)
+- AOP 505: Reactive Oxygen Species (ROS) formation leads to cancer via inflammation pathway
+- AOP 506: Binding of Influenza A Virus (IAV) to Sialic Acid Glycan Receptor leads to viral infection proliferation
+- AOP 507: Nrf2 inhibition leading to vascular disrupting effects via inflammation pathway
+- AOP 524: Gluten-driven immune activation leading to celiac disease in genetically predisposed individuals
+- AOP 544: Inhibition of neuropathy target esterase leading to delayed neuropathy via increased inflammation
+- AOP 578: AhR activation leading to cancer progression via immunosuppression
+- AOP 615: Suppression of Keap1 cysteine oxidation leading to liver inflammation
+- AOP 618: PPARgamma activation leads to a diminished vaccine response
+- AOP 622: Calcineurin inhibitor induced nephrotoxicity leading to kidney failure
+- AOP 638: Co-exposure to microplastics and cadmium leading to progression from NAFLD to liver tumorigenesis
+
+### Nephrotoxicity (24)
+
+- AOP 33: Kidney toxicity induced by activation of 5HT2C
+- AOP 53: ER agonism leading to reduced survival due to renal failure
+- AOP 105: Alpha2u-microglobulin cytotoxicity leading to renal tubular adenomas and carcinomas (in male rat)
+- AOP 116: Cytotoxicity leading to renal tubular adenomas and carcinomas (in male rat)
+- AOP 121: Urinary bladder calculi leading to urothelial papillomas and carcinomas (in mouse and rat)
+- AOP 128: Kidney dysfunction by decreased thyroid hormone
+- AOP 138: Organic anion transporter (OAT1) inhibition leading to renal failure and mortality
+- AOP 177: Cyclooxygenase 1 (COX1) inhibition leading to renal failure and mortality
+- AOP 186: unknown MIE leading to renal failure and mortality
+- AOP 256: Inhibition of mitochondrial DNA polymerase gamma leading to kidney toxicity
+- AOP 257: Receptor mediated endocytosis and lysosomal overload leading to kidney toxicity
+- AOP 258: Renal protein alkylation leading to kidney toxicity
+- AOP 276: Inhibition of complex I of the electron transport chain leading to chemical induced Fanconi syndrome
+- AOP 284: Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress leads to chronic kidney disease
+- AOP 327: Excessive reactive oxygen species production leading to mortality (1)
+- AOP 335: AOP for urothelial carcinogenesis due to chemical cytotoxicity by mitochondrial impairment
+- AOP 384: Hyperactivation of ACE/Ang-II/AT1R axis leading to chronic kidney disease
+- AOP 413: Oxidation and antagonism of reduced glutathione leading to mortality via acute renal failure
+- AOP 437: Inhibition of mitochondrial electron transport chain (ETC) complexes leading to kidney toxicity
+- AOP 447: Kidney failure induced by inhibition of mitochondrial electron transfer chain through apoptosis, inflammation and oxidative stress pathways
+- AOP 472: DNA adduct formation leading to kidney failure
+- AOP 536: Estrogen receptor agonism leading to reduced survival and population growth due to renal failure
+- AOP 622: Calcineurin inhibitor induced nephrotoxicity leading to kidney failure
+- AOP 659: Renal tubular epithelial injury leading to renal interstitial fibrosis via maladaptive repair
+
+### Cardiovascular toxicity (70)
+
+- AOP 21: Aryl hydrocarbon receptor activation leading to early life stage mortality, via increased COX-2
+- AOP 43: Disruption of VEGFR Signaling Leading to Developmental Defects
+- AOP 95: Ether-a-go-go (ERG) voltage-gated potassium channel inhibition leading to reduced survival
+- AOP 104: Altered ion channel activity leading impaired heart function
+- AOP 149: Peptide Oxidation Leading to Hypertension
+- AOP 150: Aryl hydrocarbon receptor activation leading to early life stage mortality, via reduced VEGF
+- AOP 214: Network of SSRIs (selective serotonin reuptake inhibitors)
+- AOP 226: SSRI (Selective serotonin reuptake inhibitor) to hypertension
+- AOP 237: Substance interaction with lung resident cell membrane components leading to atherosclerosis via acute phase response
+- AOP 261: L-type calcium channel blockade leading to heart failure via decrease in cardiac contractility
+- AOP 262: L-type calcium channel blockade leading to the disruption of cardiac electrophysiology
+- AOP 283: L-type calcium channel blockade leading to hypotension
+- AOP 304: TBX1 inhibition leading to congenital cardiac conotruncal anomalies
+- AOP 319: Binding to ACE2 leading to lung fibrosis
+- AOP 320: Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality
+- AOP 374: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on brain cells (neuronal and non-neuronal) leads to neuroinflammation resulting in encephalitis
+- AOP 379: Binding to ACE2 leading to thrombosis and disseminated intravascular coagulation
+- AOP 381: Binding of viral S-glycoprotein to ACE2 receptor leading to dysgeusia
+- AOP 382: Angiotensin II type 1 receptor (AT1R) agonism leading to lung fibrosis
+- AOP 383: Inhibition of Angiotensin-converting enzyme 2 leading to liver fibrosis
+- AOP 384: Hyperactivation of ACE/Ang-II/AT1R axis leading to chronic kidney disease
+- AOP 385: Viral spike protein interaction with ACE2 leads to microvascular dysfunction, via ACE2 dysregulation
+- AOP 395: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on pericytes leads to disseminated intravascular coagulation resulting in cerebrovascular disease (stroke)
+- AOP 412: Endothelial cell dysfunction leading to thromboinflammation
+- AOP 422: Binding of SARS-CoV-2 to ACE2 in enterocytes leads to intestinal barrier disruption
+- AOP 426: SARS-CoV-2 spike protein binding to ACE2 receptors expressed on pericytes leads to endothelial cell dysfunction, microvascular injury and myocardial infarction.
+- AOP 427: ACE2 downregulation following SARS-CoV-2 infection triggers dysregulation of RAAS and can lead to heart failure.
+- AOP 428: Binding of S-protein to ACE2 in enterocytes induces ACE2 dysregulation leading to gut dysbiosis
+- AOP 430: Binding of SARS-CoV-2 to ACE2 leads to viral infection proliferation
+- AOP 433: hERG channel blockade leading to sudden cardiac death
+- AOP 436: Inhibition of RALDH2 causes reduced all-trans retinoic acid levels, leading to transposition of the great arteries
+- AOP 438: reactive oxygen species generation leading to increased cardiovascular morbidity and mortality
+- AOP 448: ROS, inflammation, and activation of nAChR lead to increased incidence of cardiovascular morbidity and mortality
+- AOP 456: Aryl hydrocarbon receptor activation leading to early life stage mortality via sox9 repression induced cardiovascular toxicity
+- AOP 462: Activation of reactive oxygen species leading the atherosclerosis
+- AOP 468: Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)
+- AOP 470: Deposition of energy leads to abnormal vascular remodeling
+- AOP 479: Mitochondrial complexes inhibition leading to left ventricular function decrease via increased myocardial oxidative stress
+- AOP 480: Mitochondrial complexes inhibition leading to heart failure via decreased ATP production
+- AOP 507: Nrf2 inhibition leading to vascular disrupting effects via inflammation pathway
+- AOP 508: Nrf2 inhibition leading to vascular disrupting effects through activating HIF1α, Semaphorin 6A, and Dll4-Notch pathway
+- AOP 509: Nrf2 inhibition leading to vascular disrupting effects through activating apoptosis signal pathway and mitochondrial dysfunction
+- AOP 510: Demethylation of PPAR promotor leading to vascular disrupting effects
+- AOP 511: The AOP framework on ROS-mediated oxidative stress induced vascular disrupting effects
+- AOP 515: An overview of adverse outcome pathway linked between PM2.5 exposure and congenital heart defects
+- AOP 516: Na+ /K+ -ATPase inhibition leading to hypertension
+- AOP 519: Cardiac ion channels blockade  leading to  increased incidence of cardiovascular morbidity and mortality
+- AOP 531: VEGFR inhibition leading to Keratinocyte differentiation-associate Hand-foot skin reaction
+- AOP 538: Adverse outcome pathway of PFAS-induced vascular disrupting effects  via activating oxidative stress related pathways
+- AOP 539: Decreased Sodium/Potassium ATPase activity leads to Heart failure
+- AOP 541: Excessive ROS generation leading to increased incidence of vascular calcification by VSMC phenotype switching
+- AOP 550: Increased LMNA gene mutation leading to heart failure
+- AOP 551: Increased Muscarinic M2 Receptor leading to Arrhythmia
+- AOP 552: Inhibiton of L-Type Calcium Channels leading to heart failure via QT interval prolongation and Torsades de Pointes (TdP)
+- AOP 553: Inhibition of Voltage-gated sodium channels (Na⁺ channels)  leading to heart failure
+- AOP 554: β-adrenergic receptor agonists leading to arrhythmias.
+- AOP 555: Inhibition, Ether-a-go-go (ERG) Voltage-Gated Potassium Channel leading to heart failure
+- AOP 556: Decreased Na/K ATPase activity leading to heart failure
+- AOP 557: β2-Receptor agonist leading to Cardiomyopathy
+- AOP 558: Phosphodiesterase inhibition leading to heart failure
+- AOP 559: Inhibition of acetylcholinesterase (AChE) leading to arrhythmias
+- AOP 560: Inhibition of Funny current (If) leading to Arrhythmias
+- AOP 562: HCN Channel Inhibition leading to Arrhythmias
+- AOP 583: Vascular endothelial HER2 inhibition disrupts cardiomyocyte calcium homeostasis via EGFR/STAT3/PTX3 axis leading to cardiac contractile dysfunction
+- AOP 585: AKT Inhibition blocks the autophagy flow through the PRKAA/AMPK pathway and leads to cardiotoxicity
+- AOP 586: The increasing accumulation of HMGB1 in the nucleus causes cardiomyocyte death via HMGB1/HSPB1/CCN2 pathway
+- AOP 614: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced vascular endothelial growth factor
+- AOP 617: The adverse outcome pathway of vascular calcification
+- AOP 645: Binding and activation of AhR lead to cardiovascular aging
+- AOP 656: Competitive inhibition of lactate dehydrogenase leading to impaired vascular development
+
+### Respiratory toxicity (44)
+
+- AOP 31: Oxidation of iron in hemoglobin leading to hematotoxicity
+- AOP 35: Narcosis leading to respiratory failure
+- AOP 39: Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response
+- AOP 109: Cytotoxicity leading to bronchioloalveolar adenomas and carcinomas (in mouse)
+- AOP 136: Intracellular Acidification Induced Olfactory Epithelial Injury Leading to Site of Contact Nasal Tumors
+- AOP 148: EGFR Activation Leading to Decreased Lung Function
+- AOP 171: Chronic cytotoxicity of the serous membrane leading to pleural/peritoneal mesotheliomas in the rat.
+- AOP 173: Substance interaction with the pulmonary resident cell membrane components leading to pulmonary fibrosis
+- AOP 183: Nosema infection increases energetic demands leading to colony loss/failure
+- AOP 184: Nosema infection causes abnormal role change that leads to colony loss/failure
+- AOP 196: Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation
+- AOP 206: Peroxisome proliferator-activated receptors γ inactivation leading to lung fibrosis
+- AOP 237: Substance interaction with lung resident cell membrane components leading to atherosclerosis via acute phase response
+- AOP 239: Oxidative Stress Leading to ILC2-mediated Respiratory Epithelial Remodeling
+- AOP 241: Latent Transforming Growth Factor beta1 activation leads to pulmonary fibrosis
+- AOP 272: Deposition of energy leading to lung cancer
+- AOP 280: α-diketone-induced bronchiolitis obliterans
+- AOP 302: Lung surfactant function inhibition leading to decreased lung function
+- AOP 303: Frustrated phagocytosis-induced lung cancer
+- AOP 319: Binding to ACE2 leading to lung fibrosis
+- AOP 320: Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality
+- AOP 347: Toll-like receptor 4 activation and peroxisome proliferator-activated receptor gamma inactivation leading to pulmonary fibrosis
+- AOP 368: Cytochrome oxidase inhibition leading to increased nasal lesions
+- AOP 377: Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)
+- AOP 382: Angiotensin II type 1 receptor (AT1R) agonism leading to lung fibrosis
+- AOP 394: SARS-CoV-2 infection of olfactory epithelium leading to impaired olfactory function (short-term anosmia)
+- AOP 409: Frustrated phagocytosis leads to malignant mesothelioma
+- AOP 411: Oxidative stress Leading to Decreased Lung Function
+- AOP 414: Aryl hydrocarbon receptor activation leading to lung fibrosis through TGF-β dependent fibrosis toxicity pathway
+- AOP 415: Aryl hydrocarbon receptor activation leading to lung fibrosis through IL-6 toxicity pathway
+- AOP 416: Aryl hydrocarbon receptor activation leading to lung cancer through IL-6 toxicity pathway
+- AOP 417: Aryl hydrocarbon receptor activation leading to lung cancer through AHR-ARNT toxicity pathway
+- AOP 418: Aryl hydrocarbon receptor activation leading to impaired lung function through AHR-ARNT toxicity pathway
+- AOP 419: Aryl hydrocarbon receptor activation leading to impaired lung function through P53 toxicity pathway
+- AOP 420: Aryl hydrocarbon receptor activation leading to lung cancer through sustained NRF2 toxicity pathway
+- AOP 424: Oxidative stress Leading to Decreased Lung Function via CFTR dysfunction
+- AOP 425: Oxidative Stress Leading to Decreased Lung Function via Decreased FOXJ1
+- AOP 451: Interaction with lung resident cell membrane components leads to lung cancer
+- AOP 452: Adverse outcome pathway of PM-induced respiratory toxicity
+- AOP 481: AOPs of amorphous silica nanoparticles: ROS-mediated oxidative stress increased respiratory dysfunction and diseases.
+- AOP 573: Inhibition, cytochrome oxidase leads to Increased, pulmonary edema
+- AOP 574: Inhibition, cytochrome oxidase leads to Loss of olfactory function
+- AOP 654: Oxidative stress leading to emphysema via apoptosis
+- AOP 655: Activation of Transient Receptor Potential A1 (TRPA1) Leading to Pulmonary Fibrosis
+
+### Reproductive toxicity (146)
+
+- AOP 7: Aromatase (Cyp19a1) reduction leading to impaired fertility in adult female
+- AOP 15: Alkylation of DNA in male pre-meiotic germ cells leading to heritable mutations
+- AOP 18: PPARα activation in utero leading to impaired fertility in males
+- AOP 19: Androgen receptor antagonism leading to adverse effects in the male foetus (mammals)
+- AOP 23: Androgen receptor agonism leading to reproductive dysfunction (in repeat-spawning fish)
+- AOP 25: Aromatase inhibition leading to reproductive dysfunction
+- AOP 28: Cyclooxygenase inhibition leading reproductive failure
+- AOP 29: Estrogen receptor agonism leading to reproductive dysfunction
+- AOP 30: Estrogen receptor antagonism leading to reproductive dysfunction
+- AOP 51: PPARα activation leading to impaired fertility in adult male rodents
+- AOP 52: ER agonism leading to skewed sex ratios due to altered sexual differentiation in males
+- AOP 60: NR1I2 (Pregnane X Receptor, PXR)  activation leading to hepatic steatosis
+- AOP 63: Cyclooxygenase inhibition leading to reproductive dysfunction
+- AOP 64: Glucocorticoid Receptor (GR) Mediated Adult Leydig Cell Dysfunction Leading to Decreased Male Fertility
+- AOP 66: Modulation of Adult Leydig Cell Function Subsequent Glucocorticoid Activation in the Fetal Testis
+- AOP 67: Modulation of Adult Leydig Cell Function Subsequent to Estradiaol Activation in the Fetal Testis
+- AOP 68: Modulation of Adult Leydig Cell Function Subsequent to Alterations in the Fetal Testis Protome
+- AOP 69: Modulation of Adult Leydig Cell Function Subsequent to Decreased Cholesterol Synthesis or Transport in the Adult Leydig Cell
+- AOP 70: Modulation of Adult Leydig Cell Function Subsequent to Proteomic Alterations in the Adult Leydig Cell
+- AOP 71: Modulation of Adult Leydig Cell Function Subsequent to Glucocorticoid Activation
+- AOP 73: Xenobiotic Inhibition of Dopamine-beta-Hydroxylase and subsequent reduced fecundity
+- AOP 74: Modulation of Adult Leydig Cell Function Subsequent to Hypermethylation in the Fetal Testis
+- AOP 82: Abnormal role change in worker caste contributes to reduced brood care and leads to colony loss/failure
+- AOP 100: Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of female spawning behavior
+- AOP 101: Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of pheromone release
+- AOP 102: Cyclooxygenase inhibition leading to reproductive dysfunction via interference with meiotic prophase I /metaphase I transition
+- AOP 103: Cyclooxygenase inhibition leading to reproductive dysfunction via interference with spindle assembly checkpoint
+- AOP 106: Chemical binding to tubulin in oocytes leading to aneuploid offspring
+- AOP 110: Inhibition of iodide pump activity leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 111: Decrease in androgen receptor activity leading to Leydig cell tumors (in rat)
+- AOP 112: Increased dopaminergic activity leading to endometrial adenocarcinomas (in Wistar rat)
+- AOP 119: Inhibition of thyroid peroxidase leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 120: Inhibition of 5α-reductase leading to Leydig cell tumors (in rat)
+- AOP 122: Prolyl hydroxylase inhibition leading to reproductive dysfunction via increased HIF1 heterodimer formation
+- AOP 123: Unknown MIE leading to reproductive dysfunction via increased HIF-1alpha transcription
+- AOP 124: HMG-CoA reductase inhibition leading to decreased fertility
+- AOP 126: Alpha-noradrenergic antagonism leads to reduced fecundity via delayed ovulation
+- AOP 146: Estrogen Receptor Activation and Female Precocious Puberty
+- AOP 151: AhR activation leading to preeclampsia
+- AOP 153: Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats
+- AOP 162: Enhanced hepatic clearance of thyroid hormones leading to thyroid follicular cell adenomas and carcinomas in the rat and mouse
+- AOP 164: Beta-2 adrenergic agonist activity leading to mesovarian leiomyomas in the rat and mouse
+- AOP 165: Antiestrogen activity leading to ovarian adenomas and granular cell tumors in the mouse
+- AOP 167: Early-life estrogen receptor agonism leading to endometrial adenosquamous carcinoma via promotion of sine oculis homeobox 1 progenitor cells
+- AOP 168: GnRH pulse disruption leading to mammary adenomas and carcinomas in the SD rat.
+- AOP 170: Anti-dopaminergic activity leading to mammary adenomas and carcinomas in the SD rat
+- AOP 185: Queen egg-laying decrease leads to colony loss/failure
+- AOP 199: ER mediated breast cancer AOP
+- AOP 200: Estrogen receptor activation leading to breast cancer
+- AOP 203: 5-hydroxytryptamine transporter inhibition leading to decreased reproductive success and population decline
+- AOP 204: 5-hydroxytryptamine transporter inhibition leading to increased reproductive success and population increase
+- AOP 207: NADPH oxidase and P38 MAPK activation leading to reproductive failure in Caenorhabditis elegans
+- AOP 208: Janus kinase (JAK)/Signal transducer and activator of transcription (STAT) and Transforming growth factor (TGF)-beta pathways activation leading to reproductive failure
+- AOP 210: Activation of c-Jun N-terminal kinase (JNK) and Forkhead box O (FOXO) and reduction of WNT pathways leading to reproductive failure: Integrated multi-OMICS approach for AOP building
+- AOP 212: Histone deacetylase inhibition leading to testicular atrophy
+- AOP 216: Deposition of energy leading to population decline via DNA strand breaks and follicular atresia
+- AOP 218: Inhibition of CYP7B activity leads to decreased reproductive success via decreased locomotor activity
+- AOP 219: Inhibition of CYP7B activity leads to decreased reproductive success via decreased sexual behavior
+- AOP 238: Deposition of energy leading to population decline via DNA strand breaks and oocyte apoptosis
+- AOP 271: Inhibition of thyroid peroxidase leading to impaired fertility in fish
+- AOP 288: Inhibition of 17α-hydrolase/C 10,20-lyase (Cyp17A1) activity leads to birth reproductive defects (cryptorchidism) in male (mammals)
+- AOP 289: Inhibition of 5α-reductase leading to decreased population growth rate via impaired fecundity in female fish
+- AOP 293: Increased DNA damage leading to increased risk of breast cancer
+- AOP 294: Increased reactive oxygen and nitrogen species (RONS) leading to increased risk of breast cancer
+- AOP 295: Early-life stromal estrogen receptor activation by endocrine disrupting chemicals in the mammary gland leading to enhanced cancer risk
+- AOP 299: Deposition of energy leading to population decline via DNA oxidation and follicular atresia
+- AOP 305: 5α-reductase inhibition leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 306: Androgen receptor (AR) antagonism leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 307: Decreased testosterone synthesis leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 309: Luteinizing hormone receptor antagonism leading to reproductive dysfunction
+- AOP 310: Embryonic Activation of the AHR leading to Reproductive failure, via epigenetic down-regulation of GnRHR
+- AOP 311: Deposition of energy leading to population decline via DNA oxidation and oocyte apoptosis
+- AOP 322: Alkylation of DNA leading to decreased sperm count
+- AOP 323: PPARalpha Agonism Leading to Decreased Viable Offspring via Decreased 11-Ketotestosterone
+- AOP 336: DNA methyltransferase inhibition leading to population decline (1)
+- AOP 337: DNA methyltransferase inhibition leading to population decline (2)
+- AOP 338: DNA methyltransferase inhibition leading to population decline (3)
+- AOP 339: DNA methyltransferase inhibition leading to population decline (4)
+- AOP 340: DNA methyltransferase inhibition leading to transgenerational effects (1)
+- AOP 341: DNA methyltransferase inhibition leading to transgenerational effects (2)
+- AOP 344: Androgen receptor (AR) antagonism leading to nipple retention (NR) in male (mammalian) offspring
+- AOP 345: Androgen receptor (AR) antagonism leading to decreased fertility in females
+- AOP 346: Aromatase inhibition leads to male-biased sex ratio via impacts on gonad differentiation
+- AOP 372: Androgen receptor antagonism leading to testicular cancer
+- AOP 376: Androgen receptor agonism leading to male-biased sex ratio
+- AOP 386: Deposition of ionizing energy leading to population decline via inhibition of photosynthesis
+- AOP 387: Deposition of ionising energy leading to population decline via mitochondrial dysfunction
+- AOP 388: Deposition of ionising energy  leading to population decline via programmed cell death
+- AOP 389: Oxygen-evolving complex damage leading to population decline via inhibition of photosynthesis
+- AOP 396: Deposition of ionizing energy leads to population decline via impaired meiosis
+- AOP 398: Decreased ALDH1A (RALDH) activity leading to decreased fertility via disrupted meiotic initiation of fetal oogonia
+- AOP 400: Inhibition of CYP26B1 activity in fetal testis leading to reduced fertility
+- AOP 435: Deposition of ionising energy leads to population decline via pollen abnormal
+- AOP 439: Activation of the AhR leading to metastatic breast cancer
+- AOP 440: Hypothalamus estrogen receptors activity suppression leading to ovarian cancer via ovarian epithelial cell hyperplasia
+- AOP 443: DNA damage and mutations leading to Metastatic Breast Cancer
+- AOP 444: Ionizing radiation leads to reduced reproduction in Eisenia fetida via reduced spermatogenesis and cocoon hatchability
+- AOP 445: Estrogen Receptor Alpha Agonism leads to Impaired Reproduction
+- AOP 461: Deposition of ionising energy leads to population decline via impaired oogenesis and spermatogenesis
+- AOP 465: Alcohol dehydrogenase leading to reproductive dysfunction
+- AOP 466: Doda decarboxylase leading to mortality
+- AOP 473: Energy deposition from internalized Ra-226 decay lower oxygen binding capacity of hemocyanin
+- AOP 476: Adverse Outcome Pathways diagram related to PBDEs associated male reproductive toxicity
+- AOP 477: Androgen receptor (AR) antagonism leading to hypospadias in male (mammalian) offspring
+- AOP 484: Bisphenol A analogs induce cellular dysfunction in human trophoblast cells in a thyroid hormone receptor-dependent manner: in silico and in vitro analyses
+- AOP 492: Glutathione conjugation leading to reproductive dysfunction via oxidative stress
+- AOP 495: Androgen receptor activation leading to prostate cancer
+- AOP 496: Androgen receptor agonism leading to reproduction dysfunction （in zebrafish）
+- AOP 503: Activation of uterine estrogen receptor-alfa leading to endometrial adenocarcinoma, via epigenetic modulation
+- AOP 504: SULT1E1 inhibition leading to uterine adenocarcinoma via increased estrogen availability at target organ level
+- AOP 512: Reduced availability of GnRH leading to uterine adenocarcinoma via increased estrogen availability at target organ level
+- AOP 517: Pregnane X Receptor (PXR) activation leads to liver steatosis
+- AOP 521: Essential element imbalance leads to reproductive failure via oxidative stress
+- AOP 526: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Impaired, Spermatogenesis
+- AOP 527: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Hypospadias, increased
+- AOP 528: Decreased Insulin-like peptide 3 (INSL3) leads to Malformation, cryptorchidism - maldescended testis
+- AOP 537: Estrogen receptor agonism leads to reduced fecundity via increased vitellogenin in the liver
+- AOP 540: Oxidative Stress in the Fish Ovary Leads to Reproductive Impairment via Reduced Vitellogenin Production
+- AOP 545: Activation, Pregnane-X receptor, NR1I2 leads to increased plasma low-density lipoprotein (LDL) cholesterol via increased cholesterol synthesis
+- AOP 547: Androgen receptor agonism leading to long anogenital distance (AGD) in female offspring
+- AOP 548: Activation, Pregnane-X receptor, NR1I2 leads to increased plasma low-density lipoprotein (LDL) cholesterol via increased PCSK9 protein expression
+- AOP 549: Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish
+- AOP 563: Aryl hydrocarbon Receptor (AHR) activation causes Premature Ovarian Insufficiency via Bax mediated apoptosis
+- AOP 566: Decreased, GnRH pulsatility/release leading to estradiol availability, increased via impaired ovulation
+- AOP 570: Decreased testosterone synthesis leading to hypospadias in male (mammalian) offspring
+- AOP 571: 5α-reductase inhibition leading to hypospadias in male (mammalian) offspring
+- AOP 575: Decreased testosterone synthesis leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 576: 5α-reductase inhibition leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 577: AhR activation leading to endometriosis
+- AOP 578: AhR activation leading to cancer progression via immunosuppression
+- AOP 592: DBDPE-induced DNA strand breaks and LDH activity inhibition leading to population growth rate decline via energy metabolism disrupt and apoptosis
+- AOP 594: Micro plastic effect on reproduction
+- AOP 595: Emerging OPFRS reproductive outcome pathway
+- AOP 609: Activation, estrogen receptor alpha leads to prolonged estrus cycle via decreased kisspeptin release
+- AOP 616: organic UV filter and its Photoproducts reproductive toxicity pathways
+- AOP 619: Androgen receptor antagonism leads to delayed preputial separation via reduced fibroblast growth factor in genital-tubercle tissues
+- AOP 620: The Adverse Outcome Pathway to Deposition of Energy Leading to Female Decreased Fertility
+- AOP 623: Activation, estrogen receptor alpha leads to persistent vaginal cornification via increased kisspeptin release
+- AOP 637: Activation, estrogen receptor alpha leads to increased uterine weight via earlier proliferation of cells of the uterine lining
+- AOP 639: Activation, estrogen receptor alpha leads to precocious puberty via increased kisspeptin release
+- AOP 640: Activation, estrogen receptor alpha leads to decreased fertility via prolonged estrus cycle
+- AOP 641: Activation, estrogen receptor alpha leads to increased, phenotypic female-biased sex ratio via increased, differentiation to ovaries
+- AOP 651: Suppression, Estrogen receptor (ER) activity leads to Impaired, Spermatogenesis via epigenetic modifications
+- AOP 657: Photosystem II inhibition leading to yield loss in cereal crops
+- AOP 658: Activation, estrogen receptor alpha leads to early vaginal opening via increased kisspeptin release
+- AOP 660: Activation of aryl hydrocarbon receptor (AhR) leading to preeclampsia via COX-2/PPAR-gamma-mediated trophoblast dysfunction
+
+### Endocrine disruption (141)
+
+- AOP 4: Ecdysone receptor agonism leading to mortality via suppression of Ftz-f1
+- AOP 7: Aromatase (Cyp19a1) reduction leading to impaired fertility in adult female
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 14: Glucocorticoid Receptor Activation Leading to Increased Disease Susceptibility
+- AOP 19: Androgen receptor antagonism leading to adverse effects in the male foetus (mammals)
+- AOP 23: Androgen receptor agonism leading to reproductive dysfunction (in repeat-spawning fish)
+- AOP 25: Aromatase inhibition leading to reproductive dysfunction
+- AOP 29: Estrogen receptor agonism leading to reproductive dysfunction
+- AOP 30: Estrogen receptor antagonism leading to reproductive dysfunction
+- AOP 42: Inhibition of Thyroperoxidase and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 52: ER agonism leading to skewed sex ratios due to altered sexual differentiation in males
+- AOP 53: ER agonism leading to reduced survival due to renal failure
+- AOP 54: Inhibition of Na+/I- symporter (NIS) leads to learning and memory impairment
+- AOP 64: Glucocorticoid Receptor (GR) Mediated Adult Leydig Cell Dysfunction Leading to Decreased Male Fertility
+- AOP 65: XX Inhibition of Sodium Iodide Symporter and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 66: Modulation of Adult Leydig Cell Function Subsequent Glucocorticoid Activation in the Fetal Testis
+- AOP 67: Modulation of Adult Leydig Cell Function Subsequent to Estradiaol Activation in the Fetal Testis
+- AOP 68: Modulation of Adult Leydig Cell Function Subsequent to Alterations in the Fetal Testis Protome
+- AOP 69: Modulation of Adult Leydig Cell Function Subsequent to Decreased Cholesterol Synthesis or Transport in the Adult Leydig Cell
+- AOP 70: Modulation of Adult Leydig Cell Function Subsequent to Proteomic Alterations in the Adult Leydig Cell
+- AOP 71: Modulation of Adult Leydig Cell Function Subsequent to Glucocorticoid Activation
+- AOP 74: Modulation of Adult Leydig Cell Function Subsequent to Hypermethylation in the Fetal Testis
+- AOP 107: Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat
+- AOP 110: Inhibition of iodide pump activity leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 111: Decrease in androgen receptor activity leading to Leydig cell tumors (in rat)
+- AOP 117: Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 119: Inhibition of thyroid peroxidase leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 120: Inhibition of 5α-reductase leading to Leydig cell tumors (in rat)
+- AOP 128: Kidney dysfunction by decreased thyroid hormone
+- AOP 134: Sodium Iodide Symporter (NIS) Inhibition and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 146: Estrogen Receptor Activation and Female Precocious Puberty
+- AOP 152: Interference with thyroid serum binding protein transthyretin and subsequent adverse human neurodevelopmental toxicity
+- AOP 153: Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats
+- AOP 155: Deiodinase 2 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 156: Deiodinase 2 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 157: Deiodinase 1 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 158: Deiodinase 1 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 159: Thyroperoxidase inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 162: Enhanced hepatic clearance of thyroid hormones leading to thyroid follicular cell adenomas and carcinomas in the rat and mouse
+- AOP 167: Early-life estrogen receptor agonism leading to endometrial adenosquamous carcinoma via promotion of sine oculis homeobox 1 progenitor cells
+- AOP 168: GnRH pulse disruption leading to mammary adenomas and carcinomas in the SD rat.
+- AOP 169: GnRH pulse disruption leading to pituitary adenomas and carcinomas in the SD rat.
+- AOP 175: Thyroperoxidase inhibition leading to altered amphibian metamorphosis
+- AOP 176: Sodium Iodide Symporter (NIS) Inhibition leading to altered amphibian metamorphosis
+- AOP 188: Iodotyrosine deiodinase (IYD) inhibition leading to altered amphibian metamorphosis
+- AOP 189: Type I iodothyronine deiodinase (DIO1) inhibition leading to altered amphibian metamorphosis
+- AOP 190: Type II iodothyronine deiodinase (DIO2) inhibition leading to altered amphibian metamorphosis
+- AOP 191: Type III iodotyrosine deiodinase (DIO3) inhibition leading to altered amphibian metamorphosis
+- AOP 192: Pendrin inhibition leading to altered amphibian metamorphosis
+- AOP 193: Dual oxidase (DUOX) inhibition leading to altered amphibian metamorphosis
+- AOP 199: ER mediated breast cancer AOP
+- AOP 200: Estrogen receptor activation leading to breast cancer
+- AOP 201: Juvenile hormone receptor agonism leading to male offspring induction associated population decline
+- AOP 271: Inhibition of thyroid peroxidase leading to impaired fertility in fish
+- AOP 289: Inhibition of 5α-reductase leading to decreased population growth rate via impaired fecundity in female fish
+- AOP 295: Early-life stromal estrogen receptor activation by endocrine disrupting chemicals in the mammary gland leading to enhanced cancer risk
+- AOP 300: Thyroid Receptor Antagonism and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 305: 5α-reductase inhibition leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 306: Androgen receptor (AR) antagonism leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 307: Decreased testosterone synthesis leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 309: Luteinizing hormone receptor antagonism leading to reproductive dysfunction
+- AOP 310: Embryonic Activation of the AHR leading to Reproductive failure, via epigenetic down-regulation of GnRHR
+- AOP 314: Binding to estrogen receptor (ER)-α in immune cells leading to exacerbation of systemic lupus erythematosus (SLE)
+- AOP 318: Glucocorticoid Receptor activation leading to hepatic steatosis
+- AOP 334: Glucocorticoid Receptor Agonism Leading to Impaired Fin Regeneration
+- AOP 342: Ecdysone receptor hyperactivation leading to mortality via mis-timed activation of nuclear receptor cascade
+- AOP 343: Ecdysone receptor antagonism leading to mortality via mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- AOP 344: Androgen receptor (AR) antagonism leading to nipple retention (NR) in male (mammalian) offspring
+- AOP 345: Androgen receptor (AR) antagonism leading to decreased fertility in females
+- AOP 346: Aromatase inhibition leads to male-biased sex ratio via impacts on gonad differentiation
+- AOP 348: Inhibition of 11β-Hydroxysteroid Dehydrogenase leading to decreased population trajectory
+- AOP 349: Inhibition of 11β-hydroxylase leading to decresed population trajectory
+- AOP 358: Chitinase inhibition leading to mortality
+- AOP 359: Chitobiase inhibition leading to mortality
+- AOP 360: Chitin synthase 1 inhibition leading to mortality
+- AOP 361: Sulfonylureareceptor binding leading to mortality
+- AOP 363: Thyroperoxidase inhibition leading to altered visual function via altered retinal layer structure
+- AOP 364: Thyroperoxidase inhibition leading to altered visual function via decreased eye size
+- AOP 365: Thyroperoxidase inhibition leading to altered visual function via altered photoreceptor patterning
+- AOP 366: Competitive binding to thyroid hormone carrier protein transthyretin (TTR) leading to altered amphibian metamorphosis
+- AOP 367: Competitive binding to thyroid hormone carrier protein thyroid binding globulin (TBG) leading to altered amphibian metamorphosis
+- AOP 371: Photosystem II antagonism leading to growth inhibition via dysregulation of growth hormone
+- AOP 372: Androgen receptor antagonism leading to testicular cancer
+- AOP 376: Androgen receptor agonism leading to male-biased sex ratio
+- AOP 393: AOP for thyroid disorder caused by triphenyl phosphate via TRβ activation
+- AOP 401: G protein-coupled estrogen receptor 1 (GPER) signal pathway in the lipid metabolism disrupting effects
+- AOP 402: Thyroid peroxidase (TPO) inhibition leads to periventricular heterotopia formation in the developing rat brain
+- AOP 440: Hypothalamus estrogen receptors activity suppression leading to ovarian cancer via ovarian epithelial cell hyperplasia
+- AOP 445: Estrogen Receptor Alpha Agonism leads to Impaired Reproduction
+- AOP 457: Succinate dehydrogenase inhibition leading to increased insulin resistance through reduction in circulating thyroxine
+- AOP 459: AhR activation in the thyroid leading to Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 467: Knickkopf leading to mortality
+- AOP 476: Adverse Outcome Pathways diagram related to PBDEs associated male reproductive toxicity
+- AOP 477: Androgen receptor (AR) antagonism leading to hypospadias in male (mammalian) offspring
+- AOP 484: Bisphenol A analogs induce cellular dysfunction in human trophoblast cells in a thyroid hormone receptor-dependent manner: in silico and in vitro analyses
+- AOP 485: Thyroid hormone antagonism leading to impaired oligodendrocyte maturation during development and subsequent decreased cognition
+- AOP 495: Androgen receptor activation leading to prostate cancer
+- AOP 496: Androgen receptor agonism leading to reproduction dysfunction （in zebrafish）
+- AOP 503: Activation of uterine estrogen receptor-alfa leading to endometrial adenocarcinoma, via epigenetic modulation
+- AOP 504: SULT1E1 inhibition leading to uterine adenocarcinoma via increased estrogen availability at target organ level
+- AOP 512: Reduced availability of GnRH leading to uterine adenocarcinoma via increased estrogen availability at target organ level
+- AOP 522: Estrogen antagonism leading to increased risk of autism-like behavior
+- AOP 526: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Impaired, Spermatogenesis
+- AOP 527: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Hypospadias, increased
+- AOP 528: Decreased Insulin-like peptide 3 (INSL3) leads to Malformation, cryptorchidism - maldescended testis
+- AOP 536: Estrogen receptor agonism leading to reduced survival and population growth due to renal failure
+- AOP 537: Estrogen receptor agonism leads to reduced fecundity via increased vitellogenin in the liver
+- AOP 540: Oxidative Stress in the Fish Ovary Leads to Reproductive Impairment via Reduced Vitellogenin Production
+- AOP 547: Androgen receptor agonism leading to long anogenital distance (AGD) in female offspring
+- AOP 549: Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish
+- AOP 561: Aromatase induction leading to estrogen receptor alpha activation via increased estradiol
+- AOP 565: 17β-Hydroxysteroid dehydrogenase 2, inhibition leading to activation, estrogen receptor alpha
+- AOP 566: Decreased, GnRH pulsatility/release leading to estradiol availability, increased via impaired ovulation
+- AOP 570: Decreased testosterone synthesis leading to hypospadias in male (mammalian) offspring
+- AOP 571: 5α-reductase inhibition leading to hypospadias in male (mammalian) offspring
+- AOP 575: Decreased testosterone synthesis leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 576: 5α-reductase inhibition leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 579: Transthyretin disruption in developing fish leading to projected decline in fish population
+- AOP 580: Mineralocorticoid Receptor Activation Leading to Increased Body Mass Index
+- AOP 581: Glucocorticoid receptor (GR) activation during development leads to cognitive function (COG) decrease
+- AOP 605: Thyroid Peroxidase Inhibition Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 606: Ecdysone receptor antagonism leading to mortality via inhibition of chitin synthase 1
+- AOP 608: Thyroid Hormone Excess Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 609: Activation, estrogen receptor alpha leads to prolonged estrus cycle via decreased kisspeptin release
+- AOP 610: Decreased thyroid hormone levels in the brain regulated via transport, metabolism and TR activation leading to decreased cognition and motor function
+- AOP 619: Androgen receptor antagonism leads to delayed preputial separation via reduced fibroblast growth factor in genital-tubercle tissues
+- AOP 623: Activation, estrogen receptor alpha leads to persistent vaginal cornification via increased kisspeptin release
+- AOP 625: Estrogen receptor antagonism leading to increased liver fibrosis
+- AOP 628: Decreased 11-beta-hydroxysteroid dehydrogenase type 1 reductase activity leading to increased liver fibrosis
+- AOP 630: Decreased 11β-Hydroxysteroid dehydrogenase type 2 activity leading to MASLD progression via insulin resistance-associated mitochondrial dysfunction
+- AOP 631: Decreased thyroid hormone receptor beta transcriptional activity leading to MASLD progression via endoplasmic reticulum stress
+- AOP 632: Increased adrenal glucocorticoid production leading to MASLD progression (3)
+- AOP 633: Increased adrenal glucocorticoid production leading to MASLD progression (4)
+- AOP 634: Increased adrenal glucocorticoid production leading to MASLD progression (5)
+- AOP 635: Increased adrenal glucocorticoid production leading to MASLD progression (6)
+- AOP 637: Activation, estrogen receptor alpha leads to increased uterine weight via earlier proliferation of cells of the uterine lining
+- AOP 639: Activation, estrogen receptor alpha leads to precocious puberty via increased kisspeptin release
+- AOP 640: Activation, estrogen receptor alpha leads to decreased fertility via prolonged estrus cycle
+- AOP 641: Activation, estrogen receptor alpha leads to increased, phenotypic female-biased sex ratio via increased, differentiation to ovaries
+- AOP 651: Suppression, Estrogen receptor (ER) activity leads to Impaired, Spermatogenesis via epigenetic modifications
+- AOP 658: Activation, estrogen receptor alpha leads to early vaginal opening via increased kisspeptin release
+
+### Gastrointestinal toxicity (22)
+
+- AOP 115: Epithelial cytotoxicity leading to forestomach tumors (in mouse and rat)
+- AOP 136: Intracellular Acidification Induced Olfactory Epithelial Injury Leading to Site of Contact Nasal Tumors
+- AOP 166: PPARalpha activation leading to pancreatic acinar tumors in the rat and mouse
+- AOP 196: Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation
+- AOP 217: Gastric ulcer formation
+- AOP 227: NSAID induced PTGS1 inactivation to gastric ulcer
+- AOP 228: NSAID induced PTGS2 inactivation to gastric ulcer
+- AOP 229: Helicobacter pylori to gastric ulcer
+- AOP 259: Sensitization induction of the intestinal tract by food proteins
+- AOP 298: Increase in reactive oxygen species (ROS) leading to human treatment-resistant gastric cancer
+- AOP 316: Trypsin inhibition leading to pancreatic acinar cell tumors
+- AOP 358: Chitinase inhibition leading to mortality
+- AOP 359: Chitobiase inhibition leading to mortality
+- AOP 422: Binding of SARS-CoV-2 to ACE2 in enterocytes leads to intestinal barrier disruption
+- AOP 428: Binding of S-protein to ACE2 in enterocytes induces ACE2 dysregulation leading to gut dysbiosis
+- AOP 453: Reactive oxygen species and subsequent oxidative stress lead to increased incidence of digestive morbidity and mortality in the general population
+- AOP 469: Reactive oxygen speicies overproduction leading to increased digestive morbidity and mortality in generation population
+- AOP 524: Gluten-driven immune activation leading to celiac disease in genetically predisposed individuals
+- AOP 530: Endocytotic lysosomal uptake leads to intestinal barrier disruption
+- AOP 607: Per and Polyfluoro Alkylating Substances and Microbiota-Gut-Brain Axis
+- AOP 642: Intestinal FXR inhibition leading to steatohepatitis via gut‑liver axis dysregulation
+- AOP 653: Inhibition to Microsomal Triglyceride Transfer Protein Leads to Steatosis
+
+### Dermal toxicity (4)
+
+- AOP 40: Covalent Protein binding leading to Skin Sensitisation
+- AOP 292: Inhibition of tyrosinase leads to decreased population in fish
+- AOP 313: Stimulation of TLR7/8 in dendric cells leading to Psoriatic skin disease
+- AOP 531: VEGFR inhibition leading to Keratinocyte differentiation-associate Hand-foot skin reaction
+
+### Sensory organ toxicity (ocular / oto / olfactory) (14)
+
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 114: HPPD inhibition leading to corneal papillomas and carcinomas (in rat)
+- AOP 136: Intracellular Acidification Induced Olfactory Epithelial Injury Leading to Site of Contact Nasal Tumors
+- AOP 297: Inhibition of retinaldehyde dehydrogenase leads to population decline
+- AOP 363: Thyroperoxidase inhibition leading to altered visual function via altered retinal layer structure
+- AOP 364: Thyroperoxidase inhibition leading to altered visual function via decreased eye size
+- AOP 365: Thyroperoxidase inhibition leading to altered visual function via altered photoreceptor patterning
+- AOP 381: Binding of viral S-glycoprotein to ACE2 receptor leading to dysgeusia
+- AOP 394: SARS-CoV-2 infection of olfactory epithelium leading to impaired olfactory function (short-term anosmia)
+- AOP 399: Inhibition of Fyna leading to increased mortality via decreased eye size (Microphthalmos)
+- AOP 410: GSK3beta inactivation leading to increased mortality via defects in developing inner ear
+- AOP 478: Deposition of energy leading to occurrence of cataracts
+- AOP 574: Inhibition, cytochrome oxidase leads to Loss of olfactory function
+- AOP 649: Photocatalytic ROS generation by titanium dioxide nanoparticles leading to visual dysfunction and reduced larval survival via retinal photoreceptor oxidative damage
+
+### Musculoskeletal toxicity (16)
+
+- AOP 242: Inhibition of lysyl oxidase leading to enhanced chronic fish toxicity
+- AOP 274: Histone deacetylase inhibition leads to impeded craniofacial development
+- AOP 287: Mitochondrial complex III antagonism leading to growth inhibition (2)
+- AOP 291: Mitochondrial ATP synthase antagonism leading to growth inhibition (2)
+- AOP 305: 5α-reductase inhibition leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 306: Androgen receptor (AR) antagonism leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 307: Decreased testosterone synthesis leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 334: Glucocorticoid Receptor Agonism Leading to Impaired Fin Regeneration
+- AOP 455: Aryl hydrocarbon receptor activation leading to early life stage mortality via sox9 repression induced impeded craniofacial development
+- AOP 460: Antagonism of Smoothened receptor leading to orofacial clefting
+- AOP 476: Adverse Outcome Pathways diagram related to PBDEs associated male reproductive toxicity
+- AOP 482: Deposition of energy leading to occurrence of bone loss
+- AOP 491: Decrease, GLI1/2 target gene expression leads to orofacial clefting
+- AOP 497: ERa inactivation alters mitochondrial functions and insulin signalling in skeletal muscle and leads to insulin resistance and metabolic syndrome
+- AOP 502: Decrease, cholesterol synthesis leads to orofacial clefting
+- AOP 547: Androgen receptor agonism leading to long anogenital distance (AGD) in female offspring
+
+### Hematotoxicity (10)
+
+- AOP 31: Oxidation of iron in hemoglobin leading to hematotoxicity
+- AOP 131: Aryl hydrocarbon receptor activation leading to uroporphyria
+- AOP 187: Anticoagulant rodenticide inhibition of vitamin K epoxide reductase resulting coagulopathy and hemorrhage
+- AOP 202: Inhibitor binding to topoisomerase II leading to infant leukaemia
+- AOP 301: Inhibition of Cystathionine Beta synthase leading to impaired the early development of anterior-posterior axis
+- AOP 379: Binding to ACE2 leading to thrombosis and disseminated intravascular coagulation
+- AOP 392: Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation
+- AOP 395: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on pericytes leads to disseminated intravascular coagulation resulting in cerebrovascular disease (stroke)
+- AOP 412: Endothelial cell dysfunction leading to thromboinflammation
+- AOP 432: Deposition of Energy by Ionizing Radiation leading to Acute Myeloid Leukemia
+
+### Metabolic disruption (63)
+
+- AOP 6: Antagonist binding to PPARα leading to body-weight loss
+- AOP 18: PPARα activation in utero leading to impaired fertility in males
+- AOP 34: LXR activation leading to hepatic steatosis
+- AOP 36: Peroxisomal Fatty Acid Beta-Oxidation Inhibition Leading to Steatosis
+- AOP 37: PPARα activation leading to hepatocellular adenomas and carcinomas in rodents
+- AOP 51: PPARα activation leading to impaired fertility in adult male rodents
+- AOP 69: Modulation of Adult Leydig Cell Function Subsequent to Decreased Cholesterol Synthesis or Transport in the Adult Leydig Cell
+- AOP 72: Epigenetic modification of PPARG leading to adipogenesis
+- AOP 86: Decrease Glucose oxidase activity contributes to reduction of antiseptic in food and leads to colony loss/failure
+- AOP 124: HMG-CoA reductase inhibition leading to decreased fertility
+- AOP 163: PPARgamma activation leading to sarcomas in rats, mice, and hamsters
+- AOP 166: PPARalpha activation leading to pancreatic acinar tumors in the rat and mouse
+- AOP 206: Peroxisome proliferator-activated receptors γ inactivation leading to lung fibrosis
+- AOP 209: Perturbation of cholesterol and glutathione homeostasis leading to hepatotoxicity: Integrated multi-OMICS approach for building AOP
+- AOP 213: Inhibition of fatty acid beta oxidation leading to nonalcoholic steatohepatitis (NASH)
+- AOP 245: Reduction in photophosphorylation leading to growth inhibition in aquatic plants
+- AOP 267: Uncoupling of oxidative phosphorylation leading to growth inhibition via glucose depletion
+- AOP 323: PPARalpha Agonism Leading to Decreased Viable Offspring via Decreased 11-Ketotestosterone
+- AOP 326: Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and decreased cell proliferation
+- AOP 329: Excessive reactive oxygen species production leading to mortality (3)
+- AOP 331: Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and cell death
+- AOP 347: Toll-like receptor 4 activation and peroxisome proliferator-activated receptor gamma inactivation leading to pulmonary fibrosis
+- AOP 373: Mitochondrial dysfunction to metabolic diseases
+- AOP 401: G protein-coupled estrogen receptor 1 (GPER) signal pathway in the lipid metabolism disrupting effects
+- AOP 403: combined unhealthy lifestyle factors leading to metabolic syndrome
+- AOP 404: Metabolic Syndrome leading to Toll Like Receptor dysregulation
+- AOP 421: PPARG activation leading to intrahepatic cholestasis
+- AOP 429: A cholesterol/glucose dysmetabolism initiated Tau-driven AOP toward memory loss (AO) in sporadic Alzheimer's Disease with plausible MIE's plug-ins for environmental neurotoxicants
+- AOP 431: Increased tumor necrosis factor (TNF) leading to increased risk of gestational diabetes mellitus (GDM)
+- AOP 449: Ceramide synthase inhibition leading to neural tube defects
+- AOP 457: Succinate dehydrogenase inhibition leading to increased insulin resistance through reduction in circulating thyroxine
+- AOP 487: Unknown MIE altering cholesterol metabolism leading to decreased cognition
+- AOP 493: ERa inactivation alters AT expansion and functions and leads to insulin resistance and metabolically unhealthy obesity
+- AOP 497: ERa inactivation alters mitochondrial functions and insulin signalling in skeletal muscle and leads to insulin resistance and metabolic syndrome
+- AOP 502: Decrease, cholesterol synthesis leads to orofacial clefting
+- AOP 510: Demethylation of PPAR promotor leading to vascular disrupting effects
+- AOP 513: Reactive Oxygen (ROS) formation leads to cancer via Peroxisome proliferation-activated receptor (PPAR) pathway
+- AOP 518: Liver X Receptor (LXR) activation leads to liver steatosis
+- AOP 528: Decreased Insulin-like peptide 3 (INSL3) leads to Malformation, cryptorchidism - maldescended testis
+- AOP 529: Xenobiotic binding to peroxisome proliferator-activated receptors (PPARs) causes dysregulation of lipid metabolism leading to liver steatosis
+- AOP 545: Activation, Pregnane-X receptor, NR1I2 leads to increased plasma low-density lipoprotein (LDL) cholesterol via increased cholesterol synthesis
+- AOP 548: Activation, Pregnane-X receptor, NR1I2 leads to increased plasma low-density lipoprotein (LDL) cholesterol via increased PCSK9 protein expression
+- AOP 580: Mineralocorticoid Receptor Activation Leading to Increased Body Mass Index
+- AOP 584: SQLE accumulation leads to hepatotoxicity via cholesterol/sphingolipid metabolic disturbance and lysosomal damage
+- AOP 590: Increase of intracellular copper leading to cuproptosis via interference with energy metabolism
+- AOP 592: DBDPE-induced DNA strand breaks and LDH activity inhibition leading to population growth rate decline via energy metabolism disrupt and apoptosis
+- AOP 599: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and cell injury/death
+- AOP 600: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell growth
+- AOP 601: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell proliferation
+- AOP 612: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced adenosine triphosphate
+- AOP 613: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via increased reactive oxygen species production
+- AOP 614: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced vascular endothelial growth factor
+- AOP 618: PPARgamma activation leads to a diminished vaccine response
+- AOP 624: Decreased adiponectin receptor 2 signaling leading to increased liver fibrosis
+- AOP 626: Decreased peroxisome proliferator-activated receptor alpha activity leading to increased liver fibrosis
+- AOP 627: Decreased peroxisome proliferator-activated receptor gamma activity leading to increased liver fibrosis
+- AOP 630: Decreased 11β-Hydroxysteroid dehydrogenase type 2 activity leading to MASLD progression via insulin resistance-associated mitochondrial dysfunction
+- AOP 646: Binding and activation of AhR/PPARγ lead to lipid metabolism disorders
+- AOP 647: Increase in reactive oxygen species leading to growth inhibition via increased caspase activation
+- AOP 650: Polystyrene nanoplastic-induced PPAR signaling dysregulation leading to hepatic steatosis and metabolic dysfunction via oxidative stress-driven lipid metabolism reprogramming
+- AOP 652: Inhibition of brain insulin-degrading enzyme (IDE) leads to cognitive decline (adult)
+- AOP 653: Inhibition to Microsomal Triglyceride Transfer Protein Leads to Steatosis
+- AOP 660: Activation of aryl hydrocarbon receptor (AhR) leading to preeclampsia via COX-2/PPAR-gamma-mediated trophoblast dysfunction
+
+### Carcinogenicity / proliferative lesions (68)
+
+- AOP 1: Uncharacterized liver damage leading to hepatocellular carcinoma
+- AOP 32: Inhibition of iNOS, hepatotoxicity, and regenerative proliferation leading to liver tumors
+- AOP 37: PPARα activation leading to hepatocellular adenomas and carcinomas in rodents
+- AOP 41: Sustained AhR Activation leading to Rodent Liver Tumours
+- AOP 44: Mutagenic MOA for Cancer: Pro-mutagenic DNA Adducts leading to Hepatocellular Carcinoma (HCC)
+- AOP 45: Pro-mutagenic DNA Adducts leading to Hepatocellular Carcinoma (HCC)
+- AOP 46: AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)
+- AOP 105: Alpha2u-microglobulin cytotoxicity leading to renal tubular adenomas and carcinomas (in male rat)
+- AOP 107: Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat
+- AOP 108: Inhibition of pyruvate dehydrogenase kinase leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 109: Cytotoxicity leading to bronchioloalveolar adenomas and carcinomas (in mouse)
+- AOP 110: Inhibition of iodide pump activity leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 111: Decrease in androgen receptor activity leading to Leydig cell tumors (in rat)
+- AOP 112: Increased dopaminergic activity leading to endometrial adenocarcinomas (in Wistar rat)
+- AOP 114: HPPD inhibition leading to corneal papillomas and carcinomas (in rat)
+- AOP 115: Epithelial cytotoxicity leading to forestomach tumors (in mouse and rat)
+- AOP 116: Cytotoxicity leading to renal tubular adenomas and carcinomas (in male rat)
+- AOP 117: Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 118: Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 119: Inhibition of thyroid peroxidase leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 120: Inhibition of 5α-reductase leading to Leydig cell tumors (in rat)
+- AOP 121: Urinary bladder calculi leading to urothelial papillomas and carcinomas (in mouse and rat)
+- AOP 136: Intracellular Acidification Induced Olfactory Epithelial Injury Leading to Site of Contact Nasal Tumors
+- AOP 139: Alkylation of DNA leading to cancer 1
+- AOP 141: Alkylation of DNA leading to cancer 2
+- AOP 162: Enhanced hepatic clearance of thyroid hormones leading to thyroid follicular cell adenomas and carcinomas in the rat and mouse
+- AOP 163: PPARgamma activation leading to sarcomas in rats, mice, and hamsters
+- AOP 164: Beta-2 adrenergic agonist activity leading to mesovarian leiomyomas in the rat and mouse
+- AOP 165: Antiestrogen activity leading to ovarian adenomas and granular cell tumors in the mouse
+- AOP 166: PPARalpha activation leading to pancreatic acinar tumors in the rat and mouse
+- AOP 167: Early-life estrogen receptor agonism leading to endometrial adenosquamous carcinoma via promotion of sine oculis homeobox 1 progenitor cells
+- AOP 168: GnRH pulse disruption leading to mammary adenomas and carcinomas in the SD rat.
+- AOP 169: GnRH pulse disruption leading to pituitary adenomas and carcinomas in the SD rat.
+- AOP 170: Anti-dopaminergic activity leading to mammary adenomas and carcinomas in the SD rat
+- AOP 171: Chronic cytotoxicity of the serous membrane leading to pleural/peritoneal mesotheliomas in the rat.
+- AOP 199: ER mediated breast cancer AOP
+- AOP 200: Estrogen receptor activation leading to breast cancer
+- AOP 202: Inhibitor binding to topoisomerase II leading to infant leukaemia
+- AOP 220: Cyp2E1 Activation Leading to Liver Cancer
+- AOP 272: Deposition of energy leading to lung cancer
+- AOP 293: Increased DNA damage leading to increased risk of breast cancer
+- AOP 294: Increased reactive oxygen and nitrogen species (RONS) leading to increased risk of breast cancer
+- AOP 295: Early-life stromal estrogen receptor activation by endocrine disrupting chemicals in the mammary gland leading to enhanced cancer risk
+- AOP 298: Increase in reactive oxygen species (ROS) leading to human treatment-resistant gastric cancer
+- AOP 303: Frustrated phagocytosis-induced lung cancer
+- AOP 316: Trypsin inhibition leading to pancreatic acinar cell tumors
+- AOP 335: AOP for urothelial carcinogenesis due to chemical cytotoxicity by mitochondrial impairment
+- AOP 372: Androgen receptor antagonism leading to testicular cancer
+- AOP 392: Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation
+- AOP 406: SARS-CoV-2 infection leading to hyperinflammation
+- AOP 409: Frustrated phagocytosis leads to malignant mesothelioma
+- AOP 416: Aryl hydrocarbon receptor activation leading to lung cancer through IL-6 toxicity pathway
+- AOP 417: Aryl hydrocarbon receptor activation leading to lung cancer through AHR-ARNT toxicity pathway
+- AOP 420: Aryl hydrocarbon receptor activation leading to lung cancer through sustained NRF2 toxicity pathway
+- AOP 431: Increased tumor necrosis factor (TNF) leading to increased risk of gestational diabetes mellitus (GDM)
+- AOP 432: Deposition of Energy by Ionizing Radiation leading to Acute Myeloid Leukemia
+- AOP 439: Activation of the AhR leading to metastatic breast cancer
+- AOP 440: Hypothalamus estrogen receptors activity suppression leading to ovarian cancer via ovarian epithelial cell hyperplasia
+- AOP 443: DNA damage and mutations leading to Metastatic Breast Cancer
+- AOP 451: Interaction with lung resident cell membrane components leads to lung cancer
+- AOP 468: Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)
+- AOP 474: Succinate dehydrogenase inactivation leads to cancer by promoting EMT
+- AOP 495: Androgen receptor activation leading to prostate cancer
+- AOP 505: Reactive Oxygen Species (ROS) formation leads to cancer via inflammation pathway
+- AOP 513: Reactive Oxygen (ROS) formation leads to cancer via Peroxisome proliferation-activated receptor (PPAR) pathway
+- AOP 546: Succinate dehydrogenase inactivation leads to cancer through hypoxic-like mechanisms
+- AOP 578: AhR activation leading to cancer progression via immunosuppression
+- AOP 638: Co-exposure to microplastics and cadmium leading to progression from NAFLD to liver tumorigenesis
+
+### Genotoxicity / mutagenicity (27)
+
+- AOP 15: Alkylation of DNA in male pre-meiotic germ cells leading to heritable mutations
+- AOP 44: Mutagenic MOA for Cancer: Pro-mutagenic DNA Adducts leading to Hepatocellular Carcinoma (HCC)
+- AOP 45: Pro-mutagenic DNA Adducts leading to Hepatocellular Carcinoma (HCC)
+- AOP 46: AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)
+- AOP 106: Chemical binding to tubulin in oocytes leading to aneuploid offspring
+- AOP 139: Alkylation of DNA leading to cancer 1
+- AOP 141: Alkylation of DNA leading to cancer 2
+- AOP 202: Inhibitor binding to topoisomerase II leading to infant leukaemia
+- AOP 216: Deposition of energy leading to population decline via DNA strand breaks and follicular atresia
+- AOP 238: Deposition of energy leading to population decline via DNA strand breaks and oocyte apoptosis
+- AOP 240: DNA Adducts Leading to Liver Hemangiosarcoma
+- AOP 293: Increased DNA damage leading to increased risk of breast cancer
+- AOP 294: Increased reactive oxygen and nitrogen species (RONS) leading to increased risk of breast cancer
+- AOP 296: Oxidative DNA damage leading to chromosomal aberrations and mutations
+- AOP 322: Alkylation of DNA leading to decreased sperm count
+- AOP 324: Increase in reactive oxygen species leading to growth inhibition via oxidative DNA damage and cell cycle disruption
+- AOP 325: Increase in reactive oxygen species leading to growth inhibition via oxidative DNA damage and cell death
+- AOP 388: Deposition of ionising energy  leading to population decline via programmed cell death
+- AOP 397: Bulky DNA adducts leading to mutations
+- AOP 441: Ionizing radiation-induced DNA damage leads to microcephaly via apoptosis and premature cell differentiation
+- AOP 443: DNA damage and mutations leading to Metastatic Breast Cancer
+- AOP 472: DNA adduct formation leading to kidney failure
+- AOP 550: Increased LMNA gene mutation leading to heart failure
+- AOP 591: DBDPE-induced DNA damage increase in liver leading to Non-alcoholic fatty liver disease via liver steatosis and inhibition of regeneration
+- AOP 592: DBDPE-induced DNA strand breaks and LDH activity inhibition leading to population growth rate decline via energy metabolism disrupt and apoptosis
+- AOP 602: Excessive reactive oxygen species leading to growth inhibition via oxidative DNA damage
+- AOP 644: Bulky DNA adducts leading to chromosomal aberrations and mutations
+
+### Developmental toxicity (109)
+
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 12: Chronic binding of antagonist to N-methyl-D-aspartate receptors (NMDARs) during brain development leads to neurodegeneration with impairment in learning and memory in aging
+- AOP 13: Chronic binding of antagonist to N-methyl-D-aspartate receptors (NMDARs) during brain development induces impairment of learning and memory abilities
+- AOP 15: Alkylation of DNA in male pre-meiotic germ cells leading to heritable mutations
+- AOP 17: Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress during brain development leads to impairment of learning and memory
+- AOP 18: PPARα activation in utero leading to impaired fertility in males
+- AOP 19: Androgen receptor antagonism leading to adverse effects in the male foetus (mammals)
+- AOP 21: Aryl hydrocarbon receptor activation leading to early life stage mortality, via increased COX-2
+- AOP 29: Estrogen receptor agonism leading to reproductive dysfunction
+- AOP 43: Disruption of VEGFR Signaling Leading to Developmental Defects
+- AOP 66: Modulation of Adult Leydig Cell Function Subsequent Glucocorticoid Activation in the Fetal Testis
+- AOP 67: Modulation of Adult Leydig Cell Function Subsequent to Estradiaol Activation in the Fetal Testis
+- AOP 68: Modulation of Adult Leydig Cell Function Subsequent to Alterations in the Fetal Testis Protome
+- AOP 74: Modulation of Adult Leydig Cell Function Subsequent to Hypermethylation in the Fetal Testis
+- AOP 78: Nicotinic acetylcholine receptor activation contributes to abnormal role change within the worker bee caste leading to colony death failure 1
+- AOP 82: Abnormal role change in worker caste contributes to reduced brood care and leads to colony loss/failure
+- AOP 84: Suppression of immune system contributes to impaired development and leads to colony loss/failure
+- AOP 86: Decrease Glucose oxidase activity contributes to reduction of antiseptic in food and leads to colony loss/failure
+- AOP 90: Nicotinic acetylcholine receptor activation contributes to abnormal roll change within the worker bee caste leading to colony loss/failure 2
+- AOP 94: Sodium channel inhibition leading to congenital malformations
+- AOP 106: Chemical binding to tubulin in oocytes leading to aneuploid offspring
+- AOP 146: Estrogen Receptor Activation and Female Precocious Puberty
+- AOP 150: Aryl hydrocarbon receptor activation leading to early life stage mortality, via reduced VEGF
+- AOP 155: Deiodinase 2 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 156: Deiodinase 2 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 157: Deiodinase 1 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 158: Deiodinase 1 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 159: Thyroperoxidase inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 175: Thyroperoxidase inhibition leading to altered amphibian metamorphosis
+- AOP 176: Sodium Iodide Symporter (NIS) Inhibition leading to altered amphibian metamorphosis
+- AOP 188: Iodotyrosine deiodinase (IYD) inhibition leading to altered amphibian metamorphosis
+- AOP 189: Type I iodothyronine deiodinase (DIO1) inhibition leading to altered amphibian metamorphosis
+- AOP 190: Type II iodothyronine deiodinase (DIO2) inhibition leading to altered amphibian metamorphosis
+- AOP 191: Type III iodotyrosine deiodinase (DIO3) inhibition leading to altered amphibian metamorphosis
+- AOP 192: Pendrin inhibition leading to altered amphibian metamorphosis
+- AOP 193: Dual oxidase (DUOX) inhibition leading to altered amphibian metamorphosis
+- AOP 194: Hepatic nuclear receptor activation leading to altered amphibian metamorphosis
+- AOP 201: Juvenile hormone receptor agonism leading to male offspring induction associated population decline
+- AOP 202: Inhibitor binding to topoisomerase II leading to infant leukaemia
+- AOP 269: Elevated ATP demand for detoxification and repair mechanisms leading to impaired growth and development
+- AOP 274: Histone deacetylase inhibition leads to impeded craniofacial development
+- AOP 275: Histone deacetylase inhibition leads to neural tube defects
+- AOP 288: Inhibition of 17α-hydrolase/C 10,20-lyase (Cyp17A1) activity leads to birth reproductive defects (cryptorchidism) in male (mammals)
+- AOP 300: Thyroid Receptor Antagonism and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 301: Inhibition of Cystathionine Beta synthase leading to impaired the early development of anterior-posterior axis
+- AOP 304: TBX1 inhibition leading to congenital cardiac conotruncal anomalies
+- AOP 305: 5α-reductase inhibition leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 306: Androgen receptor (AR) antagonism leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 307: Decreased testosterone synthesis leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 310: Embryonic Activation of the AHR leading to Reproductive failure, via epigenetic down-regulation of GnRHR
+- AOP 323: PPARalpha Agonism Leading to Decreased Viable Offspring via Decreased 11-Ketotestosterone
+- AOP 340: DNA methyltransferase inhibition leading to transgenerational effects (1)
+- AOP 341: DNA methyltransferase inhibition leading to transgenerational effects (2)
+- AOP 344: Androgen receptor (AR) antagonism leading to nipple retention (NR) in male (mammalian) offspring
+- AOP 366: Competitive binding to thyroid hormone carrier protein transthyretin (TTR) leading to altered amphibian metamorphosis
+- AOP 367: Competitive binding to thyroid hormone carrier protein thyroid binding globulin (TBG) leading to altered amphibian metamorphosis
+- AOP 398: Decreased ALDH1A (RALDH) activity leading to decreased fertility via disrupted meiotic initiation of fetal oogonia
+- AOP 400: Inhibition of CYP26B1 activity in fetal testis leading to reduced fertility
+- AOP 402: Thyroid peroxidase (TPO) inhibition leads to periventricular heterotopia formation in the developing rat brain
+- AOP 410: GSK3beta inactivation leading to increased mortality via defects in developing inner ear
+- AOP 431: Increased tumor necrosis factor (TNF) leading to increased risk of gestational diabetes mellitus (GDM)
+- AOP 434: CYP26 inhibition leading to disturbed dorsal lateral hinge point bending which causes neural tube closure defects
+- AOP 436: Inhibition of RALDH2 causes reduced all-trans retinoic acid levels, leading to transposition of the great arteries
+- AOP 441: Ionizing radiation-induced DNA damage leads to microcephaly via apoptosis and premature cell differentiation
+- AOP 442: Binding to voltage gate sodium channels during development leads to cognitive impairment
+- AOP 444: Ionizing radiation leads to reduced reproduction in Eisenia fetida via reduced spermatogenesis and cocoon hatchability
+- AOP 449: Ceramide synthase inhibition leading to neural tube defects
+- AOP 455: Aryl hydrocarbon receptor activation leading to early life stage mortality via sox9 repression induced impeded craniofacial development
+- AOP 456: Aryl hydrocarbon receptor activation leading to early life stage mortality via sox9 repression induced cardiovascular toxicity
+- AOP 460: Antagonism of Smoothened receptor leading to orofacial clefting
+- AOP 464: Calcium overload in dopaminergic neurons of the substantia nigra leading to parkinsonian motor deficits
+- AOP 476: Adverse Outcome Pathways diagram related to PBDEs associated male reproductive toxicity
+- AOP 477: Androgen receptor (AR) antagonism leading to hypospadias in male (mammalian) offspring
+- AOP 485: Thyroid hormone antagonism leading to impaired oligodendrocyte maturation during development and subsequent decreased cognition
+- AOP 486: Binding to the extracellular protein laminin leading to decreased cognitive function
+- AOP 487: Unknown MIE altering cholesterol metabolism leading to decreased cognition
+- AOP 488: Increased reactive oxygen species production leading to decreased cognitive function
+- AOP 489: Inhibition of voltage-gated sodium channels leading to decreased cognition
+- AOP 491: Decrease, GLI1/2 target gene expression leads to orofacial clefting
+- AOP 502: Decrease, cholesterol synthesis leads to orofacial clefting
+- AOP 515: An overview of adverse outcome pathway linked between PM2.5 exposure and congenital heart defects
+- AOP 520: Retinoic acid receptor agonism during neurodevelopment leading to impaired learning and memory
+- AOP 521: Essential element imbalance leads to reproductive failure via oxidative stress
+- AOP 523: Retinoic acid receptor agonism during neurodevelopment leading to microcephaly
+- AOP 525: Reduced oligodendrocyte differentiation during neurodevelopment leading to impaired learning and memory
+- AOP 527: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Hypospadias, increased
+- AOP 528: Decreased Insulin-like peptide 3 (INSL3) leads to Malformation, cryptorchidism - maldescended testis
+- AOP 532: Retinoic acid receptor agonism during cerebellar development leading to impaired locomotor function
+- AOP 533: Retinoic acid receptor antagonism during neurodevelopment leading to impaired learning and memory
+- AOP 547: Androgen receptor agonism leading to long anogenital distance (AGD) in female offspring
+- AOP 549: Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish
+- AOP 564: DBDPE-induced inhibition of mitochondrial complex Ⅰ leading to population decline via neurotoxicity and metabotoxicity.
+- AOP 569: Decreased DNA methylation of FAM50B/PTCHD3 leading to IQ loss of children via PI3K-Akt pathway
+- AOP 570: Decreased testosterone synthesis leading to hypospadias in male (mammalian) offspring
+- AOP 571: 5α-reductase inhibition leading to hypospadias in male (mammalian) offspring
+- AOP 572: BMP4 Suppression Disrupting Cytoskeletal Remodeling Leading to Neural Tube Closure Defects
+- AOP 575: Decreased testosterone synthesis leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 576: 5α-reductase inhibition leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 579: Transthyretin disruption in developing fish leading to projected decline in fish population
+- AOP 581: Glucocorticoid receptor (GR) activation during development leads to cognitive function (COG) decrease
+- AOP 606: Ecdysone receptor antagonism leading to mortality via inhibition of chitin synthase 1
+- AOP 610: Decreased thyroid hormone levels in the brain regulated via transport, metabolism and TR activation leading to decreased cognition and motor function
+- AOP 612: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced adenosine triphosphate
+- AOP 613: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via increased reactive oxygen species production
+- AOP 614: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced vascular endothelial growth factor
+- AOP 639: Activation, estrogen receptor alpha leads to precocious puberty via increased kisspeptin release
+- AOP 649: Photocatalytic ROS generation by titanium dioxide nanoparticles leading to visual dysfunction and reduced larval survival via retinal photoreceptor oxidative damage
+- AOP 656: Competitive inhibition of lactate dehydrogenase leading to impaired vascular development
+- AOP 658: Activation, estrogen receptor alpha leads to early vaginal opening via increased kisspeptin release
+
+### Acute toxicity / lethality (94)
+
+- AOP 4: Ecdysone receptor agonism leading to mortality via suppression of Ftz-f1
+- AOP 11: Percellome Toxicogenomics Approach for AOP Building: Case study on Pentachlorophenol
+- AOP 16: Acetylcholinesterase inhibition leading to acute mortality
+- AOP 21: Aryl hydrocarbon receptor activation leading to early life stage mortality, via increased COX-2
+- AOP 35: Narcosis leading to respiratory failure
+- AOP 53: ER agonism leading to reduced survival due to renal failure
+- AOP 77: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony death/failure 1
+- AOP 78: Nicotinic acetylcholine receptor activation contributes to abnormal role change within the worker bee caste leading to colony death failure 1
+- AOP 79: Nicotinic acetylcholine receptor activation contributes to impaired hive thermoregulation and leads to colony loss/failure
+- AOP 80: Nicotinic acetylcholine receptor activation contributes to accumulation of damaged mitochondrial DNA and leads to colony loss/failure
+- AOP 81: Increased metabolic stress contributes to abnormal foraging and leads to colony loss/failure
+- AOP 82: Abnormal role change in worker caste contributes to reduced brood care and leads to colony loss/failure
+- AOP 84: Suppression of immune system contributes to impaired development and leads to colony loss/failure
+- AOP 85: Suppression of immune system contributes to abnormal foraging and leads to colony loss/failure
+- AOP 86: Decrease Glucose oxidase activity contributes to reduction of antiseptic in food and leads to colony loss/failure
+- AOP 87: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony loss/failure
+- AOP 88: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony loss/failure via abnormal role change within caste
+- AOP 89: Nicotinic acetylcholine receptor activation followed by desensitization contributes to abnormal foraging and directly leads to colony loss/failure
+- AOP 90: Nicotinic acetylcholine receptor activation contributes to abnormal roll change within the worker bee caste leading to colony loss/failure 2
+- AOP 91: Sodium channel inhibition leading to reduced survival
+- AOP 95: Ether-a-go-go (ERG) voltage-gated potassium channel inhibition leading to reduced survival
+- AOP 96: Axonal sodium channel modulation leading to acute mortality
+- AOP 99: Histamine (H2) receptor antagonism leading to reduced survival
+- AOP 104: Altered ion channel activity leading impaired heart function
+- AOP 113: Glutamate-gated chloride channel activation leading to acute mortality
+- AOP 138: Organic anion transporter (OAT1) inhibition leading to renal failure and mortality
+- AOP 150: Aryl hydrocarbon receptor activation leading to early life stage mortality, via reduced VEGF
+- AOP 155: Deiodinase 2 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 156: Deiodinase 2 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 157: Deiodinase 1 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 158: Deiodinase 1 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 159: Thyroperoxidase inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 160: Ionotropic gamma-aminobutyric acid receptor activation mediated neurotransmission inhibition leading to mortality
+- AOP 161: Glutamate-gated chloride channel activation leading to neurotransmission inhibition associated mortality
+- AOP 177: Cyclooxygenase 1 (COX1) inhibition leading to renal failure and mortality
+- AOP 178: Nicotinic acetylcholine receptor activation contributes to mitochondrial dysfunction and leads to colony loss/failure
+- AOP 179: Varroa mite infestation increases virus levels leading to colony loss/failure
+- AOP 180: Varroa mite infestation contributes to abnormal foraging leading to colony loss/failure
+- AOP 181: Weather event contributes to colony loss/failure
+- AOP 182: Weather event contributes abnormal foraging leading to colony loss/failure
+- AOP 183: Nosema infection increases energetic demands leading to colony loss/failure
+- AOP 184: Nosema infection causes abnormal role change that leads to colony loss/failure
+- AOP 185: Queen egg-laying decrease leads to colony loss/failure
+- AOP 186: unknown MIE leading to renal failure and mortality
+- AOP 242: Inhibition of lysyl oxidase leading to enhanced chronic fish toxicity
+- AOP 261: L-type calcium channel blockade leading to heart failure via decrease in cardiac contractility
+- AOP 312: Acetylcholinesterase Inhibition leading to Acute Mortality via Impaired Coordination & Movement​
+- AOP 320: Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality
+- AOP 327: Excessive reactive oxygen species production leading to mortality (1)
+- AOP 328: Excessive reactive oxygen species production leading to mortality (2)
+- AOP 329: Excessive reactive oxygen species production leading to mortality (3)
+- AOP 330: Excessive reactive oxygen species production leading to mortality (4)
+- AOP 342: Ecdysone receptor hyperactivation leading to mortality via mis-timed activation of nuclear receptor cascade
+- AOP 343: Ecdysone receptor antagonism leading to mortality via mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- AOP 358: Chitinase inhibition leading to mortality
+- AOP 359: Chitobiase inhibition leading to mortality
+- AOP 360: Chitin synthase 1 inhibition leading to mortality
+- AOP 361: Sulfonylureareceptor binding leading to mortality
+- AOP 363: Thyroperoxidase inhibition leading to altered visual function via altered retinal layer structure
+- AOP 364: Thyroperoxidase inhibition leading to altered visual function via decreased eye size
+- AOP 365: Thyroperoxidase inhibition leading to altered visual function via altered photoreceptor patterning
+- AOP 377: Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)
+- AOP 399: Inhibition of Fyna leading to increased mortality via decreased eye size (Microphthalmos)
+- AOP 410: GSK3beta inactivation leading to increased mortality via defects in developing inner ear
+- AOP 413: Oxidation and antagonism of reduced glutathione leading to mortality via acute renal failure
+- AOP 427: ACE2 downregulation following SARS-CoV-2 infection triggers dysregulation of RAAS and can lead to heart failure.
+- AOP 433: hERG channel blockade leading to sudden cardiac death
+- AOP 438: reactive oxygen species generation leading to increased cardiovascular morbidity and mortality
+- AOP 448: ROS, inflammation, and activation of nAChR lead to increased incidence of cardiovascular morbidity and mortality
+- AOP 450: Inhibition of AChE and activation of CYP2E1 leading to sensory axonal peripheral neuropathy and mortality
+- AOP 453: Reactive oxygen species and subsequent oxidative stress lead to increased incidence of digestive morbidity and mortality in the general population
+- AOP 455: Aryl hydrocarbon receptor activation leading to early life stage mortality via sox9 repression induced impeded craniofacial development
+- AOP 456: Aryl hydrocarbon receptor activation leading to early life stage mortality via sox9 repression induced cardiovascular toxicity
+- AOP 466: Doda decarboxylase leading to mortality
+- AOP 467: Knickkopf leading to mortality
+- AOP 469: Reactive oxygen speicies overproduction leading to increased digestive morbidity and mortality in generation population
+- AOP 471: Neuron defect induced early behavioral change
+- AOP 480: Mitochondrial complexes inhibition leading to heart failure via decreased ATP production
+- AOP 519: Cardiac ion channels blockade  leading to  increased incidence of cardiovascular morbidity and mortality
+- AOP 536: Estrogen receptor agonism leading to reduced survival and population growth due to renal failure
+- AOP 539: Decreased Sodium/Potassium ATPase activity leads to Heart failure
+- AOP 550: Increased LMNA gene mutation leading to heart failure
+- AOP 552: Inhibiton of L-Type Calcium Channels leading to heart failure via QT interval prolongation and Torsades de Pointes (TdP)
+- AOP 553: Inhibition of Voltage-gated sodium channels (Na⁺ channels)  leading to heart failure
+- AOP 555: Inhibition, Ether-a-go-go (ERG) Voltage-Gated Potassium Channel leading to heart failure
+- AOP 556: Decreased Na/K ATPase activity leading to heart failure
+- AOP 558: Phosphodiesterase inhibition leading to heart failure
+- AOP 564: DBDPE-induced inhibition of mitochondrial complex Ⅰ leading to population decline via neurotoxicity and metabotoxicity.
+- AOP 605: Thyroid Peroxidase Inhibition Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 606: Ecdysone receptor antagonism leading to mortality via inhibition of chitin synthase 1
+- AOP 612: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced adenosine triphosphate
+- AOP 613: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via increased reactive oxygen species production
+- AOP 614: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced vascular endothelial growth factor
+- AOP 649: Photocatalytic ROS generation by titanium dioxide nanoparticles leading to visual dysfunction and reduced larval survival via retinal photoreceptor oxidative damage
+
+### Ecotoxicity / population-level effects (178)
+
+- AOP 4: Ecdysone receptor agonism leading to mortality via suppression of Ftz-f1
+- AOP 16: Acetylcholinesterase inhibition leading to acute mortality
+- AOP 21: Aryl hydrocarbon receptor activation leading to early life stage mortality, via increased COX-2
+- AOP 23: Androgen receptor agonism leading to reproductive dysfunction (in repeat-spawning fish)
+- AOP 25: Aromatase inhibition leading to reproductive dysfunction
+- AOP 29: Estrogen receptor agonism leading to reproductive dysfunction
+- AOP 30: Estrogen receptor antagonism leading to reproductive dysfunction
+- AOP 33: Kidney toxicity induced by activation of 5HT2C
+- AOP 52: ER agonism leading to skewed sex ratios due to altered sexual differentiation in males
+- AOP 63: Cyclooxygenase inhibition leading to reproductive dysfunction
+- AOP 73: Xenobiotic Inhibition of Dopamine-beta-Hydroxylase and subsequent reduced fecundity
+- AOP 77: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony death/failure 1
+- AOP 78: Nicotinic acetylcholine receptor activation contributes to abnormal role change within the worker bee caste leading to colony death failure 1
+- AOP 79: Nicotinic acetylcholine receptor activation contributes to impaired hive thermoregulation and leads to colony loss/failure
+- AOP 80: Nicotinic acetylcholine receptor activation contributes to accumulation of damaged mitochondrial DNA and leads to colony loss/failure
+- AOP 81: Increased metabolic stress contributes to abnormal foraging and leads to colony loss/failure
+- AOP 82: Abnormal role change in worker caste contributes to reduced brood care and leads to colony loss/failure
+- AOP 84: Suppression of immune system contributes to impaired development and leads to colony loss/failure
+- AOP 85: Suppression of immune system contributes to abnormal foraging and leads to colony loss/failure
+- AOP 86: Decrease Glucose oxidase activity contributes to reduction of antiseptic in food and leads to colony loss/failure
+- AOP 87: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony loss/failure
+- AOP 88: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony loss/failure via abnormal role change within caste
+- AOP 89: Nicotinic acetylcholine receptor activation followed by desensitization contributes to abnormal foraging and directly leads to colony loss/failure
+- AOP 90: Nicotinic acetylcholine receptor activation contributes to abnormal roll change within the worker bee caste leading to colony loss/failure 2
+- AOP 91: Sodium channel inhibition leading to reduced survival
+- AOP 93: sodium channel inhibition leading to increased predation
+- AOP 95: Ether-a-go-go (ERG) voltage-gated potassium channel inhibition leading to reduced survival
+- AOP 96: Axonal sodium channel modulation leading to acute mortality
+- AOP 97: 5-hydroxytryptamine transporter (5-HTT; SERT) inhibition leading to population decline
+- AOP 98: 5-hydroxytryptamine transporter (5-HTT; SERT) inhibition leading to decreased shelter seeking and increased predation
+- AOP 99: Histamine (H2) receptor antagonism leading to reduced survival
+- AOP 100: Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of female spawning behavior
+- AOP 101: Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of pheromone release
+- AOP 102: Cyclooxygenase inhibition leading to reproductive dysfunction via interference with meiotic prophase I /metaphase I transition
+- AOP 103: Cyclooxygenase inhibition leading to reproductive dysfunction via interference with spindle assembly checkpoint
+- AOP 104: Altered ion channel activity leading impaired heart function
+- AOP 113: Glutamate-gated chloride channel activation leading to acute mortality
+- AOP 122: Prolyl hydroxylase inhibition leading to reproductive dysfunction via increased HIF1 heterodimer formation
+- AOP 123: Unknown MIE leading to reproductive dysfunction via increased HIF-1alpha transcription
+- AOP 126: Alpha-noradrenergic antagonism leads to reduced fecundity via delayed ovulation
+- AOP 138: Organic anion transporter (OAT1) inhibition leading to renal failure and mortality
+- AOP 155: Deiodinase 2 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 156: Deiodinase 2 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 157: Deiodinase 1 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 158: Deiodinase 1 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 159: Thyroperoxidase inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 160: Ionotropic gamma-aminobutyric acid receptor activation mediated neurotransmission inhibition leading to mortality
+- AOP 161: Glutamate-gated chloride channel activation leading to neurotransmission inhibition associated mortality
+- AOP 175: Thyroperoxidase inhibition leading to altered amphibian metamorphosis
+- AOP 176: Sodium Iodide Symporter (NIS) Inhibition leading to altered amphibian metamorphosis
+- AOP 177: Cyclooxygenase 1 (COX1) inhibition leading to renal failure and mortality
+- AOP 178: Nicotinic acetylcholine receptor activation contributes to mitochondrial dysfunction and leads to colony loss/failure
+- AOP 179: Varroa mite infestation increases virus levels leading to colony loss/failure
+- AOP 180: Varroa mite infestation contributes to abnormal foraging leading to colony loss/failure
+- AOP 181: Weather event contributes to colony loss/failure
+- AOP 182: Weather event contributes abnormal foraging leading to colony loss/failure
+- AOP 183: Nosema infection increases energetic demands leading to colony loss/failure
+- AOP 184: Nosema infection causes abnormal role change that leads to colony loss/failure
+- AOP 185: Queen egg-laying decrease leads to colony loss/failure
+- AOP 186: unknown MIE leading to renal failure and mortality
+- AOP 187: Anticoagulant rodenticide inhibition of vitamin K epoxide reductase resulting coagulopathy and hemorrhage
+- AOP 188: Iodotyrosine deiodinase (IYD) inhibition leading to altered amphibian metamorphosis
+- AOP 189: Type I iodothyronine deiodinase (DIO1) inhibition leading to altered amphibian metamorphosis
+- AOP 190: Type II iodothyronine deiodinase (DIO2) inhibition leading to altered amphibian metamorphosis
+- AOP 191: Type III iodotyrosine deiodinase (DIO3) inhibition leading to altered amphibian metamorphosis
+- AOP 192: Pendrin inhibition leading to altered amphibian metamorphosis
+- AOP 193: Dual oxidase (DUOX) inhibition leading to altered amphibian metamorphosis
+- AOP 194: Hepatic nuclear receptor activation leading to altered amphibian metamorphosis
+- AOP 195: 5-hydroxytryptamine transporter (5-HTT) inhibition leading to population increase
+- AOP 197: Sodium channel (Nav1.1) inhibition leading to population decline
+- AOP 201: Juvenile hormone receptor agonism leading to male offspring induction associated population decline
+- AOP 203: 5-hydroxytryptamine transporter inhibition leading to decreased reproductive success and population decline
+- AOP 204: 5-hydroxytryptamine transporter inhibition leading to increased reproductive success and population increase
+- AOP 207: NADPH oxidase and P38 MAPK activation leading to reproductive failure in Caenorhabditis elegans
+- AOP 208: Janus kinase (JAK)/Signal transducer and activator of transcription (STAT) and Transforming growth factor (TGF)-beta pathways activation leading to reproductive failure
+- AOP 210: Activation of c-Jun N-terminal kinase (JNK) and Forkhead box O (FOXO) and reduction of WNT pathways leading to reproductive failure: Integrated multi-OMICS approach for AOP building
+- AOP 216: Deposition of energy leading to population decline via DNA strand breaks and follicular atresia
+- AOP 218: Inhibition of CYP7B activity leads to decreased reproductive success via decreased locomotor activity
+- AOP 219: Inhibition of CYP7B activity leads to decreased reproductive success via decreased sexual behavior
+- AOP 238: Deposition of energy leading to population decline via DNA strand breaks and oocyte apoptosis
+- AOP 242: Inhibition of lysyl oxidase leading to enhanced chronic fish toxicity
+- AOP 245: Reduction in photophosphorylation leading to growth inhibition in aquatic plants
+- AOP 271: Inhibition of thyroid peroxidase leading to impaired fertility in fish
+- AOP 286: Mitochondrial complex III antagonism leading to growth inhibition (1)
+- AOP 287: Mitochondrial complex III antagonism leading to growth inhibition (2)
+- AOP 289: Inhibition of 5α-reductase leading to decreased population growth rate via impaired fecundity in female fish
+- AOP 290: Mitochondrial ATP synthase antagonism leading to growth inhibition (1)
+- AOP 291: Mitochondrial ATP synthase antagonism leading to growth inhibition (2)
+- AOP 292: Inhibition of tyrosinase leads to decreased population in fish
+- AOP 297: Inhibition of retinaldehyde dehydrogenase leads to population decline
+- AOP 299: Deposition of energy leading to population decline via DNA oxidation and follicular atresia
+- AOP 309: Luteinizing hormone receptor antagonism leading to reproductive dysfunction
+- AOP 310: Embryonic Activation of the AHR leading to Reproductive failure, via epigenetic down-regulation of GnRHR
+- AOP 311: Deposition of energy leading to population decline via DNA oxidation and oocyte apoptosis
+- AOP 312: Acetylcholinesterase Inhibition leading to Acute Mortality via Impaired Coordination & Movement​
+- AOP 320: Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality
+- AOP 321: Reduced environmental pH leading to thinner shells in Mytilus edulis
+- AOP 323: PPARalpha Agonism Leading to Decreased Viable Offspring via Decreased 11-Ketotestosterone
+- AOP 327: Excessive reactive oxygen species production leading to mortality (1)
+- AOP 328: Excessive reactive oxygen species production leading to mortality (2)
+- AOP 329: Excessive reactive oxygen species production leading to mortality (3)
+- AOP 330: Excessive reactive oxygen species production leading to mortality (4)
+- AOP 334: Glucocorticoid Receptor Agonism Leading to Impaired Fin Regeneration
+- AOP 336: DNA methyltransferase inhibition leading to population decline (1)
+- AOP 337: DNA methyltransferase inhibition leading to population decline (2)
+- AOP 338: DNA methyltransferase inhibition leading to population decline (3)
+- AOP 339: DNA methyltransferase inhibition leading to population decline (4)
+- AOP 340: DNA methyltransferase inhibition leading to transgenerational effects (1)
+- AOP 341: DNA methyltransferase inhibition leading to transgenerational effects (2)
+- AOP 342: Ecdysone receptor hyperactivation leading to mortality via mis-timed activation of nuclear receptor cascade
+- AOP 343: Ecdysone receptor antagonism leading to mortality via mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- AOP 346: Aromatase inhibition leads to male-biased sex ratio via impacts on gonad differentiation
+- AOP 348: Inhibition of 11β-Hydroxysteroid Dehydrogenase leading to decreased population trajectory
+- AOP 349: Inhibition of 11β-hydroxylase leading to decresed population trajectory
+- AOP 358: Chitinase inhibition leading to mortality
+- AOP 359: Chitobiase inhibition leading to mortality
+- AOP 360: Chitin synthase 1 inhibition leading to mortality
+- AOP 361: Sulfonylureareceptor binding leading to mortality
+- AOP 363: Thyroperoxidase inhibition leading to altered visual function via altered retinal layer structure
+- AOP 364: Thyroperoxidase inhibition leading to altered visual function via decreased eye size
+- AOP 365: Thyroperoxidase inhibition leading to altered visual function via altered photoreceptor patterning
+- AOP 366: Competitive binding to thyroid hormone carrier protein transthyretin (TTR) leading to altered amphibian metamorphosis
+- AOP 367: Competitive binding to thyroid hormone carrier protein thyroid binding globulin (TBG) leading to altered amphibian metamorphosis
+- AOP 369: Photosystem II antagonism leading to growth inhibition via oxidative damage
+- AOP 370: Photosystem II antagonism leading to growth inhibition via suppression of photosynthesis
+- AOP 371: Photosystem II antagonism leading to growth inhibition via dysregulation of growth hormone
+- AOP 376: Androgen receptor agonism leading to male-biased sex ratio
+- AOP 377: Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)
+- AOP 386: Deposition of ionizing energy leading to population decline via inhibition of photosynthesis
+- AOP 387: Deposition of ionising energy leading to population decline via mitochondrial dysfunction
+- AOP 388: Deposition of ionising energy  leading to population decline via programmed cell death
+- AOP 389: Oxygen-evolving complex damage leading to population decline via inhibition of photosynthesis
+- AOP 396: Deposition of ionizing energy leads to population decline via impaired meiosis
+- AOP 399: Inhibition of Fyna leading to increased mortality via decreased eye size (Microphthalmos)
+- AOP 410: GSK3beta inactivation leading to increased mortality via defects in developing inner ear
+- AOP 413: Oxidation and antagonism of reduced glutathione leading to mortality via acute renal failure
+- AOP 435: Deposition of ionising energy leads to population decline via pollen abnormal
+- AOP 444: Ionizing radiation leads to reduced reproduction in Eisenia fetida via reduced spermatogenesis and cocoon hatchability
+- AOP 445: Estrogen Receptor Alpha Agonism leads to Impaired Reproduction
+- AOP 447: Kidney failure induced by inhibition of mitochondrial electron transfer chain through apoptosis, inflammation and oxidative stress pathways
+- AOP 450: Inhibition of AChE and activation of CYP2E1 leading to sensory axonal peripheral neuropathy and mortality
+- AOP 453: Reactive oxygen species and subsequent oxidative stress lead to increased incidence of digestive morbidity and mortality in the general population
+- AOP 461: Deposition of ionising energy leads to population decline via impaired oogenesis and spermatogenesis
+- AOP 467: Knickkopf leading to mortality
+- AOP 469: Reactive oxygen speicies overproduction leading to increased digestive morbidity and mortality in generation population
+- AOP 471: Neuron defect induced early behavioral change
+- AOP 472: DNA adduct formation leading to kidney failure
+- AOP 473: Energy deposition from internalized Ra-226 decay lower oxygen binding capacity of hemocyanin
+- AOP 490: Co-activation of IP3R and RyR leads to reduced IQ and increased socio-economic burden through non-cholinergic mechanisms
+- AOP 496: Androgen receptor agonism leading to reproduction dysfunction （in zebrafish）
+- AOP 497: ERa inactivation alters mitochondrial functions and insulin signalling in skeletal muscle and leads to insulin resistance and metabolic syndrome
+- AOP 519: Cardiac ion channels blockade  leading to  increased incidence of cardiovascular morbidity and mortality
+- AOP 532: Retinoic acid receptor agonism during cerebellar development leading to impaired locomotor function
+- AOP 536: Estrogen receptor agonism leading to reduced survival and population growth due to renal failure
+- AOP 537: Estrogen receptor agonism leads to reduced fecundity via increased vitellogenin in the liver
+- AOP 539: Decreased Sodium/Potassium ATPase activity leads to Heart failure
+- AOP 540: Oxidative Stress in the Fish Ovary Leads to Reproductive Impairment via Reduced Vitellogenin Production
+- AOP 549: Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish
+- AOP 564: DBDPE-induced inhibition of mitochondrial complex Ⅰ leading to population decline via neurotoxicity and metabotoxicity.
+- AOP 567: Binding to plastoquinone B site leading to decreased population growth rate via photosystem II inhibition
+- AOP 568: Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT) leads to Inhibition, Feeding
+- AOP 569: Decreased DNA methylation of FAM50B/PTCHD3 leading to IQ loss of children via PI3K-Akt pathway
+- AOP 579: Transthyretin disruption in developing fish leading to projected decline in fish population
+- AOP 591: DBDPE-induced DNA damage increase in liver leading to Non-alcoholic fatty liver disease via liver steatosis and inhibition of regeneration
+- AOP 592: DBDPE-induced DNA strand breaks and LDH activity inhibition leading to population growth rate decline via energy metabolism disrupt and apoptosis
+- AOP 595: Emerging OPFRS reproductive outcome pathway
+- AOP 605: Thyroid Peroxidase Inhibition Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 606: Ecdysone receptor antagonism leading to mortality via inhibition of chitin synthase 1
+- AOP 610: Decreased thyroid hormone levels in the brain regulated via transport, metabolism and TR activation leading to decreased cognition and motor function
+- AOP 612: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced adenosine triphosphate
+- AOP 613: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via increased reactive oxygen species production
+- AOP 614: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced vascular endothelial growth factor
+- AOP 616: organic UV filter and its Photoproducts reproductive toxicity pathways
+- AOP 622: Calcineurin inhibitor induced nephrotoxicity leading to kidney failure
+- AOP 641: Activation, estrogen receptor alpha leads to increased, phenotypic female-biased sex ratio via increased, differentiation to ovaries
+- AOP 647: Increase in reactive oxygen species leading to growth inhibition via increased caspase activation
+- AOP 649: Photocatalytic ROS generation by titanium dioxide nanoparticles leading to visual dysfunction and reduced larval survival via retinal photoreceptor oxidative damage
+- AOP 657: Photosystem II inhibition leading to yield loss in cereal crops
+
+### Cytotoxicity / cellular stress / proliferation (non-organ-specific mechanism) (144)
+
+- AOP 3: Inhibition of the mitochondrial complex I of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 17: Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress during brain development leads to impairment of learning and memory
+- AOP 26: Calcium-mediated neuronal ROS production and energy imbalance
+- AOP 32: Inhibition of iNOS, hepatotoxicity, and regenerative proliferation leading to liver tumors
+- AOP 48: Binding of agonists to ionotropic glutamate receptors in adult brain causes excitotoxicity that mediates neuronal cell death, contributing to learning and memory impairment.
+- AOP 61: NFE2L2/FXR activation leading to hepatic steatosis
+- AOP 80: Nicotinic acetylcholine receptor activation contributes to accumulation of damaged mitochondrial DNA and leads to colony loss/failure
+- AOP 105: Alpha2u-microglobulin cytotoxicity leading to renal tubular adenomas and carcinomas (in male rat)
+- AOP 106: Chemical binding to tubulin in oocytes leading to aneuploid offspring
+- AOP 109: Cytotoxicity leading to bronchioloalveolar adenomas and carcinomas (in mouse)
+- AOP 115: Epithelial cytotoxicity leading to forestomach tumors (in mouse and rat)
+- AOP 116: Cytotoxicity leading to renal tubular adenomas and carcinomas (in male rat)
+- AOP 118: Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 144: Endocytic lysosomal uptake leading to liver fibrosis
+- AOP 171: Chronic cytotoxicity of the serous membrane leading to pleural/peritoneal mesotheliomas in the rat.
+- AOP 178: Nicotinic acetylcholine receptor activation contributes to mitochondrial dysfunction and leads to colony loss/failure
+- AOP 205: AOP from chemical insult to cell death
+- AOP 206: Peroxisome proliferator-activated receptors γ inactivation leading to lung fibrosis
+- AOP 207: NADPH oxidase and P38 MAPK activation leading to reproductive failure in Caenorhabditis elegans
+- AOP 209: Perturbation of cholesterol and glutathione homeostasis leading to hepatotoxicity: Integrated multi-OMICS approach for building AOP
+- AOP 232: NFE2/Nrf2 repression to steatosis
+- AOP 238: Deposition of energy leading to population decline via DNA strand breaks and oocyte apoptosis
+- AOP 239: Oxidative Stress Leading to ILC2-mediated Respiratory Epithelial Remodeling
+- AOP 256: Inhibition of mitochondrial DNA polymerase gamma leading to kidney toxicity
+- AOP 257: Receptor mediated endocytosis and lysosomal overload leading to kidney toxicity
+- AOP 260: CYP2E1 activation and formation of protein adducts leading to neurodegeneration
+- AOP 263: Uncoupling of oxidative phosphorylation leading to  growth inhibition via decreased cell proliferation
+- AOP 264: Uncoupling of oxidative phosphorylation leading to growth inhibition via ATP depletion associated cell death
+- AOP 265: Uncoupling of oxidative phosphorylation leading to growth inhibition via increased cytosolic calcium
+- AOP 266: Uncoupling of oxidative phosphorylation leading to growth inhibition via decreased Na-K ATPase activity
+- AOP 267: Uncoupling of oxidative phosphorylation leading to growth inhibition via glucose depletion
+- AOP 268: Uncoupling of oxidative phosphorylation leading to growth inhibition via mitochondrial swelling
+- AOP 269: Elevated ATP demand for detoxification and repair mechanisms leading to impaired growth and development
+- AOP 270: Elevated ATP demand for detoxification and repair mechanisms leading to impaired locomotor activity
+- AOP 273: Mitochondrial complex inhibition leading to liver injury
+- AOP 276: Inhibition of complex I of the electron transport chain leading to chemical induced Fanconi syndrome
+- AOP 278: IKK complex inhibition leading to liver injury
+- AOP 279: Microtubule interacting drugs lead to peripheral neuropathy
+- AOP 282: Adverse outcome pathway on photochemical toxicity initiated by light exposure
+- AOP 284: Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress leads to chronic kidney disease
+- AOP 286: Mitochondrial complex III antagonism leading to growth inhibition (1)
+- AOP 287: Mitochondrial complex III antagonism leading to growth inhibition (2)
+- AOP 290: Mitochondrial ATP synthase antagonism leading to growth inhibition (1)
+- AOP 291: Mitochondrial ATP synthase antagonism leading to growth inhibition (2)
+- AOP 294: Increased reactive oxygen and nitrogen species (RONS) leading to increased risk of breast cancer
+- AOP 298: Increase in reactive oxygen species (ROS) leading to human treatment-resistant gastric cancer
+- AOP 311: Deposition of energy leading to population decline via DNA oxidation and oocyte apoptosis
+- AOP 324: Increase in reactive oxygen species leading to growth inhibition via oxidative DNA damage and cell cycle disruption
+- AOP 325: Increase in reactive oxygen species leading to growth inhibition via oxidative DNA damage and cell death
+- AOP 326: Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and decreased cell proliferation
+- AOP 327: Excessive reactive oxygen species production leading to mortality (1)
+- AOP 328: Excessive reactive oxygen species production leading to mortality (2)
+- AOP 329: Excessive reactive oxygen species production leading to mortality (3)
+- AOP 330: Excessive reactive oxygen species production leading to mortality (4)
+- AOP 331: Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and cell death
+- AOP 332: Increase in reactive oxygen species leading to growth inhibition via protein oxidation and decreased cell proliferation
+- AOP 333: Increase in reactive oxygen species leading to growth inhibition via protein oxidation and cell death
+- AOP 335: AOP for urothelial carcinogenesis due to chemical cytotoxicity by mitochondrial impairment
+- AOP 347: Toll-like receptor 4 activation and peroxisome proliferator-activated receptor gamma inactivation leading to pulmonary fibrosis
+- AOP 373: Mitochondrial dysfunction to metabolic diseases
+- AOP 387: Deposition of ionising energy leading to population decline via mitochondrial dysfunction
+- AOP 388: Deposition of ionising energy  leading to population decline via programmed cell death
+- AOP 392: Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation
+- AOP 406: SARS-CoV-2 infection leading to hyperinflammation
+- AOP 407: SARS-CoV-2 infection leading to pyroptosis
+- AOP 408: Imbalance in redox homeostasis leading to structural damage to tissues
+- AOP 411: Oxidative stress Leading to Decreased Lung Function
+- AOP 413: Oxidation and antagonism of reduced glutathione leading to mortality via acute renal failure
+- AOP 420: Aryl hydrocarbon receptor activation leading to lung cancer through sustained NRF2 toxicity pathway
+- AOP 423: Toxicological mechanisms of hepatocyte apoptosis through the PARP1 dependent cell death pathway
+- AOP 424: Oxidative stress Leading to Decreased Lung Function via CFTR dysfunction
+- AOP 425: Oxidative Stress Leading to Decreased Lung Function via Decreased FOXJ1
+- AOP 430: Binding of SARS-CoV-2 to ACE2 leads to viral infection proliferation
+- AOP 431: Increased tumor necrosis factor (TNF) leading to increased risk of gestational diabetes mellitus (GDM)
+- AOP 437: Inhibition of mitochondrial electron transport chain (ETC) complexes leading to kidney toxicity
+- AOP 438: reactive oxygen species generation leading to increased cardiovascular morbidity and mortality
+- AOP 441: Ionizing radiation-induced DNA damage leads to microcephaly via apoptosis and premature cell differentiation
+- AOP 447: Kidney failure induced by inhibition of mitochondrial electron transfer chain through apoptosis, inflammation and oxidative stress pathways
+- AOP 448: ROS, inflammation, and activation of nAChR lead to increased incidence of cardiovascular morbidity and mortality
+- AOP 453: Reactive oxygen species and subsequent oxidative stress lead to increased incidence of digestive morbidity and mortality in the general population
+- AOP 462: Activation of reactive oxygen species leading the atherosclerosis
+- AOP 464: Calcium overload in dopaminergic neurons of the substantia nigra leading to parkinsonian motor deficits
+- AOP 468: Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)
+- AOP 469: Reactive oxygen speicies overproduction leading to increased digestive morbidity and mortality in generation population
+- AOP 479: Mitochondrial complexes inhibition leading to left ventricular function decrease via increased myocardial oxidative stress
+- AOP 480: Mitochondrial complexes inhibition leading to heart failure via decreased ATP production
+- AOP 481: AOPs of amorphous silica nanoparticles: ROS-mediated oxidative stress increased respiratory dysfunction and diseases.
+- AOP 488: Increased reactive oxygen species production leading to decreased cognitive function
+- AOP 492: Glutathione conjugation leading to reproductive dysfunction via oxidative stress
+- AOP 497: ERa inactivation alters mitochondrial functions and insulin signalling in skeletal muscle and leads to insulin resistance and metabolic syndrome
+- AOP 500: Activation of MEK-ERK1/2 leads to deficits in learning and cognition via ROS and apoptosis
+- AOP 501: Excessive iron accumulation leading to neurological disorders
+- AOP 505: Reactive Oxygen Species (ROS) formation leads to cancer via inflammation pathway
+- AOP 506: Binding of Influenza A Virus (IAV) to Sialic Acid Glycan Receptor leads to viral infection proliferation
+- AOP 507: Nrf2 inhibition leading to vascular disrupting effects via inflammation pathway
+- AOP 508: Nrf2 inhibition leading to vascular disrupting effects through activating HIF1α, Semaphorin 6A, and Dll4-Notch pathway
+- AOP 509: Nrf2 inhibition leading to vascular disrupting effects through activating apoptosis signal pathway and mitochondrial dysfunction
+- AOP 511: The AOP framework on ROS-mediated oxidative stress induced vascular disrupting effects
+- AOP 513: Reactive Oxygen (ROS) formation leads to cancer via Peroxisome proliferation-activated receptor (PPAR) pathway
+- AOP 514: PLK1 Activation leading to hepatocyte apoptosis-associate liver injury via autophagy-mediated excessive COX6A1 degradation and impaired function of mitochondrial respiratory chain complex IV
+- AOP 521: Essential element imbalance leads to reproductive failure via oxidative stress
+- AOP 529: Xenobiotic binding to peroxisome proliferator-activated receptors (PPARs) causes dysregulation of lipid metabolism leading to liver steatosis
+- AOP 530: Endocytotic lysosomal uptake leads to intestinal barrier disruption
+- AOP 534: Succinate dehydrogenase (SDH) inhibition leads to oxidative stress
+- AOP 538: Adverse outcome pathway of PFAS-induced vascular disrupting effects  via activating oxidative stress related pathways
+- AOP 540: Oxidative Stress in the Fish Ovary Leads to Reproductive Impairment via Reduced Vitellogenin Production
+- AOP 541: Excessive ROS generation leading to increased incidence of vascular calcification by VSMC phenotype switching
+- AOP 556: Decreased Na/K ATPase activity leading to heart failure
+- AOP 563: Aryl hydrocarbon Receptor (AHR) activation causes Premature Ovarian Insufficiency via Bax mediated apoptosis
+- AOP 564: DBDPE-induced inhibition of mitochondrial complex Ⅰ leading to population decline via neurotoxicity and metabotoxicity.
+- AOP 582: Inhibition of EphA2 phosphorylation leads to liver damage via the ERK/ MDM2/p53 axis
+- AOP 583: Vascular endothelial HER2 inhibition disrupts cardiomyocyte calcium homeostasis via EGFR/STAT3/PTX3 axis leading to cardiac contractile dysfunction
+- AOP 584: SQLE accumulation leads to hepatotoxicity via cholesterol/sphingolipid metabolic disturbance and lysosomal damage
+- AOP 585: AKT Inhibition blocks the autophagy flow through the PRKAA/AMPK pathway and leads to cardiotoxicity
+- AOP 587: Inhibition of the mitochondrial complex III of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 588: Inhibition of the mitochondrial complex II of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 589: Inhibition of the mitochondrial complex IV of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 590: Increase of intracellular copper leading to cuproptosis via interference with energy metabolism
+- AOP 592: DBDPE-induced DNA strand breaks and LDH activity inhibition leading to population growth rate decline via energy metabolism disrupt and apoptosis
+- AOP 593: Redox cycling of a chemical by mitochondria leads to degeneration of nigrostriatal dopaminergic neurons
+- AOP 596: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and cell injury/death
+- AOP 597: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and reduced cell growth
+- AOP 598: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and reduced cell proliferation
+- AOP 599: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and cell injury/death
+- AOP 600: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell growth
+- AOP 601: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell proliferation
+- AOP 602: Excessive reactive oxygen species leading to growth inhibition via oxidative DNA damage
+- AOP 603: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and cell cycle disruption
+- AOP 612: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced adenosine triphosphate
+- AOP 613: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via increased reactive oxygen species production
+- AOP 614: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced vascular endothelial growth factor
+- AOP 615: Suppression of Keap1 cysteine oxidation leading to liver inflammation
+- AOP 621: NOX2 Driven Oxidative Stress-Induced α-Synuclein Radical Formation and Tau Nitration Leading to Neurodegeneration
+- AOP 626: Decreased peroxisome proliferator-activated receptor alpha activity leading to increased liver fibrosis
+- AOP 627: Decreased peroxisome proliferator-activated receptor gamma activity leading to increased liver fibrosis
+- AOP 630: Decreased 11β-Hydroxysteroid dehydrogenase type 2 activity leading to MASLD progression via insulin resistance-associated mitochondrial dysfunction
+- AOP 631: Decreased thyroid hormone receptor beta transcriptional activity leading to MASLD progression via endoplasmic reticulum stress
+- AOP 636: Increase in reactive oxygen species (ROS) leading to human amyotrophic lateral sclerosis (ALS)
+- AOP 637: Activation, estrogen receptor alpha leads to increased uterine weight via earlier proliferation of cells of the uterine lining
+- AOP 647: Increase in reactive oxygen species leading to growth inhibition via increased caspase activation
+- AOP 648: Nanomaterial-induced ferritinophagy activation leading to Parkinson's-like motor dysfunction via iron-dependent ferroptotic neurodegeneration
+- AOP 649: Photocatalytic ROS generation by titanium dioxide nanoparticles leading to visual dysfunction and reduced larval survival via retinal photoreceptor oxidative damage
+- AOP 650: Polystyrene nanoplastic-induced PPAR signaling dysregulation leading to hepatic steatosis and metabolic dysfunction via oxidative stress-driven lipid metabolism reprogramming
+- AOP 654: Oxidative stress leading to emphysema via apoptosis
+
+### Fibrosis / tissue remodelling (29)
+
+- AOP 32: Inhibition of iNOS, hepatotoxicity, and regenerative proliferation leading to liver tumors
+- AOP 38: Protein Alkylation leading to Liver Fibrosis
+- AOP 130: Phospholipase A2 (LPLA2) inhibitors leading to hepatotoxicity
+- AOP 144: Endocytic lysosomal uptake leading to liver fibrosis
+- AOP 173: Substance interaction with the pulmonary resident cell membrane components leading to pulmonary fibrosis
+- AOP 206: Peroxisome proliferator-activated receptors γ inactivation leading to lung fibrosis
+- AOP 208: Janus kinase (JAK)/Signal transducer and activator of transcription (STAT) and Transforming growth factor (TGF)-beta pathways activation leading to reproductive failure
+- AOP 241: Latent Transforming Growth Factor beta1 activation leads to pulmonary fibrosis
+- AOP 319: Binding to ACE2 leading to lung fibrosis
+- AOP 334: Glucocorticoid Receptor Agonism Leading to Impaired Fin Regeneration
+- AOP 347: Toll-like receptor 4 activation and peroxisome proliferator-activated receptor gamma inactivation leading to pulmonary fibrosis
+- AOP 368: Cytochrome oxidase inhibition leading to increased nasal lesions
+- AOP 382: Angiotensin II type 1 receptor (AT1R) agonism leading to lung fibrosis
+- AOP 383: Inhibition of Angiotensin-converting enzyme 2 leading to liver fibrosis
+- AOP 414: Aryl hydrocarbon receptor activation leading to lung fibrosis through TGF-β dependent fibrosis toxicity pathway
+- AOP 415: Aryl hydrocarbon receptor activation leading to lung fibrosis through IL-6 toxicity pathway
+- AOP 474: Succinate dehydrogenase inactivation leads to cancer by promoting EMT
+- AOP 494: AhR activation leading to liver fibrosis
+- AOP 591: DBDPE-induced DNA damage increase in liver leading to Non-alcoholic fatty liver disease via liver steatosis and inhibition of regeneration
+- AOP 619: Androgen receptor antagonism leads to delayed preputial separation via reduced fibroblast growth factor in genital-tubercle tissues
+- AOP 624: Decreased adiponectin receptor 2 signaling leading to increased liver fibrosis
+- AOP 625: Estrogen receptor antagonism leading to increased liver fibrosis
+- AOP 626: Decreased peroxisome proliferator-activated receptor alpha activity leading to increased liver fibrosis
+- AOP 627: Decreased peroxisome proliferator-activated receptor gamma activity leading to increased liver fibrosis
+- AOP 628: Decreased 11-beta-hydroxysteroid dehydrogenase type 1 reductase activity leading to increased liver fibrosis
+- AOP 629: Leptin receptor agonism leading to increased liver fibrosis
+- AOP 638: Co-exposure to microplastics and cadmium leading to progression from NAFLD to liver tumorigenesis
+- AOP 655: Activation of Transient Receptor Potential A1 (TRPA1) Leading to Pulmonary Fibrosis
+- AOP 659: Renal tubular epithelial injury leading to renal interstitial fibrosis via maladaptive repair
+
+### Systemic toxicity (growth / body weight / feeding) (40)
+
+- AOP 6: Antagonist binding to PPARα leading to body-weight loss
+- AOP 28: Cyclooxygenase inhibition leading reproductive failure
+- AOP 91: Sodium channel inhibition leading to reduced survival
+- AOP 242: Inhibition of lysyl oxidase leading to enhanced chronic fish toxicity
+- AOP 245: Reduction in photophosphorylation leading to growth inhibition in aquatic plants
+- AOP 263: Uncoupling of oxidative phosphorylation leading to  growth inhibition via decreased cell proliferation
+- AOP 264: Uncoupling of oxidative phosphorylation leading to growth inhibition via ATP depletion associated cell death
+- AOP 265: Uncoupling of oxidative phosphorylation leading to growth inhibition via increased cytosolic calcium
+- AOP 266: Uncoupling of oxidative phosphorylation leading to growth inhibition via decreased Na-K ATPase activity
+- AOP 267: Uncoupling of oxidative phosphorylation leading to growth inhibition via glucose depletion
+- AOP 268: Uncoupling of oxidative phosphorylation leading to growth inhibition via mitochondrial swelling
+- AOP 269: Elevated ATP demand for detoxification and repair mechanisms leading to impaired growth and development
+- AOP 286: Mitochondrial complex III antagonism leading to growth inhibition (1)
+- AOP 287: Mitochondrial complex III antagonism leading to growth inhibition (2)
+- AOP 290: Mitochondrial ATP synthase antagonism leading to growth inhibition (1)
+- AOP 291: Mitochondrial ATP synthase antagonism leading to growth inhibition (2)
+- AOP 324: Increase in reactive oxygen species leading to growth inhibition via oxidative DNA damage and cell cycle disruption
+- AOP 325: Increase in reactive oxygen species leading to growth inhibition via oxidative DNA damage and cell death
+- AOP 326: Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and decreased cell proliferation
+- AOP 331: Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and cell death
+- AOP 332: Increase in reactive oxygen species leading to growth inhibition via protein oxidation and decreased cell proliferation
+- AOP 333: Increase in reactive oxygen species leading to growth inhibition via protein oxidation and cell death
+- AOP 369: Photosystem II antagonism leading to growth inhibition via oxidative damage
+- AOP 370: Photosystem II antagonism leading to growth inhibition via suppression of photosynthesis
+- AOP 371: Photosystem II antagonism leading to growth inhibition via dysregulation of growth hormone
+- AOP 377: Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)
+- AOP 471: Neuron defect induced early behavioral change
+- AOP 473: Energy deposition from internalized Ra-226 decay lower oxygen binding capacity of hemocyanin
+- AOP 549: Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish
+- AOP 567: Binding to plastoquinone B site leading to decreased population growth rate via photosystem II inhibition
+- AOP 568: Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT) leads to Inhibition, Feeding
+- AOP 596: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and cell injury/death
+- AOP 597: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and reduced cell growth
+- AOP 598: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and reduced cell proliferation
+- AOP 599: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and cell injury/death
+- AOP 600: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell growth
+- AOP 601: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell proliferation
+- AOP 602: Excessive reactive oxygen species leading to growth inhibition via oxidative DNA damage
+- AOP 603: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and cell cycle disruption
+- AOP 647: Increase in reactive oxygen species leading to growth inhibition via increased caspase activation
+
+### No toxicity type identified (3)
+
+- AOP 5: pentachlorophenol early events
+- AOP 211: Handbook development AOP
+- AOP 446: PM-related Adverse outcome pathway frameworks on various systems
+
+## By organ system
+
+### Liver / hepatobiliary (72)
+
+- AOP 1: Uncharacterized liver damage leading to hepatocellular carcinoma
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 27: Cholestatic Liver Injury induced by Inhibition of the Bile Salt Export Pump (ABCB11)
+- AOP 32: Inhibition of iNOS, hepatotoxicity, and regenerative proliferation leading to liver tumors
+- AOP 34: LXR activation leading to hepatic steatosis
+- AOP 36: Peroxisomal Fatty Acid Beta-Oxidation Inhibition Leading to Steatosis
+- AOP 37: PPARα activation leading to hepatocellular adenomas and carcinomas in rodents
+- AOP 38: Protein Alkylation leading to Liver Fibrosis
+- AOP 41: Sustained AhR Activation leading to Rodent Liver Tumours
+- AOP 44: Mutagenic MOA for Cancer: Pro-mutagenic DNA Adducts leading to Hepatocellular Carcinoma (HCC)
+- AOP 45: Pro-mutagenic DNA Adducts leading to Hepatocellular Carcinoma (HCC)
+- AOP 46: AFB1: Mutagenic Mode-of-Action leading to Hepatocellular Carcinoma (HCC)
+- AOP 57: AhR activation leading to hepatic steatosis
+- AOP 58: NR1I3 (CAR) suppression leading to hepatic steatosis
+- AOP 59: HNF4alpha suppression leading to hepatic steatosis
+- AOP 60: NR1I2 (Pregnane X Receptor, PXR)  activation leading to hepatic steatosis
+- AOP 61: NFE2L2/FXR activation leading to hepatic steatosis
+- AOP 62: AKT2 activation leading to hepatic steatosis
+- AOP 107: Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat
+- AOP 108: Inhibition of pyruvate dehydrogenase kinase leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 117: Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 118: Chronic cytotoxicity leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 130: Phospholipase A2 (LPLA2) inhibitors leading to hepatotoxicity
+- AOP 144: Endocytic lysosomal uptake leading to liver fibrosis
+- AOP 162: Enhanced hepatic clearance of thyroid hormones leading to thyroid follicular cell adenomas and carcinomas in the rat and mouse
+- AOP 194: Hepatic nuclear receptor activation leading to altered amphibian metamorphosis
+- AOP 209: Perturbation of cholesterol and glutathione homeostasis leading to hepatotoxicity: Integrated multi-OMICS approach for building AOP
+- AOP 213: Inhibition of fatty acid beta oxidation leading to nonalcoholic steatohepatitis (NASH)
+- AOP 220: Cyp2E1 Activation Leading to Liver Cancer
+- AOP 232: NFE2/Nrf2 repression to steatosis
+- AOP 240: DNA Adducts Leading to Liver Hemangiosarcoma
+- AOP 273: Mitochondrial complex inhibition leading to liver injury
+- AOP 278: IKK complex inhibition leading to liver injury
+- AOP 285: Inhibition of N-linked glycosylation leads to liver injury
+- AOP 318: Glucocorticoid Receptor activation leading to hepatic steatosis
+- AOP 362: Immune mediated hepatitis
+- AOP 383: Inhibition of Angiotensin-converting enzyme 2 leading to liver fibrosis
+- AOP 401: G protein-coupled estrogen receptor 1 (GPER) signal pathway in the lipid metabolism disrupting effects
+- AOP 421: PPARG activation leading to intrahepatic cholestasis
+- AOP 423: Toxicological mechanisms of hepatocyte apoptosis through the PARP1 dependent cell death pathway
+- AOP 454: PM2.5-related AOP frameworks on liver diseases
+- AOP 458: AhR activation in the liver leading to Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 463: The AOP framwork on silica nanopariticles induced hepatoxicity
+- AOP 474: Succinate dehydrogenase inactivation leads to cancer by promoting EMT
+- AOP 494: AhR activation leading to liver fibrosis
+- AOP 514: PLK1 Activation leading to hepatocyte apoptosis-associate liver injury via autophagy-mediated excessive COX6A1 degradation and impaired function of mitochondrial respiratory chain complex IV
+- AOP 517: Pregnane X Receptor (PXR) activation leads to liver steatosis
+- AOP 518: Liver X Receptor (LXR) activation leads to liver steatosis
+- AOP 529: Xenobiotic binding to peroxisome proliferator-activated receptors (PPARs) causes dysregulation of lipid metabolism leading to liver steatosis
+- AOP 534: Succinate dehydrogenase (SDH) inhibition leads to oxidative stress
+- AOP 537: Estrogen receptor agonism leads to reduced fecundity via increased vitellogenin in the liver
+- AOP 546: Succinate dehydrogenase inactivation leads to cancer through hypoxic-like mechanisms
+- AOP 582: Inhibition of EphA2 phosphorylation leads to liver damage via the ERK/ MDM2/p53 axis
+- AOP 584: SQLE accumulation leads to hepatotoxicity via cholesterol/sphingolipid metabolic disturbance and lysosomal damage
+- AOP 591: DBDPE-induced DNA damage increase in liver leading to Non-alcoholic fatty liver disease via liver steatosis and inhibition of regeneration
+- AOP 615: Suppression of Keap1 cysteine oxidation leading to liver inflammation
+- AOP 624: Decreased adiponectin receptor 2 signaling leading to increased liver fibrosis
+- AOP 625: Estrogen receptor antagonism leading to increased liver fibrosis
+- AOP 626: Decreased peroxisome proliferator-activated receptor alpha activity leading to increased liver fibrosis
+- AOP 627: Decreased peroxisome proliferator-activated receptor gamma activity leading to increased liver fibrosis
+- AOP 628: Decreased 11-beta-hydroxysteroid dehydrogenase type 1 reductase activity leading to increased liver fibrosis
+- AOP 629: Leptin receptor agonism leading to increased liver fibrosis
+- AOP 630: Decreased 11β-Hydroxysteroid dehydrogenase type 2 activity leading to MASLD progression via insulin resistance-associated mitochondrial dysfunction
+- AOP 631: Decreased thyroid hormone receptor beta transcriptional activity leading to MASLD progression via endoplasmic reticulum stress
+- AOP 632: Increased adrenal glucocorticoid production leading to MASLD progression (3)
+- AOP 633: Increased adrenal glucocorticoid production leading to MASLD progression (4)
+- AOP 634: Increased adrenal glucocorticoid production leading to MASLD progression (5)
+- AOP 635: Increased adrenal glucocorticoid production leading to MASLD progression (6)
+- AOP 638: Co-exposure to microplastics and cadmium leading to progression from NAFLD to liver tumorigenesis
+- AOP 642: Intestinal FXR inhibition leading to steatohepatitis via gut‑liver axis dysregulation
+- AOP 650: Polystyrene nanoplastic-induced PPAR signaling dysregulation leading to hepatic steatosis and metabolic dysfunction via oxidative stress-driven lipid metabolism reprogramming
+- AOP 653: Inhibition to Microsomal Triglyceride Transfer Protein Leads to Steatosis
+
+### Nervous system (147)
+
+- AOP 3: Inhibition of the mitochondrial complex I of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 10: Binding to the picrotoxin site of ionotropic GABA receptors leading to epileptic seizures in adult brain
+- AOP 12: Chronic binding of antagonist to N-methyl-D-aspartate receptors (NMDARs) during brain development leads to neurodegeneration with impairment in learning and memory in aging
+- AOP 13: Chronic binding of antagonist to N-methyl-D-aspartate receptors (NMDARs) during brain development induces impairment of learning and memory abilities
+- AOP 16: Acetylcholinesterase inhibition leading to acute mortality
+- AOP 17: Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress during brain development leads to impairment of learning and memory
+- AOP 26: Calcium-mediated neuronal ROS production and energy imbalance
+- AOP 29: Estrogen receptor agonism leading to reproductive dysfunction
+- AOP 35: Narcosis leading to respiratory failure
+- AOP 42: Inhibition of Thyroperoxidase and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 48: Binding of agonists to ionotropic glutamate receptors in adult brain causes excitotoxicity that mediates neuronal cell death, contributing to learning and memory impairment.
+- AOP 54: Inhibition of Na+/I- symporter (NIS) leads to learning and memory impairment
+- AOP 65: XX Inhibition of Sodium Iodide Symporter and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 73: Xenobiotic Inhibition of Dopamine-beta-Hydroxylase and subsequent reduced fecundity
+- AOP 77: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony death/failure 1
+- AOP 78: Nicotinic acetylcholine receptor activation contributes to abnormal role change within the worker bee caste leading to colony death failure 1
+- AOP 79: Nicotinic acetylcholine receptor activation contributes to impaired hive thermoregulation and leads to colony loss/failure
+- AOP 80: Nicotinic acetylcholine receptor activation contributes to accumulation of damaged mitochondrial DNA and leads to colony loss/failure
+- AOP 81: Increased metabolic stress contributes to abnormal foraging and leads to colony loss/failure
+- AOP 82: Abnormal role change in worker caste contributes to reduced brood care and leads to colony loss/failure
+- AOP 84: Suppression of immune system contributes to impaired development and leads to colony loss/failure
+- AOP 85: Suppression of immune system contributes to abnormal foraging and leads to colony loss/failure
+- AOP 87: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony loss/failure
+- AOP 88: Nicotinic acetylcholine receptor activation contributes to abnormal foraging and leads to colony loss/failure via abnormal role change within caste
+- AOP 89: Nicotinic acetylcholine receptor activation followed by desensitization contributes to abnormal foraging and directly leads to colony loss/failure
+- AOP 90: Nicotinic acetylcholine receptor activation contributes to abnormal roll change within the worker bee caste leading to colony loss/failure 2
+- AOP 91: Sodium channel inhibition leading to reduced survival
+- AOP 93: sodium channel inhibition leading to increased predation
+- AOP 94: Sodium channel inhibition leading to congenital malformations
+- AOP 95: Ether-a-go-go (ERG) voltage-gated potassium channel inhibition leading to reduced survival
+- AOP 96: Axonal sodium channel modulation leading to acute mortality
+- AOP 97: 5-hydroxytryptamine transporter (5-HTT; SERT) inhibition leading to population decline
+- AOP 98: 5-hydroxytryptamine transporter (5-HTT; SERT) inhibition leading to decreased shelter seeking and increased predation
+- AOP 99: Histamine (H2) receptor antagonism leading to reduced survival
+- AOP 100: Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of female spawning behavior
+- AOP 104: Altered ion channel activity leading impaired heart function
+- AOP 112: Increased dopaminergic activity leading to endometrial adenocarcinomas (in Wistar rat)
+- AOP 113: Glutamate-gated chloride channel activation leading to acute mortality
+- AOP 126: Alpha-noradrenergic antagonism leads to reduced fecundity via delayed ovulation
+- AOP 134: Sodium Iodide Symporter (NIS) Inhibition and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 152: Interference with thyroid serum binding protein transthyretin and subsequent adverse human neurodevelopmental toxicity
+- AOP 160: Ionotropic gamma-aminobutyric acid receptor activation mediated neurotransmission inhibition leading to mortality
+- AOP 161: Glutamate-gated chloride channel activation leading to neurotransmission inhibition associated mortality
+- AOP 164: Beta-2 adrenergic agonist activity leading to mesovarian leiomyomas in the rat and mouse
+- AOP 170: Anti-dopaminergic activity leading to mammary adenomas and carcinomas in the SD rat
+- AOP 178: Nicotinic acetylcholine receptor activation contributes to mitochondrial dysfunction and leads to colony loss/failure
+- AOP 180: Varroa mite infestation contributes to abnormal foraging leading to colony loss/failure
+- AOP 182: Weather event contributes abnormal foraging leading to colony loss/failure
+- AOP 195: 5-hydroxytryptamine transporter (5-HTT) inhibition leading to population increase
+- AOP 196: Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation
+- AOP 197: Sodium channel (Nav1.1) inhibition leading to population decline
+- AOP 203: 5-hydroxytryptamine transporter inhibition leading to decreased reproductive success and population decline
+- AOP 204: 5-hydroxytryptamine transporter inhibition leading to increased reproductive success and population increase
+- AOP 205: AOP from chemical insult to cell death
+- AOP 214: Network of SSRIs (selective serotonin reuptake inhibitors)
+- AOP 215: Molecular events lead to epilepsy
+- AOP 218: Inhibition of CYP7B activity leads to decreased reproductive success via decreased locomotor activity
+- AOP 219: Inhibition of CYP7B activity leads to decreased reproductive success via decreased sexual behavior
+- AOP 221: Mental stress to depression
+- AOP 222: Mental stress to agitation
+- AOP 223: Serotonin transporter activation to seizure
+- AOP 224: Serotonin transporter activation to depression
+- AOP 225: Serotonin transporter activation to agitation
+- AOP 226: SSRI (Selective serotonin reuptake inhibitor) to hypertension
+- AOP 230: presynaptic neuron 1 activation to epilepsy
+- AOP 231: presynaptic neuron 2 repression to epilepsy
+- AOP 233: Mu Opioid Receptor Agonism leading to Analgesia via K Channel Opening
+- AOP 234: Mu Opioid Receptor Agonism leading to Analgesia via Ca Channel Inhibition
+- AOP 235: Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via K Channel Opening
+- AOP 236: Serotonin 1A Receptor Agonism leading to Anti-depressant Activity via Ca Channel Inhibition
+- AOP 242: Inhibition of lysyl oxidase leading to enhanced chronic fish toxicity
+- AOP 260: CYP2E1 activation and formation of protein adducts leading to neurodegeneration
+- AOP 266: Uncoupling of oxidative phosphorylation leading to growth inhibition via decreased Na-K ATPase activity
+- AOP 270: Elevated ATP demand for detoxification and repair mechanisms leading to impaired locomotor activity
+- AOP 275: Histone deacetylase inhibition leads to neural tube defects
+- AOP 279: Microtubule interacting drugs lead to peripheral neuropathy
+- AOP 281: Acetylcholinesterase Inhibition Leading to Neurodegeneration
+- AOP 300: Thyroid Receptor Antagonism and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 312: Acetylcholinesterase Inhibition leading to Acute Mortality via Impaired Coordination & Movement​
+- AOP 342: Ecdysone receptor hyperactivation leading to mortality via mis-timed activation of nuclear receptor cascade
+- AOP 361: Sulfonylureareceptor binding leading to mortality
+- AOP 374: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on brain cells (neuronal and non-neuronal) leads to neuroinflammation resulting in encephalitis
+- AOP 375: test AOP
+- AOP 384: Hyperactivation of ACE/Ang-II/AT1R axis leading to chronic kidney disease
+- AOP 395: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on pericytes leads to disseminated intravascular coagulation resulting in cerebrovascular disease (stroke)
+- AOP 402: Thyroid peroxidase (TPO) inhibition leads to periventricular heterotopia formation in the developing rat brain
+- AOP 405: Organo-Phosphate Chemicals induced inhibition of AChE  leading to impaired cognitive function
+- AOP 429: A cholesterol/glucose dysmetabolism initiated Tau-driven AOP toward memory loss (AO) in sporadic Alzheimer's Disease with plausible MIE's plug-ins for environmental neurotoxicants
+- AOP 434: CYP26 inhibition leading to disturbed dorsal lateral hinge point bending which causes neural tube closure defects
+- AOP 440: Hypothalamus estrogen receptors activity suppression leading to ovarian cancer via ovarian epithelial cell hyperplasia
+- AOP 441: Ionizing radiation-induced DNA damage leads to microcephaly via apoptosis and premature cell differentiation
+- AOP 442: Binding to voltage gate sodium channels during development leads to cognitive impairment
+- AOP 448: ROS, inflammation, and activation of nAChR lead to increased incidence of cardiovascular morbidity and mortality
+- AOP 449: Ceramide synthase inhibition leading to neural tube defects
+- AOP 450: Inhibition of AChE and activation of CYP2E1 leading to sensory axonal peripheral neuropathy and mortality
+- AOP 458: AhR activation in the liver leading to Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 459: AhR activation in the thyroid leading to Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 464: Calcium overload in dopaminergic neurons of the substantia nigra leading to parkinsonian motor deficits
+- AOP 471: Neuron defect induced early behavioral change
+- AOP 475: Binding of chemicals to ionotropic glutamate receptors leads to impairment of learning and memory via loss of drebrin from dendritic spines of neurons
+- AOP 483: Deposition of Energy Leading to Learning and Memory Impairment
+- AOP 485: Thyroid hormone antagonism leading to impaired oligodendrocyte maturation during development and subsequent decreased cognition
+- AOP 486: Binding to the extracellular protein laminin leading to decreased cognitive function
+- AOP 487: Unknown MIE altering cholesterol metabolism leading to decreased cognition
+- AOP 488: Increased reactive oxygen species production leading to decreased cognitive function
+- AOP 489: Inhibition of voltage-gated sodium channels leading to decreased cognition
+- AOP 490: Co-activation of IP3R and RyR leads to reduced IQ and increased socio-economic burden through non-cholinergic mechanisms
+- AOP 498: Increased LCN2/iron complex leading to neurological disorders
+- AOP 499: Activation of MEK-ERK1/2 leads to deficits in learning and cognition via disrupted neurotransmitter release
+- AOP 500: Activation of MEK-ERK1/2 leads to deficits in learning and cognition via ROS and apoptosis
+- AOP 501: Excessive iron accumulation leading to neurological disorders
+- AOP 519: Cardiac ion channels blockade  leading to  increased incidence of cardiovascular morbidity and mortality
+- AOP 520: Retinoic acid receptor agonism during neurodevelopment leading to impaired learning and memory
+- AOP 522: Estrogen antagonism leading to increased risk of autism-like behavior
+- AOP 523: Retinoic acid receptor agonism during neurodevelopment leading to microcephaly
+- AOP 525: Reduced oligodendrocyte differentiation during neurodevelopment leading to impaired learning and memory
+- AOP 532: Retinoic acid receptor agonism during cerebellar development leading to impaired locomotor function
+- AOP 533: Retinoic acid receptor antagonism during neurodevelopment leading to impaired learning and memory
+- AOP 535: Binding and activation of GPER leading to learning and memory impairments
+- AOP 543: Inhibition of neuropathy target esterase leading to delayed neuropathy via lysolecithin cell membrane integration
+- AOP 544: Inhibition of neuropathy target esterase leading to delayed neuropathy via increased inflammation
+- AOP 551: Increased Muscarinic M2 Receptor leading to Arrhythmia
+- AOP 553: Inhibition of Voltage-gated sodium channels (Na⁺ channels)  leading to heart failure
+- AOP 554: β-adrenergic receptor agonists leading to arrhythmias.
+- AOP 555: Inhibition, Ether-a-go-go (ERG) Voltage-Gated Potassium Channel leading to heart failure
+- AOP 559: Inhibition of acetylcholinesterase (AChE) leading to arrhythmias
+- AOP 564: DBDPE-induced inhibition of mitochondrial complex Ⅰ leading to population decline via neurotoxicity and metabotoxicity.
+- AOP 568: Inhibition, 5-hydroxytryptamine transporter (5-HTT; SERT) leads to Inhibition, Feeding
+- AOP 569: Decreased DNA methylation of FAM50B/PTCHD3 leading to IQ loss of children via PI3K-Akt pathway
+- AOP 572: BMP4 Suppression Disrupting Cytoskeletal Remodeling Leading to Neural Tube Closure Defects
+- AOP 581: Glucocorticoid receptor (GR) activation during development leads to cognitive function (COG) decrease
+- AOP 587: Inhibition of the mitochondrial complex III of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 588: Inhibition of the mitochondrial complex II of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 589: Inhibition of the mitochondrial complex IV of nigro-striatal neurons leads to parkinsonian motor deficits
+- AOP 593: Redox cycling of a chemical by mitochondria leads to degeneration of nigrostriatal dopaminergic neurons
+- AOP 604: Binding of Alpha 1-Adrenergics to Agonists Leading to Depression
+- AOP 605: Thyroid Peroxidase Inhibition Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 607: Per and Polyfluoro Alkylating Substances and Microbiota-Gut-Brain Axis
+- AOP 608: Thyroid Hormone Excess Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 610: Decreased thyroid hormone levels in the brain regulated via transport, metabolism and TR activation leading to decreased cognition and motor function
+- AOP 611: Behavioral abnormalities due to increased expression of dopamine transporter and receptor-related genes
+- AOP 621: NOX2 Driven Oxidative Stress-Induced α-Synuclein Radical Formation and Tau Nitration Leading to Neurodegeneration
+- AOP 636: Increase in reactive oxygen species (ROS) leading to human amyotrophic lateral sclerosis (ALS)
+- AOP 648: Nanomaterial-induced ferritinophagy activation leading to Parkinson's-like motor dysfunction via iron-dependent ferroptotic neurodegeneration
+- AOP 649: Photocatalytic ROS generation by titanium dioxide nanoparticles leading to visual dysfunction and reduced larval survival via retinal photoreceptor oxidative damage
+- AOP 652: Inhibition of brain insulin-degrading enzyme (IDE) leads to cognitive decline (adult)
+
+### Immune system (52)
+
+- AOP 14: Glucocorticoid Receptor Activation Leading to Increased Disease Susceptibility
+- AOP 39: Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response
+- AOP 40: Covalent Protein binding leading to Skin Sensitisation
+- AOP 84: Suppression of immune system contributes to impaired development and leads to colony loss/failure
+- AOP 85: Suppression of immune system contributes to abnormal foraging and leads to colony loss/failure
+- AOP 154: Inhibition of Calcineurin Activity Leading to Impaired T-Cell Dependent Antibody Response
+- AOP 179: Varroa mite infestation increases virus levels leading to colony loss/failure
+- AOP 183: Nosema infection increases energetic demands leading to colony loss/failure
+- AOP 184: Nosema infection causes abnormal role change that leads to colony loss/failure
+- AOP 196: Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation
+- AOP 259: Sensitization induction of the intestinal tract by food proteins
+- AOP 277: Impaired IL-1R1 signaling leading to Impaired T-Cell Dependent Antibody Response
+- AOP 278: IKK complex inhibition leading to liver injury
+- AOP 282: Adverse outcome pathway on photochemical toxicity initiated by light exposure
+- AOP 303: Frustrated phagocytosis-induced lung cancer
+- AOP 313: Stimulation of TLR7/8 in dendric cells leading to Psoriatic skin disease
+- AOP 314: Binding to estrogen receptor (ER)-α in immune cells leading to exacerbation of systemic lupus erythematosus (SLE)
+- AOP 315: Inhibition of JAK3 leading to impairment of T-Cell Dependent Antibody Response
+- AOP 320: Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality
+- AOP 347: Toll-like receptor 4 activation and peroxisome proliferator-activated receptor gamma inactivation leading to pulmonary fibrosis
+- AOP 362: Immune mediated hepatitis
+- AOP 377: Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)
+- AOP 378: Dysregulated underperforming Toll Like Receptors (TLRs) leading to high pathogen load
+- AOP 379: Binding to ACE2 leading to thrombosis and disseminated intravascular coagulation
+- AOP 381: Binding of viral S-glycoprotein to ACE2 receptor leading to dysgeusia
+- AOP 385: Viral spike protein interaction with ACE2 leads to microvascular dysfunction, via ACE2 dysregulation
+- AOP 392: Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation
+- AOP 394: SARS-CoV-2 infection of olfactory epithelium leading to impaired olfactory function (short-term anosmia)
+- AOP 404: Metabolic Syndrome leading to Toll Like Receptor dysregulation
+- AOP 406: SARS-CoV-2 infection leading to hyperinflammation
+- AOP 407: SARS-CoV-2 infection leading to pyroptosis
+- AOP 409: Frustrated phagocytosis leads to malignant mesothelioma
+- AOP 415: Aryl hydrocarbon receptor activation leading to lung fibrosis through IL-6 toxicity pathway
+- AOP 416: Aryl hydrocarbon receptor activation leading to lung cancer through IL-6 toxicity pathway
+- AOP 422: Binding of SARS-CoV-2 to ACE2 in enterocytes leads to intestinal barrier disruption
+- AOP 426: SARS-CoV-2 spike protein binding to ACE2 receptors expressed on pericytes leads to endothelial cell dysfunction, microvascular injury and myocardial infarction.
+- AOP 427: ACE2 downregulation following SARS-CoV-2 infection triggers dysregulation of RAAS and can lead to heart failure.
+- AOP 430: Binding of SARS-CoV-2 to ACE2 leads to viral infection proliferation
+- AOP 431: Increased tumor necrosis factor (TNF) leading to increased risk of gestational diabetes mellitus (GDM)
+- AOP 447: Kidney failure induced by inhibition of mitochondrial electron transfer chain through apoptosis, inflammation and oxidative stress pathways
+- AOP 448: ROS, inflammation, and activation of nAChR lead to increased incidence of cardiovascular morbidity and mortality
+- AOP 468: Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)
+- AOP 505: Reactive Oxygen Species (ROS) formation leads to cancer via inflammation pathway
+- AOP 506: Binding of Influenza A Virus (IAV) to Sialic Acid Glycan Receptor leads to viral infection proliferation
+- AOP 507: Nrf2 inhibition leading to vascular disrupting effects via inflammation pathway
+- AOP 524: Gluten-driven immune activation leading to celiac disease in genetically predisposed individuals
+- AOP 544: Inhibition of neuropathy target esterase leading to delayed neuropathy via increased inflammation
+- AOP 578: AhR activation leading to cancer progression via immunosuppression
+- AOP 615: Suppression of Keap1 cysteine oxidation leading to liver inflammation
+- AOP 618: PPARgamma activation leads to a diminished vaccine response
+- AOP 622: Calcineurin inhibitor induced nephrotoxicity leading to kidney failure
+- AOP 638: Co-exposure to microplastics and cadmium leading to progression from NAFLD to liver tumorigenesis
+
+### Kidney / urinary system (24)
+
+- AOP 33: Kidney toxicity induced by activation of 5HT2C
+- AOP 53: ER agonism leading to reduced survival due to renal failure
+- AOP 105: Alpha2u-microglobulin cytotoxicity leading to renal tubular adenomas and carcinomas (in male rat)
+- AOP 116: Cytotoxicity leading to renal tubular adenomas and carcinomas (in male rat)
+- AOP 121: Urinary bladder calculi leading to urothelial papillomas and carcinomas (in mouse and rat)
+- AOP 128: Kidney dysfunction by decreased thyroid hormone
+- AOP 138: Organic anion transporter (OAT1) inhibition leading to renal failure and mortality
+- AOP 177: Cyclooxygenase 1 (COX1) inhibition leading to renal failure and mortality
+- AOP 186: unknown MIE leading to renal failure and mortality
+- AOP 256: Inhibition of mitochondrial DNA polymerase gamma leading to kidney toxicity
+- AOP 257: Receptor mediated endocytosis and lysosomal overload leading to kidney toxicity
+- AOP 258: Renal protein alkylation leading to kidney toxicity
+- AOP 276: Inhibition of complex I of the electron transport chain leading to chemical induced Fanconi syndrome
+- AOP 284: Binding of electrophilic chemicals to SH(thiol)-group of proteins and /or to seleno-proteins involved in protection against oxidative stress leads to chronic kidney disease
+- AOP 327: Excessive reactive oxygen species production leading to mortality (1)
+- AOP 335: AOP for urothelial carcinogenesis due to chemical cytotoxicity by mitochondrial impairment
+- AOP 384: Hyperactivation of ACE/Ang-II/AT1R axis leading to chronic kidney disease
+- AOP 413: Oxidation and antagonism of reduced glutathione leading to mortality via acute renal failure
+- AOP 437: Inhibition of mitochondrial electron transport chain (ETC) complexes leading to kidney toxicity
+- AOP 447: Kidney failure induced by inhibition of mitochondrial electron transfer chain through apoptosis, inflammation and oxidative stress pathways
+- AOP 472: DNA adduct formation leading to kidney failure
+- AOP 536: Estrogen receptor agonism leading to reduced survival and population growth due to renal failure
+- AOP 622: Calcineurin inhibitor induced nephrotoxicity leading to kidney failure
+- AOP 659: Renal tubular epithelial injury leading to renal interstitial fibrosis via maladaptive repair
+
+### Cardiovascular system (70)
+
+- AOP 21: Aryl hydrocarbon receptor activation leading to early life stage mortality, via increased COX-2
+- AOP 43: Disruption of VEGFR Signaling Leading to Developmental Defects
+- AOP 95: Ether-a-go-go (ERG) voltage-gated potassium channel inhibition leading to reduced survival
+- AOP 104: Altered ion channel activity leading impaired heart function
+- AOP 149: Peptide Oxidation Leading to Hypertension
+- AOP 150: Aryl hydrocarbon receptor activation leading to early life stage mortality, via reduced VEGF
+- AOP 214: Network of SSRIs (selective serotonin reuptake inhibitors)
+- AOP 226: SSRI (Selective serotonin reuptake inhibitor) to hypertension
+- AOP 237: Substance interaction with lung resident cell membrane components leading to atherosclerosis via acute phase response
+- AOP 261: L-type calcium channel blockade leading to heart failure via decrease in cardiac contractility
+- AOP 262: L-type calcium channel blockade leading to the disruption of cardiac electrophysiology
+- AOP 283: L-type calcium channel blockade leading to hypotension
+- AOP 304: TBX1 inhibition leading to congenital cardiac conotruncal anomalies
+- AOP 319: Binding to ACE2 leading to lung fibrosis
+- AOP 320: Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality
+- AOP 374: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on brain cells (neuronal and non-neuronal) leads to neuroinflammation resulting in encephalitis
+- AOP 379: Binding to ACE2 leading to thrombosis and disseminated intravascular coagulation
+- AOP 381: Binding of viral S-glycoprotein to ACE2 receptor leading to dysgeusia
+- AOP 382: Angiotensin II type 1 receptor (AT1R) agonism leading to lung fibrosis
+- AOP 383: Inhibition of Angiotensin-converting enzyme 2 leading to liver fibrosis
+- AOP 384: Hyperactivation of ACE/Ang-II/AT1R axis leading to chronic kidney disease
+- AOP 385: Viral spike protein interaction with ACE2 leads to microvascular dysfunction, via ACE2 dysregulation
+- AOP 395: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on pericytes leads to disseminated intravascular coagulation resulting in cerebrovascular disease (stroke)
+- AOP 412: Endothelial cell dysfunction leading to thromboinflammation
+- AOP 422: Binding of SARS-CoV-2 to ACE2 in enterocytes leads to intestinal barrier disruption
+- AOP 426: SARS-CoV-2 spike protein binding to ACE2 receptors expressed on pericytes leads to endothelial cell dysfunction, microvascular injury and myocardial infarction.
+- AOP 427: ACE2 downregulation following SARS-CoV-2 infection triggers dysregulation of RAAS and can lead to heart failure.
+- AOP 428: Binding of S-protein to ACE2 in enterocytes induces ACE2 dysregulation leading to gut dysbiosis
+- AOP 430: Binding of SARS-CoV-2 to ACE2 leads to viral infection proliferation
+- AOP 433: hERG channel blockade leading to sudden cardiac death
+- AOP 436: Inhibition of RALDH2 causes reduced all-trans retinoic acid levels, leading to transposition of the great arteries
+- AOP 438: reactive oxygen species generation leading to increased cardiovascular morbidity and mortality
+- AOP 448: ROS, inflammation, and activation of nAChR lead to increased incidence of cardiovascular morbidity and mortality
+- AOP 456: Aryl hydrocarbon receptor activation leading to early life stage mortality via sox9 repression induced cardiovascular toxicity
+- AOP 462: Activation of reactive oxygen species leading the atherosclerosis
+- AOP 468: Binding of SARS-CoV-2 to ACE2 leads to hyperinflammation (via cell death)
+- AOP 470: Deposition of energy leads to abnormal vascular remodeling
+- AOP 479: Mitochondrial complexes inhibition leading to left ventricular function decrease via increased myocardial oxidative stress
+- AOP 480: Mitochondrial complexes inhibition leading to heart failure via decreased ATP production
+- AOP 507: Nrf2 inhibition leading to vascular disrupting effects via inflammation pathway
+- AOP 508: Nrf2 inhibition leading to vascular disrupting effects through activating HIF1α, Semaphorin 6A, and Dll4-Notch pathway
+- AOP 509: Nrf2 inhibition leading to vascular disrupting effects through activating apoptosis signal pathway and mitochondrial dysfunction
+- AOP 510: Demethylation of PPAR promotor leading to vascular disrupting effects
+- AOP 511: The AOP framework on ROS-mediated oxidative stress induced vascular disrupting effects
+- AOP 515: An overview of adverse outcome pathway linked between PM2.5 exposure and congenital heart defects
+- AOP 516: Na+ /K+ -ATPase inhibition leading to hypertension
+- AOP 519: Cardiac ion channels blockade  leading to  increased incidence of cardiovascular morbidity and mortality
+- AOP 531: VEGFR inhibition leading to Keratinocyte differentiation-associate Hand-foot skin reaction
+- AOP 538: Adverse outcome pathway of PFAS-induced vascular disrupting effects  via activating oxidative stress related pathways
+- AOP 539: Decreased Sodium/Potassium ATPase activity leads to Heart failure
+- AOP 541: Excessive ROS generation leading to increased incidence of vascular calcification by VSMC phenotype switching
+- AOP 550: Increased LMNA gene mutation leading to heart failure
+- AOP 551: Increased Muscarinic M2 Receptor leading to Arrhythmia
+- AOP 552: Inhibiton of L-Type Calcium Channels leading to heart failure via QT interval prolongation and Torsades de Pointes (TdP)
+- AOP 553: Inhibition of Voltage-gated sodium channels (Na⁺ channels)  leading to heart failure
+- AOP 554: β-adrenergic receptor agonists leading to arrhythmias.
+- AOP 555: Inhibition, Ether-a-go-go (ERG) Voltage-Gated Potassium Channel leading to heart failure
+- AOP 556: Decreased Na/K ATPase activity leading to heart failure
+- AOP 557: β2-Receptor agonist leading to Cardiomyopathy
+- AOP 558: Phosphodiesterase inhibition leading to heart failure
+- AOP 559: Inhibition of acetylcholinesterase (AChE) leading to arrhythmias
+- AOP 560: Inhibition of Funny current (If) leading to Arrhythmias
+- AOP 562: HCN Channel Inhibition leading to Arrhythmias
+- AOP 583: Vascular endothelial HER2 inhibition disrupts cardiomyocyte calcium homeostasis via EGFR/STAT3/PTX3 axis leading to cardiac contractile dysfunction
+- AOP 585: AKT Inhibition blocks the autophagy flow through the PRKAA/AMPK pathway and leads to cardiotoxicity
+- AOP 586: The increasing accumulation of HMGB1 in the nucleus causes cardiomyocyte death via HMGB1/HSPB1/CCN2 pathway
+- AOP 614: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced vascular endothelial growth factor
+- AOP 617: The adverse outcome pathway of vascular calcification
+- AOP 645: Binding and activation of AhR lead to cardiovascular aging
+- AOP 656: Competitive inhibition of lactate dehydrogenase leading to impaired vascular development
+
+### Respiratory system (44)
+
+- AOP 31: Oxidation of iron in hemoglobin leading to hematotoxicity
+- AOP 35: Narcosis leading to respiratory failure
+- AOP 39: Covalent Binding, Protein, leading to Increase, Allergic Respiratory Hypersensitivity Response
+- AOP 109: Cytotoxicity leading to bronchioloalveolar adenomas and carcinomas (in mouse)
+- AOP 136: Intracellular Acidification Induced Olfactory Epithelial Injury Leading to Site of Contact Nasal Tumors
+- AOP 148: EGFR Activation Leading to Decreased Lung Function
+- AOP 171: Chronic cytotoxicity of the serous membrane leading to pleural/peritoneal mesotheliomas in the rat.
+- AOP 173: Substance interaction with the pulmonary resident cell membrane components leading to pulmonary fibrosis
+- AOP 183: Nosema infection increases energetic demands leading to colony loss/failure
+- AOP 184: Nosema infection causes abnormal role change that leads to colony loss/failure
+- AOP 196: Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation
+- AOP 206: Peroxisome proliferator-activated receptors γ inactivation leading to lung fibrosis
+- AOP 237: Substance interaction with lung resident cell membrane components leading to atherosclerosis via acute phase response
+- AOP 239: Oxidative Stress Leading to ILC2-mediated Respiratory Epithelial Remodeling
+- AOP 241: Latent Transforming Growth Factor beta1 activation leads to pulmonary fibrosis
+- AOP 272: Deposition of energy leading to lung cancer
+- AOP 280: α-diketone-induced bronchiolitis obliterans
+- AOP 302: Lung surfactant function inhibition leading to decreased lung function
+- AOP 303: Frustrated phagocytosis-induced lung cancer
+- AOP 319: Binding to ACE2 leading to lung fibrosis
+- AOP 320: Binding of SARS-CoV-2 to ACE2 receptor leading to acute respiratory distress associated mortality
+- AOP 347: Toll-like receptor 4 activation and peroxisome proliferator-activated receptor gamma inactivation leading to pulmonary fibrosis
+- AOP 368: Cytochrome oxidase inhibition leading to increased nasal lesions
+- AOP 377: Dysregulated prolonged Toll Like Receptor 9 (TLR9) activation leading to Multi Organ Failure involving Acute Respiratory Distress Syndrome (ARDS)
+- AOP 382: Angiotensin II type 1 receptor (AT1R) agonism leading to lung fibrosis
+- AOP 394: SARS-CoV-2 infection of olfactory epithelium leading to impaired olfactory function (short-term anosmia)
+- AOP 409: Frustrated phagocytosis leads to malignant mesothelioma
+- AOP 411: Oxidative stress Leading to Decreased Lung Function
+- AOP 414: Aryl hydrocarbon receptor activation leading to lung fibrosis through TGF-β dependent fibrosis toxicity pathway
+- AOP 415: Aryl hydrocarbon receptor activation leading to lung fibrosis through IL-6 toxicity pathway
+- AOP 416: Aryl hydrocarbon receptor activation leading to lung cancer through IL-6 toxicity pathway
+- AOP 417: Aryl hydrocarbon receptor activation leading to lung cancer through AHR-ARNT toxicity pathway
+- AOP 418: Aryl hydrocarbon receptor activation leading to impaired lung function through AHR-ARNT toxicity pathway
+- AOP 419: Aryl hydrocarbon receptor activation leading to impaired lung function through P53 toxicity pathway
+- AOP 420: Aryl hydrocarbon receptor activation leading to lung cancer through sustained NRF2 toxicity pathway
+- AOP 424: Oxidative stress Leading to Decreased Lung Function via CFTR dysfunction
+- AOP 425: Oxidative Stress Leading to Decreased Lung Function via Decreased FOXJ1
+- AOP 451: Interaction with lung resident cell membrane components leads to lung cancer
+- AOP 452: Adverse outcome pathway of PM-induced respiratory toxicity
+- AOP 481: AOPs of amorphous silica nanoparticles: ROS-mediated oxidative stress increased respiratory dysfunction and diseases.
+- AOP 573: Inhibition, cytochrome oxidase leads to Increased, pulmonary edema
+- AOP 574: Inhibition, cytochrome oxidase leads to Loss of olfactory function
+- AOP 654: Oxidative stress leading to emphysema via apoptosis
+- AOP 655: Activation of Transient Receptor Potential A1 (TRPA1) Leading to Pulmonary Fibrosis
+
+### Reproductive system (146)
+
+- AOP 7: Aromatase (Cyp19a1) reduction leading to impaired fertility in adult female
+- AOP 15: Alkylation of DNA in male pre-meiotic germ cells leading to heritable mutations
+- AOP 18: PPARα activation in utero leading to impaired fertility in males
+- AOP 19: Androgen receptor antagonism leading to adverse effects in the male foetus (mammals)
+- AOP 23: Androgen receptor agonism leading to reproductive dysfunction (in repeat-spawning fish)
+- AOP 25: Aromatase inhibition leading to reproductive dysfunction
+- AOP 28: Cyclooxygenase inhibition leading reproductive failure
+- AOP 29: Estrogen receptor agonism leading to reproductive dysfunction
+- AOP 30: Estrogen receptor antagonism leading to reproductive dysfunction
+- AOP 51: PPARα activation leading to impaired fertility in adult male rodents
+- AOP 52: ER agonism leading to skewed sex ratios due to altered sexual differentiation in males
+- AOP 60: NR1I2 (Pregnane X Receptor, PXR)  activation leading to hepatic steatosis
+- AOP 63: Cyclooxygenase inhibition leading to reproductive dysfunction
+- AOP 64: Glucocorticoid Receptor (GR) Mediated Adult Leydig Cell Dysfunction Leading to Decreased Male Fertility
+- AOP 66: Modulation of Adult Leydig Cell Function Subsequent Glucocorticoid Activation in the Fetal Testis
+- AOP 67: Modulation of Adult Leydig Cell Function Subsequent to Estradiaol Activation in the Fetal Testis
+- AOP 68: Modulation of Adult Leydig Cell Function Subsequent to Alterations in the Fetal Testis Protome
+- AOP 69: Modulation of Adult Leydig Cell Function Subsequent to Decreased Cholesterol Synthesis or Transport in the Adult Leydig Cell
+- AOP 70: Modulation of Adult Leydig Cell Function Subsequent to Proteomic Alterations in the Adult Leydig Cell
+- AOP 71: Modulation of Adult Leydig Cell Function Subsequent to Glucocorticoid Activation
+- AOP 73: Xenobiotic Inhibition of Dopamine-beta-Hydroxylase and subsequent reduced fecundity
+- AOP 74: Modulation of Adult Leydig Cell Function Subsequent to Hypermethylation in the Fetal Testis
+- AOP 82: Abnormal role change in worker caste contributes to reduced brood care and leads to colony loss/failure
+- AOP 100: Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of female spawning behavior
+- AOP 101: Cyclooxygenase inhibition leading to reproductive dysfunction via inhibition of pheromone release
+- AOP 102: Cyclooxygenase inhibition leading to reproductive dysfunction via interference with meiotic prophase I /metaphase I transition
+- AOP 103: Cyclooxygenase inhibition leading to reproductive dysfunction via interference with spindle assembly checkpoint
+- AOP 106: Chemical binding to tubulin in oocytes leading to aneuploid offspring
+- AOP 110: Inhibition of iodide pump activity leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 111: Decrease in androgen receptor activity leading to Leydig cell tumors (in rat)
+- AOP 112: Increased dopaminergic activity leading to endometrial adenocarcinomas (in Wistar rat)
+- AOP 119: Inhibition of thyroid peroxidase leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 120: Inhibition of 5α-reductase leading to Leydig cell tumors (in rat)
+- AOP 122: Prolyl hydroxylase inhibition leading to reproductive dysfunction via increased HIF1 heterodimer formation
+- AOP 123: Unknown MIE leading to reproductive dysfunction via increased HIF-1alpha transcription
+- AOP 124: HMG-CoA reductase inhibition leading to decreased fertility
+- AOP 126: Alpha-noradrenergic antagonism leads to reduced fecundity via delayed ovulation
+- AOP 146: Estrogen Receptor Activation and Female Precocious Puberty
+- AOP 151: AhR activation leading to preeclampsia
+- AOP 153: Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats
+- AOP 162: Enhanced hepatic clearance of thyroid hormones leading to thyroid follicular cell adenomas and carcinomas in the rat and mouse
+- AOP 164: Beta-2 adrenergic agonist activity leading to mesovarian leiomyomas in the rat and mouse
+- AOP 165: Antiestrogen activity leading to ovarian adenomas and granular cell tumors in the mouse
+- AOP 167: Early-life estrogen receptor agonism leading to endometrial adenosquamous carcinoma via promotion of sine oculis homeobox 1 progenitor cells
+- AOP 168: GnRH pulse disruption leading to mammary adenomas and carcinomas in the SD rat.
+- AOP 170: Anti-dopaminergic activity leading to mammary adenomas and carcinomas in the SD rat
+- AOP 185: Queen egg-laying decrease leads to colony loss/failure
+- AOP 199: ER mediated breast cancer AOP
+- AOP 200: Estrogen receptor activation leading to breast cancer
+- AOP 203: 5-hydroxytryptamine transporter inhibition leading to decreased reproductive success and population decline
+- AOP 204: 5-hydroxytryptamine transporter inhibition leading to increased reproductive success and population increase
+- AOP 207: NADPH oxidase and P38 MAPK activation leading to reproductive failure in Caenorhabditis elegans
+- AOP 208: Janus kinase (JAK)/Signal transducer and activator of transcription (STAT) and Transforming growth factor (TGF)-beta pathways activation leading to reproductive failure
+- AOP 210: Activation of c-Jun N-terminal kinase (JNK) and Forkhead box O (FOXO) and reduction of WNT pathways leading to reproductive failure: Integrated multi-OMICS approach for AOP building
+- AOP 212: Histone deacetylase inhibition leading to testicular atrophy
+- AOP 216: Deposition of energy leading to population decline via DNA strand breaks and follicular atresia
+- AOP 218: Inhibition of CYP7B activity leads to decreased reproductive success via decreased locomotor activity
+- AOP 219: Inhibition of CYP7B activity leads to decreased reproductive success via decreased sexual behavior
+- AOP 238: Deposition of energy leading to population decline via DNA strand breaks and oocyte apoptosis
+- AOP 271: Inhibition of thyroid peroxidase leading to impaired fertility in fish
+- AOP 288: Inhibition of 17α-hydrolase/C 10,20-lyase (Cyp17A1) activity leads to birth reproductive defects (cryptorchidism) in male (mammals)
+- AOP 289: Inhibition of 5α-reductase leading to decreased population growth rate via impaired fecundity in female fish
+- AOP 293: Increased DNA damage leading to increased risk of breast cancer
+- AOP 294: Increased reactive oxygen and nitrogen species (RONS) leading to increased risk of breast cancer
+- AOP 295: Early-life stromal estrogen receptor activation by endocrine disrupting chemicals in the mammary gland leading to enhanced cancer risk
+- AOP 299: Deposition of energy leading to population decline via DNA oxidation and follicular atresia
+- AOP 305: 5α-reductase inhibition leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 306: Androgen receptor (AR) antagonism leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 307: Decreased testosterone synthesis leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 309: Luteinizing hormone receptor antagonism leading to reproductive dysfunction
+- AOP 310: Embryonic Activation of the AHR leading to Reproductive failure, via epigenetic down-regulation of GnRHR
+- AOP 311: Deposition of energy leading to population decline via DNA oxidation and oocyte apoptosis
+- AOP 322: Alkylation of DNA leading to decreased sperm count
+- AOP 323: PPARalpha Agonism Leading to Decreased Viable Offspring via Decreased 11-Ketotestosterone
+- AOP 336: DNA methyltransferase inhibition leading to population decline (1)
+- AOP 337: DNA methyltransferase inhibition leading to population decline (2)
+- AOP 338: DNA methyltransferase inhibition leading to population decline (3)
+- AOP 339: DNA methyltransferase inhibition leading to population decline (4)
+- AOP 340: DNA methyltransferase inhibition leading to transgenerational effects (1)
+- AOP 341: DNA methyltransferase inhibition leading to transgenerational effects (2)
+- AOP 344: Androgen receptor (AR) antagonism leading to nipple retention (NR) in male (mammalian) offspring
+- AOP 345: Androgen receptor (AR) antagonism leading to decreased fertility in females
+- AOP 346: Aromatase inhibition leads to male-biased sex ratio via impacts on gonad differentiation
+- AOP 372: Androgen receptor antagonism leading to testicular cancer
+- AOP 376: Androgen receptor agonism leading to male-biased sex ratio
+- AOP 386: Deposition of ionizing energy leading to population decline via inhibition of photosynthesis
+- AOP 387: Deposition of ionising energy leading to population decline via mitochondrial dysfunction
+- AOP 388: Deposition of ionising energy  leading to population decline via programmed cell death
+- AOP 389: Oxygen-evolving complex damage leading to population decline via inhibition of photosynthesis
+- AOP 396: Deposition of ionizing energy leads to population decline via impaired meiosis
+- AOP 398: Decreased ALDH1A (RALDH) activity leading to decreased fertility via disrupted meiotic initiation of fetal oogonia
+- AOP 400: Inhibition of CYP26B1 activity in fetal testis leading to reduced fertility
+- AOP 435: Deposition of ionising energy leads to population decline via pollen abnormal
+- AOP 439: Activation of the AhR leading to metastatic breast cancer
+- AOP 440: Hypothalamus estrogen receptors activity suppression leading to ovarian cancer via ovarian epithelial cell hyperplasia
+- AOP 443: DNA damage and mutations leading to Metastatic Breast Cancer
+- AOP 444: Ionizing radiation leads to reduced reproduction in Eisenia fetida via reduced spermatogenesis and cocoon hatchability
+- AOP 445: Estrogen Receptor Alpha Agonism leads to Impaired Reproduction
+- AOP 461: Deposition of ionising energy leads to population decline via impaired oogenesis and spermatogenesis
+- AOP 465: Alcohol dehydrogenase leading to reproductive dysfunction
+- AOP 466: Doda decarboxylase leading to mortality
+- AOP 473: Energy deposition from internalized Ra-226 decay lower oxygen binding capacity of hemocyanin
+- AOP 476: Adverse Outcome Pathways diagram related to PBDEs associated male reproductive toxicity
+- AOP 477: Androgen receptor (AR) antagonism leading to hypospadias in male (mammalian) offspring
+- AOP 484: Bisphenol A analogs induce cellular dysfunction in human trophoblast cells in a thyroid hormone receptor-dependent manner: in silico and in vitro analyses
+- AOP 492: Glutathione conjugation leading to reproductive dysfunction via oxidative stress
+- AOP 495: Androgen receptor activation leading to prostate cancer
+- AOP 496: Androgen receptor agonism leading to reproduction dysfunction （in zebrafish）
+- AOP 503: Activation of uterine estrogen receptor-alfa leading to endometrial adenocarcinoma, via epigenetic modulation
+- AOP 504: SULT1E1 inhibition leading to uterine adenocarcinoma via increased estrogen availability at target organ level
+- AOP 512: Reduced availability of GnRH leading to uterine adenocarcinoma via increased estrogen availability at target organ level
+- AOP 517: Pregnane X Receptor (PXR) activation leads to liver steatosis
+- AOP 521: Essential element imbalance leads to reproductive failure via oxidative stress
+- AOP 526: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Impaired, Spermatogenesis
+- AOP 527: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Hypospadias, increased
+- AOP 528: Decreased Insulin-like peptide 3 (INSL3) leads to Malformation, cryptorchidism - maldescended testis
+- AOP 537: Estrogen receptor agonism leads to reduced fecundity via increased vitellogenin in the liver
+- AOP 540: Oxidative Stress in the Fish Ovary Leads to Reproductive Impairment via Reduced Vitellogenin Production
+- AOP 545: Activation, Pregnane-X receptor, NR1I2 leads to increased plasma low-density lipoprotein (LDL) cholesterol via increased cholesterol synthesis
+- AOP 547: Androgen receptor agonism leading to long anogenital distance (AGD) in female offspring
+- AOP 548: Activation, Pregnane-X receptor, NR1I2 leads to increased plasma low-density lipoprotein (LDL) cholesterol via increased PCSK9 protein expression
+- AOP 549: Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish
+- AOP 563: Aryl hydrocarbon Receptor (AHR) activation causes Premature Ovarian Insufficiency via Bax mediated apoptosis
+- AOP 566: Decreased, GnRH pulsatility/release leading to estradiol availability, increased via impaired ovulation
+- AOP 570: Decreased testosterone synthesis leading to hypospadias in male (mammalian) offspring
+- AOP 571: 5α-reductase inhibition leading to hypospadias in male (mammalian) offspring
+- AOP 575: Decreased testosterone synthesis leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 576: 5α-reductase inhibition leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 577: AhR activation leading to endometriosis
+- AOP 578: AhR activation leading to cancer progression via immunosuppression
+- AOP 592: DBDPE-induced DNA strand breaks and LDH activity inhibition leading to population growth rate decline via energy metabolism disrupt and apoptosis
+- AOP 594: Micro plastic effect on reproduction
+- AOP 595: Emerging OPFRS reproductive outcome pathway
+- AOP 609: Activation, estrogen receptor alpha leads to prolonged estrus cycle via decreased kisspeptin release
+- AOP 616: organic UV filter and its Photoproducts reproductive toxicity pathways
+- AOP 619: Androgen receptor antagonism leads to delayed preputial separation via reduced fibroblast growth factor in genital-tubercle tissues
+- AOP 620: The Adverse Outcome Pathway to Deposition of Energy Leading to Female Decreased Fertility
+- AOP 623: Activation, estrogen receptor alpha leads to persistent vaginal cornification via increased kisspeptin release
+- AOP 637: Activation, estrogen receptor alpha leads to increased uterine weight via earlier proliferation of cells of the uterine lining
+- AOP 639: Activation, estrogen receptor alpha leads to precocious puberty via increased kisspeptin release
+- AOP 640: Activation, estrogen receptor alpha leads to decreased fertility via prolonged estrus cycle
+- AOP 641: Activation, estrogen receptor alpha leads to increased, phenotypic female-biased sex ratio via increased, differentiation to ovaries
+- AOP 651: Suppression, Estrogen receptor (ER) activity leads to Impaired, Spermatogenesis via epigenetic modifications
+- AOP 657: Photosystem II inhibition leading to yield loss in cereal crops
+- AOP 658: Activation, estrogen receptor alpha leads to early vaginal opening via increased kisspeptin release
+- AOP 660: Activation of aryl hydrocarbon receptor (AhR) leading to preeclampsia via COX-2/PPAR-gamma-mediated trophoblast dysfunction
+
+### Endocrine system (141)
+
+- AOP 4: Ecdysone receptor agonism leading to mortality via suppression of Ftz-f1
+- AOP 7: Aromatase (Cyp19a1) reduction leading to impaired fertility in adult female
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 14: Glucocorticoid Receptor Activation Leading to Increased Disease Susceptibility
+- AOP 19: Androgen receptor antagonism leading to adverse effects in the male foetus (mammals)
+- AOP 23: Androgen receptor agonism leading to reproductive dysfunction (in repeat-spawning fish)
+- AOP 25: Aromatase inhibition leading to reproductive dysfunction
+- AOP 29: Estrogen receptor agonism leading to reproductive dysfunction
+- AOP 30: Estrogen receptor antagonism leading to reproductive dysfunction
+- AOP 42: Inhibition of Thyroperoxidase and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 52: ER agonism leading to skewed sex ratios due to altered sexual differentiation in males
+- AOP 53: ER agonism leading to reduced survival due to renal failure
+- AOP 54: Inhibition of Na+/I- symporter (NIS) leads to learning and memory impairment
+- AOP 64: Glucocorticoid Receptor (GR) Mediated Adult Leydig Cell Dysfunction Leading to Decreased Male Fertility
+- AOP 65: XX Inhibition of Sodium Iodide Symporter and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 66: Modulation of Adult Leydig Cell Function Subsequent Glucocorticoid Activation in the Fetal Testis
+- AOP 67: Modulation of Adult Leydig Cell Function Subsequent to Estradiaol Activation in the Fetal Testis
+- AOP 68: Modulation of Adult Leydig Cell Function Subsequent to Alterations in the Fetal Testis Protome
+- AOP 69: Modulation of Adult Leydig Cell Function Subsequent to Decreased Cholesterol Synthesis or Transport in the Adult Leydig Cell
+- AOP 70: Modulation of Adult Leydig Cell Function Subsequent to Proteomic Alterations in the Adult Leydig Cell
+- AOP 71: Modulation of Adult Leydig Cell Function Subsequent to Glucocorticoid Activation
+- AOP 74: Modulation of Adult Leydig Cell Function Subsequent to Hypermethylation in the Fetal Testis
+- AOP 107: Constitutive androstane receptor activation leading to hepatocellular adenomas and carcinomas in the mouse and the rat
+- AOP 110: Inhibition of iodide pump activity leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 111: Decrease in androgen receptor activity leading to Leydig cell tumors (in rat)
+- AOP 117: Androgen receptor activation leading to hepatocellular adenomas and carcinomas (in mouse and rat)
+- AOP 119: Inhibition of thyroid peroxidase leading to follicular cell adenomas and carcinomas (in rat and mouse)
+- AOP 120: Inhibition of 5α-reductase leading to Leydig cell tumors (in rat)
+- AOP 128: Kidney dysfunction by decreased thyroid hormone
+- AOP 134: Sodium Iodide Symporter (NIS) Inhibition and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 146: Estrogen Receptor Activation and Female Precocious Puberty
+- AOP 152: Interference with thyroid serum binding protein transthyretin and subsequent adverse human neurodevelopmental toxicity
+- AOP 153: Aromatase Inhibition leading to Ovulation Inhibition and Decreased Fertility in Female Rats
+- AOP 155: Deiodinase 2 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 156: Deiodinase 2 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 157: Deiodinase 1 inhibition leading to increased mortality via reduced posterior swim bladder inflation
+- AOP 158: Deiodinase 1 inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 159: Thyroperoxidase inhibition leading to increased mortality via reduced anterior swim bladder inflation
+- AOP 162: Enhanced hepatic clearance of thyroid hormones leading to thyroid follicular cell adenomas and carcinomas in the rat and mouse
+- AOP 167: Early-life estrogen receptor agonism leading to endometrial adenosquamous carcinoma via promotion of sine oculis homeobox 1 progenitor cells
+- AOP 168: GnRH pulse disruption leading to mammary adenomas and carcinomas in the SD rat.
+- AOP 169: GnRH pulse disruption leading to pituitary adenomas and carcinomas in the SD rat.
+- AOP 175: Thyroperoxidase inhibition leading to altered amphibian metamorphosis
+- AOP 176: Sodium Iodide Symporter (NIS) Inhibition leading to altered amphibian metamorphosis
+- AOP 188: Iodotyrosine deiodinase (IYD) inhibition leading to altered amphibian metamorphosis
+- AOP 189: Type I iodothyronine deiodinase (DIO1) inhibition leading to altered amphibian metamorphosis
+- AOP 190: Type II iodothyronine deiodinase (DIO2) inhibition leading to altered amphibian metamorphosis
+- AOP 191: Type III iodotyrosine deiodinase (DIO3) inhibition leading to altered amphibian metamorphosis
+- AOP 192: Pendrin inhibition leading to altered amphibian metamorphosis
+- AOP 193: Dual oxidase (DUOX) inhibition leading to altered amphibian metamorphosis
+- AOP 199: ER mediated breast cancer AOP
+- AOP 200: Estrogen receptor activation leading to breast cancer
+- AOP 201: Juvenile hormone receptor agonism leading to male offspring induction associated population decline
+- AOP 271: Inhibition of thyroid peroxidase leading to impaired fertility in fish
+- AOP 289: Inhibition of 5α-reductase leading to decreased population growth rate via impaired fecundity in female fish
+- AOP 295: Early-life stromal estrogen receptor activation by endocrine disrupting chemicals in the mammary gland leading to enhanced cancer risk
+- AOP 300: Thyroid Receptor Antagonism and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 305: 5α-reductase inhibition leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 306: Androgen receptor (AR) antagonism leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 307: Decreased testosterone synthesis leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 309: Luteinizing hormone receptor antagonism leading to reproductive dysfunction
+- AOP 310: Embryonic Activation of the AHR leading to Reproductive failure, via epigenetic down-regulation of GnRHR
+- AOP 314: Binding to estrogen receptor (ER)-α in immune cells leading to exacerbation of systemic lupus erythematosus (SLE)
+- AOP 318: Glucocorticoid Receptor activation leading to hepatic steatosis
+- AOP 334: Glucocorticoid Receptor Agonism Leading to Impaired Fin Regeneration
+- AOP 342: Ecdysone receptor hyperactivation leading to mortality via mis-timed activation of nuclear receptor cascade
+- AOP 343: Ecdysone receptor antagonism leading to mortality via mis-timed ecdysone receptor-responsive nuclear receptor cascade
+- AOP 344: Androgen receptor (AR) antagonism leading to nipple retention (NR) in male (mammalian) offspring
+- AOP 345: Androgen receptor (AR) antagonism leading to decreased fertility in females
+- AOP 346: Aromatase inhibition leads to male-biased sex ratio via impacts on gonad differentiation
+- AOP 348: Inhibition of 11β-Hydroxysteroid Dehydrogenase leading to decreased population trajectory
+- AOP 349: Inhibition of 11β-hydroxylase leading to decresed population trajectory
+- AOP 358: Chitinase inhibition leading to mortality
+- AOP 359: Chitobiase inhibition leading to mortality
+- AOP 360: Chitin synthase 1 inhibition leading to mortality
+- AOP 361: Sulfonylureareceptor binding leading to mortality
+- AOP 363: Thyroperoxidase inhibition leading to altered visual function via altered retinal layer structure
+- AOP 364: Thyroperoxidase inhibition leading to altered visual function via decreased eye size
+- AOP 365: Thyroperoxidase inhibition leading to altered visual function via altered photoreceptor patterning
+- AOP 366: Competitive binding to thyroid hormone carrier protein transthyretin (TTR) leading to altered amphibian metamorphosis
+- AOP 367: Competitive binding to thyroid hormone carrier protein thyroid binding globulin (TBG) leading to altered amphibian metamorphosis
+- AOP 371: Photosystem II antagonism leading to growth inhibition via dysregulation of growth hormone
+- AOP 372: Androgen receptor antagonism leading to testicular cancer
+- AOP 376: Androgen receptor agonism leading to male-biased sex ratio
+- AOP 393: AOP for thyroid disorder caused by triphenyl phosphate via TRβ activation
+- AOP 401: G protein-coupled estrogen receptor 1 (GPER) signal pathway in the lipid metabolism disrupting effects
+- AOP 402: Thyroid peroxidase (TPO) inhibition leads to periventricular heterotopia formation in the developing rat brain
+- AOP 440: Hypothalamus estrogen receptors activity suppression leading to ovarian cancer via ovarian epithelial cell hyperplasia
+- AOP 445: Estrogen Receptor Alpha Agonism leads to Impaired Reproduction
+- AOP 457: Succinate dehydrogenase inhibition leading to increased insulin resistance through reduction in circulating thyroxine
+- AOP 459: AhR activation in the thyroid leading to Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 467: Knickkopf leading to mortality
+- AOP 476: Adverse Outcome Pathways diagram related to PBDEs associated male reproductive toxicity
+- AOP 477: Androgen receptor (AR) antagonism leading to hypospadias in male (mammalian) offspring
+- AOP 484: Bisphenol A analogs induce cellular dysfunction in human trophoblast cells in a thyroid hormone receptor-dependent manner: in silico and in vitro analyses
+- AOP 485: Thyroid hormone antagonism leading to impaired oligodendrocyte maturation during development and subsequent decreased cognition
+- AOP 495: Androgen receptor activation leading to prostate cancer
+- AOP 496: Androgen receptor agonism leading to reproduction dysfunction （in zebrafish）
+- AOP 503: Activation of uterine estrogen receptor-alfa leading to endometrial adenocarcinoma, via epigenetic modulation
+- AOP 504: SULT1E1 inhibition leading to uterine adenocarcinoma via increased estrogen availability at target organ level
+- AOP 512: Reduced availability of GnRH leading to uterine adenocarcinoma via increased estrogen availability at target organ level
+- AOP 522: Estrogen antagonism leading to increased risk of autism-like behavior
+- AOP 526: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Impaired, Spermatogenesis
+- AOP 527: Decreased, Chicken Ovalbumin Upstream Promoter Transcription Factor II (COUP-TFII) leads to Hypospadias, increased
+- AOP 528: Decreased Insulin-like peptide 3 (INSL3) leads to Malformation, cryptorchidism - maldescended testis
+- AOP 536: Estrogen receptor agonism leading to reduced survival and population growth due to renal failure
+- AOP 537: Estrogen receptor agonism leads to reduced fecundity via increased vitellogenin in the liver
+- AOP 540: Oxidative Stress in the Fish Ovary Leads to Reproductive Impairment via Reduced Vitellogenin Production
+- AOP 547: Androgen receptor agonism leading to long anogenital distance (AGD) in female offspring
+- AOP 549: Aromatase inhibition leads to reproductive toxicity (including growth and developmental toxicity) in adult female zebrafish
+- AOP 561: Aromatase induction leading to estrogen receptor alpha activation via increased estradiol
+- AOP 565: 17β-Hydroxysteroid dehydrogenase 2, inhibition leading to activation, estrogen receptor alpha
+- AOP 566: Decreased, GnRH pulsatility/release leading to estradiol availability, increased via impaired ovulation
+- AOP 570: Decreased testosterone synthesis leading to hypospadias in male (mammalian) offspring
+- AOP 571: 5α-reductase inhibition leading to hypospadias in male (mammalian) offspring
+- AOP 575: Decreased testosterone synthesis leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 576: 5α-reductase inhibition leading to increased nipple retention (NR) in male (rodent) offspring
+- AOP 579: Transthyretin disruption in developing fish leading to projected decline in fish population
+- AOP 580: Mineralocorticoid Receptor Activation Leading to Increased Body Mass Index
+- AOP 581: Glucocorticoid receptor (GR) activation during development leads to cognitive function (COG) decrease
+- AOP 605: Thyroid Peroxidase Inhibition Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 606: Ecdysone receptor antagonism leading to mortality via inhibition of chitin synthase 1
+- AOP 608: Thyroid Hormone Excess Leading to Reduced, Swimming Performance via Hypomyelination
+- AOP 609: Activation, estrogen receptor alpha leads to prolonged estrus cycle via decreased kisspeptin release
+- AOP 610: Decreased thyroid hormone levels in the brain regulated via transport, metabolism and TR activation leading to decreased cognition and motor function
+- AOP 619: Androgen receptor antagonism leads to delayed preputial separation via reduced fibroblast growth factor in genital-tubercle tissues
+- AOP 623: Activation, estrogen receptor alpha leads to persistent vaginal cornification via increased kisspeptin release
+- AOP 625: Estrogen receptor antagonism leading to increased liver fibrosis
+- AOP 628: Decreased 11-beta-hydroxysteroid dehydrogenase type 1 reductase activity leading to increased liver fibrosis
+- AOP 630: Decreased 11β-Hydroxysteroid dehydrogenase type 2 activity leading to MASLD progression via insulin resistance-associated mitochondrial dysfunction
+- AOP 631: Decreased thyroid hormone receptor beta transcriptional activity leading to MASLD progression via endoplasmic reticulum stress
+- AOP 632: Increased adrenal glucocorticoid production leading to MASLD progression (3)
+- AOP 633: Increased adrenal glucocorticoid production leading to MASLD progression (4)
+- AOP 634: Increased adrenal glucocorticoid production leading to MASLD progression (5)
+- AOP 635: Increased adrenal glucocorticoid production leading to MASLD progression (6)
+- AOP 637: Activation, estrogen receptor alpha leads to increased uterine weight via earlier proliferation of cells of the uterine lining
+- AOP 639: Activation, estrogen receptor alpha leads to precocious puberty via increased kisspeptin release
+- AOP 640: Activation, estrogen receptor alpha leads to decreased fertility via prolonged estrus cycle
+- AOP 641: Activation, estrogen receptor alpha leads to increased, phenotypic female-biased sex ratio via increased, differentiation to ovaries
+- AOP 651: Suppression, Estrogen receptor (ER) activity leads to Impaired, Spermatogenesis via epigenetic modifications
+- AOP 658: Activation, estrogen receptor alpha leads to early vaginal opening via increased kisspeptin release
+
+### Gastrointestinal system (22)
+
+- AOP 115: Epithelial cytotoxicity leading to forestomach tumors (in mouse and rat)
+- AOP 136: Intracellular Acidification Induced Olfactory Epithelial Injury Leading to Site of Contact Nasal Tumors
+- AOP 166: PPARalpha activation leading to pancreatic acinar tumors in the rat and mouse
+- AOP 196: Volatile Organic Chemicals Activate TRPA1 Receptor to Induce Sensory Pulmonary Irritation
+- AOP 217: Gastric ulcer formation
+- AOP 227: NSAID induced PTGS1 inactivation to gastric ulcer
+- AOP 228: NSAID induced PTGS2 inactivation to gastric ulcer
+- AOP 229: Helicobacter pylori to gastric ulcer
+- AOP 259: Sensitization induction of the intestinal tract by food proteins
+- AOP 298: Increase in reactive oxygen species (ROS) leading to human treatment-resistant gastric cancer
+- AOP 316: Trypsin inhibition leading to pancreatic acinar cell tumors
+- AOP 358: Chitinase inhibition leading to mortality
+- AOP 359: Chitobiase inhibition leading to mortality
+- AOP 422: Binding of SARS-CoV-2 to ACE2 in enterocytes leads to intestinal barrier disruption
+- AOP 428: Binding of S-protein to ACE2 in enterocytes induces ACE2 dysregulation leading to gut dysbiosis
+- AOP 453: Reactive oxygen species and subsequent oxidative stress lead to increased incidence of digestive morbidity and mortality in the general population
+- AOP 469: Reactive oxygen speicies overproduction leading to increased digestive morbidity and mortality in generation population
+- AOP 524: Gluten-driven immune activation leading to celiac disease in genetically predisposed individuals
+- AOP 530: Endocytotic lysosomal uptake leads to intestinal barrier disruption
+- AOP 607: Per and Polyfluoro Alkylating Substances and Microbiota-Gut-Brain Axis
+- AOP 642: Intestinal FXR inhibition leading to steatohepatitis via gut‑liver axis dysregulation
+- AOP 653: Inhibition to Microsomal Triglyceride Transfer Protein Leads to Steatosis
+
+### Skin (4)
+
+- AOP 40: Covalent Protein binding leading to Skin Sensitisation
+- AOP 292: Inhibition of tyrosinase leads to decreased population in fish
+- AOP 313: Stimulation of TLR7/8 in dendric cells leading to Psoriatic skin disease
+- AOP 531: VEGFR inhibition leading to Keratinocyte differentiation-associate Hand-foot skin reaction
+
+### Sensory organs (eye, ear, olfaction) (14)
+
+- AOP 8: Upregulation of Thyroid Hormone Catabolism via Activation of Hepatic Nuclear Receptors, and Subsequent Adverse Neurodevelopmental Outcomes in Mammals
+- AOP 114: HPPD inhibition leading to corneal papillomas and carcinomas (in rat)
+- AOP 136: Intracellular Acidification Induced Olfactory Epithelial Injury Leading to Site of Contact Nasal Tumors
+- AOP 297: Inhibition of retinaldehyde dehydrogenase leads to population decline
+- AOP 363: Thyroperoxidase inhibition leading to altered visual function via altered retinal layer structure
+- AOP 364: Thyroperoxidase inhibition leading to altered visual function via decreased eye size
+- AOP 365: Thyroperoxidase inhibition leading to altered visual function via altered photoreceptor patterning
+- AOP 381: Binding of viral S-glycoprotein to ACE2 receptor leading to dysgeusia
+- AOP 394: SARS-CoV-2 infection of olfactory epithelium leading to impaired olfactory function (short-term anosmia)
+- AOP 399: Inhibition of Fyna leading to increased mortality via decreased eye size (Microphthalmos)
+- AOP 410: GSK3beta inactivation leading to increased mortality via defects in developing inner ear
+- AOP 478: Deposition of energy leading to occurrence of cataracts
+- AOP 574: Inhibition, cytochrome oxidase leads to Loss of olfactory function
+- AOP 649: Photocatalytic ROS generation by titanium dioxide nanoparticles leading to visual dysfunction and reduced larval survival via retinal photoreceptor oxidative damage
+
+### Musculoskeletal system (16)
+
+- AOP 242: Inhibition of lysyl oxidase leading to enhanced chronic fish toxicity
+- AOP 274: Histone deacetylase inhibition leads to impeded craniofacial development
+- AOP 287: Mitochondrial complex III antagonism leading to growth inhibition (2)
+- AOP 291: Mitochondrial ATP synthase antagonism leading to growth inhibition (2)
+- AOP 305: 5α-reductase inhibition leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 306: Androgen receptor (AR) antagonism leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 307: Decreased testosterone synthesis leading to short anogenital distance (AGD) in male (mammalian) offspring
+- AOP 334: Glucocorticoid Receptor Agonism Leading to Impaired Fin Regeneration
+- AOP 455: Aryl hydrocarbon receptor activation leading to early life stage mortality via sox9 repression induced impeded craniofacial development
+- AOP 460: Antagonism of Smoothened receptor leading to orofacial clefting
+- AOP 476: Adverse Outcome Pathways diagram related to PBDEs associated male reproductive toxicity
+- AOP 482: Deposition of energy leading to occurrence of bone loss
+- AOP 491: Decrease, GLI1/2 target gene expression leads to orofacial clefting
+- AOP 497: ERa inactivation alters mitochondrial functions and insulin signalling in skeletal muscle and leads to insulin resistance and metabolic syndrome
+- AOP 502: Decrease, cholesterol synthesis leads to orofacial clefting
+- AOP 547: Androgen receptor agonism leading to long anogenital distance (AGD) in female offspring
+
+### Blood / hematopoietic system (10)
+
+- AOP 31: Oxidation of iron in hemoglobin leading to hematotoxicity
+- AOP 131: Aryl hydrocarbon receptor activation leading to uroporphyria
+- AOP 187: Anticoagulant rodenticide inhibition of vitamin K epoxide reductase resulting coagulopathy and hemorrhage
+- AOP 202: Inhibitor binding to topoisomerase II leading to infant leukaemia
+- AOP 301: Inhibition of Cystathionine Beta synthase leading to impaired the early development of anterior-posterior axis
+- AOP 379: Binding to ACE2 leading to thrombosis and disseminated intravascular coagulation
+- AOP 392: Decreased fibrinolysis and activated bradykinin system leading to hyperinflammation
+- AOP 395: Binding of Sars-CoV-2 spike protein to ACE 2 receptors expressed on pericytes leads to disseminated intravascular coagulation resulting in cerebrovascular disease (stroke)
+- AOP 412: Endothelial cell dysfunction leading to thromboinflammation
+- AOP 432: Deposition of Energy by Ionizing Radiation leading to Acute Myeloid Leukemia
+
+### Metabolic / adipose / endocrine pancreas (63)
+
+- AOP 6: Antagonist binding to PPARα leading to body-weight loss
+- AOP 18: PPARα activation in utero leading to impaired fertility in males
+- AOP 34: LXR activation leading to hepatic steatosis
+- AOP 36: Peroxisomal Fatty Acid Beta-Oxidation Inhibition Leading to Steatosis
+- AOP 37: PPARα activation leading to hepatocellular adenomas and carcinomas in rodents
+- AOP 51: PPARα activation leading to impaired fertility in adult male rodents
+- AOP 69: Modulation of Adult Leydig Cell Function Subsequent to Decreased Cholesterol Synthesis or Transport in the Adult Leydig Cell
+- AOP 72: Epigenetic modification of PPARG leading to adipogenesis
+- AOP 86: Decrease Glucose oxidase activity contributes to reduction of antiseptic in food and leads to colony loss/failure
+- AOP 124: HMG-CoA reductase inhibition leading to decreased fertility
+- AOP 163: PPARgamma activation leading to sarcomas in rats, mice, and hamsters
+- AOP 166: PPARalpha activation leading to pancreatic acinar tumors in the rat and mouse
+- AOP 206: Peroxisome proliferator-activated receptors γ inactivation leading to lung fibrosis
+- AOP 209: Perturbation of cholesterol and glutathione homeostasis leading to hepatotoxicity: Integrated multi-OMICS approach for building AOP
+- AOP 213: Inhibition of fatty acid beta oxidation leading to nonalcoholic steatohepatitis (NASH)
+- AOP 245: Reduction in photophosphorylation leading to growth inhibition in aquatic plants
+- AOP 267: Uncoupling of oxidative phosphorylation leading to growth inhibition via glucose depletion
+- AOP 323: PPARalpha Agonism Leading to Decreased Viable Offspring via Decreased 11-Ketotestosterone
+- AOP 326: Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and decreased cell proliferation
+- AOP 329: Excessive reactive oxygen species production leading to mortality (3)
+- AOP 331: Increase in reactive oxygen species leading to growth inhibition via lipid peroxidation and cell death
+- AOP 347: Toll-like receptor 4 activation and peroxisome proliferator-activated receptor gamma inactivation leading to pulmonary fibrosis
+- AOP 373: Mitochondrial dysfunction to metabolic diseases
+- AOP 401: G protein-coupled estrogen receptor 1 (GPER) signal pathway in the lipid metabolism disrupting effects
+- AOP 403: combined unhealthy lifestyle factors leading to metabolic syndrome
+- AOP 404: Metabolic Syndrome leading to Toll Like Receptor dysregulation
+- AOP 421: PPARG activation leading to intrahepatic cholestasis
+- AOP 429: A cholesterol/glucose dysmetabolism initiated Tau-driven AOP toward memory loss (AO) in sporadic Alzheimer's Disease with plausible MIE's plug-ins for environmental neurotoxicants
+- AOP 431: Increased tumor necrosis factor (TNF) leading to increased risk of gestational diabetes mellitus (GDM)
+- AOP 449: Ceramide synthase inhibition leading to neural tube defects
+- AOP 457: Succinate dehydrogenase inhibition leading to increased insulin resistance through reduction in circulating thyroxine
+- AOP 487: Unknown MIE altering cholesterol metabolism leading to decreased cognition
+- AOP 493: ERa inactivation alters AT expansion and functions and leads to insulin resistance and metabolically unhealthy obesity
+- AOP 497: ERa inactivation alters mitochondrial functions and insulin signalling in skeletal muscle and leads to insulin resistance and metabolic syndrome
+- AOP 502: Decrease, cholesterol synthesis leads to orofacial clefting
+- AOP 510: Demethylation of PPAR promotor leading to vascular disrupting effects
+- AOP 513: Reactive Oxygen (ROS) formation leads to cancer via Peroxisome proliferation-activated receptor (PPAR) pathway
+- AOP 518: Liver X Receptor (LXR) activation leads to liver steatosis
+- AOP 528: Decreased Insulin-like peptide 3 (INSL3) leads to Malformation, cryptorchidism - maldescended testis
+- AOP 529: Xenobiotic binding to peroxisome proliferator-activated receptors (PPARs) causes dysregulation of lipid metabolism leading to liver steatosis
+- AOP 545: Activation, Pregnane-X receptor, NR1I2 leads to increased plasma low-density lipoprotein (LDL) cholesterol via increased cholesterol synthesis
+- AOP 548: Activation, Pregnane-X receptor, NR1I2 leads to increased plasma low-density lipoprotein (LDL) cholesterol via increased PCSK9 protein expression
+- AOP 580: Mineralocorticoid Receptor Activation Leading to Increased Body Mass Index
+- AOP 584: SQLE accumulation leads to hepatotoxicity via cholesterol/sphingolipid metabolic disturbance and lysosomal damage
+- AOP 590: Increase of intracellular copper leading to cuproptosis via interference with energy metabolism
+- AOP 592: DBDPE-induced DNA strand breaks and LDH activity inhibition leading to population growth rate decline via energy metabolism disrupt and apoptosis
+- AOP 599: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and cell injury/death
+- AOP 600: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell growth
+- AOP 601: Excessive reactive oxygen species leading to growth inhibition via fatty acid oxidation and reduced cell proliferation
+- AOP 612: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced adenosine triphosphate
+- AOP 613: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via increased reactive oxygen species production
+- AOP 614: Peroxisome proliferator-activated receptor alpha activation leading to early life stage mortality via reduced vascular endothelial growth factor
+- AOP 618: PPARgamma activation leads to a diminished vaccine response
+- AOP 624: Decreased adiponectin receptor 2 signaling leading to increased liver fibrosis
+- AOP 626: Decreased peroxisome proliferator-activated receptor alpha activity leading to increased liver fibrosis
+- AOP 627: Decreased peroxisome proliferator-activated receptor gamma activity leading to increased liver fibrosis
+- AOP 630: Decreased 11β-Hydroxysteroid dehydrogenase type 2 activity leading to MASLD progression via insulin resistance-associated mitochondrial dysfunction
+- AOP 646: Binding and activation of AhR/PPARγ lead to lipid metabolism disorders
+- AOP 647: Increase in reactive oxygen species leading to growth inhibition via increased caspase activation
+- AOP 650: Polystyrene nanoplastic-induced PPAR signaling dysregulation leading to hepatic steatosis and metabolic dysfunction via oxidative stress-driven lipid metabolism reprogramming
+- AOP 652: Inhibition of brain insulin-degrading enzyme (IDE) leads to cognitive decline (adult)
+- AOP 653: Inhibition to Microsomal Triglyceride Transfer Protein Leads to Steatosis
+- AOP 660: Activation of aryl hydrocarbon receptor (AhR) leading to preeclampsia via COX-2/PPAR-gamma-mediated trophoblast dysfunction
+
+### No organ system identified (generic molecular / cellular event) (33)
+
+- AOP 5: pentachlorophenol early events
+- AOP 11: Percellome Toxicogenomics Approach for AOP Building: Case study on Pentachlorophenol
+- AOP 139: Alkylation of DNA leading to cancer 1
+- AOP 141: Alkylation of DNA leading to cancer 2
+- AOP 181: Weather event contributes to colony loss/failure
+- AOP 211: Handbook development AOP
+- AOP 263: Uncoupling of oxidative phosphorylation leading to  growth inhibition via decreased cell proliferation
+- AOP 264: Uncoupling of oxidative phosphorylation leading to growth inhibition via ATP depletion associated cell death
+- AOP 265: Uncoupling of oxidative phosphorylation leading to growth inhibition via increased cytosolic calcium
+- AOP 268: Uncoupling of oxidative phosphorylation leading to growth inhibition via mitochondrial swelling
+- AOP 269: Elevated ATP demand for detoxification and repair mechanisms leading to impaired growth and development
+- AOP 286: Mitochondrial complex III antagonism leading to growth inhibition (1)
+- AOP 290: Mitochondrial ATP synthase antagonism leading to growth inhibition (1)
+- AOP 296: Oxidative DNA damage leading to chromosomal aberrations and mutations
+- AOP 321: Reduced environmental pH leading to thinner shells in Mytilus edulis
+- AOP 324: Increase in reactive oxygen species leading to growth inhibition via oxidative DNA damage and cell cycle disruption
+- AOP 325: Increase in reactive oxygen species leading to growth inhibition via oxidative DNA damage and cell death
+- AOP 328: Excessive reactive oxygen species production leading to mortality (2)
+- AOP 330: Excessive reactive oxygen species production leading to mortality (4)
+- AOP 332: Increase in reactive oxygen species leading to growth inhibition via protein oxidation and decreased cell proliferation
+- AOP 333: Increase in reactive oxygen species leading to growth inhibition via protein oxidation and cell death
+- AOP 369: Photosystem II antagonism leading to growth inhibition via oxidative damage
+- AOP 370: Photosystem II antagonism leading to growth inhibition via suppression of photosynthesis
+- AOP 397: Bulky DNA adducts leading to mutations
+- AOP 408: Imbalance in redox homeostasis leading to structural damage to tissues
+- AOP 446: PM-related Adverse outcome pathway frameworks on various systems
+- AOP 567: Binding to plastoquinone B site leading to decreased population growth rate via photosystem II inhibition
+- AOP 596: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and cell injury/death
+- AOP 597: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and reduced cell growth
+- AOP 598: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and reduced cell proliferation
+- AOP 602: Excessive reactive oxygen species leading to growth inhibition via oxidative DNA damage
+- AOP 603: Excessive reactive oxygen species leading to growth inhibition via protein oxidation and cell cycle disruption
+- AOP 644: Bulky DNA adducts leading to chromosomal aberrations and mutations
