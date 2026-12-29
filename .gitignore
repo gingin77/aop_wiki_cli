@@ -28,3 +28,6 @@ scratch/
 outputs/
 logs/
 external_inputs/
+
+# Office lock files
+~$*
