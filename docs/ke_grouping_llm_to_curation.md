@@ -17,9 +17,9 @@ therefore ran in two steps, with a clear break between them:
 
 ---
 
-# Part 1: Evaluate the LLM grouping
+## Part 1: Evaluate the LLM grouping
 
-## Purpose
+### Purpose
 
 Evaluate whether the Key Event (KE) grouping pipeline
 (`annotation_scripts/collect_similar_events.py`) should switch its LLM from the
@@ -36,7 +36,7 @@ needs them. See [Decision](#decision--open-question).
 
 ---
 
-## Setup
+### Setup
 
 - **Input:** identical event cache for all runs
   (`outputs/cache/11-25-2026/all_events_11-25-2026.json`, 1478 eligible events),
@@ -50,7 +50,7 @@ needs them. See [Decision](#decision--open-question).
   commit, model, thinking config, batch sizes, per-pass token budgets). Runs
   made before that feature show no block.
 
-### Runs (all under `outputs_for_vc/ke_groupings/`)
+#### Runs (all under `outputs_for_vc/ke_groupings/`)
 
 | Directory | Model | Thinking | Status |
 |---|---|---|---|
@@ -64,7 +64,7 @@ in-file; "Opus 4.5" is per the directory label.
 
 ---
 
-## What we changed along the way
+### What we changed along the way
 
 Switching the model was **not** a clean one-line swap; two issues surfaced and
 were fixed (see commit history on branch `liver-microphys`):
@@ -91,9 +91,9 @@ were fixed (see commit history on branch `liver-microphys`):
 
 ---
 
-## Results
+### Results
 
-### Per-run totals (same 1478-event input)
+#### Per-run totals (same 1478-event input)
 
 | Run | Model / config | Groups | Grouped events | Ungrouped |
 |---|---|--:|--:|--:|
@@ -104,14 +104,14 @@ were fixed (see commit history on branch `liver-microphys`):
 Conservatism is monotonic: **Opus 4.5 (1076) → sonnet-off (581) → sonnet-on
 (437)**. Thinking makes `claude-sonnet-5-5` *stricter*, not looser.
 
-### Agreement with the Opus 4.5 baseline (`--min-overlap 0.5`)
+#### Agreement with the Opus 4.5 baseline (`--min-overlap 0.5`)
 
 | vs baseline | identical groups | changed | dropped (baseline-only) | new (sonnet-only) | events in both | events baseline-only | events sonnet-only |
 |---|--:|--:|--:|--:|--:|--:|--:|
 | sonnet-5-5 **off** | 114 | 80 | 278 | 62 | 534 | 542 | 47 |
 | sonnet-5-5 **on** | 65 | 59 | 348 | 36 | 404 | 672 | 33 |
 
-### sonnet-off vs sonnet-on (direct)
+#### sonnet-off vs sonnet-on (direct)
 
 - Groups 249 → 155; grouped events 581 → 437.
 - 74 identical groups, 39 changed, 136 dropped (off-only), 45 new (on-only),
@@ -119,7 +119,7 @@ Conservatism is monotonic: **Opus 4.5 (1076) → sonnet-off (581) → sonnet-on
 - Of grouped events: 351 in both, 230 off-only, 86 on-only (thinking-on dropped
   230 of thinking-off's grouped events and added 86; net −144).
 
-### Expected-pairing regression tests (`tests/test_expected_ke_groupings.py`)
+#### Expected-pairing regression tests (`tests/test_expected_ke_groupings.py`)
 
 The fixture holds **5** curated positive pairings (the only ground-truth signal
 currently in the repo).
@@ -135,7 +135,7 @@ difference, partly run-to-run LLM nondeterminism. 5 cases cannot rank the runs.
 
 ---
 
-## Reading of the numbers (neutral)
+### Reading of the numbers (neutral)
 
 1. **Monotonic conservatism** (above).
 2. **Thinking-off tracks the Opus baseline more closely** than thinking-on
@@ -151,7 +151,7 @@ valid groupings) — the counts cannot tell these apart.
 
 ---
 
-## Reproducibility (replicates of the chosen config)
+### Reproducibility (replicates of the chosen config)
 
 The chosen config (`claude-sonnet-5-5`, thinking on) has now been run three
 times, giving two replicate comparisons:
@@ -215,7 +215,7 @@ beside them in the same directory: `nov25_vs_nov27.json` +
 
 ---
 
-## Caveats
+### Caveats
 
 - **No correctness metric.** There is no labeled set of "must-group" **and**
   "must-not-group" cases, so precision/recall are unmeasured. "More grouped" is
@@ -235,7 +235,7 @@ beside them in the same directory: `nov25_vs_nov27.json` +
 
 ---
 
-## Decision / open question
+### Decision / open question
 
 **Decision (2026-11-25):** downstream work proceeds with
 **`11-25-2026_sonnet_5-5_thinking_on`** (155 groups, 437 grouped events). The
@@ -270,7 +270,7 @@ version control so that revisit is possible without re-running the models.
 
 ---
 
-## Reproduce Part 1
+### Reproduce Part 1
 
 ```bash
 # Per-run totals and provenance
@@ -291,9 +291,9 @@ KE_GROUPINGS_FILE=outputs_for_vc/ke_groupings/11-25-2026_sonnet_5-5/ke_similar_e
 
 ---
 
-# Part 2: Make the most of the LLM groupings
+## Part 2: Make the most of the LLM groupings
 
-## Combining the replicates: groups across runs
+### Combining the replicates: groups across runs
 
 Because no single run reproduces (see
 [Reproducibility](#reproducibility-replicates-of-the-chosen-config)), the three thinking-on runs are combined with
@@ -345,7 +345,7 @@ So the comparison gives 4 types × 3 sections = 12 sections, written to
 
 ---
 
-## Curating the groups
+### Curating the groups
 
 The workbook was then curated by hand, starting with the merge sheets. The
 curated copy is
@@ -360,7 +360,7 @@ curator marked unsure.
 
 ---
 
-## Reproduce Part 2
+### Reproduce Part 2
 
 ```bash
 # Combine the three thinking-on runs (the defaults) into groups across runs
