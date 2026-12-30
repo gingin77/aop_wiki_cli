@@ -10,7 +10,7 @@ To discuss alongside the LLM-driven KE merge candidates.
 
 ## LLM event merger output file cleanup
 
-- [ ] **Confusing naming in `define_stable_ke_groups.py`.** [define_stable_ke_groups.py:390](../src/aop_wiki_cli/annotation_scripts/define_stable_ke_groups.py#L390) names each JSON `{type}_stable_groups.json` in a folder called `stable_groups/`, but each JSON holds all three sections for its type: stable groups, unstable groups and attention events. "stable_groups" is the name of the analysis, not of what the file contains. Consider a name such as `merge_groups_across_runs.json`.
+- [ ] **Confusing naming in `define_stable_ke_groups.py`.** [define_stable_ke_groups.py:390](../src/aop_wiki_cli/annotation_scripts/define_stable_ke_groups.py#L390) names each JSON `{type}_stable_groups.json` in a folder called `stable_groups/`, but each JSON holds all three sections for its type: stable groups, unstable groups and attention events. "stable_groups" is the name of the analysis, not of what the file contains. Consider a name such as `merge_groups_across_runs.json`. Tracked in [gingin77/aop_wiki_cli#43](https://github.com/gingin77/aop_wiki_cli/issues/43).
 - [ ] **Leftover files from an earlier version of the script.** Four files in `outputs/ke_groupings/stable_groups/` were written by the one-type, CSV-writing version that came before commit `935a80b`. The current version doesn't write them, so they were never overwritten. Decide whether to delete them.
 - [ ] **Uncurated workbook is not version-controlled.** `all_types_stable_groups.xlsx`, the workbook as it was before curation, is under `outputs/`, which git ignores. Only the curated copy is committed. Decide whether it belongs in `outputs_for_vc/` as the uncurated baseline.
 
