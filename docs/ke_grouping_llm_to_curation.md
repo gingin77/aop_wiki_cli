@@ -243,6 +243,11 @@ tighter set is acceptable for the next steps, and the cost saving over the Opus
 tier is banked. This is a pragmatic choice on the current evidence, **not** a
 proven-quality verdict.
 
+**Carried out by combining replicates (2026-11-27).** The replicate runs
+showed that no single run reproduces at the group level, so the groups that
+went to curation came from combining three thinking-on runs, this one among
+them. See [Part 2](#part-2-make-the-most-of-the-llm-groupings).
+
 **Deferred, not closed.** The open question remains:
 
 > The **~670 events that Opus 4.5 grouped but the thinking-on

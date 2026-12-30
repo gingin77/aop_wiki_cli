@@ -363,10 +363,12 @@ uv run python -m aop_wiki_cli.annotation_scripts.compare_grouping_runs \
     --crosswalk-csv crosswalk.csv
 ```
 
-For the November 2026 comparison of the Opus 4.5 baseline against
-`claude-sonnet-5-5` (thinking off vs on) — methodology, results, caveats, and the
-decision on which run feeds downstream steps — see
-[docs/ke_grouping_model_comparison.md](docs/ke_grouping_model_comparison.md).
+For how the KE groupings were made, see
+[docs/ke_grouping_llm_to_curation.md](docs/ke_grouping_llm_to_curation.md).
+Part 1 is the November 2026 comparison of the Opus 4.5 baseline against
+`claude-sonnet-5-5` (thinking off vs on): methodology, results, caveats, and the
+decision on which config to use. Part 2 combines the replicate runs into groups
+across runs and curates them.
 
 ## Development
 
