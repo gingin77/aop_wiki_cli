@@ -194,6 +194,61 @@ beside them in the same directory: `nov25_vs_nov27.json` +
 `nov25_to_nov27_crosswalk.csv` and `nov27_a_vs_nov27_b.json` +
 `nov27_a_to_nov27_b_crosswalk.csv`.
 
+
+---
+
+## Combining the replicates: groups across runs
+
+Because no single run reproduces, the three thinking-on runs are combined with
+`define_stable_ke_groups.py`. It matches groups by **exact member-set
+equality**, with no overlap threshold, so the same inputs always give the same
+output. The result has three levels:
+
+**1. Runs (inputs, tracked in `outputs_for_vc/ke_groupings/`).** The
+comparison combined three LLM grouping runs, all Sonnet 5.5 with thinking on:
+
+- `11-25-2026_sonnet_5-5_thinking_on`
+- `11-27-2026_sonnet_5-5_thinking_on_run_a`
+- `11-27-2026_sonnet_5-5_thinking_on_run_b`
+
+The other runs in that folder (05-07, Opus 4.5, Sonnet without thinking, the
+truncated run) are not part of it.
+
+**2. Group types, within each run.** Each run sorts KEs into four types:
+
+- `merge`: KEs to merge
+- `soda`: same object, directionally opposite
+- `same_object_different_process`
+- `similar_event_different_biological_context`
+
+**3. Sections (the cross-run comparison).** For each type separately, the
+three runs are compared and that type's groups split into three sections:
+
+- **stable groups:** sets with exactly the same members in all three runs
+- **unstable groups:** sets found in only one or two of the runs
+- **attention events:** individual KEs, not sets. These are KEs grouped
+  under that type in at least one run but in no stable set, so they need a
+  curator's look.
+
+So the comparison gives 4 types × 3 sections = 12 sections, written to
+`outputs_for_vc/ke_groupings/across_runs/11-27-2026/` as:
+
+- one JSON per type (four files, e.g. `merge_groups_across_runs.json`), each
+  holding that type's three sections
+- one workbook, `all_types_groups_across_runs.xlsx`, with a summary sheet plus
+  the 12 section sheets (`merge_stable_groups`, `merge_unstable_groups`,
+  `merge_attention_events`, `soda_stable_groups`, …)
+
+| Type | Distinct sets seen | Stable groups (events) | Unstable groups | Attention events |
+|---|--:|--:|--:|--:|
+| merge | 60 | 16 (33) | 44 | 88 |
+| soda | 29 | 10 (21) | 19 | 35 |
+| same_object_different_process | 82 | 10 (22) | 72 | 144 |
+| similar_event_different_biological_context | 169 | 9 (26) | 160 | 357 |
+
+The workbook was then curated by hand. The curated copy is
+`inputs/manual_curations/LLM-based_Event_Groups_with_curations_11-28-26_v2.xlsx`.
+
 ---
 
 ## Caveats
@@ -259,6 +314,10 @@ uv run python -m aop_wiki_cli.annotation_scripts.compare_grouping_runs \
   --file-a outputs_for_vc/ke_groupings/11-25-2026_opus_4-5/ke_similar_events_11-25-2026_pass3.json \
   --file-b outputs_for_vc/ke_groupings/11-25-2026_sonnet_5-5/ke_similar_events_11-25-2026_pass3.json \
   --crosswalk-csv crosswalk.csv
+
+# Combine the three thinking-on runs (the defaults) into groups across runs
+uv run python -m aop_wiki_cli.annotation_scripts.define_stable_ke_groups \
+  --output-dir outputs_for_vc/ke_groupings/across_runs/11-27-2026
 
 # Regression tests against a specific run
 KE_GROUPINGS_FILE=outputs_for_vc/ke_groupings/11-25-2026_sonnet_5-5/ke_similar_events_11-25-2026_pass3.json \
