@@ -59,7 +59,7 @@ DEFAULT_FILES = [
 ]
 # Derived, regenerable reports stay out of outputs_for_vc/ (which ships
 # downstream verbatim).
-DEFAULT_OUTPUT_DIR = Path("outputs/ke_groupings/stable_groups")
+DEFAULT_OUTPUT_DIR = Path("outputs/ke_groupings/across_runs")
 
 # Short sheet-name prefixes for the all-types workbook (Excel caps sheet
 # names at 31 characters; the two review-category type names exceed that).
@@ -301,7 +301,7 @@ def write_workbook(results: list[dict], out_dir: Path) -> Path:
 
     A single result keeps the plain sheet names (stable_groups, …); several
     results get TYPE_ABBR-prefixed sheets plus a leading summary sheet, and
-    the workbook is named all_types_stable_groups.xlsx.
+    the workbook is named all_types_groups_across_runs.xlsx.
     """
     out_dir.mkdir(parents=True, exist_ok=True)
     wb = Workbook()
@@ -319,7 +319,7 @@ def write_workbook(results: list[dict], out_dir: Path) -> Path:
             _write_sheet(wb, f"{prefix}{sheet_name}", header, rows)
 
     stem = "all_types" if len(results) > 1 else results[0]["group_type"]
-    path = out_dir / f"{stem}_stable_groups.xlsx"
+    path = out_dir / f"{stem}_groups_across_runs.xlsx"
     wb.save(path)
     return path
 
@@ -357,7 +357,8 @@ def main() -> None:
                         help="Grouping snapshots (pass 3 JSON) to compare; "
                              "default: the three sonnet-5-5 thinking-on replicates")
     parser.add_argument("--output-dir", metavar="DIR", default=str(DEFAULT_OUTPUT_DIR),
-                        help=f"Where to write the JSON and the review workbook (default: {DEFAULT_OUTPUT_DIR})")
+                        help="Where to write one JSON per type (stable groups, unstable groups and "
+                             f"attention events) and the review workbook (default: {DEFAULT_OUTPUT_DIR})")
     args = parser.parse_args()
 
     paths = [Path(p) for p in args.files]
@@ -387,7 +388,7 @@ def main() -> None:
         result = define_stable_groups(runs, gtype)
         result["files"] = {lb: str(p) for lb, p in zip(runs, paths)}
         print_report(result)
-        json_path = out_dir / f"{gtype}_stable_groups.json"
+        json_path = out_dir / f"{gtype}_groups_across_runs.json"
         with open(json_path, "w") as f:
             json.dump(result, f, indent=2)
         print(f"JSON written to: {json_path}")

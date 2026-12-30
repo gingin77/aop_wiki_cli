@@ -56,7 +56,7 @@ def test_stable_unstable_attention_split():
 def test_workbook_has_three_sheets_with_the_section_rows(tmp_path):
     result = define_stable_groups(_two_runs(), "merge")
     path = write_workbook([result], tmp_path)
-    assert path.name == "merge_stable_groups.xlsx"
+    assert path.name == "merge_groups_across_runs.xlsx"
     wb = load_workbook(path)
     assert wb.sheetnames == ["stable_groups", "unstable_groups", "attention_events"]
 
@@ -80,7 +80,7 @@ def test_all_types_workbook_prefixes_sheets_and_adds_summary(tmp_path):
     runs = _two_runs()
     results = [define_stable_groups(runs, t) for t in TYPE_ABBR]
     path = write_workbook(results, tmp_path)
-    assert path.name == "all_types_stable_groups.xlsx"
+    assert path.name == "all_types_groups_across_runs.xlsx"
     wb = load_workbook(path)
     expected = ["summary"] + [f"{abbr}_{s}" for abbr in TYPE_ABBR.values()
                               for s in ("stable_groups", "unstable_groups", "attention_events")]
