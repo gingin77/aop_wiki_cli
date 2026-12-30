@@ -1,0 +1,5863 @@
+{
+  "group_type": "merge",
+  "runs": [
+    "11-25-2026_sonnet_5-5_thinking_on",
+    "11-27-2026_sonnet_5-5_thinking_on_run_a",
+    "11-27-2026_sonnet_5-5_thinking_on_run_b"
+  ],
+  "summary": {
+    "runs": 3,
+    "distinct_sets_seen": 60,
+    "stable_groups": 16,
+    "stable_events": 33,
+    "unstable_groups": 44,
+    "attention_events": 88,
+    "attention_membership_differs": 14,
+    "attention_not_in_every_run": 74
+  },
+  "stable_groups": [
+    {
+      "set_id": "239+245",
+      "member_ids": [
+        "239",
+        "245"
+      ],
+      "titles": {
+        "239": "Activation, Pregnane-X receptor, NR1I2",
+        "245": "Activation, PXR/SXR"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "pxr_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "pxr_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "pxr_activation"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe activation of PXR (NR1I2/SXR).",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe activation of PXR (NR1I2/SXR) with different naming.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe activation of pregnane-X receptor (NR1I2/PXR/SXR)."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "252+419",
+      "member_ids": [
+        "252",
+        "419"
+      ],
+      "titles": {
+        "252": "Increase, Renal pathology due to VTG deposition",
+        "419": "Increased, renal vitellogenin deposition"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "renal_vtg_deposition",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "renal_vtg_deposition",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "renal_vtg_deposition"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe increased renal vitellogenin deposition/pathology.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe increased renal vitellogenin deposition/pathology.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe increased renal vitellogenin deposition/pathology."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "350+351",
+      "member_ids": [
+        "350",
+        "351"
+      ],
+      "titles": {
+        "350": "Increase, Mortality",
+        "351": "Increased Mortality"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "mortality_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "mortality",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "increased_mortality"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe increased mortality.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe increased mortality.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe increased mortality."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "540+657+660",
+      "member_ids": [
+        "540",
+        "657",
+        "660"
+      ],
+      "titles": {
+        "540": "Decreased testosterone by the fetal Leydig cells, Dysgensis of fetal Leydig cells",
+        "657": "Decreased testosterone by the fetal Leydig cells, Dysgenesis of fetal Leydig cells",
+        "660": "decreased testosterone by fetal Leydig cells, Dysgenesis of fetal Leydig cells"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "decreased_fetal_leydig_dysgenesis",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "fetal_leydig_dysgenesis",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "fetal_leydig_dysgenesis_links"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "All three describe the same KE relationship, decreased testosterone by fetal Leydig cells to dysgenesis of fetal Leydig cells, with spelling variants.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "All describe decreased testosterone by fetal Leydig cells leading to dysgenesis of fetal Leydig cells (spelling variants).",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "All three are the same KER-style title: decreased testosterone by fetal Leydig cells paired with dysgenesis of fetal Leydig cells."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "564+1108",
+      "member_ids": [
+        "564",
+        "1108"
+      ],
+      "titles": {
+        "564": "Abnormal, Roll change within caste",
+        "1108": "Abnormal, Role change within caste"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "caste_role_change",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "role_change_within_caste",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "caste_role_change"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe abnormal role change within caste (roll/role typo).",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe abnormal role change within caste (typo variant).",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe abnormal role change within caste (spelling variant)."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "588+623",
+      "member_ids": [
+        "588",
+        "623"
+      ],
+      "titles": {
+        "588": "Increased, predation",
+        "623": "Increase, predation"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "predation_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "predation_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "predation_increase"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe increased predation.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe increased predation.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe increased predation."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "592+636",
+      "member_ids": [
+        "592",
+        "636"
+      ],
+      "titles": {
+        "592": "Reduced, survival",
+        "636": "Decreased, survival"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "survival_reduced",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "survival_reduced",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "survival_reduction"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe reduced or decreased survival.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe reduced/decreased survival.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe decreased survival."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "760+1018",
+      "member_ids": [
+        "760",
+        "1018"
+      ],
+      "titles": {
+        "760": "Activation, Glutamate-gated chloride channel",
+        "1018": "Activation, Glutamate-gated chloride channels"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "glutamate_gated_chloride_channel_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "glutamate_gated_chloride_channel_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "glutamate_gated_chloride_channel_activation"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe activation of glutamate-gated chloride channels, differing only in singular/plural wording.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe activation of glutamate-gated chloride channel(s) with only wording/plural differences.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe activation of glutamate-gated chloride channels with only wording differences (singular/plural)."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "1038+1039",
+      "member_ids": [
+        "1038",
+        "1039"
+      ],
+      "titles": {
+        "1038": "Activation, beta-2 adrenergic receptor",
+        "1039": "Increased activity, beta-2 adrenergic receptor"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "beta2_adrenergic_receptor_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "beta2_adrenergic_receptor_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "beta2_adrenergic_receptor_activation"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe increased activation/activity of the beta-2 adrenergic receptor.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Increased activity and activation of beta-2 adrenergic receptor are equivalent.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe increased activation/activity of the beta-2 adrenergic receptor."
+      },
+      "shared_aop_check": {
+        "statement": "Co-occur in one or more AOPs, non-OFA AOPs with co-occurrence: 1",
+        "total_non_ofa_aops_with_co-occurrence": 1,
+        "non_open_for_adoption_aops_holding_grouped_events": [
+          "164"
+        ],
+        "open_for_adoption_aops_holding_grouped_events": []
+      }
+    },
+    {
+      "set_id": "1339+2064",
+      "member_ids": [
+        "1339",
+        "2064"
+      ],
+      "titles": {
+        "1339": "Increase, intracellular calcium",
+        "2064": "Increase, Cytosolic calcium"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "cytosolic_calcium_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "intracellular_calcium_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "intracellular_calcium_increase"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe increased intracellular/cytosolic calcium.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe increased intracellular/cytosolic calcium.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe increased intracellular/cytosolic calcium."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "1391+1508",
+      "member_ids": [
+        "1391",
+        "1508"
+      ],
+      "titles": {
+        "1391": "Activation of Cyp2E1",
+        "1508": "CYP2E1 Activation"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "cyp2e1_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "cyp2e1_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "cyp2e1_activation"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe activation of CYP2E1.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe activation of CYP2E1.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe activation of CYP2E1."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "1467+1521",
+      "member_ids": [
+        "1467",
+        "1521"
+      ],
+      "titles": {
+        "1467": "Growth, reduction",
+        "1521": "Decrease, Growth"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "growth_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "growth_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "growth_reduction"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe reduced growth.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe decreased growth.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe decreased growth."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "1477+1545",
+      "member_ids": [
+        "1477",
+        "1545"
+      ],
+      "titles": {
+        "1477": "Oxidative phosphorylation, decreased",
+        "1545": "Decreased, mitochondrial oxidative phosphorylation"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "oxphos_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "oxphos_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "oxidative_phosphorylation_decrease"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe decreased oxidative phosphorylation.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe decreased oxidative phosphorylation.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe decreased mitochondrial oxidative phosphorylation."
+      },
+      "shared_aop_check": {}
+    },
+    {
+      "set_id": "1661+1665",
+      "member_ids": [
+        "1661",
+        "1665"
+      ],
+      "titles": {
+        "1661": "Increased Homocysteine level",
+        "1665": "Increased, Plasma HCY level"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "homocysteine_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "homocysteine_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "homocysteine_increase"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe increased homocysteine levels (plasma HCY).",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe increased homocysteine levels (plasma HCY).",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe increased homocysteine levels (plasma HCY), differing only in wording."
+      },
+      "shared_aop_check": {
+        "statement": "Co-occur in one or more AOPs, non-OFA AOPs with co-occurrence: 1",
+        "total_non_ofa_aops_with_co-occurrence": 1,
+        "non_open_for_adoption_aops_holding_grouped_events": [
+          "301"
+        ],
+        "open_for_adoption_aops_holding_grouped_events": []
+      }
+    },
+    {
+      "set_id": "1740+1854",
+      "member_ids": [
+        "1740",
+        "1854"
+      ],
+      "titles": {
+        "1740": "Induced dysregulation of ACE2",
+        "1854": "Dysregulation, ACE2 expression and activity"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "ace2_dysregulation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "ace2_dysregulation_downregulation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "ace2_dysregulation_downregulation"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe dysregulation of ACE2.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe dysregulation of ACE2.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe dysregulation of ACE2 in the SARS-CoV-2 context."
+      },
+      "shared_aop_check": {
+        "statement": "Co-occur in one or more AOPs, non-OFA AOPs with co-occurrence: 1",
+        "total_non_ofa_aops_with_co-occurrence": 1,
+        "non_open_for_adoption_aops_holding_grouped_events": [
+          "319"
+        ],
+        "open_for_adoption_aops_holding_grouped_events": []
+      }
+    },
+    {
+      "set_id": "2125+2333",
+      "member_ids": [
+        "2125",
+        "2333"
+      ],
+      "titles": {
+        "2125": "Increased fat mass",
+        "2333": "Increase, Fat mass"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "fat_mass_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "fat_mass_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "fat_mass_increase"
+      },
+      "rationale_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "Both describe an increase in fat mass.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "Both describe increased fat mass, differing only in wording.",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "Both describe increased fat mass, differing only in wording."
+      },
+      "shared_aop_check": {}
+    }
+  ],
+  "unstable_groups": [
+    {
+      "set_id": "89+458",
+      "member_ids": [
+        "89",
+        "458"
+      ],
+      "titles": {
+        "89": "Synthesis, De Novo Fatty Acid (FA)",
+        "458": "Increased, De Novo FA synthesis"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "de_novo_fa_synthesis"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "155+493",
+      "member_ids": [
+        "155",
+        "493"
+      ],
+      "titles": {
+        "155": "Inadequate DNA repair",
+        "493": "Increased, Insufficient repair or mis-repair of pro-mutagenic DNA adducts"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "dna_adduct_repair",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "dna_adduct_repair"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "179+1528+2065",
+      "member_ids": [
+        "179",
+        "1528",
+        "2065"
+      ],
+      "titles": {
+        "179": "Decrease, Fatty acid beta-oxidation",
+        "1528": "Fatty Acid Beta Oxidation, Decreased",
+        "2065": "Inhibition, Fatty acid oxidation"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "fa_beta_oxidation_decrease"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "179+451+860+1528+2065",
+      "member_ids": [
+        "179",
+        "451",
+        "860",
+        "1528",
+        "2065"
+      ],
+      "titles": {
+        "179": "Decrease, Fatty acid beta-oxidation",
+        "451": "Inhibition, Mitochondrial fatty acid beta-oxidation",
+        "860": "Decreased, Mitochondrial Fatty Acid Beta Oxidation",
+        "1528": "Fatty Acid Beta Oxidation, Decreased",
+        "2065": "Inhibition, Fatty acid oxidation"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "fatty_acid_beta_oxidation_decrease"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "179+860+1528",
+      "member_ids": [
+        "179",
+        "860",
+        "1528"
+      ],
+      "titles": {
+        "179": "Decrease, Fatty acid beta-oxidation",
+        "860": "Decreased, Mitochondrial Fatty Acid Beta Oxidation",
+        "1528": "Fatty Acid Beta Oxidation, Decreased"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "fatty_acid_beta_oxidation_decrease"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "244+396",
+      "member_ids": [
+        "244",
+        "396"
+      ],
+      "titles": {
+        "244": "Alkylation, Protein",
+        "396": "Covalent Binding, Protein"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "covalent_protein_binding"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "307+418",
+      "member_ids": [
+        "307",
+        "418"
+      ],
+      "titles": {
+        "307": "Increase, Vitellogenin synthesis in liver",
+        "418": "Increased, Vitellogenin synthesis"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "vtg_synthesis_increase_merge"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "334+378+719",
+      "member_ids": [
+        "334",
+        "378",
+        "719"
+      ],
+      "titles": {
+        "334": "Promotion, Hepatocelluar carcinoma",
+        "378": "Tumorigenesis, Hepatocellular carcinoma",
+        "719": "Increase, hepatocellular adenomas and carcinomas"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "hcc_tumor"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "345+459",
+      "member_ids": [
+        "345",
+        "459"
+      ],
+      "titles": {
+        "345": "N/A, Liver Steatosis",
+        "459": "Increase, Liver steatosis"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "liver_steatosis",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "liver_steatosis"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "345+459+2019",
+      "member_ids": [
+        "345",
+        "459",
+        "2019"
+      ],
+      "titles": {
+        "345": "N/A, Liver Steatosis",
+        "459": "Increase, Liver steatosis",
+        "2019": "Non-alcoholic fatty liver disease"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "liver_steatosis"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "347+856+1395",
+      "member_ids": [
+        "347",
+        "856",
+        "1395"
+      ],
+      "titles": {
+        "347": "Formation, Liver tumor",
+        "856": "Formation, Hepatocellular and Bile duct tumors",
+        "1395": "Liver Cancer"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "liver_tumor_formation"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "386+618",
+      "member_ids": [
+        "386",
+        "618"
+      ],
+      "titles": {
+        "386": "Decrease of neuronal network function",
+        "618": "Decreased, Neuronal network function in adult brain"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "neuronal_network_function",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "neuronal_network_function"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "406+505+520",
+      "member_ids": [
+        "406",
+        "505",
+        "520"
+      ],
+      "titles": {
+        "406": "decreased, Fertility",
+        "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+        "520": "Decreased sperm quantity or quality in the adult, Decreased fertility"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "sperm_fertility_decrease"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "406+505+520+543",
+      "member_ids": [
+        "406",
+        "505",
+        "520",
+        "543"
+      ],
+      "titles": {
+        "406": "decreased, Fertility",
+        "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+        "520": "Decreased sperm quantity or quality in the adult, Decreased fertility",
+        "543": "Decreased fertility in the adult, Decreased sperm quantity and/or quality in the adult testis"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "sperm_fertility_adult"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "414+754+791+1050",
+      "member_ids": [
+        "414",
+        "754",
+        "791",
+        "1050"
+      ],
+      "titles": {
+        "414": "Increase, Luteinizing hormone (LH)",
+        "754": "Increased, Luteinizing hormone (LH)",
+        "791": "Increased, Leutinizing hormone (LH)",
+        "1050": "Increased, secretion of LH from anterior pituitary"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "lh_increase_secretion"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "415+416",
+      "member_ids": [
+        "415",
+        "416"
+      ],
+      "titles": {
+        "415": "Hyperplasia, Leydig cell",
+        "416": "Increase proliferation, Leydig cell"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "leydig_hyperplasia_proliferation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "leydig_hyperplasia_proliferation"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "442+679+997",
+      "member_ids": [
+        "442",
+        "679",
+        "997"
+      ],
+      "titles": {
+        "442": "Decreased, Population trajectory",
+        "679": "Decline, Population trajectory",
+        "997": "Decreased, Population size"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "population_size_trajectory",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "population_size_trajectory_decrease"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "454+881+1772",
+      "member_ids": [
+        "454",
+        "881",
+        "1772"
+      ],
+      "titles": {
+        "454": "Increased, Triglyceride formation",
+        "881": "Increased, Triglyceride",
+        "1772": "Decrease, Triglyceride"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "triglyceride_increase"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "491+1171",
+      "member_ids": [
+        "491",
+        "1171"
+      ],
+      "titles": {
+        "491": "Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)",
+        "1171": "Increase, Clonal Expansion of Altered Hepatic Foci"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "altered_hepatic_foci"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "491+774+1171",
+      "member_ids": [
+        "491",
+        "774",
+        "1171"
+      ],
+      "titles": {
+        "491": "Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)",
+        "774": "Increase, Preneoplastic foci (hepatocytes)",
+        "1171": "Increase, Clonal Expansion of Altered Hepatic Foci"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "altered_hepatic_foci",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "altered_hepatic_foci"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "505+520",
+      "member_ids": [
+        "505",
+        "520"
+      ],
+      "titles": {
+        "505": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+        "520": "Decreased sperm quantity or quality in the adult, Decreased fertility"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "sperm_fertility_links"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "531+970+1072",
+      "member_ids": [
+        "531",
+        "970",
+        "1072"
+      ],
+      "titles": {
+        "531": "Decreased, LH Surge",
+        "970": "Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs",
+        "1072": "Decreased, LH Surge from anterior pituitary"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "lh_decreased_release"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "658+659",
+      "member_ids": [
+        "658",
+        "659"
+      ],
+      "titles": {
+        "658": "Decreased testosterone by the fetal Leydig cells, Increased estradiol",
+        "659": "Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "fetal_leydig_testosterone_estradiol"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "672+681",
+      "member_ids": [
+        "672",
+        "681"
+      ],
+      "titles": {
+        "672": "Reduced, Prostaglandin F2alpha synthesis, ovary",
+        "681": "Decreased, Prostaglandin F2alpha synthesis, ovary"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "pgf2a_synthesis_ovary",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "prostaglandin_f2a_ovary_synthesis"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "672+681+685",
+      "member_ids": [
+        "672",
+        "681",
+        "685"
+      ],
+      "titles": {
+        "672": "Reduced, Prostaglandin F2alpha synthesis, ovary",
+        "681": "Decreased, Prostaglandin F2alpha synthesis, ovary",
+        "685": "Reduced, Prostaglandins, ovary"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "prostaglandin_f2a_ovary_synthesis"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "748+1065",
+      "member_ids": [
+        "748",
+        "1065"
+      ],
+      "titles": {
+        "748": "Increased, Estrogen receptor (ER) activity",
+        "1065": "Activation, estrogen receptor alpha"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "er_activation"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "971+1074",
+      "member_ids": [
+        "971",
+        "1074"
+      ],
+      "titles": {
+        "971": "Ovulation of oocytes Reduced, Delayed, or Blocked, Decrease or delay in LH surge required for ovulation",
+        "1074": "interruption, Ovulation"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "ovulation_disruption",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "ovulation_disruption"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "1078+1085",
+      "member_ids": [
+        "1078",
+        "1085"
+      ],
+      "titles": {
+        "1078": "Hyperplasia, Mammary gland",
+        "1085": "Increased, hyperplasia (mammary gland)"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "hyperplasia_mammary_merge",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "hyperplasia_mammary"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "1271+1283+1469",
+      "member_ids": [
+        "1271",
+        "1283",
+        "1469"
+      ],
+      "titles": {
+        "1271": "Increase, Transforming growth factor-beta signaling",
+        "1283": "Activation, TGF-beta pathway",
+        "1469": "Activation, Transforming Growth Factor beta pathway"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "tgf_beta_pathway_activation"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "1283+1469",
+      "member_ids": [
+        "1283",
+        "1469"
+      ],
+      "titles": {
+        "1283": "Activation, TGF-beta pathway",
+        "1469": "Activation, Transforming Growth Factor beta pathway"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "tgf_beta_pathway_activation",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "tgf_beta_pathway_activation"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ]
+    },
+    {
+      "set_id": "1291+1393+1549",
+      "member_ids": [
+        "1291",
+        "1393",
+        "1549"
+      ],
+      "titles": {
+        "1291": "Hepatotoxicity",
+        "1393": "Hepatocytotoxicity",
+        "1549": "Liver Injury"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "hepatotoxicity_liver_injury"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "1365+1864",
+      "member_ids": [
+        "1365",
+        "1864"
+      ],
+      "titles": {
+        "1365": "Increase, Apoptosis",
+        "1864": "Increase, Programmed cell death"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "apoptosis_cell_death"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "1461+1554+1635",
+      "member_ids": [
+        "1461",
+        "1554",
+        "1635"
+      ],
+      "titles": {
+        "1461": "Increase, DNA double-strand breaks",
+        "1554": "Increase Chromosomal Aberrations",
+        "1635": "Increase, DNA strand breaks"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "dna_strand_breaks"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "1461+1635",
+      "member_ids": [
+        "1461",
+        "1635"
+      ],
+      "titles": {
+        "1461": "Increase, DNA double-strand breaks",
+        "1635": "Increase, DNA strand breaks"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "dna_breaks"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "1472+1771",
+      "member_ids": [
+        "1472",
+        "1771"
+      ],
+      "titles": {
+        "1472": "Decrease, ATP production",
+        "1771": "Decrease, Adenosine triphosphate pool"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "atp_decrease"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "1493+1496+2097+2132",
+      "member_ids": [
+        "1493",
+        "1496",
+        "2097",
+        "2132"
+      ],
+      "titles": {
+        "1493": "Increased Pro-inflammatory mediators",
+        "1496": "Increased, secretion of proinflammatory mediators",
+        "2097": "Increase, Pro-Inflammatory Mediators",
+        "2132": "Increased pro-inflammatory cytokine expression"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "inflammatory_mediators"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "1615+1616",
+      "member_ids": [
+        "1615",
+        "1616"
+      ],
+      "titles": {
+        "1615": "Impaired inguinoscrotal testicular descent phase",
+        "1616": "Malformation, cryptorchidism - maldescended testis"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "cryptorchidism_testis_descent"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "1741+1743+1752",
+      "member_ids": [
+        "1741",
+        "1743",
+        "1752"
+      ],
+      "titles": {
+        "1741": "Induced, Angiotensin (Ang) II accumulation",
+        "1743": "Increase plasma Ang II",
+        "1752": "Increased Angiotensin II"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "angiotensin_ii_increase"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "1743+1752",
+      "member_ids": [
+        "1743",
+        "1752"
+      ],
+      "titles": {
+        "1743": "Increase plasma Ang II",
+        "1752": "Increased Angiotensin II"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "angiotensin_ii_increase",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "angiotensin_ii_increase"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "1758+1798",
+      "member_ids": [
+        "1758",
+        "1798"
+      ],
+      "titles": {
+        "1758": "Impaired, Spermatogenesis",
+        "1798": "Decreased spermatogenesis"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "spermatogenesis_decrease",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "spermatogenesis_impaired"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    },
+    {
+      "set_id": "1862+2456+2457",
+      "member_ids": [
+        "1862",
+        "2456",
+        "2457"
+      ],
+      "titles": {
+        "1862": "Decrease, Photosystem II efficiency",
+        "2456": "Photosystem II inhibition",
+        "2457": "Decreased, electron transport in photosystem II"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "photosystem_ii_inhibition_electron_transport"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "2053+2054",
+      "member_ids": [
+        "2053",
+        "2054"
+      ],
+      "titles": {
+        "2053": "Increase, Defects in tanning of new cuticle",
+        "2054": "Increase,  impairment of cuticle sclerotization"
+      },
+      "keys_by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": "tanning_sclerotization_cuticle",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "cuticle_tanning_sclerotization"
+      },
+      "present_in": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "2097+2132",
+      "member_ids": [
+        "2097",
+        "2132"
+      ],
+      "titles": {
+        "2097": "Increase, Pro-Inflammatory Mediators",
+        "2132": "Increased pro-inflammatory cytokine expression"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": "proinflammatory_mediators_increase"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ]
+    },
+    {
+      "set_id": "2106+2116",
+      "member_ids": [
+        "2106",
+        "2116"
+      ],
+      "titles": {
+        "2106": "Impaired, oligodendrocyte maturation",
+        "2116": "Decreased, oligodendrocyte differentiation"
+      },
+      "keys_by_run": {
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": "oligodendrocyte_maturation_differentiation"
+      },
+      "present_in": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "absent_from": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ]
+    }
+  ],
+  "attention_events": [
+    {
+      "event_id": "89",
+      "title": "Synthesis, De Novo Fatty Acid (FA)",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_triglyceride_increase",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "89",
+                "291",
+                "454",
+                "881"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "de_novo_fa_synthesis",
+              "type": "merge",
+              "member_ids": [
+                "89",
+                "458"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "155",
+      "title": "Inadequate DNA repair",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_adduct_repair",
+              "type": "merge",
+              "member_ids": [
+                "155",
+                "493"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_adduct_repair",
+              "type": "merge",
+              "member_ids": [
+                "155",
+                "493"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "179",
+      "title": "Decrease, Fatty acid beta-oxidation",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "451",
+                "860",
+                "1528",
+                "2065"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "860",
+                "1528"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fa_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "1528",
+                "2065"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "244",
+      "title": "Alkylation, Protein",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "protein_covalent_modification",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "244",
+                "396",
+                "1509"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "protein_covalent_alkylation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "244",
+                "396",
+                "1509"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "covalent_protein_binding",
+              "type": "merge",
+              "member_ids": [
+                "244",
+                "396"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "307",
+      "title": "Increase, Vitellogenin synthesis in liver",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "vtg_synthesis_increase_merge",
+              "type": "merge",
+              "member_ids": [
+                "307",
+                "418"
+              ]
+            },
+            {
+              "key": "vtg_synthesis_liver_direction",
+              "type": "soda",
+              "member_ids": [
+                "285",
+                "307"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "vtg_synthesis_general_vs_liver",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "307",
+                "418"
+              ]
+            },
+            {
+              "key": "vtg_liver_synthesis",
+              "type": "soda",
+              "member_ids": [
+                "285",
+                "307"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "vtg_synthesis_general_vs_liver",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "307",
+                "418"
+              ]
+            },
+            {
+              "key": "vtg_synthesis_liver",
+              "type": "soda",
+              "member_ids": [
+                "285",
+                "307"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "334",
+      "title": "Promotion, Hepatocelluar carcinoma",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatocellular_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "merge",
+              "member_ids": [
+                "334",
+                "378",
+                "719"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "345",
+      "title": "N/A, Liver Steatosis",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_steatosis",
+              "type": "merge",
+              "member_ids": [
+                "345",
+                "459"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_steatosis",
+              "type": "merge",
+              "member_ids": [
+                "345",
+                "459"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_steatosis",
+              "type": "merge",
+              "member_ids": [
+                "345",
+                "459",
+                "2019"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "347",
+      "title": "Formation, Liver tumor",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatocellular_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_tumor_formation",
+              "type": "merge",
+              "member_ids": [
+                "347",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "378",
+      "title": "Tumorigenesis, Hepatocellular carcinoma",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatocellular_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "merge",
+              "member_ids": [
+                "334",
+                "378",
+                "719"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "386",
+      "title": "Decrease of neuronal network function",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "neuronal_network_function",
+              "type": "merge",
+              "member_ids": [
+                "386",
+                "618"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "neuronal_network_function",
+              "type": "merge",
+              "member_ids": [
+                "386",
+                "618"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "neuronal_network_function",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "386",
+                "618"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "396",
+      "title": "Covalent Binding, Protein",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "protein_covalent_modification",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "244",
+                "396",
+                "1509"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "protein_covalent_alkylation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "244",
+                "396",
+                "1509"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "covalent_protein_binding",
+              "type": "merge",
+              "member_ids": [
+                "244",
+                "396"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "406",
+      "title": "decreased, Fertility",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_decrease",
+              "type": "merge",
+              "member_ids": [
+                "406",
+                "505",
+                "520"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_adult",
+              "type": "merge",
+              "member_ids": [
+                "406",
+                "505",
+                "520",
+                "543"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "414",
+      "title": "Increase, Luteinizing hormone (LH)",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_secretion",
+              "type": "merge",
+              "member_ids": [
+                "414",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "414",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_decrease",
+              "type": "soda",
+              "member_ids": [
+                "414",
+                "690",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "415",
+      "title": "Hyperplasia, Leydig cell",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "leydig_hyperplasia_proliferation",
+              "type": "merge",
+              "member_ids": [
+                "415",
+                "416"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hyperplasia_proliferation",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "142",
+                "415",
+                "416",
+                "854"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "leydig_hyperplasia_proliferation",
+              "type": "merge",
+              "member_ids": [
+                "415",
+                "416"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "416",
+      "title": "Increase proliferation, Leydig cell",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "leydig_hyperplasia_proliferation",
+              "type": "merge",
+              "member_ids": [
+                "415",
+                "416"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hyperplasia_proliferation",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "142",
+                "415",
+                "416",
+                "854"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "leydig_hyperplasia_proliferation",
+              "type": "merge",
+              "member_ids": [
+                "415",
+                "416"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "418",
+      "title": "Increased, Vitellogenin synthesis",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "vtg_synthesis_increase_merge",
+              "type": "merge",
+              "member_ids": [
+                "307",
+                "418"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "vtg_synthesis_general_vs_liver",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "307",
+                "418"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "vtg_synthesis_general_vs_liver",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "307",
+                "418"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "442",
+      "title": "Decreased, Population trajectory",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_size_trajectory",
+              "type": "merge",
+              "member_ids": [
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_decline",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "360",
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_size_trajectory_decrease",
+              "type": "merge",
+              "member_ids": [
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "451",
+      "title": "Inhibition, Mitochondrial fatty acid beta-oxidation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "451",
+                "860",
+                "1528",
+                "2065"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_direction",
+              "type": "soda",
+              "member_ids": [
+                "451",
+                "804",
+                "1312",
+                "1824",
+                "2347"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_opposite",
+              "type": "soda",
+              "member_ids": [
+                "451",
+                "1312",
+                "1824",
+                "2347"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "454",
+      "title": "Increased, Triglyceride formation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_triglyceride_increase",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "89",
+                "291",
+                "454",
+                "881"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "triglyceride_increase",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "291",
+                "454",
+                "881",
+                "1772"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "triglyceride_increase",
+              "type": "merge",
+              "member_ids": [
+                "454",
+                "881",
+                "1772"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "458",
+      "title": "Increased, De Novo FA synthesis",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "de_novo_fa_synthesis",
+              "type": "merge",
+              "member_ids": [
+                "89",
+                "458"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "459",
+      "title": "Increase, Liver steatosis",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_steatosis",
+              "type": "merge",
+              "member_ids": [
+                "345",
+                "459"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_steatosis",
+              "type": "merge",
+              "member_ids": [
+                "345",
+                "459"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_steatosis",
+              "type": "merge",
+              "member_ids": [
+                "345",
+                "459",
+                "2019"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "491",
+      "title": "Clonal Expansion/Cell Proliferation, to form Altered Hepatic Foci (AHF)",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "altered_hepatic_foci",
+              "type": "merge",
+              "member_ids": [
+                "491",
+                "774",
+                "1171"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "altered_hepatic_foci",
+              "type": "merge",
+              "member_ids": [
+                "491",
+                "1171"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "altered_hepatic_foci",
+              "type": "merge",
+              "member_ids": [
+                "491",
+                "774",
+                "1171"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "493",
+      "title": "Increased, Insufficient repair or mis-repair of pro-mutagenic DNA adducts",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_adduct_repair",
+              "type": "merge",
+              "member_ids": [
+                "155",
+                "493"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_adduct_repair",
+              "type": "merge",
+              "member_ids": [
+                "155",
+                "493"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "505",
+      "title": "Decreased sperm quantity / quality in the adult, Decreased fertility",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_decrease",
+              "type": "merge",
+              "member_ids": [
+                "406",
+                "505",
+                "520"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_adult",
+              "type": "merge",
+              "member_ids": [
+                "406",
+                "505",
+                "520",
+                "543"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_links",
+              "type": "merge",
+              "member_ids": [
+                "505",
+                "520"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "520",
+      "title": "Decreased sperm quantity or quality in the adult, Decreased fertility",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_decrease",
+              "type": "merge",
+              "member_ids": [
+                "406",
+                "505",
+                "520"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_adult",
+              "type": "merge",
+              "member_ids": [
+                "406",
+                "505",
+                "520",
+                "543"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_links",
+              "type": "merge",
+              "member_ids": [
+                "505",
+                "520"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "531",
+      "title": "Decreased, LH Surge",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_decreased_release",
+              "type": "merge",
+              "member_ids": [
+                "531",
+                "970",
+                "1072"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_surge_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "531",
+                "690",
+                "970",
+                "1072"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_surge_release_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "531",
+                "970",
+                "1072"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "543",
+      "title": "Decreased fertility in the adult, Decreased sperm quantity and/or quality in the adult testis",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_quality_fertility_relationship",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "543",
+                "646",
+                "1757"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_fertility_adult",
+              "type": "merge",
+              "member_ids": [
+                "406",
+                "505",
+                "520",
+                "543"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "618",
+      "title": "Decreased, Neuronal network function in adult brain",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "neuronal_network_function",
+              "type": "merge",
+              "member_ids": [
+                "386",
+                "618"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "neuronal_network_function",
+              "type": "merge",
+              "member_ids": [
+                "386",
+                "618"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "neuronal_network_function",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "386",
+                "618"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "658",
+      "title": "Decreased testosterone by the fetal Leydig cells, Increased estradiol",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fetal_leydig_decreased_testosterone_upstream",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "653",
+                "654",
+                "658",
+                "659",
+                "661"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fetal_leydig_testosterone_estradiol",
+              "type": "merge",
+              "member_ids": [
+                "658",
+                "659"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fetal_leydig_estradiol_links",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "658",
+                "659"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "659",
+      "title": "Decreased testosterone by the fetal Leydig cells, Activation by other estradiol agonists",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fetal_leydig_decreased_testosterone_upstream",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "653",
+                "654",
+                "658",
+                "659",
+                "661"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fetal_leydig_testosterone_estradiol",
+              "type": "merge",
+              "member_ids": [
+                "658",
+                "659"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fetal_leydig_estradiol_links",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "658",
+                "659"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "672",
+      "title": "Reduced, Prostaglandin F2alpha synthesis, ovary",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "pgf2a_synthesis_ovary",
+              "type": "merge",
+              "member_ids": [
+                "672",
+                "681"
+              ]
+            },
+            {
+              "key": "pgf2a_plasma_vs_ovary",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "671",
+                "672",
+                "681",
+                "685",
+                "1104"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "prostaglandin_f2a_ovary_synthesis",
+              "type": "merge",
+              "member_ids": [
+                "672",
+                "681",
+                "685"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "prostaglandin_f2a_ovary_synthesis",
+              "type": "merge",
+              "member_ids": [
+                "672",
+                "681"
+              ]
+            },
+            {
+              "key": "prostaglandin_f2a_plasma_vs_ovary",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "671",
+                "672",
+                "1104"
+              ]
+            },
+            {
+              "key": "prostaglandin_ovary_reduced",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "672",
+                "685"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "679",
+      "title": "Decline, Population trajectory",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_size_trajectory",
+              "type": "merge",
+              "member_ids": [
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_decline",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "360",
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_size_trajectory_decrease",
+              "type": "merge",
+              "member_ids": [
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "681",
+      "title": "Decreased, Prostaglandin F2alpha synthesis, ovary",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "pgf2a_synthesis_ovary",
+              "type": "merge",
+              "member_ids": [
+                "672",
+                "681"
+              ]
+            },
+            {
+              "key": "pgf2a_plasma_vs_ovary",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "671",
+                "672",
+                "681",
+                "685",
+                "1104"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "prostaglandin_f2a_ovary_synthesis",
+              "type": "merge",
+              "member_ids": [
+                "672",
+                "681",
+                "685"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "prostaglandin_f2a_ovary_synthesis",
+              "type": "merge",
+              "member_ids": [
+                "672",
+                "681"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "685",
+      "title": "Reduced, Prostaglandins, ovary",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "pgf2a_plasma_vs_ovary",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "671",
+                "672",
+                "681",
+                "685",
+                "1104"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "prostaglandin_f2a_ovary_synthesis",
+              "type": "merge",
+              "member_ids": [
+                "672",
+                "681",
+                "685"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "prostaglandin_ovary_reduced",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "672",
+                "685"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "719",
+      "title": "Increase, hepatocellular adenomas and carcinomas",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatocellular_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "merge",
+              "member_ids": [
+                "334",
+                "378",
+                "719"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "748",
+      "title": "Increased, Estrogen receptor (ER) activity",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "er_activation",
+              "type": "merge",
+              "member_ids": [
+                "748",
+                "1065"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "er_activation",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "748",
+                "1065",
+                "2126"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "estrogen_receptor_activity",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "748",
+                "1065",
+                "2141"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "754",
+      "title": "Increased, Luteinizing hormone (LH)",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_secretion",
+              "type": "merge",
+              "member_ids": [
+                "414",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "414",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_decrease",
+              "type": "soda",
+              "member_ids": [
+                "414",
+                "690",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "774",
+      "title": "Increase, Preneoplastic foci (hepatocytes)",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "altered_hepatic_foci",
+              "type": "merge",
+              "member_ids": [
+                "491",
+                "774",
+                "1171"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "altered_hepatic_foci",
+              "type": "merge",
+              "member_ids": [
+                "491",
+                "774",
+                "1171"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "791",
+      "title": "Increased, Leutinizing hormone (LH)",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_secretion",
+              "type": "merge",
+              "member_ids": [
+                "414",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "414",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_decrease",
+              "type": "soda",
+              "member_ids": [
+                "414",
+                "690",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "856",
+      "title": "Formation, Hepatocellular and Bile duct tumors",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatocellular_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_tumor_formation",
+              "type": "merge",
+              "member_ids": [
+                "347",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "860",
+      "title": "Decreased, Mitochondrial Fatty Acid Beta Oxidation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "451",
+                "860",
+                "1528",
+                "2065"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "860",
+                "1528"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "mitochondrial_beta_oxidation_acyl_coa",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "860",
+                "1834"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "881",
+      "title": "Increased, Triglyceride",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_triglyceride_increase",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "89",
+                "291",
+                "454",
+                "881"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "triglyceride_increase",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "291",
+                "454",
+                "881",
+                "1772"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "triglyceride_increase",
+              "type": "merge",
+              "member_ids": [
+                "454",
+                "881",
+                "1772"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "970",
+      "title": "Decreased LH release from Anterior Pituitary, Decreased GnRH stimulation of Anterior Pituitary Gonadotrophs",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_decreased_release",
+              "type": "merge",
+              "member_ids": [
+                "531",
+                "970",
+                "1072"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_surge_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "531",
+                "690",
+                "970",
+                "1072"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_surge_release_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "531",
+                "970",
+                "1072"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "971",
+      "title": "Ovulation of oocytes Reduced, Delayed, or Blocked, Decrease or delay in LH surge required for ovulation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "ovulation_disruption",
+              "type": "merge",
+              "member_ids": [
+                "971",
+                "1074"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "ovulation_disruption",
+              "type": "merge",
+              "member_ids": [
+                "971",
+                "1074"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "997",
+      "title": "Decreased, Population size",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_size_trajectory",
+              "type": "merge",
+              "member_ids": [
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_decline",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "360",
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "population_size_trajectory_decrease",
+              "type": "merge",
+              "member_ids": [
+                "442",
+                "679",
+                "997"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1050",
+      "title": "Increased, secretion of LH from anterior pituitary",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_secretion",
+              "type": "merge",
+              "member_ids": [
+                "414",
+                "754",
+                "791",
+                "1050"
+              ]
+            },
+            {
+              "key": "lh_increase_decrease",
+              "type": "soda",
+              "member_ids": [
+                "1050",
+                "1072"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "414",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_increase_decrease",
+              "type": "soda",
+              "member_ids": [
+                "414",
+                "690",
+                "754",
+                "791",
+                "1050"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1065",
+      "title": "Activation, estrogen receptor alpha",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "er_activation",
+              "type": "merge",
+              "member_ids": [
+                "748",
+                "1065"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "er_activation",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "748",
+                "1065",
+                "2126"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "estrogen_receptor_activity",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "748",
+                "1065",
+                "2141"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1072",
+      "title": "Decreased, LH Surge from anterior pituitary",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_decreased_release",
+              "type": "merge",
+              "member_ids": [
+                "531",
+                "970",
+                "1072"
+              ]
+            },
+            {
+              "key": "lh_increase_decrease",
+              "type": "soda",
+              "member_ids": [
+                "1050",
+                "1072"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_surge_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "531",
+                "690",
+                "970",
+                "1072"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "lh_surge_release_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "531",
+                "970",
+                "1072"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1074",
+      "title": "interruption, Ovulation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "ovulation_disruption",
+              "type": "merge",
+              "member_ids": [
+                "971",
+                "1074"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "ovulation_disruption",
+              "type": "merge",
+              "member_ids": [
+                "971",
+                "1074"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "ovulation_decrease_delay",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "488",
+                "532",
+                "1074",
+                "1695"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1078",
+      "title": "Hyperplasia, Mammary gland",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hyperplasia_mammary_merge",
+              "type": "merge",
+              "member_ids": [
+                "1078",
+                "1085"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hyperplasia_mammary",
+              "type": "merge",
+              "member_ids": [
+                "1078",
+                "1085"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hyperplasia_contexts",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "142",
+                "735",
+                "740",
+                "744",
+                "767",
+                "772",
+                "782",
+                "784",
+                "796",
+                "854",
+                "1078",
+                "1081",
+                "1085"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1085",
+      "title": "Increased, hyperplasia (mammary gland)",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hyperplasia_mammary_merge",
+              "type": "merge",
+              "member_ids": [
+                "1078",
+                "1085"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hyperplasia_mammary",
+              "type": "merge",
+              "member_ids": [
+                "1078",
+                "1085"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hyperplasia_contexts",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "142",
+                "735",
+                "740",
+                "744",
+                "767",
+                "772",
+                "782",
+                "784",
+                "796",
+                "854",
+                "1078",
+                "1081",
+                "1085"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1171",
+      "title": "Increase, Clonal Expansion of Altered Hepatic Foci",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "altered_hepatic_foci",
+              "type": "merge",
+              "member_ids": [
+                "491",
+                "774",
+                "1171"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "altered_hepatic_foci",
+              "type": "merge",
+              "member_ids": [
+                "491",
+                "1171"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "altered_hepatic_foci",
+              "type": "merge",
+              "member_ids": [
+                "491",
+                "774",
+                "1171"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1271",
+      "title": "Increase, Transforming growth factor-beta signaling",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgf_beta_pathway_activation",
+              "type": "merge",
+              "member_ids": [
+                "1271",
+                "1283",
+                "1469"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgfb_latent_activation_vs_pathway",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1271",
+                "1468"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgf_beta_signaling_vs_latent_activation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1271",
+                "1468"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1283",
+      "title": "Activation, TGF-beta pathway",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgf_beta_pathway_activation",
+              "type": "merge",
+              "member_ids": [
+                "1271",
+                "1283",
+                "1469"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgf_beta_pathway_activation",
+              "type": "merge",
+              "member_ids": [
+                "1283",
+                "1469"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgf_beta_pathway_activation",
+              "type": "merge",
+              "member_ids": [
+                "1283",
+                "1469"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1291",
+      "title": "Hepatotoxicity",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatotoxicity_liver_injury",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1291",
+                "1393",
+                "1549"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatotoxicity_liver_injury",
+              "type": "merge",
+              "member_ids": [
+                "1291",
+                "1393",
+                "1549"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1365",
+      "title": "Increase, Apoptosis",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "apoptosis_general_vs_epithelial",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1183",
+                "1262",
+                "1365",
+                "1513",
+                "1775",
+                "1780",
+                "1817",
+                "1825",
+                "1864"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "apoptosis_general_contexts",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1183",
+                "1262",
+                "1365",
+                "1513",
+                "1775",
+                "1817",
+                "1825",
+                "1864"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "apoptosis_cell_death",
+              "type": "merge",
+              "member_ids": [
+                "1365",
+                "1864"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1393",
+      "title": "Hepatocytotoxicity",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatotoxicity_liver_injury",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1291",
+                "1393",
+                "1549"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatotoxicity_liver_injury",
+              "type": "merge",
+              "member_ids": [
+                "1291",
+                "1393",
+                "1549"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1395",
+      "title": "Liver Cancer",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatocellular_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hcc_tumor",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "334",
+                "347",
+                "378",
+                "719",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_tumor_formation",
+              "type": "merge",
+              "member_ids": [
+                "347",
+                "856",
+                "1395"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1461",
+      "title": "Increase, DNA double-strand breaks",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_strand_breaks",
+              "type": "merge",
+              "member_ids": [
+                "1461",
+                "1554",
+                "1635"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_damage_strand_breaks",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1194",
+                "1461",
+                "1635"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_breaks",
+              "type": "merge",
+              "member_ids": [
+                "1461",
+                "1635"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1469",
+      "title": "Activation, Transforming Growth Factor beta pathway",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgf_beta_pathway_activation",
+              "type": "merge",
+              "member_ids": [
+                "1271",
+                "1283",
+                "1469"
+              ]
+            },
+            {
+              "key": "tgf_latent_activation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1468",
+                "1469",
+                "2171"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgf_beta_pathway_activation",
+              "type": "merge",
+              "member_ids": [
+                "1283",
+                "1469"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tgf_beta_pathway_activation",
+              "type": "merge",
+              "member_ids": [
+                "1283",
+                "1469"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1472",
+      "title": "Decrease, ATP production",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "atp_decrease",
+              "type": "merge",
+              "member_ids": [
+                "1472",
+                "1771"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "atp_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "40",
+                "1472",
+                "1771"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "1493",
+      "title": "Increased Pro-inflammatory mediators",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "inflammatory_mediators",
+              "type": "merge",
+              "member_ids": [
+                "1493",
+                "1496",
+                "2097",
+                "2132"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "inflammation_mediators",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "87",
+                "1493",
+                "1496",
+                "1579"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1496",
+      "title": "Increased, secretion of proinflammatory mediators",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "inflammatory_mediators",
+              "type": "merge",
+              "member_ids": [
+                "1493",
+                "1496",
+                "2097",
+                "2132"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "inflammation_mediators",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "87",
+                "1493",
+                "1496",
+                "1579"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1528",
+      "title": "Fatty Acid Beta Oxidation, Decreased",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "451",
+                "860",
+                "1528",
+                "2065"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "860",
+                "1528"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fa_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "1528",
+                "2065"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1549",
+      "title": "Liver Injury",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatotoxicity_liver_injury",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1291",
+                "1393",
+                "1549"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "hepatotoxicity_liver_injury",
+              "type": "merge",
+              "member_ids": [
+                "1291",
+                "1393",
+                "1549"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1554",
+      "title": "Increase Chromosomal Aberrations",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_strand_breaks",
+              "type": "merge",
+              "member_ids": [
+                "1461",
+                "1554",
+                "1635"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "chromosomal_genomic_instability",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1554",
+                "1636",
+                "1896"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "1615",
+      "title": "Impaired inguinoscrotal testicular descent phase",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "cryptorchidism_testis_descent",
+              "type": "merge",
+              "member_ids": [
+                "1615",
+                "1616"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1616",
+      "title": "Malformation, cryptorchidism - maldescended testis",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "cryptorchidism_testis_descent",
+              "type": "merge",
+              "member_ids": [
+                "1615",
+                "1616"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1635",
+      "title": "Increase, DNA strand breaks",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_strand_breaks",
+              "type": "merge",
+              "member_ids": [
+                "1461",
+                "1554",
+                "1635"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_damage_strand_breaks",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1194",
+                "1461",
+                "1635"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "dna_breaks",
+              "type": "merge",
+              "member_ids": [
+                "1461",
+                "1635"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1741",
+      "title": "Induced, Angiotensin (Ang) II accumulation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_accumulation_degradation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1741",
+                "1936"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_increase",
+              "type": "merge",
+              "member_ids": [
+                "1741",
+                "1743",
+                "1752"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_accumulation_degradation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1741",
+                "1936"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1743",
+      "title": "Increase plasma Ang II",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_increase",
+              "type": "merge",
+              "member_ids": [
+                "1743",
+                "1752"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_increase",
+              "type": "merge",
+              "member_ids": [
+                "1741",
+                "1743",
+                "1752"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_increase",
+              "type": "merge",
+              "member_ids": [
+                "1743",
+                "1752"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1752",
+      "title": "Increased Angiotensin II",
+      "reason": "membership_differs",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_increase",
+              "type": "merge",
+              "member_ids": [
+                "1743",
+                "1752"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_increase",
+              "type": "merge",
+              "member_ids": [
+                "1741",
+                "1743",
+                "1752"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "angiotensin_ii_increase",
+              "type": "merge",
+              "member_ids": [
+                "1743",
+                "1752"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1758",
+      "title": "Impaired, Spermatogenesis",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "spermatogenesis_decrease",
+              "type": "merge",
+              "member_ids": [
+                "1758",
+                "1798"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "spermatogenesis_impaired",
+              "type": "merge",
+              "member_ids": [
+                "1758",
+                "1798"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "sperm_count_spermatogenesis",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1757",
+                "1758"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1771",
+      "title": "Decrease, Adenosine triphosphate pool",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "atp_decrease",
+              "type": "merge",
+              "member_ids": [
+                "1472",
+                "1771"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "atp_decrease",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "40",
+                "1472",
+                "1771"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "1772",
+      "title": "Decrease, Triglyceride",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "triglyceride_increase",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "291",
+                "454",
+                "881",
+                "1772"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "triglyceride_increase",
+              "type": "merge",
+              "member_ids": [
+                "454",
+                "881",
+                "1772"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1798",
+      "title": "Decreased spermatogenesis",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "spermatogenesis_decrease",
+              "type": "merge",
+              "member_ids": [
+                "1758",
+                "1798"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "spermatogenesis_impaired",
+              "type": "merge",
+              "member_ids": [
+                "1758",
+                "1798"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "ungrouped",
+          "groups": []
+        }
+      }
+    },
+    {
+      "event_id": "1862",
+      "title": "Decrease, Photosystem II efficiency",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_vs_electron_transport",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1862",
+                "2307",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_vs_electron_transport",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1862",
+                "2307",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_electron_transport",
+              "type": "merge",
+              "member_ids": [
+                "1862",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "1864",
+      "title": "Increase, Programmed cell death",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "apoptosis_general_vs_epithelial",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1183",
+                "1262",
+                "1365",
+                "1513",
+                "1775",
+                "1780",
+                "1817",
+                "1825",
+                "1864"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "apoptosis_general_contexts",
+              "type": "similar_event_different_biological_context",
+              "member_ids": [
+                "1183",
+                "1262",
+                "1365",
+                "1513",
+                "1775",
+                "1817",
+                "1825",
+                "1864"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "apoptosis_cell_death",
+              "type": "merge",
+              "member_ids": [
+                "1365",
+                "1864"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2019",
+      "title": "Non-alcoholic fatty liver disease",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "liver_steatosis",
+              "type": "merge",
+              "member_ids": [
+                "345",
+                "459",
+                "2019"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2053",
+      "title": "Increase, Defects in tanning of new cuticle",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tanning_sclerotization_cuticle",
+              "type": "merge",
+              "member_ids": [
+                "2053",
+                "2054"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "cuticle_tanning_sclerotization",
+              "type": "merge",
+              "member_ids": [
+                "2053",
+                "2054"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2054",
+      "title": "Increase,  impairment of cuticle sclerotization",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "tanning_sclerotization_cuticle",
+              "type": "merge",
+              "member_ids": [
+                "2053",
+                "2054"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "cuticle_tanning_sclerotization",
+              "type": "merge",
+              "member_ids": [
+                "2053",
+                "2054"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2065",
+      "title": "Inhibition, Fatty acid oxidation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-25-2026_sonnet_5-5_thinking_on",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fatty_acid_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "451",
+                "860",
+                "1528",
+                "2065"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "fa_beta_oxidation_decrease",
+              "type": "merge",
+              "member_ids": [
+                "179",
+                "1528",
+                "2065"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2097",
+      "title": "Increase, Pro-Inflammatory Mediators",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "inflammatory_mediators",
+              "type": "merge",
+              "member_ids": [
+                "1493",
+                "1496",
+                "2097",
+                "2132"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "proinflammatory_mediators_increase",
+              "type": "merge",
+              "member_ids": [
+                "2097",
+                "2132"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2106",
+      "title": "Impaired, oligodendrocyte maturation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "oligodendrocyte_differentiation_maturation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "2106",
+                "2116"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "oligodendrocyte_maturation_differentiation",
+              "type": "merge",
+              "member_ids": [
+                "2106",
+                "2116"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "oligodendrocyte_maturation_differentiation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "2106",
+                "2116"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2116",
+      "title": "Decreased, oligodendrocyte differentiation",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "oligodendrocyte_differentiation_maturation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "2106",
+                "2116"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "oligodendrocyte_maturation_differentiation",
+              "type": "merge",
+              "member_ids": [
+                "2106",
+                "2116"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "oligodendrocyte_maturation_differentiation",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "2106",
+                "2116"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2132",
+      "title": "Increased pro-inflammatory cytokine expression",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_a",
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "ungrouped",
+          "groups": []
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "inflammatory_mediators",
+              "type": "merge",
+              "member_ids": [
+                "1493",
+                "1496",
+                "2097",
+                "2132"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "proinflammatory_mediators_increase",
+              "type": "merge",
+              "member_ids": [
+                "2097",
+                "2132"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2456",
+      "title": "Photosystem II inhibition",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_vs_electron_transport",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1862",
+                "2307",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_vs_electron_transport",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1862",
+                "2307",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_electron_transport",
+              "type": "merge",
+              "member_ids": [
+                "1862",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "event_id": "2457",
+      "title": "Decreased, electron transport in photosystem II",
+      "reason": "not_in_every_run",
+      "runs_with_type": [
+        "11-27-2026_sonnet_5-5_thinking_on_run_b"
+      ],
+      "by_run": {
+        "11-25-2026_sonnet_5-5_thinking_on": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_vs_electron_transport",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1862",
+                "2307",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_a": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_vs_electron_transport",
+              "type": "same_object_different_process",
+              "member_ids": [
+                "1862",
+                "2307",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        },
+        "11-27-2026_sonnet_5-5_thinking_on_run_b": {
+          "status": "grouped",
+          "groups": [
+            {
+              "key": "photosystem_ii_inhibition_electron_transport",
+              "type": "merge",
+              "member_ids": [
+                "1862",
+                "2456",
+                "2457"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "files": {
+    "11-25-2026_sonnet_5-5_thinking_on": "outputs_for_vc/ke_groupings/11-25-2026_sonnet_5-5_thinking_on/ke_similar_events_11-25-2026_pass3.json",
+    "11-27-2026_sonnet_5-5_thinking_on_run_a": "outputs_for_vc/ke_groupings/11-27-2026_sonnet_5-5_thinking_on_run_a/ke_similar_events_11-27-2026_pass3.json",
+    "11-27-2026_sonnet_5-5_thinking_on_run_b": "outputs_for_vc/ke_groupings/11-27-2026_sonnet_5-5_thinking_on_run_b/ke_similar_events_11-27-2026_pass3.json"
+  }
+}

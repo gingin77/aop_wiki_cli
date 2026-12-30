@@ -39,6 +39,7 @@ Usage:
 import argparse
 import json
 import sys
+from datetime import date
 from pathlib import Path
 
 from openpyxl import Workbook
@@ -57,9 +58,9 @@ DEFAULT_FILES = [
     "outputs_for_vc/ke_groupings/11-27-2026_sonnet_5-5_thinking_on_run_a/ke_similar_events_11-27-2026_pass3.json",
     "outputs_for_vc/ke_groupings/11-27-2026_sonnet_5-5_thinking_on_run_b/ke_similar_events_11-27-2026_pass3.json",
 ]
-# Derived, regenerable reports stay out of outputs_for_vc/ (which ships
-# downstream verbatim).
-DEFAULT_OUTPUT_DIR = Path("outputs/ke_groupings/across_runs")
+# Version-controlled, like the runs it compares: how the runs were combined is
+# part of the analysis. Each run of this script writes to a dated subfolder.
+OUTPUT_ROOT = Path("outputs_for_vc/ke_groupings/across_runs")
 
 # Short sheet-name prefixes for the all-types workbook (Excel caps sheet
 # names at 31 characters; the two review-category type names exceed that).
@@ -356,9 +357,9 @@ def main() -> None:
     parser.add_argument("--files", nargs="+", metavar="FILE", default=DEFAULT_FILES,
                         help="Grouping snapshots (pass 3 JSON) to compare; "
                              "default: the three sonnet-5-5 thinking-on replicates")
-    parser.add_argument("--output-dir", metavar="DIR", default=str(DEFAULT_OUTPUT_DIR),
+    parser.add_argument("--output-dir", metavar="DIR", default=None,
                         help="Where to write one JSON per type (stable groups, unstable groups and "
-                             f"attention events) and the review workbook (default: {DEFAULT_OUTPUT_DIR})")
+                             f"attention events) and the review workbook (default: {OUTPUT_ROOT}/<today, MM-DD-YYYY>)")
     args = parser.parse_args()
 
     paths = [Path(p) for p in args.files]
@@ -380,7 +381,8 @@ def main() -> None:
             runs[label] = load_run(json.load(f))
 
     group_types = list(TYPE_KEYS) if args.group_type == "all" else [args.group_type]
-    out_dir = Path(args.output_dir)
+    out_dir = (Path(args.output_dir) if args.output_dir
+               else OUTPUT_ROOT / date.today().strftime("%m-%d-%Y"))
     out_dir.mkdir(parents=True, exist_ok=True)
 
     results = []
