@@ -16,6 +16,10 @@ it is not, whether it could have been one:
                           stable set).
   not_in_merge_set        in the grouping input, but in no merge set.
 
+Our merge sets are the merge type's stable and unstable groups across the three
+thinking-on runs, as define_stable_ke_groups.py wrote them to
+outputs_for_vc/ke_groupings/across_runs/11-27-2026/merge_groups_across_runs.json.
+
 The grouping input is rebuilt with the same filter as
 collect_similar_events._load_filtered_events (copied, not imported: importing
 that module currently fails on a circular import, gingin77/aop_wiki_cli#41), so "in the
@@ -39,7 +43,9 @@ from aop_wiki_cli.annotation_scripts.store import events_cache_file
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_DATE = "11-27-2026"
 DEFAULT_PAPER = REPO_ROOT / "outputs" / "eats_aopn" / "merged_ke_groups.json"
-DEFAULT_MERGE_SETS = REPO_ROOT / "outputs" / "ke_groupings" / "stable_groups" / "merge_stable_groups.json"
+DEFAULT_MERGE_SETS = (
+    REPO_ROOT / "outputs_for_vc" / "ke_groupings" / "across_runs" / "11-27-2026" / "merge_groups_across_runs.json"
+)
 
 # Copied from collect_similar_events._load_filtered_events; keep in step with it.
 PLACEHOLDER_TITLES = {"n/a, unknown", "unknown", "testjf"}
@@ -89,7 +95,9 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--date", default=DEFAULT_DATE, help=f"event cache date (default {DEFAULT_DATE})")
     parser.add_argument("--paper", type=Path, default=DEFAULT_PAPER)
-    parser.add_argument("--merge-sets", type=Path, default=DEFAULT_MERGE_SETS)
+    parser.add_argument("--merge-sets", type=Path, default=DEFAULT_MERGE_SETS,
+                        help="merge-type groups across runs from define_stable_ke_groups.py "
+                             f"(default {DEFAULT_MERGE_SETS.relative_to(REPO_ROOT)})")
     parser.add_argument("--out", type=Path, default=DEFAULT_PAPER.parent)
     args = parser.parse_args()
 

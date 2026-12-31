@@ -14,10 +14,10 @@ How our candidates were made is in [llm_ke_merge_candidates_method.md](llm_ke_me
           │ extract_merged_kes.py                             │
           ▼                                                   │ define_stable_ke_groups.py
  merged_ke_groups.json                                        ▼
- 21 paper groups, 46 KEs                             merge_stable_groups.json  (merge-type groups only)
+ 21 paper groups, 46 KEs                             merge_groups_across_runs.json  (merge-type groups only)
           │                                            ├─ stable_groups:   16 sets, identical in all 3 runs
           │                                            ├─ unstable_groups: 44 sets, in 1 or 2 runs
-          │                                            └─ attention_events (not used here)
+          │                                            └─ attention_events: flagged per paper KE
           │                                                   │
           │                          ┌────────────────────────┤
           │                          │                        └──► curation workbook ──► LLM resolution
@@ -29,7 +29,7 @@ How our candidates were made is in [llm_ke_merge_candidates_method.md](llm_ke_me
           5 output files (see below)
 ```
 
-**What is compared:** the paper's 21 groups against all 60 of our merge-type sets, stable and unstable alike. The file is named `merge_stable_groups.json`, but it holds the unstable sets too ([#43](https://github.com/gingin77/aop_wiki_cli/issues/43)).
+**What is compared:** the paper's 21 groups against all 60 of our merge-type sets, stable and unstable alike. Both come from `merge_groups_across_runs.json`, which holds the stable sets, the unstable sets and the attention events for the merge type. The attention events are not compared as sets: `paper_ke_crosswalk.tsv` only flags, in its `attention_event` column, each paper KE that is one.
 
 **What is not compared:**
 - the other three group types (opposite directions, same object different process, similar event different context)
@@ -57,7 +57,7 @@ So this compares the raw LLM merge output, before any review.
 | Paper groups | `outputs/eats_aopn/merged_ke_groups.json` and `.tsv` | no |
 | Our grouping runs | `outputs_for_vc/ke_groupings/11-25-2026_sonnet_5-5_thinking_on/`, `..._11-27-2026_sonnet_5-5_thinking_on_run_a/`, `..._run_b/` (`ke_similar_events_<date>_pass3.json` in each) | yes |
 | Combine the runs | [src/aop_wiki_cli/annotation_scripts/define_stable_ke_groups.py](../src/aop_wiki_cli/annotation_scripts/define_stable_ke_groups.py) | yes |
-| Our merge sets | `outputs/ke_groupings/stable_groups/merge_stable_groups.json` | no |
+| Our merge sets | `outputs_for_vc/ke_groupings/across_runs/11-27-2026/merge_groups_across_runs.json` | yes |
 | Event cache | `outputs/cache/11-27-2026/all_events_11-27-2026.json` | no |
 | Crosswalk | [scripts/eats_aopn/crosswalk_paper_kes.py](../scripts/eats_aopn/crosswalk_paper_kes.py) | yes |
 | Outputs | in `outputs/eats_aopn/`: `paper_ke_crosswalk.tsv`, `paper_ke_crosswalk_summary.md`, `paper_ke_set_comparison.md` and `.tsv`, `paper_groups_not_in_merge_sets.md` | no |

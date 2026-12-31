@@ -1,6 +1,6 @@
 # Manuscript file cleanup: to-do
 
-Tracks clean-up of the KE-merge files that will be submitted with the manuscript. Nothing here has been changed yet.
+Tracks clean-up of the KE-merge files that will be submitted with the manuscript.
 
 ## Event quality inspection
 
@@ -10,20 +10,19 @@ To discuss alongside the LLM-driven KE merge candidates.
 
 ## LLM event merger output file cleanup
 
-- [ ] **Confusing naming in `define_stable_ke_groups.py`.** [define_stable_ke_groups.py:390](../src/aop_wiki_cli/annotation_scripts/define_stable_ke_groups.py#L390) names each JSON `{type}_stable_groups.json` in a folder called `stable_groups/`, but each JSON holds all three sections for its type: stable groups, unstable groups and attention events. "stable_groups" is the name of the analysis, not of what the file contains. Consider a name such as `merge_groups_across_runs.json`. Tracked in [gingin77/aop_wiki_cli#43](https://github.com/gingin77/aop_wiki_cli/issues/43).
-- [ ] **Leftover files from an earlier version of the script.** Four files in `outputs/ke_groupings/stable_groups/` were written by the one-type, CSV-writing version that came before commit `935a80b`. The current version doesn't write them, so they were never overwritten. Decide whether to delete them.
-- [ ] **Uncurated workbook is not version-controlled.** `all_types_stable_groups.xlsx`, the workbook as it was before curation, is under `outputs/`, which git ignores. Only the curated copy is committed. Decide whether it belongs in `outputs_for_vc/` as the uncurated baseline.
+- [x] **Confusing naming in `define_stable_ke_groups.py`.** Each JSON was named `{type}_stable_groups.json` in a folder called `stable_groups/`, though it holds all three sections for its type. Renamed to `{type}_groups_across_runs.json` in [gingin77/aop_wiki_cli#43](https://github.com/gingin77/aop_wiki_cli/issues/43) ([#44](https://github.com/gingin77/aop_wiki_cli/pull/44)).
+- [x] **Leftover files from an earlier version of the script.** The four files written by the one-type, CSV-writing version that came before commit `935a80b` were deleted with the old `outputs/ke_groupings/stable_groups/` folder.
+- [x] **Uncurated workbook is not version-controlled.** The workbook as it was before curation is now tracked as [all_types_groups_across_runs.xlsx](../outputs_for_vc/ke_groupings/across_runs/11-27-2026/all_types_groups_across_runs.xlsx), regenerated from the same three runs and identical, cell for cell, to the 11-27-2026 original ([#44](https://github.com/gingin77/aop_wiki_cli/pull/44)).
 
-### Files in `outputs/ke_groupings/stable_groups/`
+### Files in `outputs_for_vc/ke_groupings/across_runs/11-27-2026/`
 
-All written by [define_stable_ke_groups.py](../src/aop_wiki_cli/annotation_scripts/define_stable_ke_groups.py) on 11-27-2026 from the three `claude-sonnet-5-5` thinking-on runs. Not version-controlled.
+Written by [define_stable_ke_groups.py](../src/aop_wiki_cli/annotation_scripts/define_stable_ke_groups.py) from the three `claude-sonnet-5-5` thinking-on runs. See Part 2 of [ke_grouping_llm_to_curation.md](ke_grouping_llm_to_curation.md).
 
-| Written | File | What it is |
-|---|---|---|
-| 18:57 | `merge_stable_groups.json` | merge groups: stable, unstable, attention |
-| 18:57 | `soda_stable_groups.json`, `same_object_different_process_stable_groups.json`, `similar_event_different_biological_context_stable_groups.json` | the same three sections for the other three types |
-| 18:57 | `all_types_stable_groups.xlsx` | the workbook that was curated: all four types plus a summary sheet |
-| 18:49–18:52 | `merge_stable_groups.csv`, `merge_unstable_groups.csv`, `merge_attention_events.csv`, `merge_stable_groups.xlsx` | leftover from the earlier version of the script |
+| File | What it is |
+|---|---|
+| `merge_groups_across_runs.json` | merge groups: stable, unstable, attention |
+| `soda_groups_across_runs.json`, `same_object_different_process_groups_across_runs.json`, `similar_event_different_biological_context_groups_across_runs.json` | the same three sections for the other three types |
+| `all_types_groups_across_runs.xlsx` | the workbook that was curated: all four types plus a summary sheet |
 
 ### Related files
 
