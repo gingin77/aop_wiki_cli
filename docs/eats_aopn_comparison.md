@@ -1,12 +1,16 @@
 # Comparing our LLM KE merge candidates with the EATS AOPN paper
 
-The EATS AOP network paper (supplemental Appendix S1, `bcpt70331-sup-0001-appendix_s1.docx`) harmonized the KEs of an endocrine-disruption AOP network and published, in Table A3, the 21 groups of KEs its authors merged by hand. We use those groups as an outside reference for the merge candidates our LLM grouping produced. Because the paper covers only endocrine-disruption AOPs and our grouping covered every KE in the AOP-Wiki, only a subset of our candidates can overlap with it.
+The EATS AOP network paper (supplemental Appendix S1, `bcpt70331-sup-0001-appendix_s1.docx`) harmonized the KEs of an
+endocrine-disruption AOP network and published, in Table A3, the 21 groups of KEs its authors merged by hand. We use
+those groups as an outside reference for the merge candidates our LLM grouping produced. Because the paper covers only
+endocrine-disruption AOPs and our grouping covered every KE in the AOP-Wiki, only a subset of our candidates can overlap
+with it.
 
 How our candidates were made is in [llm_ke_merge_candidates_method.md](llm_ke_merge_candidates_method.md).
 
 ## How the comparison works
 
-```
+```text
  PAPER SIDE                                          OUR SIDE
 
  Appendix S1 (docx), Table A3                        3 LLM grouping runs (claude-sonnet-5-5, thinking on)
@@ -29,9 +33,13 @@ How our candidates were made is in [llm_ke_merge_candidates_method.md](llm_ke_me
           5 output files (see below)
 ```
 
-**What is compared:** the paper's 21 groups against all 60 of our merge-type sets, stable and unstable alike. Both come from `merge_groups_across_runs.json`, which holds the stable sets, the unstable sets and the attention events for the merge type. The attention events are not compared as sets: `paper_ke_crosswalk.tsv` only flags, in its `attention_event` column, each paper KE that is one.
+**What is compared:** the paper's 21 groups against all 60 of our merge-type sets, stable and unstable alike. Both come
+from `merge_groups_across_runs.json`, which holds the stable sets, the unstable sets and the attention events for the
+merge type. The attention events are not compared as sets: `paper_ke_crosswalk.tsv` only flags, in its `attention_event`
+column, each paper KE that is one.
 
 **What is not compared:**
+
 - the other three group types (opposite directions, same object different process, similar event different context)
 - the curator's verdicts on the 60 sets and the LLM's resolution of the unsure sets
 
@@ -64,7 +72,7 @@ So this compares the raw LLM merge output, before any review.
 
 To regenerate, from the repo root:
 
-```
+```bash
 uv run python scripts/eats_aopn/extract_merged_kes.py
 uv run python scripts/eats_aopn/crosswalk_paper_kes.py
 ```
@@ -92,17 +100,26 @@ Of the 16 in a merge set, 2 are in a stable set (350, 351) and 14 only in unstab
 | ours includes the paper's group plus more | 1 | `531+970+1072` adds 970 |
 | partial overlap | 9 | |
 
-- Our sets `406+505+520`, `406+505+520+543` and `505+520` span two paper groups, "decreased, Fertility" (406+675) and "Decreased sperm quantity or quality" (520+1757). Here the LLM combined what the authors kept apart. These sets make up 5 of the 9 partial overlaps.
-- In the other 4 partial overlaps one of our sets shares one KE with one paper group and each side adds a different second KE (for example, paper 415+744, ours 415+416).
+- Our sets `406+505+520`, `406+505+520+543` and `505+520` span two paper groups, "decreased, Fertility" (406+675) and
+  "Decreased sperm quantity or quality" (520+1757). Here the LLM combined what the authors kept apart. These sets make
+  up 5 of the 9 partial overlaps.
+- In the other 4 partial overlaps one of our sets shares one KE with one paper group and each side adds a different
+  second KE (for example, paper 415+744, ours 415+416).
 
 ### Paper groups with no KE in any of our merge sets
 
-11 of the 21 paper groups. In 2 of them (Decreased ALDH1A activity, Decreased atRA concentration) only one KE was in our input, because the others are orphans, so no merge was possible. The other 9 had at least two KEs in our input, but the LLM merged none of them:
+11 of the 21 paper groups. In 2 of them (Decreased ALDH1A activity, Decreased atRA concentration) only one KE was in our
+input, because the others are orphans, so no merge was possible. The other 9 had at least two KEs in our input, but the
+LLM merged none of them:
 
-Decreased, Aromatase (Cyp19a1); Inhibition, Aromatase; Decreased, Gonadotropins; Malformation, Male reproductive tract; Decreased, GnRH pulsatility/release; Reduction, Cumulative fecundity and spawning; Mitochondrial dysfunction; decreased oocyte maturation; Increased, estrogens.
+Decreased, Aromatase (Cyp19a1); Inhibition, Aromatase; Decreased, Gonadotropins; Malformation, Male reproductive tract;
+Decreased, GnRH pulsatility/release; Reduction, Cumulative fecundity and spawning; Mitochondrial dysfunction; decreased
+oocyte maturation; Increased, estrogens.
 
 ## Open questions
 
-- Did the LLM put the 26 unmerged paper KEs into one of the other three group types (a deliberate "don't merge"), or leave them ungrouped?
+- Did the LLM put the 26 unmerged paper KEs into one of the other three group types (a deliberate "don't merge"), or
+  leave them ungrouped?
 - Should the comparison also use the curator's verdicts, to see whether review moved our sets closer to the paper's?
-- The LLM saw only titles; the authors could read full KE pages. How many of the 9 missed groups have titles that look different even though the KEs are the same?
+- The LLM saw only titles; the authors could read full KE pages. How many of the 9 missed groups have titles that look
+  different even though the KEs are the same?
